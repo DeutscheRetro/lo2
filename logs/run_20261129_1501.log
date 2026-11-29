@@ -1,0 +1,224 @@
+2026-11-29 15:01:21,817 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-11-29 15:01:21,817 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-11-29 15:01:21,817 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-11-29 15:01:21,817 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-11-29 15:01:21,817 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-11-29 15:01:30,257 INFO 💶 Budget: dieser Lauf 1.110 $ | heute 0.00 $ | Monat 0.23 / 8 $
+2026-11-29 15:01:30,275 INFO URL-Cache geladen: 17980 bekannte URLs (letzte 30 Tage)
+2026-11-29 15:01:30,275 INFO === LO Generator startet – max. 50 Artikel ===
+2026-11-29 15:01:30,275 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-11-29 15:01:30,574 INFO Feed: https://www.sport.de/rss/news/
+2026-11-29 15:01:31,133 INFO Feed: https://www.11freunde.de/feed
+2026-11-29 15:01:32,179 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:32,832 INFO S2 Liveticker übersprungen: Liveticker | Eintracht Braunschweig - VfL Wolfsburg : | 13. 
+2026-11-29 15:01:32,833 INFO S2 Liveticker übersprungen: 2. Bundesliga - Eintracht Braunschweig vs. VfL Wolfsburg heu
+2026-11-29 15:01:32,835 INFO S2 Liveticker übersprungen: 2. Bundesliga - 1. FC Magdeburg vs. Energie Cottbus heute li
+2026-11-29 15:01:32,835 INFO S2 blacklist: Ostduell live! So sehen Sie 1. FC Magdeburg gegen Energie Co
+2026-11-29 15:01:32,836 INFO S2 Liveticker übersprungen: Liveticker | 1. FC Magdeburg - Energie Cottbus : | 13. Spiel
+2026-11-29 15:01:32,845 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-11-29 15:01:32,845 INFO BL-Spielerliste geladen: 0 Namen
+2026-11-29 15:01:32,845 INFO S3 keyword miss: Fußball – 2. Bundesliga: Ergebnisse heute & Tabelle am Sonnt
+2026-11-29 15:01:32,850 INFO S2 Liveticker übersprungen: SpVgg Greuther Fürth - Arminia Bielefeld Liveticker, 29.11.2
+2026-11-29 15:01:32,855 INFO S3 keyword miss: Wanitzek alarmiert: "Es geht ums nackte Überleben"
+2026-11-29 15:01:32,856 INFO S2 Liveticker übersprungen: 2. Bundesliga - SpVgg Fürth vs. Arminia Bielefeld heute live
+2026-11-29 15:01:32,862 INFO S2 blacklist: Regionalliga West live: Kann Schalke II in Paderborn bestehe
+2026-11-29 15:01:32,867 INFO S3 keyword miss: Nach Bundesliga-Debakel: Macht es Schalke II besser in Pader
+2026-11-29 15:01:32,873 INFO S2 kein BL-Klub im Titel: "Wirklich glücklich" - So emotional lief das Bundesliga-Debü
+2026-11-29 15:01:32,873 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:33,274 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:33,604 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:34,033 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:34,286 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:34,608 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:34,840 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:35,091 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:35,422 INFO S2 blacklist: Aufstellung SV Tasmania Berlin - 1. FC Magdeburg II 0:1 LIVE
+2026-11-29 15:01:35,426 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:35,717 INFO S3 keyword miss: Sprunggelenk lädiert: Club muss jetzt auch noch um Defensivs
+2026-11-29 15:01:35,720 INFO S3 keyword miss: Souverän in Haching: Club-Amateure klettern weiter
+2026-11-29 15:01:35,720 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:36,011 INFO S2 Liveticker übersprungen: Liveticker - SpVgg Greuther Fürth : Arminia Bielefeld
+2026-11-29 15:01:36,012 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:36,511 INFO S3 keyword miss: dpa-Meldungen
+2026-11-29 15:01:36,519 INFO S2 blacklist: Nach Razzia: Warum sich St. Paulis Ultras auf die Seite von 
+2026-11-29 15:01:36,525 INFO S2 blacklist: DFB-Pokal Übertragung: Diese vier Achtelfinale laufen kosten
+2026-11-29 15:01:36,535 INFO S3 keyword miss: Auswärtsfrust bei der SGD: Was Chefcoach Stamm für einen Feh
+2026-11-29 15:01:36,535 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:36,825 INFO S2 Liveticker übersprungen: Liveticker - Eintracht Braunschweig : VfL Wolfsburg
+2026-11-29 15:01:36,828 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Vorrunde) 2026/27, 13. Spieltag
+2026-11-29 15:01:36,829 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:37,164 INFO S2 Liveticker übersprungen: Liveticker
+2026-11-29 15:01:37,166 INFO S3 keyword miss: Der Sport-Tag: So kam es für Michelbrink zur Nominierung in 
+2026-11-29 15:01:37,168 INFO S3 keyword miss: Bromley vs Burton (0-3) – Endstand, Tore, Highlights & Stati
+2026-11-29 15:01:37,169 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:37,587 INFO S2 blacklist: Werder U19 verliert zum Vorrundenabschluss gegen St. Pauli
+2026-11-29 15:01:37,589 INFO S2 blacklist: Kein Spiel am heutigen Sonntag in der Regionalliga Nord
+2026-11-29 15:01:37,597 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:38,286 INFO S3 keyword miss: 2. Fußball-Bundesliga: Harmonisch und erfolgreich: 96 klette
+2026-11-29 15:01:38,288 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:38,661 INFO S3 keyword miss: Thomas Häßlers Kneipe in Berlin: Was wollen wir trinken? - S
+2026-11-29 15:01:38,672 INFO S3 keyword miss: DFB-Pokal im TV: Wer überträgt das Achtelfinale am Dienstag 
+2026-11-29 15:01:38,673 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:39,010 INFO S2 blacklist: Spielereignisse | Eimsbütteler TV - Holstein Kiel 2:0 | 13. 
+2026-11-29 15:01:39,012 INFO S3 keyword miss: Ein Schlag in die Magengrube
+2026-11-29 15:01:39,013 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:39,376 INFO S3 keyword miss: Top-Präsenz, aber die Ausdauer macht Sorgen: Abwehr-Riese Hé
+2026-11-29 15:01:39,378 INFO S3 keyword miss: Jens Nowotny: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-11-29 15:01:39,383 INFO S3 keyword miss: Ex-Weltmeister Häßler eröffnet Kneipe: „Wie Endspiel 1990“
+2026-11-29 15:01:39,385 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:39,660 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:39,924 INFO S2 blacklist: Mainz 05: U19 macht wichtigen Schritt Richtung A-Liga
+2026-11-29 15:01:39,924 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:40,234 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:40,706 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 15:01:41,038 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-11-29 15:01:41,082 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-11-29 15:01:41,226 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-11-29 15:01:41,370 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-11-29 15:01:41,413 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-11-29 15:01:41,554 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-11-29 15:01:41,596 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-11-29 15:01:41,732 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-11-29 15:01:41,873 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-11-29 15:01:42,010 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-11-29 15:01:42,154 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-11-29 15:01:42,199 INFO Eingelesen: 94 Schlagzeilen nach den Gratis-Filtern
+2026-11-29 15:01:42,303 INFO S5 schon berichtet (Joker Bundu schießt Hannover 96 zum 1:0 in Os): Fußball gestern: Hannover gewinnt 1:0 in Osnabrück, was der 
+2026-11-29 15:01:42,304 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Beispielloser Polizeieinsatz im Stadion – die schweren Vorwürfe gegen 
+2026-11-29 15:01:42,305 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: 2. Fußball-Bundesliga - Keeper verhindert Schlimmeres: FCK nach Kiel-P
+2026-11-29 15:01:42,305 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: 1000 Beamte im Einsatz: Polizei geht massiv gegen Dynamo-Ultras vor
+2026-11-29 15:01:42,306 INFO S5 schon berichtet (Dynamo dreht Spiel gegen St. Pauli in der Nac): Fußball gestern: Dresden schlägt St. Pauli 2:1, was die spät
+2026-11-29 15:01:42,306 INFO S5 schon berichtet (Leitl lobt Brekalo nach 4:0 gegen Karlsruhe: ): Fußball gestern: Hertha schlägt den KSC 4:0, was der Kanters
+2026-11-29 15:01:42,307 INFO S5 Sammelartikel: Jetzt live hören und im Ticker: Jetzt live: Gelingt Cottbus in Magdebu
+2026-11-29 15:01:42,308 INFO S5 Fan-Wahl/Nachwuchs: Spielschema | Hamburger SV - 1. FC Magdeburg 6:5 | 13. Spieltag | U-19
+2026-11-29 15:01:42,309 INFO S5 schon berichtet (Dynamo dreht Spiel gegen St. Pauli in der Nac): Nach Sieg über St. Pauli: Großrazzia gegen "Ultras Dynamo"
+2026-11-29 15:01:42,310 INFO S5 Randthema: VfB Stuttgart gegen Dynamo Dresden: Es gibt noch Tickets – aber keinen
+2026-11-29 15:01:42,310 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Schwere Vorwürfe: Beispielloser Einsatz gegen Dynamo-Ultras
+2026-11-29 15:01:42,310 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Serious Allegations: Unprecedented Crackdown on Dynamo Ultras
+2026-11-29 15:01:42,311 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Fußball: Großer Polizeieinsatz gegen Dynamo-Ultras
+2026-11-29 15:01:42,311 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Mega-Razzia bei Ultras Dynamo: Fanprojekt-Leiter übt heftige Kritik, U
+2026-11-29 15:01:42,311 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Comeback im Wechselbad! Keller leitet Dynamo-Wende mit allererstem Elf
+2026-11-29 15:01:42,312 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Gro­ßer Po­li­zei­ein­satz gegen Dynamo-​Ultras - drei Fest­nah­men
+2026-11-29 15:01:42,313 INFO S5 Sammelartikel: FC Bayern News: Kimmich-Rot, Musiala und Kane verletzt. Wie gefährlich
+2026-11-29 15:01:42,314 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Erster Sieg unter Kniat: Kiel nicht mehr Letzter
+2026-11-29 15:01:42,315 INFO S5 Sammelartikel: VfL Wolfsburg II - SSC Hagen Ahrensburg Live ticker, H2H und Aufstellu
+2026-11-29 15:01:42,315 INFO S5: 63 neue Geschichten, 4 schon berichtet, 1 zu wartenden Geschichten ergänzt, 9 warten
+2026-11-29 15:03:27,296 INFO S6 aussortiert (prio_0): LIVE! Cigerci an den Innenpfosten, Magdeburg aktuell Zweiter - Hellste
+2026-11-29 15:03:27,296 INFO S6 aussortiert (prio_0): Niedersachsenduell live: Hier sehen Sie jetzt Eintracht Braunschweig g
+2026-11-29 15:03:27,296 INFO S6 aussortiert (doppelt): Osnabrück vs. Hannover – Stimmen: „Den Schalter umlegen“
+2026-11-29 15:03:27,296 INFO S6 aussortiert (prio_1): Gelingt Energie Cottbus in Magdeburg der Befreiungsschlag?
+2026-11-29 15:03:27,297 INFO S6 aussortiert (doppelt): 2. Fußball-Bundesliga: Zwei Tore in der Nachspielzeit – Dresden dreht 
+2026-11-29 15:03:27,297 INFO S6 aussortiert (prio_1): Niedersachsen-Derby: Einstiger Top-Favorit ist bei Traditionsklub gefo
+2026-11-29 15:03:27,297 INFO S6 aussortiert (prio_0): Braunschweig vs. Wolfsburg heute live: Übertragung im TV & Stream
+2026-11-29 15:03:27,297 INFO S6 aussortiert (prio_0): Magdeburg vs. Cottbus heute live: Übertragung im TV & Stream
+2026-11-29 15:03:27,297 INFO S6 aussortiert (doppelt): „Hollywood“ in Dresden: Späte Tore bringen Dynamo den Sieg
+2026-11-29 15:03:27,297 INFO S6 aussortiert (prio_0): Live hören: VfL Bochum gegen 1. FC Heidenheim 1846 - 2. Bundesliga
+2026-11-29 15:03:27,298 INFO S6 aussortiert (prio_0): Live hören: VfL Osnabrück gegen FC St. Pauli - 2. Bundesliga
+2026-11-29 15:03:27,298 INFO S6 aussortiert (doppelt): VfL Osnabrück - Hannover 96 | 13. Spieltag | Spielbericht | Highlights
+2026-11-29 15:03:27,298 INFO S6 aussortiert (prio_0): Magdeburg vs. Cottbus live: Fans strömen ins Stadion, Energie-Bus da
+2026-11-29 15:03:27,298 INFO S6 aussortiert (prio_0): Magdeburg gegen Cottbus live: Richtig Feuer bisher nur auf den Rängen
+2026-11-29 15:03:27,298 INFO S6 aussortiert (prio_0): Magdeburg gegen Cottbus live: Ostderby startet mit Unterbrechung nach 
+2026-11-29 15:03:27,299 INFO S6 aussortiert (prio_1): Der Club gratuliert, die Fans erinnern sich: FCN-Legende feiert 85. Ge
+2026-11-29 15:03:27,299 INFO S6 aussortiert (doppelt): FCN: Fernandez verletzt: Einsatz gegen Bochum am Samstag bleibt offen
+2026-11-29 15:03:27,299 INFO S6 aussortiert (doppelt): Sprunggelenk-Kapsel trifft Jungstar: Fernández fehlt im Aufbau, Heimsp
+2026-11-29 15:03:27,299 INFO S6 aussortiert (doppelt): Bayern: Nürnberger Fernández verletzt sich am Sprunggelenk
+2026-11-29 15:03:27,299 INFO S6 aussortiert (prio_0): Greuther Fürth - Arminia Bielefeld
+2026-11-29 15:03:27,300 INFO S6 aussortiert (prio_0): Arminia spielt bei Greuther Fürth: Mit uns und Ulrich Zwetz seid ihr l
+2026-11-29 15:03:27,300 INFO S6 aussortiert (prio_1): Dynamo Dresden "verwundert" über Polizei-Razzia bei Dynamo-Ultras
+2026-11-29 15:03:27,300 INFO S6 aussortiert (prio_1): 1000 Beamte plus Wasserwerfer: Gewaltiger Polizeieinsatz bei Dresden-U
+2026-11-29 15:03:27,300 INFO S6 aussortiert (doppelt): FC St. Pauli gegen Dynamo Dresden: Polizeikontrolle bei Dynamo-Ultras
+2026-11-29 15:03:27,300 INFO S6 aussortiert (doppelt): Nach Großrazzia im Block: Droht Dresden jetzt der Fan-Boykott?
+2026-11-29 15:03:27,301 INFO S6 aussortiert (doppelt): „Beteiligung an einer kriminellen Vereinigung“ Beispielloser Polizeiei
+2026-11-29 15:03:27,301 INFO S6 aussortiert (prio_0): Nach dem Spiel – SG Dynamo Dresden (A) – Spieltag 13 – Saison 2026/27
+2026-11-29 15:03:27,301 INFO S6 aussortiert (prio_1): Dynamo Dresden: Warum der Verein seinen Umgang mit den Ultras ändern m
+2026-11-29 15:03:27,301 INFO S6 aussortiert (doppelt): Hunderte Dynamo-Fans stundenlang in der Kälte eingekesselt – so reagie
+2026-11-29 15:03:27,301 INFO S6 aussortiert (doppelt): "Hollywood" in Dresden: Late Goals Secure the Win for Dynamo
+2026-11-29 15:03:27,301 INFO S6 aussortiert (doppelt): Großrazzia gegen Fußball-Ultras in Dresden - Hunderte Fans nach Spiel 
+2026-11-29 15:03:27,302 INFO S6 aussortiert (prio_1): Polizei machtlos? Ermittlungen zum Choreoklau der 96-Fans in Braunschw
+2026-11-29 15:03:27,302 INFO S6 aussortiert (prio_0): Ex-St. Pauli-Profi muss nach Kopfverletzung operiert werden
+2026-11-29 15:03:27,302 INFO S6 aussortiert (doppelt): 2. Bundesliga: Dresden dreht Spiel gegen St. Pauli in der
+2026-11-29 15:03:27,302 INFO S6 aussortiert (doppelt): Großrazzia im Dresdner Fanblock nach Heimsieg gegen St. Pauli
+2026-11-29 15:03:27,302 INFO S6 aussortiert (doppelt): Polizeirazzia gegen Dynamo-Dresden-Ultras nach Zweitligaspiel
+2026-11-29 15:03:27,303 INFO S6 aussortiert (doppelt): VfL Osnabrück v Hannover 96 - 2. Bundesliga 2026/27 -
+2026-11-29 15:03:27,303 INFO S6 aussortiert (prio_1): Volle Ladung: 8,8 Tonnen für den guten Zweck
+2026-11-29 15:03:27,303 INFO S6 aussortiert (prio_1): Hertha BSC vor Pokal-Kracher gegen Bayern: Wird dieser Berliner der Ka
+2026-11-29 15:03:27,303 INFO S6 aussortiert (prio_1): Darum darf Hertha im DFB-Pokal beim FC Bayern auf ein Wunder hoffen
+2026-11-29 15:03:27,303 INFO S6 aussortiert (prio_1): Das Missverhältnis zwischen Wollen und Können wiederholt sich beim KSC
+2026-11-29 15:03:27,303 INFO S6 aussortiert (prio_0): Neuer Bayern-Schock: Mario Basler fordert nun "dringend" Konsequenzen
+2026-11-29 15:03:27,304 INFO S6 aussortiert (prio_1): Nutzt Hertha die Bayern-Krise für ein Wunder im DFB-Pokal?
+2026-11-29 15:03:27,304 INFO S6 aussortiert (prio_0): Fotogalerie: 13. Spieltag: Holstein Kiel - 1. FC Kaiserslautern
+2026-11-29 15:03:27,304 INFO S6 aussortiert (prio_1): Darmstadt 98 und der Horror in der Fremde: 0 Punkte, 1:17 Tore
+2026-11-29 15:03:27,304 INFO S6 aussortiert (prio_0): Aufstellungs-Tipp: So könnte Borussias Startelf gegen den SV Darmstadt
+2026-11-29 15:03:27,304 INFO S6 aussortiert (prio_1): VfL Wolfsburg liefert perfekte Antwort auf Bus-Vandalismus
+2026-11-29 15:03:27,305 INFO S6 aussortiert (prio_1): Braunschweig empfängt Wolfsburg nach Angriff auf 22 Stadtbusse
+2026-11-29 15:03:28,578 INFO S7 kein Volltext (too_short_15_words): 2. Fußball-Bundesliga: Nürnberger Fernández verletzt sich am
+2026-11-29 15:03:30,302 INFO S7 schreiben (Prio 3, 1 Quellen): 2. Fußball-Bundesliga - Nürnberger Fernández verletzt sich a
+2026-11-29 15:03:39,638 INFO   Kandidat: Nürnberg: Fernández nach Sprunggelenksverletzung fraglich ge
+2026-11-29 15:03:40,954 INFO S7 kein Volltext (likely_paywall): Besondere Rückkehr im Ost-Duell: Kult-Trainer Wollitz muss b
+2026-11-29 15:03:41,679 INFO S7 kein Volltext (likely_paywall): Besondere Rückkehr im Ost-Duell: Kult-Trainer Wollitz muss b
+2026-11-29 15:03:41,870 INFO S7 Ersatzquellen für "Besondere Rückkehr im Ost-Duell: Kult-Trainer Woll": 0 passende Treffer
+2026-11-29 15:03:41,870 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Besondere Rückkehr im Ost-Duell: Kult-Trainer Wollitz muss b
+2026-11-29 15:03:42,656 INFO S7 kein Volltext (likely_paywall): Fußball heute: Wer überträgt Magdeburg gegen Cottbus live? (
+2026-11-29 15:03:42,938 INFO S7 Ersatzquellen für "Fußball heute: Wer überträgt Magdeburg gegen Cottb": 0 passende Treffer
+2026-11-29 15:03:42,938 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fußball heute: Wer überträgt Magdeburg gegen Cottbus live? (
+2026-11-29 15:03:46,980 INFO S6.5 schon berichtet (Bochum siegt spät gegen Darmstadt und setzt s): Endlich Zweitliga-Premiere: Tor-Erlösung für Bochums Taz!
+2026-11-29 15:03:49,105 INFO S6.5 schon berichtet (Fürths Kapitän Klaus vor Comeback gegen Biele): Greuther Fürth ändert Startelf gegen Arminia Bielefeld
+2026-11-29 15:03:49,654 INFO S7 kein Volltext (seite_zu_alt): 1. FC Heidenheim - 1. FC Nürnberg: Befreiungsschlag bei Heid
+2026-11-29 15:03:49,893 INFO S7 Ersatzquellen für "1. FC Heidenheim - 1. FC Nürnberg: Befreiungsschla": 0 passende Treffer
+2026-11-29 15:03:49,893 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 1. FC Heidenheim - 1. FC Nürnberg: Befreiungsschlag bei Heid
+2026-11-29 15:03:50,143 WARNING discarding data: None
+2026-11-29 15:03:50,144 INFO S7 kein Volltext (trafilatura_returned_empty): Wer fehlt Bayern gegen Hertha im DFB-Pokal? Laimer und Olise
+2026-11-29 15:03:50,408 INFO S7 Ersatzquellen für "Wer fehlt Bayern gegen Hertha im DFB-Pokal? Laimer": 0 passende Treffer
+2026-11-29 15:03:50,408 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Wer fehlt Bayern gegen Hertha im DFB-Pokal? Laimer und Olise
+2026-11-29 15:03:51,559 INFO S7 kein Volltext (seite_zu_alt): Bestätigter Transfer: SpVgg Greuther Fürth unterschreibt Tim
+2026-11-29 15:03:51,756 INFO S7 Ersatzquellen für "Bestätigter Transfer: SpVgg Greuther Fürth untersc": 0 passende Treffer
+2026-11-29 15:03:51,756 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Bestätigter Transfer: SpVgg Greuther Fürth unterschreibt Tim
+2026-11-29 15:03:52,449 INFO S7 kein Volltext (too_short_15_words): 2. Bundesliga: KSC-Kapitän alarmiert: „Es geht ums nackte Üb
+2026-11-29 15:03:55,389 INFO S6.5 schon berichtet (KSC-Sportdirektor Pauls vermisst „Entwicklung): 2. Bundesliga - KSC-Kapitän alarmiert: „Es geht ums nackte Ü
+2026-11-29 15:03:55,947 INFO S7 kein Volltext (too_short_8_words): Konter statt Ballbesitz: Wie Mitch Kniat Holstein Kiel zum E
+2026-11-29 15:03:56,178 INFO S7 Ersatzquellen für "Konter statt Ballbesitz: Wie Mitch Kniat Holstein ": 0 passende Treffer
+2026-11-29 15:03:56,178 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Konter statt Ballbesitz: Wie Mitch Kniat Holstein Kiel zum E
+2026-11-29 15:03:58,903 INFO S6.5 schon berichtet (Cottbus vor Magdeburg: Abwehr dezimiert, drei): Sander blickt vor Ostduell auf seine Zeit bei Energie Cottbu
+2026-11-29 15:03:59,799 INFO S7 kein Volltext (too_short_37_words): Kniats perfekte Heimpremiere bei Holstein Kiel – und ein mah
+2026-11-29 15:03:59,985 INFO S7 Ersatzquellen für "Kniats perfekte Heimpremiere bei Holstein Kiel – u": 0 passende Treffer
+2026-11-29 15:03:59,985 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Kniats perfekte Heimpremiere bei Holstein Kiel – und ein mah
+2026-11-29 15:04:00,562 INFO S7 kein Volltext (too_short_40_words): VfL Bochum: Für Pannewig wird die Luft nun dünn – neue Doppe
+2026-11-29 15:04:00,834 INFO S7 Ersatzquellen für "VfL Bochum: Für Pannewig wird die Luft nun dünn – ": 0 passende Treffer
+2026-11-29 15:04:00,834 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): VfL Bochum: Für Pannewig wird die Luft nun dünn – neue Doppe
+2026-11-29 15:04:01,086 INFO S7 kein Volltext (too_short_15_words): Hertha gegen Bayern: „Monsteraufgabe“ vor der Pokalschlacht 
+2026-11-29 15:04:01,292 INFO S7 Ersatzquellen für "Hertha gegen Bayern: „Monsteraufgabe“ vor der Poka": 0 passende Treffer
+2026-11-29 15:04:01,292 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hertha gegen Bayern: „Monsteraufgabe“ vor der Pokalschlacht 
+2026-11-29 15:04:01,497 INFO S7 Ersatzquellen für "Wanitzek alarmiert: "Es geht ums nackte Überleben"": 0 passende Treffer
+2026-11-29 15:04:01,498 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Wanitzek alarmiert: "Es geht ums nackte Überleben"
+2026-11-29 15:04:03,889 INFO S7 schreiben (Prio 2, 1 Quellen): Laimer verletzt: Bayerns Personallage verschärft sich weiter
+2026-11-29 15:04:06,860 INFO S7 verworfen (nicht_relevant): Laimer verletzt: Bayerns Personallage verschärft sich weiter
+2026-11-29 15:04:09,706 INFO S7 schreiben (Prio 2, 1 Quellen): Kimmich droht Sperre, Laimer vor MRT: Bayern-Personal vor de
+2026-11-29 15:04:19,694 INFO S7 verworfen (kein_bl_hauptklub): Kimmich droht Sperre, Laimer vor MRT: Bayern-Sorgen vor Hertha
+2026-11-29 15:04:20,929 INFO S7 kein Volltext (likely_paywall): Niedersachsen-Derby: Einstiger Top-Favorit ist bei Tradition
+2026-11-29 15:04:21,151 INFO S7 Ersatzquellen für "Niedersachsen-Derby: Einstiger Top-Favorit ist bei": 0 passende Treffer
+2026-11-29 15:04:21,151 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Niedersachsen-Derby: Einstiger Top-Favorit ist bei Tradition
+2026-11-29 15:04:21,814 INFO S7 kein Volltext (too_short_37_words): Leon Opitz vom VfL Osnabrück: Uns fehlt die Überzeugung im A
+2026-11-29 15:04:22,047 INFO S7 Ersatzquellen für "Leon Opitz vom VfL Osnabrück: Uns fehlt die Überze": 0 passende Treffer
+2026-11-29 15:04:22,048 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Leon Opitz vom VfL Osnabrück: Uns fehlt die Überzeugung im A
+2026-11-29 15:04:22,595 INFO S7 kein Volltext (too_short_37_words): Hertha nach Kantersieg mit Kampfansage – „Wir wollen die Bay
+2026-11-29 15:04:22,849 INFO S7 Ersatzquellen für "Hertha nach Kantersieg mit Kampfansage – „Wir woll": 0 passende Treffer
+2026-11-29 15:04:22,849 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hertha nach Kantersieg mit Kampfansage – „Wir wollen die Bay
+2026-11-29 15:04:23,363 INFO S7 kein Volltext (too_short_33_words): „Keine Ahnung“: St. Paulis entlarvendes Eingeständnis nach d
+2026-11-29 15:04:23,599 INFO S7 Ersatzquellen für "„Keine Ahnung“: St. Paulis entlarvendes Eingeständ": 0 passende Treffer
+2026-11-29 15:04:23,600 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Keine Ahnung“: St. Paulis entlarvendes Eingeständnis nach d
+2026-11-29 15:04:25,125 INFO S7 kein Volltext (too_short_33_words): Nach Heimsieg gegen Karlsruhe: Herthas Trainer Leitl - "Ries
+2026-11-29 15:04:25,360 INFO S7 Ersatzquellen für "Nach Heimsieg gegen Karlsruhe: Herthas Trainer Lei": 0 passende Treffer
+2026-11-29 15:04:25,360 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Nach Heimsieg gegen Karlsruhe: Herthas Trainer Leitl - "Ries
+2026-11-29 15:04:27,634 INFO S6.5 schon berichtet (KSC-Sportdirektor Pauls vermisst „Entwicklung): KSC-Verteidiger Marcel Franke spricht Klartext
+2026-11-29 15:04:28,256 INFO S7 kein Volltext (too_short_73_words): KSC-Trainer Senft über die deutliche Niederlage in Berlin
+2026-11-29 15:04:28,536 INFO S7 Ersatzquellen für "KSC-Trainer Senft über die deutliche Niederlage in": 0 passende Treffer
+2026-11-29 15:04:28,536 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): KSC-Trainer Senft über die deutliche Niederlage in Berlin
+2026-11-29 15:04:28,539 INFO S9.5 FinalCheck: 1/1 durch
+2026-11-29 15:04:29,626 INFO Veröffentlicht: Nürnberg: Fernández nach Sprunggelenksverletzung fraglich ge
+2026-11-29 15:04:29,640 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-11-29 15:04:29,644 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 1.110 $) | heute 0.00 $ | Monat 0.23 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 9× 0.000 $, schreiben (abo) 3× 0.000 $
+2026-11-29 15:04:29,644 INFO 🎫 Abo-Verbrauch: 36,599 Tokens rein (davon Cache gelesen 2,788), 16,424 raus, API-Gegenwert 0.23 $ | konferenz 1×: 5,055/12,810, dublette 9×: 10,742/287, schreiben 3×: 20,802/3,327
+2026-11-29 15:04:29,660 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-11-29 15:04:29,660 INFO URL-Cache gespeichert: 18123 URLs
+2026-11-29 15:04:29,661 INFO === Fertig. 1 neue Artikel. feed.json: 248 ===
+2026-11-29 15:04:29,661 INFO Stats: {"ts": "20261129_1501", "ingested": 143, "s2_pre_filter": 22, "s3_relevance": 17, "s4_dedup_early": 0, "gesammelt": 94, "geschichten_neu": 63, "s5_archiv_doppelt": 4, "s5_zusammengefuehrt": 1, "s6_aussortiert": 48, "s7_geschrieben": 3, "s7_verworfen": 7, "s5_fulltext_fail": 16, "s8_qa_rejected": 0, "published": 1, "s5_ohne_bezug": 10, "s5_randthema": 5, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 1.1097, "heute_usd": 0.0, "monat_usd": 0.2322, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 9, "usd": 0.0}, "schreiben (abo)": {"anzahl": 3, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 5045, "cache_lesen": 0, "aus": 12810, "api_wert_usd": 0.0741}, "dublette": {"aufrufe": 9, "ein": 18, "cache_schreiben": 10724, "cache_lesen": 0, "aus": 287, "api_wert_usd": 0.0459}, "schreiben": {"aufrufe": 3, "ein": 6, "cache_schreiben": 18008, "cache_lesen": 2788, "aus": 3327, "api_wert_usd": 0.1056}}}}

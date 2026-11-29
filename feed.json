@@ -1,5 +1,53 @@
 [
   {
+    "id": "76cc873fd1",
+    "titel": "Nürnberg: Fernández nach Sprunggelenksverletzung fraglich gegen Bochum",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "29.11.2026 15:03",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Bochum",
+      "Heidenheim",
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Nürnberg bangt um den Einsatz von Mittelfeldspieler Javier Fernández. Der 20-Jährige hat sich beim 1:3 am Freitagabend beim 1. FC Heidenheim eine Kapselverletzung im Sprunggelenk zugezogen. Ob er im Heimspiel gegen den VfL Bochum am Samstag (13.00 Uhr) dabei ist, ist offen.",
+    "spielerstatus": [
+      {
+        "spieler": "Fernández",
+        "klub": "Nürnberg",
+        "status": "fraglich",
+        "grund": "Kapselverletzung im Sprunggelenk"
+      },
+      {
+        "spieler": "Zoma",
+        "klub": "Nürnberg",
+        "status": "faellt_aus",
+        "grund": "Schulterverletzung"
+      },
+      {
+        "spieler": "Becker",
+        "klub": "Nürnberg",
+        "status": "faellt_aus",
+        "grund": "Knieverletzung"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-fernandez-nach-sprunggelenksverletzung-fraglich-gegen-bochum-76cc873fd1.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "f8a7fe5a3d",
     "titel": "Rapp in der Kritik: Hat St. Paulis Trainer Dresden angestachelt?",
     "kategorie": "news",
