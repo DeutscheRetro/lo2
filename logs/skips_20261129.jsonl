@@ -197,3 +197,102 @@
 {"ts": "2026-11-29T09:04:33.790140", "id": "abb7d38fbd", "title": "''Das war inakzeptabel'' - Stimmen zu Hertha gegen KSC", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2026-11-29T09:04:35.174211", "id": "e3af31520f", "title": "Holstein-Trainer Kniat: \"Großes Lob an meine Mannschaft\"", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2026-11-29T09:04:36.262963", "id": "8ab99d9903", "title": "Holstein-Torschütze Harres: \"Verdienter Arbeitssieg\"", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-11-29T12:01:31.428431", "id": "e33aca68ca", "title": "Marcos Llorente von Atlético Madrid: Kaviar fürs Kind, Butter im Kaffee, Chemtra", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:32.260851", "id": "f1b7cd38c7", "title": "Falsches Training? Neue Diskussion um die Verletzungsmisere beim FC Bayern", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-11-29T12:01:34.621224", "id": "e3dbfbbbb6", "title": "Fußball heute live: Nur Sky oder auch kostenlose Übertragung im Free-TV für 1. F", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:34.623185", "id": "152824a7c7", "title": "Spiele & Ergebnisse - Hameln-Pyrmont", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:34.896054", "id": "823cfcff61", "title": "Regionalliga-Revue: Hachinger Heim-Pleite", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:34.896783", "id": "ac770f042d", "title": "Regionalliga Bayern, 21. Spieltag: Club-U23 gewinnt in Unterhaching", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:34.899941", "id": "a40a468c2f", "title": "Hertha BSC: Was kommt nach dem 4:0 gegen Karlsruher SC?", "stage": "stage2", "reason": "batch_title_dup_92pct"}
+{"ts": "2026-11-29T12:01:35.245274", "id": "dd98905cf1", "title": "Spiel von Arminia Bielefelds Frauen fällt aus", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:35.246772", "id": "c0a904e05c", "title": "Thomas Kroth: Bilanz gegen Gegenspieler, Trainer & Vereine", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:35.247845", "id": "368e957714", "title": "Spielereignisse | Rot-Weiß Erfurt - SC Verl 3:1 | 13. Spieltag | U-17-DFB-Nachwu", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:35.250224", "id": "77aff59d72", "title": "Hannover 96: So steht H96 nach dem 13. Spieltag da", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:35.680018", "id": "767b0eae26", "title": "Nächste Enttäuschung für den Dresdner SC", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:35.683131", "id": "3639f311b6", "title": "Großer Polizeieinsatz gegen Dynamo-Ultras", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-11-29T12:01:36.910208", "id": "f92c55d09e", "title": "Regionalliga Nord: Weitere Spielabsagen stehen fest", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:37.290461", "id": "d74d90c483", "title": "Harmonisch und erfolgreich: 96 klettert nach oben", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:37.292782", "id": "29ca21c65b", "title": "Harmonisch und erfolgreich: 96 klettert nach oben", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:37.295778", "id": "3625e46cac", "title": "Spielereignisse | SV Meppen - Hannover 96 1:3 | 13. Spieltag | U-19-DFB-Nachwuch", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:37.296116", "id": "32adddf6fe", "title": "Spielereignisse | Hannover 96 - SV Meppen 6:1 | 13. Spieltag | U-17-DFB-Nachwuch", "stage": "stage2", "reason": "batch_title_dup_94pct"}
+{"ts": "2026-11-29T12:01:37.296355", "id": "a6946e81a3", "title": "Sieg in Osnabrück: Wagner und 96 klettern weiter", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-11-29T12:01:37.296573", "id": "70403cde17", "title": "Sieg in Osnabrück: Wagner und 96 klettern weiter", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-11-29T12:01:37.296830", "id": "74e47f4491", "title": "2. Fußball-Bundesliga: Sieg in Osnabrück: Wagner und 96 klettern weiter", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-11-29T12:01:37.297079", "id": "f49a2c04a9", "title": "Sieg in Osnabrück: Wagner und 96 klettern weiter", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-11-29T12:01:37.297351", "id": "eb5c904133", "title": "Spielereignisse | Hannover 96 - SV Meppen 6:1 | 13. Spieltag | U-17-DFB-Nachwuch", "stage": "stage2", "reason": "batch_title_dup_94pct"}
+{"ts": "2026-11-29T12:01:37.297616", "id": "443a76da92", "title": "2. Fußball-Bundesliga: Sieg in Osnabrück: Wagner und 96 klettern weiter", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-11-29T12:01:37.686705", "id": "bc8f06236c", "title": "„Für mich ‘ne Herzensangelegenheit“ Ansturm auf die neue Kneipe von Berliner Ex-", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:38.548454", "id": "c18e588c37", "title": "Christian Eichner als möglicher Lustrinelli-Nachfolger gehandelt", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:39.474540", "id": "d0d3536db4", "title": "Kalle Del'Haye: Bilanz gegen Gegenspieler, Trainer & Vereine", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:40.081266", "id": "8184c0e7dc", "title": "Pavel Kaderabek: Bilanz gegen Gegenspieler, Trainer & Vereine", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-29T12:01:40.081782", "id": "f9282e48ae", "title": "Frauen-Bundesliga Playoffs: Warum sind Bayern und Wolfsburg dagegen?", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-29T12:01:41.282033", "id": "55e8eea305", "title": "Spielschema | 1. FC Magdeburg - Erzgebirge Aue 3:0 | 13. Spieltag | U-17-DFB-Nac", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-29T12:01:41.282241", "id": "5e10aa7b30", "title": "Spielschema | Erzgebirge Aue - 1. FC Nürnberg 1:3 | 13. Spieltag | U-19-DFB-Nach", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-29T12:01:41.282323", "id": "b538c27a02", "title": "Spielschema | 1860 München - 1. FC Nürnberg 2:4 | 13. Spieltag | U-17-DFB-Nachwu", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-29T12:01:41.282393", "id": "87f795fb66", "title": "Spielschema | SC Freiburg - Karlsruher SC 0:2 | 13. Spieltag | U-17-DFB-Nachwuch", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-29T12:01:41.282449", "id": "ee82f036e6", "title": "Spielschema | FC St. Pauli - Hertha BSC 0:0 | 13. Spieltag | U-17-DFB-Nachwuchsl", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-29T12:01:41.282505", "id": "84524a87ec", "title": "Spielschema | Hannover 96 - SV Meppen 6:1 | 13. Spieltag | U-17-DFB-Nachwuchslig", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-29T12:01:41.283386", "id": "6a70af0749", "title": "Karlsruher SC: Was kommt nach dem 4:0 gegen Hertha BSC?", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-29T12:01:41.283925", "id": "47eaa7882b", "title": "1.FC Kaiserslautern: Team-Statistik nach Niederlage gegen Holstein Kiel", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-29T12:01:41.284175", "id": "641ce5f3f4", "title": "Dynamo Dresden vs. FC St. Pauli 2:1 – …und auswärts grüßt das Unnötier", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-29T12:01:41.284290", "id": "26f7713905", "title": "SG Dynamo Dresden: Platz 11 nach Sieg gegen FC St. Pauli", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-29T12:01:41.284634", "id": "dfe5b8b836", "title": "Bielefeld kompakt: Bielefeld: Millionenobjekt am Jahnplatz, Marktkauf-Eröffnung ", "stage": "stage5", "reason": "sammelartikel"}
+{"ts": "2026-11-29T12:01:41.284787", "id": "8848421105", "title": "Erster Sieg unter Kniat: Kiel nicht mehr Letzter", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-29T12:01:41.284997", "id": "79998f71fb", "title": "Polizei-Großeinsatz gegen \"Ultras Dynamo\": 450 Personen festgesetzt", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-29T12:01:41.285674", "id": "f3a2251c18", "title": "Großrazzia gegen Dynamo-Ultras: Vier Haftbefehle vollstreckt", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-29T12:01:41.285934", "id": "b7b95de035", "title": "VfB Stuttgart gegen Dynamo Dresden: Es gibt noch Tickets – aber keinen freien Ve", "stage": "stage5", "reason": "randthema"}
+{"ts": "2026-11-29T12:01:41.286338", "id": "26e17b8eac", "title": "Großer Polizeieinsatz gegen Dynamo-Ultras - drei Festnahmen", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-29T12:01:41.286921", "id": "12cf1e2e10", "title": "Dynamo-Mittelstürmer Vermeij: \"Dann machen wir es gerne so\"", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-29T12:01:41.287445", "id": "29efb32755", "title": "VfL Osnabrück: Team-Statistik nach Niederlage gegen Hannover 96", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-29T12:01:41.287547", "id": "2e365fc046", "title": "2. Bundesliga: Hannover gewinnt in Osnabrück", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-29T12:01:41.287926", "id": "84b6b85376", "title": "Tickets für das Heimspiel des FC Bayern gegen Hertha BSC gewinnen", "stage": "stage5", "reason": "randthema"}
+{"ts": "2026-11-29T12:01:41.288857", "id": "d2831349f4", "title": "2. Liga: Darmstadt 98 hadert nach Bochum-Pleite – \"Wir waren die gefährlichere M", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-29T12:01:41.289045", "id": "dea2676782", "title": "Spielschema | VfL Osnabrück - Borussia Dortmund 1:2 | 13. Spieltag | U-17-DFB-Na", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-29T12:03:29.835379", "id": "7ff37f8c48", "title": "1. FC Magdeburg gegen Energie Cottbus heute live: Übertragung im TV und Stream", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.835635", "id": "1c4fe8b3d4", "title": "Nur Sky oder auch Free-TV für 1. FC Magdeburg vs. Energie Cottbus? Fußball in de", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.835790", "id": "e44b4a747c", "title": "1.FC Magdeburg: Ausgangslage und News vor FC Energie Cottbus am 29.11.2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.835956", "id": "c2aedcbd70", "title": "1. FC Magdeburg - FC Energie Cottbus im Live-Stream und TV: Cottbus steht heute,", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.836111", "id": "3e2cc4df57", "title": "Magdeburg vs. Cottbus live: Ost-Experte kommentiert vom Spielfeldrand", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.836254", "id": "579f6f6d49", "title": "FC Energie Cottbus: So ist die Ausgangslage vor 1. FC Magdeburg am Sonntag", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.836393", "id": "6238880e7a", "title": "Magdeburg vs. Cottbus live: Nostalgie-Verbot vor Ostderby", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.836528", "id": "8db2c7a1f2", "title": "Aufstellung heute: Magdeburg gegen Cottbus, bleibt der FCM so treffsicher?", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.836664", "id": "6b4cc015f0", "title": "DSC Arminia Bielefeld: Vor dem Duell gegen die Kleeblätter - Die Lage für die Bi", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-29T12:03:29.836808", "id": "4228cf5d63", "title": "KI-Modelle sehen Magdeburg gegen Cottbus vorn", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.836959", "id": "a9c6ed151a", "title": "Beim 1. FC Heidenheim ist kein Platz sicher: Wie Frank Schmidt die Karten neu mi", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-29T12:03:29.837098", "id": "37f34b117e", "title": "Eintracht Braunschweig: So ist die Ausgangslage vor VfL Wolfsburg am Sonntag", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-29T12:03:29.837184", "id": "b16eba2e2c", "title": "VfL Wolfsburg: Ausgangslage und News vor Eintracht Braunschweig am Sonntag", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-29T12:03:29.837293", "id": "769c320079", "title": "Holstein Kiel: So steht Kiel nach dem 13. Spieltag da", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.837426", "id": "0612e68f3c", "title": "Arminia Bielefeld in Fürth", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-29T12:03:29.837560", "id": "8f068563bd", "title": "13. Spieltag: SpVgg Greuther Fürth - Arminia Bielefeld - Arminia Bielefeld - Fór", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.837693", "id": "7164674c60", "title": "SpVgg Greuther Fürth: Neue Aufgabe gegen DSC Arminia Bielefeld am Sonntag", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-29T12:03:29.837828", "id": "9ae0ad7522", "title": "Dynamo Dresden 2. Liga: SGD reagiert irritiert auf Großeinsatz der Polizei am K-", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-29T12:03:29.837989", "id": "390646c778", "title": "Razzia gegen Dynamo Dresden Ultras am 28.11.2026", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.838138", "id": "5253e42dd8", "title": "St. Pauli-Fans solidarisieren sich mit Dresden-Ultras", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.838284", "id": "beacf0c296", "title": "Dynamo Dresden ringt St. Pauli nieder: Die Noten zum Spiel", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.838433", "id": "fb0797b254", "title": "Entsetzen über Ultra-Razzia bei Dynamo Dresden: „Krasse Maßnahme“", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.838582", "id": "21bc12832e", "title": "Dynamo Dresden: Historischer Wahnsinn in der Nachspielzeit", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.838726", "id": "c2598e4326", "title": "Dresden-Boss mit scharfer Kritik an Polizei-Einsatz nach St. Pauli-Spiel", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.838860", "id": "7fbfd93858", "title": "Nach Mega-Razzia gegen \"Ultras Dynamo\": Fanprojektleiter übt Kritik", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.839022", "id": "e2d134f63e", "title": "Durchsuchungen bei Dynamo-Ultras in Dresden", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.839158", "id": "82e968fd5f", "title": "Dynamo ringt St. Pauli nieder: Stimmen zum Wahnsinnsspiel im Harbig-Stadion", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.839292", "id": "ac872a8c26", "title": "FC St. Pauli: Ahlstrand trifft, Klein patzt! St. Paulis Helden-Traum platzt", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.839431", "id": "aab645f15f", "title": "Beispielloser Vorgang: Gigantische Polizei-Aktion gegen Ultras schockiert Dynamo", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.839562", "id": "f2927a672e", "title": "VfL Osnabrück unterliegt Hannover 96 an der Bremer Brücke", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.839701", "id": "a6ab8476e8", "title": "Hannover 96: Drei Punkte zum Geburtstag! Wagner-Party in der Kabine", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.839845", "id": "de82293af1", "title": "Zu viele Ballverluste: Hannovers Luchse verlieren deutlich bei Alba Berlin", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.840020", "id": "d70de80bc3", "title": "Sieg in Osnabrück: Wagner und 96 klettern weiter", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.840166", "id": "7ca060f54e", "title": "Melhores momentos: VfL Osnabruck 0 x 1 Hannover 96 (2.Bundesliga)", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.840307", "id": "07ec554ee9", "title": "Hannover 96 vs Hertha Berlin Tipp, Prognose & Quoten - 5. Dezember 2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.840453", "id": "566ffa51e5", "title": "Zu groß für die Zweite Liga Aber kann Hertha BSC es auch an einem Dienstagabend ", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.840587", "id": "dac80bfaf2", "title": "Hertha BSC: Stimmen nach dem Heimspiel gegen Karlsruhe", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.840720", "id": "53b6d3020a", "title": "Hertha BSC Berlin - Thema - Seite 6", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-29T12:03:29.840855", "id": "fb1f49f0ab", "title": "KSC-​Kapitän alar­miert: «Es geht ums nack­te Über­le­ben»", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.841044", "id": "01035c84d5", "title": "Abstiegskampf beim KSC: Wanitzek fordert Punkte", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.841189", "id": "eac131eca2", "title": "Dienstag in München - Hertha will die Bayern ärgern: „Müssen auch mal leiden“ - ", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.841337", "id": "7db539397b", "title": "DFB-Pokal: Hertha kommt als ungeschlagener Wintermeister zum FC Bayern. Was das ", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:29.841484", "id": "d4451ec859", "title": "Hertha BSC setzt sich klar gegen den Karlsruher SC durch", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-29T12:03:41.450247", "id": "26f19c0fd5", "title": "Nächster Bayern-Schock! Laimer droht nach OP monatelang auszufallen", "stage": "S7", "reason": "kein_bl_hauptklub"}
+{"ts": "2026-11-29T12:03:48.967959", "id": "ec2eff73be", "title": "„Müssen zu ihm halten“: St. Pauli-Coach schützt Klein – aber war der Wechsel ric", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-11-29T12:04:11.341406", "id": "99e5bd7981", "title": "Nicht «Killer» genug: Nürnberg muss nächsten Patzer verdauen", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-11-29T12:04:22.942988", "id": "ec512b9b54", "title": "Der nächste Bayern-Ausfall? Kompany erklärt Karl-Auswechslung", "stage": "S7", "reason": "kein_bl_hauptklub"}
+{"ts": "2026-11-29T12:04:27.048936", "id": "647dac70e3", "title": "Ex-Bochum-Profi Søren Colding sagt, was seinem ehemaligen Klub für den Bundeslig", "stage": "stage7", "reason": "zu_wenig_quelltext"}
