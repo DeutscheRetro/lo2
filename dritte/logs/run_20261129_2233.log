@@ -1,0 +1,235 @@
+2026-11-29 22:33:23,478 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-11-29 22:33:23,478 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-11-29 22:33:23,478 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-11-29 22:33:23,478 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-11-29 22:33:23,478 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-11-29 22:33:29,022 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-11-29 22:33:29,026 INFO URL-Cache geladen: 6894 bekannte URLs (letzte 30 Tage)
+2026-11-29 22:33:29,027 INFO === LO Generator startet – max. 50 Artikel ===
+2026-11-29 22:33:29,027 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-11-29 22:33:29,261 INFO S1 Medienseite ohne Artikeltext: Unter Tränen: Eisenhuth erklärt Torjubel und die Gedanken an
+2026-11-29 22:33:29,261 INFO Feed: https://www.sport.de/rss/news/
+2026-11-29 22:33:29,899 INFO Feed: https://www.11freunde.de/feed
+2026-11-29 22:33:30,891 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:31,696 INFO S2 Liveticker übersprungen: Liveticker | FC Ingolstadt 04 - Jahn Regensburg 1:1 | 15. Sp
+2026-11-29 22:33:31,697 INFO S2 Liveticker übersprungen: Liveticker | SV Wehen Wiesbaden - SV Meppen 1:1 | 15. Spielt
+2026-11-29 22:33:31,699 INFO S2 Liveticker übersprungen: SV Wehen Wiesbaden - SV Meppen Liveticker, 29.11.2026
+2026-11-29 22:33:31,702 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-11-29 22:33:31,702 INFO BL-Spielerliste geladen: 0 Namen
+2026-11-29 22:33:31,702 INFO S3 keyword miss: Ernüchternde Computer-Prognose – auf diesem Platz soll Fortu
+2026-11-29 22:33:31,704 INFO S3 keyword miss: Unter Tränen: Eisenhuth erklärt Torjubel und die Gedanken an
+2026-11-29 22:33:31,706 INFO S3 keyword miss: „Der Schiedsrichter macht uns das Spiel kaputt“
+2026-11-29 22:33:31,707 INFO S3 keyword miss: Bewegender Moment! Profi bricht in Tränen aus
+2026-11-29 22:33:31,709 INFO S3 keyword miss: Spitzenreiter Gelnhausen bleibt nach packendem Remis ungesch
+2026-11-29 22:33:31,711 INFO S3 keyword miss: Handball-3. Liga und Verbandsliga: Siegesserie des TSV Neuha
+2026-11-29 22:33:31,713 INFO S3 keyword miss: Geerkens nach Gelb-Rot bedient: "Der Schiedsrichter macht un
+2026-11-29 22:33:31,713 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:32,137 INFO S3 keyword miss: Laimer verletzt: Bayerns Personallage verschärft sich weiter
+2026-11-29 22:33:32,137 INFO S2 kein BL-Klub im Titel: Das Lazarett des FC Bayern München wächst: Laimer fällt aus
+2026-11-29 22:33:32,138 INFO S2 kein BL-Klub im Titel: FC Bayern News: Laimer am Sonntag operiert. Was der Ausfall 
+2026-11-29 22:33:32,138 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:32,533 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:32,821 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:33,195 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:33,632 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:34,003 INFO S3 keyword miss: FCS-Ergebnisse: die bestätigten Endstände bis 29.11.2026
+2026-11-29 22:33:34,003 INFO S2 blacklist: Spielereignisse | 1. FC Saarbrücken - VfL Bochum 1:2 | 13. S
+2026-11-29 22:33:34,005 INFO S3 keyword miss: Viel Aufwand, wenig Gefahr – FCS-Nachspielzeit Folge 16 | sa
+2026-11-29 22:33:34,006 INFO S2 Liveticker übersprungen: FC Ingolstadt 04 - Jahn Regensburg Liveticker, 29.11.2026
+2026-11-29 22:33:34,006 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:34,288 INFO S3 keyword miss: Viel Aufwand, wenig Gefahr – FCS-Nachspielzeit Folge 16 | sa
+2026-11-29 22:33:34,289 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:34,531 INFO S2 blacklist: Fußball 3. Liga: Ingolstadt gegen Regensburg - Aufstellung -
+2026-11-29 22:33:34,534 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:34,887 INFO S3 keyword miss: U-19-DFB-Nachwuchsliga (Vorrunde) 2026/27, 13. Spieltag
+2026-11-29 22:33:34,888 INFO S3 keyword miss: „Trauriger Auftritt“ – Fortuna-Fan verzweifelt an Leistung e
+2026-11-29 22:33:34,890 INFO S3 keyword miss: Bitterer Kastenmeier-Vergleich: Langeneke muss Fortuna-Kapit
+2026-11-29 22:33:34,890 INFO S2 blacklist: BVB U19: Zweite Niederlage in Serie - "Eigentlich ist alles 
+2026-11-29 22:33:34,891 INFO S2 blacklist: Ex-HSV-Profi Heyer feiert nach langer Pause Premiere bei neu
+2026-11-29 22:33:34,892 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:35,237 INFO S3 keyword miss: Kilic sieht "Rot": "Hat uns schon in Hohkeppel verpfiffen"
+2026-11-29 22:33:35,238 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:35,514 INFO S2 blacklist: 1. FC Magdeburg siegt bei Hansa Rostock, 10:0 von Union Berl
+2026-11-29 22:33:35,516 INFO S3 keyword miss: Maurice Litka: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-11-29 22:33:35,517 INFO S3 keyword miss: Brähmer und Zbik übernehmen Boxverband MV: „Wir werden erst 
+2026-11-29 22:33:35,519 INFO S3 keyword miss: 12 Tore von Szep-Kis reichen nicht: Stralsunder HV geht ausw
+2026-11-29 22:33:35,519 INFO S2 blacklist: Spielereignisse | RB Leipzig II - Blau-Weiß Hohen Neuendorf 
+2026-11-29 22:33:35,520 INFO S3 keyword miss: Jens Nowotny: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-11-29 22:33:35,520 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:35,846 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:36,147 INFO S2 blacklist: Kein Spiel gegen Leverkusen in Köln: Frauen des MSV Duisburg
+2026-11-29 22:33:36,149 INFO S2 blacklist: Spielereignisse | VfL Bochum - MSV Duisburg 3:1 | 13. Spielt
+2026-11-29 22:33:36,150 INFO S3 keyword miss: Zebra FM in der Kult-TV-Sendung „Zeiglers wunderbare Welt de
+2026-11-29 22:33:36,151 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:36,468 INFO S2 blacklist: Herner Oberliga-Aufsteiger überrascht bei Reserve von Drittl
+2026-11-29 22:33:36,469 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:36,786 INFO S2 blacklist: Oberliga Niederrhein: Schonnebeck-Verfolger patzen, ETB feie
+2026-11-29 22:33:36,786 INFO S2 blacklist: Schalkes U19 kämpft um Vorrunden-Platz drei – was ist der we
+2026-11-29 22:33:36,787 INFO S2 kein BL-Klub im Titel: Eintracht Frankfurt: Rekorde: höchste Siege, Rekordsaisons &
+2026-11-29 22:33:36,787 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:37,138 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:37,425 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:37,801 INFO S2 blacklist: Lilly Bartke | Deutschland | U-19-Frauen-EM-Quali | 2026/27 
+2026-11-29 22:33:37,802 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:38,143 INFO S3 keyword miss: (U-17-DFB-Nachwuchsliga (Vorrunde))
+2026-11-29 22:33:38,146 INFO S2 kein BL-Klub im Titel: VfB Stuttgart: Hoeneß hebt Reaktion der Mannschaft hervor
+2026-11-29 22:33:38,147 INFO S3 keyword miss: Impressionen vom Kurfürstlichen Weihnachtsmarkt in Schwetzin
+2026-11-29 22:33:38,148 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:38,445 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:38,712 INFO S2 kein BL-Klub im Titel: SC Paderborn 07 II vs. FC Schalke 04 II | Regionalliga West 
+2026-11-29 22:33:38,713 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:38,944 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:39,238 INFO S2 kein BL-Klub im Titel: Pokalduell des VfB Stuttgart: Chance auf neuen Schwung
+2026-11-29 22:33:39,238 INFO S2 kein BL-Klub im Titel: Zwei Führungen verspielt: VfB Stuttgart nur 2:2 gegen die Ei
+2026-11-29 22:33:39,239 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:39,535 INFO S2 blacklist: U19: Goldener November für VfL Bochum - jetzt Endspiel gegen
+2026-11-29 22:33:39,537 INFO S3 keyword miss: Stadtderby in Köln live: Viktoria unter Druck, Fortuna mit H
+2026-11-29 22:33:39,537 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-29 22:33:39,900 INFO S2 blacklist: Würzburg/Frankfurt: Jüdische Ratsversammlung wählt den Würzb
+2026-11-29 22:33:39,902 INFO S3 keyword miss: 2. Bundesliga: KSC-Kapitän alarmiert: „Es geht ums nackte Üb
+2026-11-29 22:33:39,904 INFO S3 keyword miss: „Auf dem Land hat die Gastronomie keine Zukunft mehr“: Wirts
+2026-11-29 22:33:39,905 INFO S2 kein BL-Klub im Titel: Fußball-Bundesliga: Nach vier Jahren Sperre: Vuskovic hält H
+2026-11-29 22:33:39,905 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-11-29 22:33:40,148 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-11-29 22:33:40,287 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-11-29 22:33:40,629 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-11-29 22:33:40,676 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-11-29 22:33:41,028 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-11-29 22:33:41,165 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-11-29 22:33:41,301 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-11-29 22:33:41,599 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-11-29 22:33:41,738 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-11-29 22:33:41,795 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-11-29 22:33:41,836 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-11-29 22:33:42,083 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-11-29 22:33:42,332 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-11-29 22:33:42,569 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-11-29 22:33:42,873 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-11-29 22:33:43,013 INFO Eingelesen: 61 Schlagzeilen nach den Gratis-Filtern
+2026-11-29 22:33:43,039 INFO S5 schon berichtet (Münster trennt sich von Trainer Thomas Wörle): 3. Liga: Trainer-Rauswurf nach 151 Tagen
+2026-11-29 22:33:43,039 INFO S5 schon berichtet (Kother trifft doppelt: Duisburg gewinnt in Gr): Fünfte Niederlage in Serie: SG Sonnenhof Großaspach verliert
+2026-11-29 22:33:43,040 INFO S5 Randthema: Viktoria Köln - Fortuna Köln: Direkter Vergleich & Bilanz
+2026-11-29 22:33:43,040 INFO S5 schon berichtet (Schroers entscheidet Verfolgerduell: Aachen s): Mersad Selimbegovic nach dem Sieg in Saarbrücken
+2026-11-29 22:33:43,040 INFO S5 schon berichtet (Düsseldorf unterliegt in Würzburg trotz späte): Würzburger Kickers schlagen Fortuna Düsseldorf 3:2
+2026-11-29 22:33:43,041 INFO S5 Randthema: Adventsmarkt in Verl: Glühwein-Variationen und weihnachtliche Klänge l
+2026-11-29 22:33:43,041 INFO S5: 43 neue Geschichten, 4 schon berichtet, 0 zu wartenden Geschichten ergänzt, 18 warten
+2026-11-29 22:34:59,820 INFO S6 aussortiert (doppelt): FC Ingolstadt 04 - SSV Jahn Regensburg · Highlights | 3. Liga, 15. Spi
+2026-11-29 22:34:59,821 INFO S6 aussortiert (doppelt): Meppen spielt Ping-Pong und trotzt Wehen Wiesbaden einen Punkt ab
+2026-11-29 22:34:59,821 INFO S6 aussortiert (prio_0): Rot-Weiss Essen auf der Jagd nach einem besonderen Rekord
+2026-11-29 22:34:59,821 INFO S6 aussortiert (doppelt): 3. Liga - Ingolstadt 1 - 1 Jahn Regensburg
+2026-11-29 22:34:59,821 INFO S6 aussortiert (doppelt): Rot-Weiss Essen: Konkurrent tief in der Krise – Trainer muss gehen: „E
+2026-11-29 22:34:59,821 INFO S6 aussortiert (doppelt): Dank Sprekelmeyers Chaos-Tor: Meppen entführt einen Punkt aus Wiesbade
+2026-11-29 22:34:59,821 INFO S6 aussortiert (prio_1): Platz ist nicht bespielbar: Pokalspiel des 1. FC Saarbrücken gegen Jäg
+2026-11-29 22:34:59,821 INFO S6 aussortiert (prio_0): Spielschema | 1. FC Saarbrücken - 1. FC Heidenheim 0:2 | 13. Spieltag 
+2026-11-29 22:34:59,821 INFO S6 aussortiert (doppelt): Schroers zur Stelle: Effektive Alemannia zieht Verfolgerduell in Saarb
+2026-11-29 22:34:59,821 INFO S6 aussortiert (prio_0): TTBL: Saarbrücken holt Nationalspieler Walther
+2026-11-29 22:34:59,822 INFO S6 aussortiert (prio_0): Nach tödlichem Alleinunfall in Aachen: Trierer Straße wieder freigegeb
+2026-11-29 22:34:59,822 INFO S6 aussortiert (doppelt): Aufstellung FC Ingolstadt 04 - Jahn Regensburg | 15. Spieltag, 3. Liga
+2026-11-29 22:34:59,822 INFO S6 aussortiert (prio_0): Spielschema | VfB Stuttgart - Jahn Regensburg 6:0 | 13. Spieltag | U-1
+2026-11-29 22:34:59,822 INFO S6 aussortiert (doppelt): Kaygin-Traumtor! Ingolstadt schockt Jahn im Donau-Duell spät
+2026-11-29 22:34:59,822 INFO S6 aussortiert (doppelt): Später Traumtor-Ausgleich: SSV Jahn nimmt einen Punkt aus Ingolstadt m
+2026-11-29 22:34:59,822 INFO S6 aussortiert (prio_0): Marcel Tisserand | FC Ingolstadt 04 | Champions-League-Qualifikation |
+2026-11-29 22:34:59,822 INFO S6 aussortiert (prio_1): Ingolstadt empfängt Regensburg zum Donauderby im Audi Sportpark
+2026-11-29 22:34:59,822 INFO S6 aussortiert (prio_0): Spielschema | SV Elversberg - Fortuna Düsseldorf 1:4 | 13. Spieltag | 
+2026-11-29 22:34:59,822 INFO S6 aussortiert (doppelt): Der Sport-Tag: Preußen Münster schmeißt den Trainer raus
+2026-11-29 22:34:59,822 INFO S6 aussortiert (prio_0): Düsseldorf: Entwickler plant 90 neue Wohnungen am Froschkönigweg in Fl
+2026-11-29 22:34:59,823 INFO S6 aussortiert (prio_0): Spielschema | Fortuna Köln - SV Wehen Wiesbaden 1:3 | 13. Spieltag | U
+2026-11-29 22:34:59,823 INFO S6 aussortiert (doppelt): Viktoria schlägt Fortuna Köln: Tobias Eisenhuth widmet sein Tor versto
+2026-11-29 22:34:59,823 INFO S6 aussortiert (prio_0): MSV-News KW 48: Rivale stellt Trainer frei
+2026-11-29 22:34:59,823 INFO S6 aussortiert (prio_0): Adler Mannheim zeigen beim 1:3 gegen Augsburg eine schwache Leistung
+2026-11-29 22:34:59,823 INFO S6 aussortiert (prio_0): Sieg bei RW Essen II: Ungewissheit kann den SC Kapellen nicht ausbrems
+2026-11-29 22:34:59,823 INFO S6 aussortiert (prio_1): Rot-Weiss Essen wird von schottischen Fans unterstützt: In Edinburgh n
+2026-11-29 22:34:59,823 INFO S6 aussortiert (prio_0): SC Verl II verspielt gegen Hiltrup eine 3:0-Führung
+2026-11-29 22:34:59,823 INFO S6 aussortiert (doppelt): SV Meppen kommt nach Rückstand zurück und entführt einen Punkt aus Wie
+2026-11-29 22:34:59,823 INFO S6 aussortiert (doppelt): Wiesbaden verspielt Heimsieg gegen Meppen
+2026-11-29 22:34:59,823 INFO S6 aussortiert (doppelt): SV Wehen Wiesbaden vs. SV Meppen - Game Highlights
+2026-11-29 22:34:59,824 INFO S6 aussortiert (doppelt): Fußball 3. Liga: Wiesbaden gegen SV Meppen - Aufstellung - 15. Spielta
+2026-11-29 22:34:59,824 INFO S6 aussortiert (prio_1): Jouke Faber feiert 65. Geburtstag und blickt auf Meppen zurück
+2026-11-29 22:34:59,824 INFO S6 aussortiert (prio_0): VfR Mannheim nach 1:0 gegen Frankfurt wieder Erster
+2026-11-29 22:34:59,824 INFO S6 aussortiert (prio_0): Jüngste Riege der DM: TG Mannheim gewinnt Silber
+2026-11-29 22:34:59,824 INFO S6 aussortiert (prio_0): 1. FC Schweinfurt 05 - Würzburger Kickers Statistiken: Fußball Ergebni
+2026-11-29 22:34:59,824 INFO S6 aussortiert (prio_0): Würzburg: Würzburg und Mwanza feiern 60 Jahre Städtepartnerschaft
+2026-11-29 22:35:05,159 INFO S7 schreiben (Prio 3, 3 Quellen): SV Wehen Wiesbaden vs. SV Meppen: Remis bei SV Wehen gegen M
+2026-11-29 22:35:13,534 INFO   Kandidat: Wehen Wiesbaden verpasst gegen Meppen den Sieg
+2026-11-29 22:35:16,779 INFO S7 schreiben (Prio 3, 2 Quellen): Kaygin gleicht traumhaft aus: Ingolstadt und Regensburg tren
+2026-11-29 22:35:27,169 INFO   Kandidat: Kaygin rettet Ingolstadt spät ein 1:1 gegen Regensburg
+2026-11-29 22:35:28,278 INFO S7 kein Volltext (seite_zu_alt): Fußball 3. Liga: Vikt. Köln gegen Fortuna Köln - Aufstellung
+2026-11-29 22:35:28,807 WARNING discarding data: None
+2026-11-29 22:35:28,808 INFO S7 kein Volltext (trafilatura_returned_empty): Aufstellung Viktoria Köln - Fortuna Köln 4:1 | 15. Spieltag,
+2026-11-29 22:35:29,114 INFO S7 Ersatzquellen für "Fußball 3. Liga: Vikt. Köln gegen Fortuna Köln - A": 0 passende Treffer
+2026-11-29 22:35:29,114 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fußball 3. Liga: Vikt. Köln gegen Fortuna Köln - Aufstellung
+2026-11-29 22:35:29,346 INFO S7 Ersatzquellen für "LIVE! Massimo verpasst Sekunden nach dem Wiederanp": 0 passende Treffer
+2026-11-29 22:35:29,346 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): LIVE! Massimo verpasst Sekunden nach dem Wiederanpfiff das 2
+2026-11-29 22:35:29,773 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Wieder vier Tore - Viktoria Köln ballert sich im De
+2026-11-29 22:35:30,042 INFO S7 Ersatzquellen für "3. Liga: Wieder vier Tore - Viktoria Köln ballert ": 0 passende Treffer
+2026-11-29 22:35:30,043 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 3. Liga: Wieder vier Tore - Viktoria Köln ballert sich im De
+2026-11-29 22:35:31,318 INFO S7 kein Volltext (too_short_61_words): SV Waldhof Mannheim: Wie es zum Rätsel um Boyds Phantom-Sper
+2026-11-29 22:35:31,520 INFO S7 Ersatzquellen für "SV Waldhof Mannheim: Wie es zum Rätsel um Boyds Ph": 0 passende Treffer
+2026-11-29 22:35:31,520 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SV Waldhof Mannheim: Wie es zum Rätsel um Boyds Phantom-Sper
+2026-11-29 22:35:32,146 INFO S7 kein Volltext (too_short_34_words): Rot-Weiss Essen pulverisiert Etappenziel und spielt wie ein 
+2026-11-29 22:35:32,393 INFO S7 Ersatzquellen für "Rot-Weiss Essen pulverisiert Etappenziel und spiel": 0 passende Treffer
+2026-11-29 22:35:32,393 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Rot-Weiss Essen pulverisiert Etappenziel und spielt wie ein 
+2026-11-29 22:35:32,624 INFO S7 Ersatzquellen für ""Entwicklung alarmierend": Drittligist Münster ste": 0 passende Treffer
+2026-11-29 22:35:32,624 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Entwicklung alarmierend": Drittligist Münster stellt Traine
+2026-11-29 22:35:33,037 INFO S7 kein Volltext (too_short_38_words): RWE: Sorgen um Aiman Dardari, bei Max Geschwill gibt es eine
+2026-11-29 22:35:33,329 INFO S7 Ersatzquellen für "RWE: Sorgen um Aiman Dardari, bei Max Geschwill gi": 0 passende Treffer
+2026-11-29 22:35:33,330 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): RWE: Sorgen um Aiman Dardari, bei Max Geschwill gibt es eine
+2026-11-29 22:35:33,623 INFO S7 kein Volltext (too_short_75_words): Alemannia Aachen: Ein Geniestreich, Ansage in der Kabine und
+2026-11-29 22:35:33,838 INFO S7 Ersatzquellen für "Alemannia Aachen: Ein Geniestreich, Ansage in der ": 0 passende Treffer
+2026-11-29 22:35:33,838 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Alemannia Aachen: Ein Geniestreich, Ansage in der Kabine und
+2026-11-29 22:35:34,484 INFO S7 kein Volltext (seite_zu_alt): SG Sonnenhof Großaspach - MSV Duisburg: Doppelpacker Kother 
+2026-11-29 22:35:34,706 INFO S7 Ersatzquellen für "SG Sonnenhof Großaspach - MSV Duisburg: Doppelpack": 0 passende Treffer
+2026-11-29 22:35:34,706 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SG Sonnenhof Großaspach - MSV Duisburg: Doppelpacker Kother 
+2026-11-29 22:35:35,494 INFO S7 kein Volltext (too_short_27_words): "Die Leistung in der 2. Halbzeit war nicht gut genug": Seitz
+2026-11-29 22:35:35,745 INFO S7 Ersatzquellen für ""Die Leistung in der 2. Halbzeit war nicht gut gen": 1 passende Treffer
+2026-11-29 22:35:36,628 INFO S7 kein Volltext (too_short_27_words): "Die Leistung in der 2. Halbzeit war nicht gut genug": Seitz
+2026-11-29 22:35:36,628 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): "Die Leistung in der 2. Halbzeit war nicht gut genug": Seitz
+2026-11-29 22:35:36,840 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Rekordzahlen beim SC Verl, Janjic appelliert daran,
+2026-11-29 22:35:37,086 INFO S7 Ersatzquellen für "3. Liga: Rekordzahlen beim SC Verl, Janjic appelli": 0 passende Treffer
+2026-11-29 22:35:37,086 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 3. Liga: Rekordzahlen beim SC Verl, Janjic appelliert daran,
+2026-11-29 22:35:37,318 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Fortuna Köln hadert nach Derby-Pleite mit Schiedsri
+2026-11-29 22:35:37,561 INFO S7 Ersatzquellen für "3. Liga: Fortuna Köln hadert nach Derby-Pleite mit": 0 passende Treffer
+2026-11-29 22:35:37,561 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 3. Liga: Fortuna Köln hadert nach Derby-Pleite mit Schiedsri
+2026-11-29 22:35:38,000 INFO S7 kein Volltext (too_short_35_words): RWE: Ein Leistungsträger wackelt, Essens Zehner ist auf dem 
+2026-11-29 22:35:38,248 INFO S7 Ersatzquellen für "RWE: Ein Leistungsträger wackelt, Essens Zehner is": 0 passende Treffer
+2026-11-29 22:35:38,248 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): RWE: Ein Leistungsträger wackelt, Essens Zehner ist auf dem 
+2026-11-29 22:35:38,467 INFO S7 Ersatzquellen für "Geerkens nach Gelb-Rot bedient: "Der Schiedsrichte": 0 passende Treffer
+2026-11-29 22:35:38,467 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Geerkens nach Gelb-Rot bedient: "Der Schiedsrichter macht un
+2026-11-29 22:35:38,678 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Preußen Münster: Zwei heiße Trainerspuren - und zwe
+2026-11-29 22:35:38,959 INFO S7 Ersatzquellen für "3. Liga: Preußen Münster: Zwei heiße Trainerspuren": 0 passende Treffer
+2026-11-29 22:35:38,959 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 3. Liga: Preußen Münster: Zwei heiße Trainerspuren - und zwe
+2026-11-29 22:35:39,718 INFO S7 kein Volltext (too_short_38_words): „Wir sind zu Recht in dieser Liga!“ Bei den Würzburger Kicke
+2026-11-29 22:35:39,986 INFO S7 Ersatzquellen für "„Wir sind zu Recht in dieser Liga!“ Bei den Würzbu": 0 passende Treffer
+2026-11-29 22:35:39,986 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Wir sind zu Recht in dieser Liga!“ Bei den Würzburger Kicke
+2026-11-29 22:35:40,426 INFO S7 kein Volltext (too_short_39_words): Rot-Weiss Essen: Die imposante Siegesserie verändert auch di
+2026-11-29 22:35:40,689 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Die imposante Siegesserie verände": 0 passende Treffer
+2026-11-29 22:35:40,689 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Rot-Weiss Essen: Die imposante Siegesserie verändert auch di
+2026-11-29 22:35:42,166 INFO S7 kein Volltext (too_short_59_words): Verls Kapitän Kijewski nach 0:0 in Münster: „Wichtiger Schri
+2026-11-29 22:35:42,424 INFO S7 Ersatzquellen für "Verls Kapitän Kijewski nach 0:0 in Münster: „Wicht": 0 passende Treffer
+2026-11-29 22:35:42,424 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Verls Kapitän Kijewski nach 0:0 in Münster: „Wichtiger Schri
+2026-11-29 22:35:42,661 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Zwischen Comeback und Entwicklung – so sehen V
+2026-11-29 22:35:42,894 INFO S7 Ersatzquellen für "MSV Duisburg: Zwischen Comeback und Entwicklung – ": 0 passende Treffer
+2026-11-29 22:35:42,894 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): MSV Duisburg: Zwischen Comeback und Entwicklung – so sehen V
+2026-11-29 22:35:43,100 INFO S7 kein Volltext (too_short_75_words): Rot-Weiss Essen: Bätzner immer wichtiger - Koschinat: "Noch 
+2026-11-29 22:35:43,337 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Bätzner immer wichtiger - Koschin": 0 passende Treffer
+2026-11-29 22:35:43,337 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Rot-Weiss Essen: Bätzner immer wichtiger - Koschinat: "Noch 
+2026-11-29 22:35:43,560 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Vereinsrekord ausgebaut – Hirsch-Elf trotzt Pe
+2026-11-29 22:35:43,802 INFO S7 Ersatzquellen für "MSV Duisburg: Vereinsrekord ausgebaut – Hirsch-Elf": 0 passende Treffer
+2026-11-29 22:35:43,802 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): MSV Duisburg: Vereinsrekord ausgebaut – Hirsch-Elf trotzt Pe
+2026-11-29 22:35:44,198 INFO S7 kein Volltext (too_short_39_words): Rot-Weiss Essen: Zwei Profis heute in der Reserve – im Somme
+2026-11-29 22:35:44,483 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Zwei Profis heute in der Reserve ": 0 passende Treffer
+2026-11-29 22:35:44,483 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Rot-Weiss Essen: Zwei Profis heute in der Reserve – im Somme
+2026-11-29 22:35:45,324 INFO S7 kein Volltext (too_short_23_words): "Über die ganze Strecke war das viel zu wenig": Fortuna-Düss
+2026-11-29 22:35:45,582 INFO S7 Ersatzquellen für ""Über die ganze Strecke war das viel zu wenig": Fo": 1 passende Treffer
+2026-11-29 22:35:46,349 INFO S7 kein Volltext (too_short_23_words): "Über die ganze Strecke war das viel zu wenig": Fortuna-Düss
+2026-11-29 22:35:46,349 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Über die ganze Strecke war das viel zu wenig": Fortuna-Düss
+2026-11-29 22:35:46,351 INFO S9.5 FinalCheck: 2/2 durch
+2026-11-29 22:35:46,969 INFO Veröffentlicht: Wehen Wiesbaden verpasst gegen Meppen den Sieg
+2026-11-29 22:35:47,006 INFO Veröffentlicht: Kaygin rettet Ingolstadt spät ein 1:1 gegen Regensburg
+2026-11-29 22:35:47,008 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-11-29 22:35:47,010 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 2× 0.000 $, schreiben (abo) 2× 0.000 $
+2026-11-29 22:35:47,010 INFO 🎫 Abo-Verbrauch: 25,596 Tokens rein (davon Cache gelesen 1,426), 14,564 raus, API-Gegenwert 0.17 $ | konferenz 1×: 4,546/11,697, dublette 2×: 2,332/6, schreiben 2×: 18,718/2,861
+2026-11-29 22:35:47,014 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-11-29 22:35:47,014 INFO URL-Cache gespeichert: 7023 URLs
+2026-11-29 22:35:47,014 INFO === Fertig. 2 neue Artikel. feed.json: 112 ===
+2026-11-29 22:35:47,014 INFO Stats: {"ts": "20261129_2233", "ingested": 128, "s2_pre_filter": 31, "s3_relevance": 25, "s4_dedup_early": 0, "gesammelt": 61, "geschichten_neu": 43, "s5_archiv_doppelt": 4, "s5_zusammengefuehrt": 0, "s6_aussortiert": 36, "s7_geschrieben": 2, "s7_verworfen": 0, "s5_fulltext_fail": 23, "s8_qa_rejected": 0, "published": 2, "s5_randthema": 2, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 2, "usd": 0.0}, "schreiben (abo)": {"anzahl": 2, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 4536, "cache_lesen": 0, "aus": 11697, "api_wert_usd": 0.0676}, "dublette": {"aufrufe": 2, "ein": 4, "cache_schreiben": 2328, "cache_lesen": 0, "aus": 6, "api_wert_usd": 0.0094}, "schreiben": {"aufrufe": 2, "ein": 4, "cache_schreiben": 17288, "cache_lesen": 1426, "aus": 2861, "api_wert_usd": 0.0979}}}}
