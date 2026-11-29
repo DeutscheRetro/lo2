@@ -1,87 +1,5 @@
 [
  {
-  "id": "9079bee028",
-  "schluessel": "hertha|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Wanitzek alarmiert: \"Es geht ums nackte Überleben\"",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/wanitzek-alarmiert-es-geht-ums-nackte-ueberleben-1276143/artikel#omrss",
-    "aid": "4eb6e7e375",
-    "titel": "Wanitzek alarmiert: \"Es geht ums nackte Überleben\"",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Nach dem 0:4 bei Hertha BSC richtet Marvin Wanitzek einen Appell an seine Mannschaft. Und er fordert Konsequenzen - unter anderem auf dem Transfermarkt.",
-    "zeit": "2026-11-29T11:44"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T12:01",
-  "archiv": [
-   {
-    "id": "c086a6c95d",
-    "titel": "Hertha: Nilsson trifft nach langer Wartezeit erstmals",
-    "datum": "26.11.",
-    "stufe": "sonstiges",
-    "summary": "Herthas Stürmer Gustaf Nilsson erzielte in Cottbus beim 4:0 sein erstes Tor für die Berliner. Trainer Stefan Leitl muss im Heimspiel gegen Karlsruhe zwischen ihm und Sebastian Grönning entscheiden."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "e7df1e152e",
-  "schluessel": "st. pauli|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "St. Pauli",
-  "klubs": [
-   "St. Pauli",
-   "Dresden"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Keine Ahnung“: St. Paulis entlarvendes Eingeständnis nach dem Dresden-Drama",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmNHMEhuNTREMzlCNWd4Vkt3eDRJUjhWcTJyTVh4Ny1HeFVHbEdWSzF6RHBkNWtYc2tYVjFfU0ZUbHJnQ1UwSDFFUXR1R1dGMkRrWGNLbWtJM1BZeEkza09YMkJWZWFGUTBvUlZhaUUwOGh2Q3dNNTBxQUhLbjRVS29tRTB4NTlJUnJDd3lCQmRNRERmRTd3T1MySlMwa2x3cUswOGlpTGpHLWdKX0lWa3R0Q1FlUGlyYzR4V3EtLWsyU01D?oc=5",
-    "aid": "9e3abc50e8",
-    "titel": "„Keine Ahnung“: St. Paulis entlarvendes Eingeständnis nach dem Dresden-Drama",
-    "quelle": "Hamburger Abendblatt",
-    "beschr": " „Keine Ahnung“: St. Paulis entlarvendes Eingeständnis nach dem Dresden-Drama &nbsp;&nbsp; Hamburger Abendblatt ",
-    "zeit": "2026-11-29T06:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T12:01",
-  "archiv": [
-   {
-    "id": "b7795c6e3e",
-    "titel": "Voll vor Dresden: „Wollen den ersten Auswärtssieg holen“",
-    "datum": "28.11.",
-    "stufe": "sonstiges",
-    "summary": "St. Paulis Torhüter Ben Voll will nach dem Sieg gegen Bochum in Dresden den ersten Auswärtssieg holen. Im MOPO-Interview spricht er über seine Rolle als Nummer eins und die Ziele des Teams."
-   },
-   {
-    "id": "ceca666738",
-    "titel": "Smith gegen Pyrka: St. Pauli-Profis treffen in der Nations League aufeinander",
-    "datum": "17.11.",
-    "stufe": "sonstiges",
-    "summary": "St. Paulis Eric Smith und Arkadiusz Pyrka treffen in der Nations League mit Schweden und Polen aufeinander. Pyrka hat gute Chancen auf einen Startelfeinsatz, Smith blieb zuletzt ohne Einsatz."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "8f19695df1",
   "schluessel": "karlsruhe|spiel",
   "person": "",
@@ -130,7 +48,7 @@
     "summary": "Der Karlsruher SC und der VfL Osnabrück trennen sich am 12. Spieltag 0:0. Beide Teams scheitern mehrfach an Pfosten und Latte, Karlsruhe hat die besseren Chancen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "c8d6ff3bd6",
@@ -182,7 +100,7 @@
     "summary": "St. Paulis Kapitän David Nemeth zeigt sich nach der 1:4-Niederlage in Magdeburg unzufrieden mit Punkten und Trainingseinstellung. Am Donnerstag soll die komplette Mannschaft vor dem Heimspiel gegen Bochum sprechen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "30d585728d",
@@ -212,7 +130,7 @@
   "status": "n",
   "erstmals": "2026-11-29T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "7cd55a72f9",
@@ -264,7 +182,7 @@
     "summary": "Tabellenführer Hertha BSC empfängt nach vier Siegen in Folge den Karlsruher SC. Der KSC steht mit zwölf Punkten auf Rang 15 und hat 24 Gegentore kassiert."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "e0ff141a65",
@@ -293,7 +211,7 @@
   "status": "n",
   "erstmals": "2026-11-29T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "83a7e66650",
@@ -322,7 +240,7 @@
   "status": "n",
   "erstmals": "2026-11-29T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "3c80c94c2b",
@@ -351,6 +269,154 @@
   "status": "n",
   "erstmals": "2026-11-29T15:01",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "66beaca0a9",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus",
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Energie Cottbus Pressekonferenz: Magdeburg-Trainer Sander macht Hoffnung im Abstiegskampf",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYWxsaTlKVGxEVHJLS1d4c3VwUVY0QkRWR1NQOGlPMFpkUV9RU3ZwRFVud1A5VDhGMWQzZVZzMUtMdlpMZFVMMWVHT1IxanFxM2JtUkpPUG5pZGo4NGpndkVnUE4tcWtxa3d1LUhDcjE0M2RCRGVXNzZIVEJOWjdWbDFtcjBoVU5yS2VvZTRoWDJKLTlja2YtbGFWOUtRRU5tbnZrRy0wbWJnTDdfQjdhSDMzRkR6R2NDMFZNTFVGeGZmMWgtczdLUi02SFlfTU1jQU1feVlVTnhZUGs?oc=5",
+    "aid": "0c4b2020de",
+    "titel": "Energie Cottbus Pressekonferenz: Magdeburg-Trainer Sander macht Hoffnung im Abstiegskampf",
+    "quelle": "Lausitzer Rundschau",
+    "beschr": " Energie Cottbus Pressekonferenz: Magdeburg-Trainer Sander macht Hoffnung im Abstiegskampf &nbsp;&nbsp; Lausitzer Rundschau ",
+    "zeit": "2026-11-29T17:39"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-29T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "b4dfa45d41",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Völlige Ekstase bei Dynamo! SGD dreht in der Nachspielzeit binnen zwei Minuten die Partie gegen St. Pauli",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDFGSkozejNQWDJFTDZxMUJwRFpRdUN6ajhGNExJMlJHeW85Q2VVV0lHXzczOFl6Z0hEMTFrLXlXRGE5QllmLU93aV9HUnFRVzIzT2UxV1UtUFFUcjFBdGJwRVllLThMdUR0QmZKa0hIazRGemo2Y2FyUDUwNlBfdVVpUW1YWWVkVGNULXNyZEV5S2JVWFlBRkxKZXJyTzgwbzVzaUpiQWpRaVd6NWJCTHdtNUxJMmhwdzJaRS1OTmp5ZmY1SE9JX2dKV3hreHpRdzdiTUFIMA?oc=5",
+    "aid": "1361ecd6d0",
+    "titel": "Völlige Ekstase bei Dynamo! SGD dreht in der Nachspielzeit binnen zwei Minuten die Partie gegen St. Pauli",
+    "quelle": "TAG24",
+    "beschr": " Völlige Ekstase bei Dynamo! SGD dreht in der Nachspielzeit binnen zwei Minuten die Partie gegen St. Pauli &nbsp;&nbsp; TAG24 ",
+    "zeit": "2026-11-29T18:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-29T18:01",
+  "archiv": [
+   {
+    "id": "ceca666738",
+    "titel": "Smith gegen Pyrka: St. Pauli-Profis treffen in der Nations League aufeinander",
+    "datum": "17.11.",
+    "stufe": "sonstiges",
+    "summary": "St. Paulis Eric Smith und Arkadiusz Pyrka treffen in der Nations League mit Schweden und Polen aufeinander. Pyrka hat gute Chancen auf einen Startelfeinsatz, Smith blieb zuletzt ohne Einsatz."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "095e6368ee",
+  "schluessel": "hannover|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hannover 96: Hannover-Keeper Weinkauf erklärt seine verrückte Rettungstat",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmpmbVlfY0pzamh2XzJWT3htYUxzekZ3aVpLdF9PdExrQ052QTZ1TXFhenIzQTZBRmZZb1QxYmk2cUZaS09CTXE2YXh4NW50SS1BTW0xQ1NrLXh5UU44YlhlNzZoUnRnVHlOMElIZTMyaGxLNTNFNmNsTlR1amtncTJmcjREZzdEcWgwcmtQcnpHcTQ4YW9tcXE2eUkyUnFKVG5sUlhYV2VWRGw3Wm9oQXVncUZLMU1PQmtId2dHNFdKWDBmczZmLWhHTjJnMWs?oc=5",
+    "aid": "2f85b2b642",
+    "titel": "Hannover 96: Hannover-Keeper Weinkauf erklärt seine verrückte Rettungstat",
+    "quelle": "BILD",
+    "beschr": " Hannover 96: Hannover-Keeper Weinkauf erklärt seine verrückte Rettungstat &nbsp;&nbsp; BILD ",
+    "zeit": "2026-11-29T15:40"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-29T18:01",
+  "archiv": [
+   {
+    "id": "6a0e79b8ab",
+    "titel": "Hannover 96 stellt Gabor Ruhr als neuen Sportdirektor vor",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Hannover 96 hat Gabor Ruhr als neuen Sportdirektor vorgestellt, den früheren Chefscout von Norwich City und des 1. FC Köln. Er folgt auf eine Reihe von Abgängen in der Sportführung, ein Sport-Geschäftsführer wird nicht mehr besetzt."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "5210f4706d",
+  "schluessel": "bochum|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Mets fehlt VfL Bochum im DFB-Pokal gegen FC Augsburg - Rösler baut Viererkette um",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUFRQm9BLUQ4YVREbnJETGpPRWZWQVF1RE90RFdWTU83Yk5FQlg5a29ISXpFMWE1ZXhnYWdyS2dIRi00dHl3aXlaM20zYzlNYi14TzU0LXdURldsU2pHeXZtOXdxdkRRdHplY2hHcE5WOXQ4MnE5RWJDTC1mTmtJTDRESFNzVmQwT21MRWtiQ0FpbFlnQmVhTkJ3YkdJblB0amM2Z21SLXBYSWpSZmptT0NwbE9CR1Flei1LMFNmM2NRNm9zcHpPNjZYb2VTYlVo?oc=5",
+    "aid": "e2d33e0972",
+    "titel": "Mets fehlt VfL Bochum im DFB-Pokal gegen FC Augsburg - Rösler baut Viererkette um",
+    "quelle": "WAZ | Westdeutsche Allgemeine Zeitung",
+    "beschr": " Mets fehlt VfL Bochum im DFB-Pokal gegen FC Augsburg - Rösler baut Viererkette um &nbsp;&nbsp; WAZ | Westdeutsche Allgemeine Zeitung ",
+    "zeit": "2026-11-29T16:08"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-29T18:01",
+  "archiv": [
+   {
+    "id": "76cc873fd1",
+    "titel": "Nürnberg: Fernández nach Sprunggelenksverletzung fraglich gegen Bochum",
+    "datum": "29.11.",
+    "stufe": "fraglich",
+    "summary": "Nürnbergs Mittelfeldspieler Javier Fernández hat sich beim 1:3 in Heidenheim eine Kapselverletzung im Sprunggelenk zugezogen. Sein Einsatz am Samstag gegen Bochum hängt vom Heilungsverlauf ab."
+   },
+   {
+    "id": "ac5b922880",
+    "titel": "Mets nach Rückkehr ans Millerntor: „Wie unter einen Bus geraten“",
+    "datum": "22.11.",
+    "stufe": "rueckkehr",
+    "summary": "Karol Mets ist mit dem VfL Bochum ans Millerntor zurückgekehrt und hat 0:2 gegen St. Pauli verloren. Der Este lobte den Empfang der Fans und erkannte den Sieg des Gegners als verdient an."
+   }
+  ],
   "versuche": 1
  }
 ]
