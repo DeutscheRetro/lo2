@@ -191,3 +191,154 @@
 {"ts": "2026-11-30T09:04:02.599623", "id": "12afeff301", "title": "Cottbus rutscht auf den 18. Platz ab: Cottbus Trainer Wollitz - \"Dürfen die Fehl", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2026-11-30T09:04:04.041155", "id": "bda2addb58", "title": "Magdeburg springt auf Platz 2: Magdeburgs Atik - \"Spielen aktuell eine tolle Sai", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2026-11-30T09:04:05.618180", "id": "a4ccc3025b", "title": "Keine Tore gegen Fürth: Bielefelds Trainer Kirch - \"Chancen nicht gut ausgespiel", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-11-30T12:01:36.228853", "id": "b5a8c25430", "title": "Fussball: 2 Bundesliga", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:36.234832", "id": "3eb7988292", "title": "KI sagt Bundesliga-Tabelle 26/27 voraus, Prognose nach dem 11. Spieltag", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:36.237402", "id": "c82e0ee22a", "title": "Eiskalte 96er entführen drei Punkte von der Bremer Brücke", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:36.238505", "id": "7631941a83", "title": "Schalke 04 empfängt den BVB - Stammtischwissen für das Revierderby", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-11-30T12:01:36.242060", "id": "462d722456", "title": "(k+) Selbstsabotage beim FCK: Die Aussetzer sind kein Zufall", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:36.243507", "id": "551fdc5b83", "title": "Zu gut für Liga 2: Herthas Bayern-Hoffnung heißt Brekalo", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-11-30T12:01:36.244783", "id": "afd54acebf", "title": "Vor Pokalspiel bei Bayern: Zu gut für Liga 2: Herthas Bayern-Hoffnung heißt Brek", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-11-30T12:01:39.132536", "id": "1b4f17b022", "title": "#FCHFCN: Spielbericht in einfacher Sprache", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:39.489294", "id": "794ea11783", "title": "Arminia Bielefelds U19-Kicker erreichen das große Ziel", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:40.112590", "id": "9404a58a8e", "title": "Leuchtrakete auf Zuschauer: Hecking kritisiert Fußball-Fans", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:40.116797", "id": "7723c61a64", "title": "Leuchtrakete auf Zuschauer: Hecking kritisiert Fußball-Fans", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:40.118746", "id": "84110e930d", "title": "Leuchtrakete auf Zuschauer: Hecking kritisiert Fußball-Fans", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:40.121477", "id": "5e9d558405", "title": "Feuer in Fanblock: Skandal in der 2. Liga", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:40.447964", "id": "2bbb384887", "title": "Sportmix aus der Lausitz mit Turn-Vizemeister und LHC-Kantersieg", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:40.787089", "id": "bd97faff71", "title": "Lage am Millerntor – 30. November 2026", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:40.790383", "id": "191815b3d7", "title": "Razzia nach St. Pauli-Spiel: Schwere Vorwürfe gegen Polizei", "stage": "stage2", "reason": "batch_title_dup_97pct"}
+{"ts": "2026-11-30T12:01:41.096655", "id": "7224d502fe", "title": "Dank der Akademie - Talente von Hannover 96 auf den Spuren von Tresoldi", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-11-30T12:01:41.099450", "id": "2b1c59b046", "title": "Alexander Meyer: Bilanz gegen Gegenspieler, Trainer & Vereine", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.101624", "id": "76d76c8398", "title": "SC Paderborn 07: Stefano Marino – plötzlich Toptorjäger eines Bundesligisten", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-11-30T12:01:41.104627", "id": "dd1d00ffaf", "title": "Aktueller Wasserstand: Wie entwickelt sich der Pegel der Leine?", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.108258", "id": "8245c6360f", "title": "Schalke 1:8 in Paderborn – Wahrheiten über Rekord-Pleiten", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.543021", "id": "d2b7836b4d", "title": "Bayern München gegen Hertha live: Dieser Sender zeigt das DFB-Pokalspiel kostenl", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.549594", "id": "03567cf5c9", "title": "FC Bayern München – Hertha BSC live im TV und Stream: Läuft das Pokal-Spiel auch", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.551509", "id": "f276e1dcdc", "title": "Joshua Kimmich: Gilt seine Rotsperre auch im DFB-Pokal?", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.558009", "id": "6db600b1b0", "title": "FC Bayern: Wie lange wird Kimmich gesperrt - und warum darf er im DFB-Pokal spie", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-11-30T12:01:41.559593", "id": "3f8ff8c081", "title": "DFB-Pokal: Vier Achtelfinalpartien live im Free-TV zu sehen", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.561231", "id": "f9260d9e24", "title": "Vor Herthas Pokalspiel beim FC Bayern: Vor Herthas Pokalspiel in München: Heimre", "stage": "stage2", "reason": "batch_title_dup_90pct"}
+{"ts": "2026-11-30T12:01:41.564232", "id": "f3372b9ace", "title": "Kompanys Comeback-Ranking - Olise-Entscheidung am Nachmittag", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.566495", "id": "8f1321a0bc", "title": "Bayerns Duell gegen Hertha im Free-TV – hier läuft das Achtelfinale im DFB-Pokal", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.567064", "id": "72fc7b7c5d", "title": "Basler-Warnung an den FC Bayern", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-11-30T12:01:41.567481", "id": "7d5f7ad711", "title": "Rückkehr von Olise offen - Díaz Kandidat für Startelf", "stage": "stage2", "reason": "batch_title_dup_90pct"}
+{"ts": "2026-11-30T12:01:41.569430", "id": "fa75a37a4e", "title": "DFB-Pokal: Wenn Leitl die Wahl hätte: Lieber Aufstieg als Pokalfinale", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.571181", "id": "e25fa978c7", "title": "Vincent Kompany sieht im Verletzungspech auch eine Chance", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.571613", "id": "1d05d611a2", "title": "DFB-Pokal und Länderspiele im Free-TV", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.573299", "id": "4ae32ddd1f", "title": "Olise & Co.: Kompany gibt Personal-Update", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.575767", "id": "b074a502c8", "title": "Rückkehr von Olise offen - Díaz Kandidat für Startelf", "stage": "stage2", "reason": "batch_title_dup_90pct"}
+{"ts": "2026-11-30T12:01:41.577638", "id": "62b3c6a7ef", "title": "Aus aktuellem Anlass: RTL ändert am Dienstag (1.12.) sein Programm", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.578207", "id": "5cbb84b91b", "title": "Sogar im Free-TV! Wie kann ich Bayern gegen Hertha live sehen?", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.858906", "id": "12a20aa48a", "title": "Holstein Kiel gegen 1. FC Köln live im TV und Stream: Hier sehen Sie den DFB-Pok", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.859600", "id": "1e3d030bdb", "title": "Holstein Kiel – 1. FC Köln live im TV und Stream: Kann man das Achtelfinal-Pokal", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:41.863049", "id": "0f11be4db1", "title": "\"Ich hätte viele Leute einzuladen\": Wagner träumt von Berlin", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:41.867687", "id": "3ae09a0766", "title": "\"Noch nicht sicher\": FC-Kapitän Schwäbe wackelt auch vor dem Pokal", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:42.204131", "id": "20e0925db0", "title": "Her­tha glaubt an den Bayern-​Coup: «Wir haben ein Mo­men­tum»", "stage": "stage2", "reason": "batch_title_dup_97pct"}
+{"ts": "2026-11-30T12:01:42.204470", "id": "455e76c2a9", "title": "Zu gut für Liga 2: Herthas Bayern-Hoffnung heißt Brekalo", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-11-30T12:01:42.204972", "id": "902d61dc3f", "title": "Aktuelle Tabelle & alle Ergebnisse Regionalliga Süd (Frauen) 2026/27", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:42.205488", "id": "b17c9f19a2", "title": "Bi­ath­let Nawrath ver­passt Po­dest um 1,8 Se­kun­den", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:42.207598", "id": "79542b460d", "title": "Uni­ons­frak­ti­ons­chef: Renten-​Vorschläge «nicht ak­zep­ta­bel»", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:42.209822", "id": "a55198da19", "title": "Berlin-News für heute, den 29.11.2026: Die aktuellen Nachrichten für Ihre Stadt ", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:42.736129", "id": "2db5101778", "title": "Borussia Mönchengladbach – Darmstadt 98 live im TV und Stream: Läuft das Pokal-S", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:42.738036", "id": "4aec09c18b", "title": "Umfrage: Vukotic war der beste Lilien-Spieler am 13. Spieltag", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-11-30T12:01:42.738586", "id": "15e7273195", "title": "Borussia Mönchengladbach gegen SV Darmstadt live im TV und Stream: Hier sehen Si", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:42.739128", "id": "b4f3b16026", "title": "FCK: U19 sammelt gegen Darmstadt wichtige Punkte im Rennen um die Meisterrunde", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:43.065875", "id": "5e2beb1a3c", "title": "KW 49: Die FCA-Woche im Überblick", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:43.066519", "id": "2979d11e8e", "title": "VfL Bochum – FC Augsburg: Läuft das DFB-Pokalspiel im Free-TV?", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:43.071251", "id": "3dfb4f8f53", "title": "U19: Goldener November für VfL Bochum - jetzt Endspiel gegen Viktoria Köln", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:43.078251", "id": "38762de12d", "title": "„VfL-Jesus“: Erkennen Sie diesen Kult-Fan?", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:43.078830", "id": "a5994f21f7", "title": "Spielereignisse | VfL Bochum - MSV Duisburg 3:1 | 13. Spieltag | U-17-DFB-Nachwu", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:43.079434", "id": "ed12850087", "title": "MSV-News KW 49: Bittere Pleite für U17, Amateure und Profis auf Kurs", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:43.081359", "id": "188edde1d9", "title": "0:4 schon zur Pause: Hoffenheim geht gegen Augsburg unter", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:43.082854", "id": "51c23fe0eb", "title": "News, Sport: Union Berlin verpflichtet Jess Thorup als neuen Cheftrainer", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-11-30T12:01:43.410714", "id": "c68be4898a", "title": "Nach Herbst-Meisterschaft: Jetzt spielt der MSV um den Titel", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-11-30T12:01:43.411298", "id": "12a0382820", "title": "MSV Duisburg: U19 sichert sich vorzeitig den Gruppensieg", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:43.411920", "id": "6be71e3324", "title": "Nach 2:1 in Osnabrück: Die U17 von Borussia Dortmund verteidigt die Tabellenführ", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-11-30T12:01:44.880809", "id": "4e77bfdee7", "title": "Wie tritt Hertha auf? Kompany zieht Vergleich zu Burnley", "stage": "stage1", "reason": "medienseite"}
+{"ts": "2026-11-30T12:01:44.881017", "id": "3a85eb3e0e", "title": "Leitl blickt auf Bayern-Zeit zurück: \"War zu schlecht, um da mitzuhalten\"", "stage": "stage1", "reason": "medienseite"}
+{"ts": "2026-11-30T12:01:45.194523", "id": "db009b7540", "title": "DSC Arminia Bielefeld: Tabellenplatz 7! News, Bilanz und Highlights der Saison", "stage": "stage5", "reason": "randthema"}
+{"ts": "2026-11-30T12:01:45.195600", "id": "21f8759fb1", "title": "1.FC Magdeburg: Tabellenplatz 2! News, Bilanz und Highlights der Saison", "stage": "stage5", "reason": "randthema"}
+{"ts": "2026-11-30T12:01:45.195977", "id": "9c2b4ce1cd", "title": "FC Energie Cottbus: Was kommt nach dem 2:1 gegen 1. FC Magdeburg?", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-30T12:01:45.196257", "id": "739b733cc3", "title": "Eintracht Braunschweig: Tabellenplatz 10! News, Bilanz und Highlights der Saison", "stage": "stage5", "reason": "randthema"}
+{"ts": "2026-11-30T12:01:45.197012", "id": "2885b20820", "title": "SpVgg Greuther Fürth: Was kommt nach dem 0:0 gegen DSC Arminia Bielefeld?", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-30T12:01:45.197409", "id": "7a6475586d", "title": "VfL Wolfsburg News: 1:1 in Braunschweig: Wolfsburg enttäuscht erneut", "stage": "stage5", "reason": "sammelartikel"}
+{"ts": "2026-11-30T12:01:45.197547", "id": "179622b2d6", "title": "VfL Wolfsburg: Was kommt nach dem 1:1 gegen Eintracht Braunschweig?", "stage": "stage5", "reason": "sammelartikel"}
+{"ts": "2026-11-30T12:01:45.198282", "id": "0769117f5e", "title": "Schwere Vorwürfe: Beispielloser Einsatz gegen Dynamo-Ultras", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-30T12:01:45.198727", "id": "3db862bebb", "title": "Umfrage: Vukotic war der beste Lilien-Spieler am 13. Spieltag", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-30T12:01:45.199052", "id": "2ff23bfb64", "title": "\"Heute wird nicht die erste Elf, sondern die Bank entscheiden\": Sandro Wagner lo", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-30T12:01:45.201708", "id": "aa591cab2c", "title": "FC Bayern News: Acht Verletzte, jetzt auch Laimer. Wer ersetzt Kane, Musiala und", "stage": "stage5", "reason": "sammelartikel"}
+{"ts": "2026-11-30T12:01:45.202016", "id": "1b767ddf19", "title": "Hertha BSC besiegt Karlsruhe mit 4:0 und sichert Herbstmeisterschaft", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-11-30T12:01:45.202302", "id": "4c1a29f90b", "title": "„Noch nicht sicher“: Wagner bangt in Kiel um Einsatz von Schlüsselspieler", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-30T12:01:45.202527", "id": "1925a33096", "title": "Spielschema | Eimsbütteler TV - Holstein Kiel 2:0 | 13. Spieltag | U-17-DFB-Nach", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-30T12:01:45.202743", "id": "b5313cc6ac", "title": "Keeper verhindert Schlimmeres: FCK nach Kiel-Pleite ratlos", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-11-30T12:01:45.203322", "id": "18a1e84231", "title": "KW 49/2026: Zwei Pflichtspiele für die FohlenElf, Nachwuchs zu Gast in Tottenham", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-30T12:01:45.204017", "id": "f25311276b", "title": "Spielschema | VfL Osnabrück - Borussia Dortmund 1:2 | 13. Spieltag | U-17-DFB-Na", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-30T12:01:45.204144", "id": "0f79bbf088", "title": "Spielschema | 1. FC Saarbrücken - VfL Bochum 1:2 | 13. Spieltag | U-19-DFB-Nachw", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-11-30T12:04:11.898941", "id": "c324092fc6", "title": "Dominiert von Hertha und Heidenheim: Die Elf des 13. Spieltags in der 2. Liga", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.899253", "id": "cf362bd443", "title": "Hertha BSC: Trainer Leitl will lieber Aufstieg als DFB-Pokalfinale", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.899466", "id": "084deb9030", "title": "Dank der Akademie - Talente von Hannover 96 auf den Spuren von Tresoldi", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.899670", "id": "e0a6233e5c", "title": "Gegnervorschau Dynamo Dresden 2627 DFBPokal", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.899868", "id": "3460163dd0", "title": "Kaiserslautern - Freiburg Tipps: DFB-Pokal-Prognose & Quoten am 02.12.2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.900114", "id": "f859d01111", "title": "Zu gut für Liga 2: Herthas Bayern-Hoffnung heißt Brekalo", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.900357", "id": "96e450b7ea", "title": "Doppelschlag in der Nachspielzeit: Späte Dresdner Ekstase gegen St. Pauli", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.900556", "id": "509da6a6fc", "title": "Joker Taz belebt den VfL: Bochum feiert Arbeitssieg gegen Darmstadt", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.900763", "id": "c3cf4e6b42", "title": "Vor Herthas Pokalspiel in München: Heimrecht für Zweitligisten!", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.900957", "id": "b6c4305297", "title": "Arminia Bielefeld gegen Dynamo Dresden: Hier läuft das Duell der Traditionsverei", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.901152", "id": "4b5112140e", "title": "Energie Cottbus gegen VfL Osnabrück: Hier läuft das Zweitliga-Duell live", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.901400", "id": "42ebf2143f", "title": "2. Bundesliga 2026/27 – 13. Spieltag: Arminia Bielefeld und 1. FC Magdeburg: Trä", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.901610", "id": "d99d744651", "title": "\"Das ist extrem toll\": Dieses Kompliment macht Sander nach Sieg gegen Cottbus", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.901816", "id": "0526328e38", "title": "Energie Cottbus: Großes Lob für Dmytro Bogdanov - aber auch Sorgen um den Stürme", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.902012", "id": "4d2b6f90f1", "title": "1. FC Nürnberg II: Alle Trainer & Amtszeiten", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.902234", "id": "ed07d81757", "title": "DSC Arminia Bielefeld - Dynamo Dresden Wett Tipp & Quoten 04.12.2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.902430", "id": "65f1e81c86", "title": "Fürth kommt nicht vom Fleck: Arminia nimmt Punkt aus dem Ronhof mit", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.902622", "id": "9fe93888ea", "title": "Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen nimmt zu", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.902815", "id": "9a1a0defb3", "title": "Wieder ein Spielabbruch! Darum ging der VfR Eintracht Nord Wolfsburg geschlossen", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.903015", "id": "ae1c5ef24c", "title": "Braunschweig erzielt späten Ausgleich gegen Wolfsburg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.903236", "id": "4bcfbcd45f", "title": "1. FC Heidenheim – Eintracht Braunschweig: Tipp & Statistik", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.903433", "id": "8b1fd26773", "title": "Energie Cottbus: Sander erinnert an Magdeburgs Aufholjagd", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.903623", "id": "f8e07c2dc1", "title": "Energie Cottbus - VfL Osnabrück Wett Tipp & Quoten 04.12.2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.903813", "id": "6a576ccf7a", "title": "Razzia nach St. Pauli-Spiel: Schwere Vorwürfe gegen die Polizei", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.904002", "id": "70519c663f", "title": "VfL Bochum: Geboren, um Star zu werden - die ungewöhnliche Geschichte von Mansou", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-30T12:04:11.904230", "id": "61bd040cc5", "title": "Mit der Akademie: Hannover 96 formt seine Stars von morgen", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.904424", "id": "bdc866dbd1", "title": "Aktuelle Verkehrslage in Hannover: Stau-Warnungen A2, A7, B3, B6 und mehr - Stan", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.904608", "id": "71da4639f4", "title": "Rollstuhlbasketball: Hannover United wirft sich mit einem klaren 92:29 ins Pokal", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.904798", "id": "5a389077ae", "title": "LIVE ab 10:00 Uhr: Pressekonferenz vor #FCBBSC", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.904983", "id": "c85d683879", "title": "Hertha BSC fordert Bayern: Leitl setzt auf Mut und Prinzipien", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.905233", "id": "d26d02b40d", "title": "Video: Pressetalk vor FC Bayern vs. Hertha BSC", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.905426", "id": "df2a87bdb6", "title": "Außenseiter im Pokal-Hit! So will Hertha BSC das Milliarden-Team Bayern knacken", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.905614", "id": "d99302be8d", "title": "FC Bayern gegen Hertha BSC: Rückkehr von Olise offen - Díaz Kandidat für Startel", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.905808", "id": "114105d0e9", "title": "Hertha glaubt an den Bayern-Coup: «Wir haben ein Momentum»", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.906004", "id": "2eb882ecb7", "title": "Kampfansage von Hertha BSC an den FC Bayern", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.906237", "id": "e779b04b7a", "title": "Hertha voller Motivation nach München: \"Bock, dort zu spielen\"", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.906431", "id": "b1217d9b97", "title": "Dieses ungleiche Duo lässt Hertha BSC von der Pokal-Sensation in München träumen", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.906627", "id": "6f97b58b9c", "title": "Mutiger Hertha-Plan: So will Leitl gegen Bayern die Pokal-Sensation schaffen", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.906819", "id": "f99ffc1f29", "title": "Leitls Sieg-Plan: Mutig! „Wir sind Hertha!“ gegen „Mia san Mia“", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.907011", "id": "db40ddd6ec", "title": "Bayern-Aufstellung im Pokal-Kracher gegen Hertha: Kompany macht bei Superstar-Co", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.907216", "id": "296a11d95c", "title": "Pokalsensation!? Hertha wittert Chance gegen Krisen-Bayern", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.907415", "id": "011a8fe0f0", "title": "Hertha BSC vor DFB-Pokalspiel: Leitl spricht über die Aufgabe bei Bayern", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.907608", "id": "92c8b71b5d", "title": "Er hat einen Plan: Hertha mutig nach München! So will Leitl die Bayern knacken", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.907804", "id": "9a1231fea3", "title": "FC Bayern gegen Hertha heute live bei RTL: Wer überträgt den DFB-Pokal und was K", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-30T12:04:11.907998", "id": "d7581fa688", "title": "Holstein Women weiterhin auf Meisterkurs: Auch gegen Eimsbüttel gab es einen Sie", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.908227", "id": "92eb7ce0c6", "title": "FCB-Leihspieler Moritz Broschinski hat einen nächsten Schritt auf dem Weg zurück", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-30T12:04:11.908419", "id": "f0df2f9a7b", "title": "Darmstadt 98 gegen Greuther Fürth: Tipp, Statistik & Vergleich", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.908607", "id": "9f919aa773", "title": "SV Darmstadt 98 U21 hat doppelten Grund, sich zu ärgern", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.908796", "id": "2a1e4ffb8a", "title": "Fans des VfL Bochum vor dem Zweitliga-Heimspiel des VfL gegen Darmstadt 98", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-30T12:04:11.908985", "id": "4f8f6f26f8", "title": "VfL Bochum: Holtmann hofft auf die nächste besondere Pokalgeschichte", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-30T12:04:11.909171", "id": "265f1bd430", "title": "Bochum-Südwest wird grüner: Neue Bäume gepflanzt", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.909386", "id": "a021edc7af", "title": "Feuerwehr rettet Bewohner aus brennender Wohnung", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.909573", "id": "63536118b6", "title": "Eine Talent-Bugwelle beim VfL Bochum? Reschke und Gezer sind nur zwei Namen auf ", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.909767", "id": "2f719b4237", "title": "Geheimnis gelüftet: Das steckt hinter dem Torjubel von Bochums Taz mit Zoller", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-11-30T12:04:11.909953", "id": "9d17a2c88f", "title": "Nürnberger Fernández verletzt sich am Sprunggelenk", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-11-30T12:04:11.910143", "id": "7a556c46b0", "title": "Termine der Woche", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.910357", "id": "2667f1c82b", "title": "VfL Osnabrück: Alle Trainer & Amtszeiten", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:11.910556", "id": "9684a24f2c", "title": "VfL Wolfsburg vs FC Magdeburg Tipp, Prognose & Quoten - 6. Dezember 2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-11-30T12:04:15.342040", "id": "a64a85383a", "title": "Bayerns lange Verletztenliste – Kompany stellt Rückkehr-Ranking auf", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-11-30T12:04:31.288651", "id": "2069c84b7e", "title": "Aufstellung heute: Holstein Kiel gegen 1. FC Köln im DFB-Pokal, Said El Mala stü", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-11-30T12:04:34.625359", "id": "08a21f716c", "title": "Aufstellung heute: FC Bayern gegen Hertha im DFB-Pokal, Codjo-Evora stürmt für K", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-11-30T12:04:36.823210", "id": "ddf6c2b4e4", "title": "Club im Pech: Heidenheim schießt sich gegen Nürnberg aus der Krise", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-11-30T12:04:39.214585", "id": "8f4abb8949", "title": "Bayern unter Druck: Kompany macht Hoffnung auf Rückkehr", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-11-30T12:04:54.576404", "id": "f99ef8ea8d", "title": "Energie Cottbus 2. Liga: Tim Campulka gibt Versprechen an die FCE-Fans ab", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-11-30T12:04:57.931214", "id": "43cfcfb41d", "title": "Dynamo Dresden 2. Liga: Kalte Füße, heißes Herz - Inanoglu macht Mut für Pokal-S", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-11-30T12:04:58.142393", "id": "b32b03404f", "title": "Wollitz: \"Wie viel Charakter haben wir?\"", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-11-30T12:04:58.395343", "id": "54f498e1a5", "title": "Mit alten Heidenheimer Tugenden raus aus der 75-tägigen Durststrecke", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-11-30T12:04:59.471762", "id": "8e63a07615", "title": "FCB-Leihspieler Moritz Broschinski hat einen nächsten Schritt auf dem Weg zurück", "stage": "stage7", "reason": "zu_wenig_quelltext"}
