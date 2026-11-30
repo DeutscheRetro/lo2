@@ -1,606 +1,5 @@
 [
  {
-  "id": "5f19a00501",
-  "schluessel": "fortuna koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fortuna Köln",
-  "klubs": [
-   "Fortuna Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Geerkens nach Gelb-Rot bedient: \"Der Schiedsrichter macht unser Spiel kaputt\"",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/geerkens-nach-gelb-rot-bedient-der-schiedsrichter-macht-unser-spiel-kaputt-1276219/artikel#omrss",
-    "aid": "240951736b",
-    "titel": "Geerkens nach Gelb-Rot bedient: \"Der Schiedsrichter macht unser Spiel kaputt\"",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Fortuna Köln verliert das Derby bei Viktoria nach einer umstrittenen Gelb-Roten Karte gegen Tom Geerkens noch deutlich. Trainer Matthias Mink forderte danach den Videobeweis für die 3. Liga.",
-    "zeit": "2026-11-29T17:07"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "d5b70c0d0f",
-  "schluessel": "wiesbaden|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Wiesbaden",
-  "klubs": [
-   "Wiesbaden",
-   "Saarbrücken",
-   "Meppen"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "LIVE! Massimo verpasst Sekunden nach dem Wiederanpfiff das 2:0",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/wiesbaden-gegen-meppen-2026-liga-5233355/spielbericht#omrss",
-    "aid": "5be77b6ec5",
-    "titel": "LIVE! Massimo verpasst Sekunden nach dem Wiederanpfiff das 2:0",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Zuletzt kassierte der SV Wehen Wiesbaden gegen Saarbrücken einen späten Nackenschlag - die erste Niederlage unter Neu-Coach Jochen Seitz. Am Sonntagnachmittag ab 16.30 Uhr kommt nun der SV Meppen in die hessische Landeshauptstadt.",
-    "zeit": "2026-11-29T15:50"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "d541e3f478",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Entwicklung alarmierend\": Drittligist Münster stellt Trainer Wörle frei",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/entwicklung-alarmierend-drittligist-muenster-stellt-trainer-woerle-frei-1275974/artikel#omrss",
-    "aid": "07b8e47710",
-    "titel": "\"Entwicklung alarmierend\": Drittligist Münster stellt Trainer Wörle frei",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Thomas Wörle ist nicht länger Trainer von Preußen Münster. Nach dem 0:0 gegen den Kellerkonkurrenten aus Verl hat der Drittligist die Reißleine gezogen.",
-    "zeit": "2026-11-29T11:20"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "e4bbd8bc68",
-    "titel": "Münster vertagt Entscheidung: Wörle bekommt gegen Verl sein Finale",
-    "datum": "22.11.",
-    "stufe": "sonstiges",
-    "summary": "Münster lässt Trainer Thomas Wörle nach dem 0:4 in Hoffenheim vorerst im Amt. Bei einer Niederlage gegen Verl am Samstag soll es sein letztes Spiel sein."
-   },
-   {
-    "id": "3e805f076d",
-    "titel": "Kittner: Münster hält trotz Krise an Wörle fest",
-    "datum": "16.11.",
-    "stufe": "sonstiges",
-    "summary": "Münsters Geschäftsführer Ole Kittner spricht bei der Mitgliederversammlung von einem kritischen Moment, schließt den Abstieg aber aus. Der Klub hält an Trainer Thomas Wörle fest."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "ff8bbc0117",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "3. Liga: Wieder vier Tore - Viktoria Köln ballert sich im Derby zurück an die Spitze",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWhVb3ZlYXJUcEthcnR0RnF0MTdZQnQ5THBzWTc0SnZ0LThVQU9sME5PY1QycEthN2dfTnpTaWRhZEZaU0NTcEo5VTVTdkJsWmg3cnZUaWNPem4zaF9teVZyeW9scVdubTQzb3FMWGVIdzJZQmVydmY3Q3pxb1I4TFNFZktiRzBjOFVQeU9STmtycVFRQ3llamNvVWwwVENBTGVHMlBYd2p1YU1KOHFlMC10ZEZGSTBZV3h0SFVzTWpPdw?oc=5",
-    "aid": "3bb93de97f",
-    "titel": "3. Liga: Wieder vier Tore - Viktoria Köln ballert sich im Derby zurück an die Spitze",
-    "quelle": "RevierSport online",
-    "beschr": " 3. Liga: Wieder vier Tore - Viktoria Köln ballert sich im Derby zurück an die Spitze &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-11-29T15:40"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "dab21ac3fa",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "3. Liga: Preußen Münster: Zwei heiße Trainerspuren - und zwei alte Bekannte",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMEdpUmE3N2VHTlhXUEpTT3JacGREYUxhbzVMQ1kyU1hRT0hsa1RkX0ZVMHJtRXRYQzJLTmp2WFFRYWVic0ZKeFc3eHhadUNXTVowUGF1VWNrLVFGTk1ycjIwR0thT0FjOVVBR2xyWHRhWXRadmNhSlpBZF9xS2RIakQ0ZmVfTnRQV01FWERRV2p6S3RkVTlpUzM0b1ZUbXRUMmwzSmpUQm8tOFB0d2txMWowZzg0VTJZaHhxRkp2dGkxRGVw?oc=5",
-    "aid": "c941df56c1",
-    "titel": "3. Liga: Preußen Münster: Zwei heiße Trainerspuren - und zwei alte Bekannte",
-    "quelle": "RevierSport online",
-    "beschr": " 3. Liga: Preußen Münster: Zwei heiße Trainerspuren - und zwei alte Bekannte &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-11-29T15:40"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "af269a4411",
-    "titel": "Hoffenheim II empfängt Münster: Duell der Plätze neun und 14",
-    "datum": "19.11.",
-    "stufe": "sonstiges",
-    "summary": "Hoffenheim II trifft am 21. November um 14:00 Uhr im Dietmar-Hopp-Stadion auf Preußen Münster. Die Gastgeber liegen mit 19 Punkten auf Rang neun, Münster mit 15 Zählern auf Platz 14."
-   },
-   {
-    "id": "3e805f076d",
-    "titel": "Kittner: Münster hält trotz Krise an Wörle fest",
-    "datum": "16.11.",
-    "stufe": "sonstiges",
-    "summary": "Münsters Geschäftsführer Ole Kittner spricht bei der Mitgliederversammlung von einem kritischen Moment, schließt den Abstieg aber aus. Der Klub hält an Trainer Thomas Wörle fest."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "4678bb3b1f",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rot-Weiss Essen: Bätzner immer wichtiger - Koschinat: \"Noch ganz weit weg...\"",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObDQxVjVBckNXekNaX0R5SGRweWZFajMwWkJHeHc2T0Iwa2N6RXZaNWR3S0xJNWs1S1hvd3VGaDdfVGowSms1aXNzcjRoNm01Yk1oanFSYnhBYks4dEJ0T2lGd0pjTkN3Qk9fTk52UVhEaThmSm14WldmcGxLVWVidEUydlRrN3gzZVZBN1Yzd0g4M0dCNk10YTh1djZZakpIWWtPRk1IcGZ0X1AzdHhNTjltYTdibVdWS3BfNU1UT2pVNHRr?oc=5",
-    "aid": "e2c82460f2",
-    "titel": "Rot-Weiss Essen: Bätzner immer wichtiger - Koschinat: \"Noch ganz weit weg...\"",
-    "quelle": "RevierSport online",
-    "beschr": " Rot-Weiss Essen: Bätzner immer wichtiger - Koschinat: \"Noch ganz weit weg...\" &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-11-29T11:07"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "fbac200396",
-  "schluessel": "aachen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Aachen",
-  "klubs": [
-   "Aachen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Alemannia Aachen: Ein Geniestreich, Ansage in der Kabine und ein Lob für Manuel Riemann",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR1ZDZzY3V3AwS1lvM083YXppOWJrcUhyelY4dklNUlNWRm9xTHhad0Fob2VGVlR3WWYyYnZ4NGZQUms3R2tGUmEzaHFkcG8xRDJnYlEyZ1B4VHBrR0VidFcxWEJJUXpLOU9xalc1d3FWYmRHcFZ5WmdvNC16ekw1UUZGUXR1QWNrZVNqX1lnZllJRWpVSmEtT2VCYVpYMktiOC1nSmRPZHpZOTFxd2FDMXQyak1BQjY4YlVRUjB0Q3M5Zw?oc=5",
-    "aid": "02a0620daf",
-    "titel": "Alemannia Aachen: Ein Geniestreich, Ansage in der Kabine und ein Lob für Manuel Riemann",
-    "quelle": "RevierSport online",
-    "beschr": " Alemannia Aachen: Ein Geniestreich, Ansage in der Kabine und ein Lob für Manuel Riemann &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-11-29T10:07"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "d9a5b08d9a",
-    "titel": "Aachen empfängt Mannheim: Duell zweier Teams mit je sechs Siegen",
-    "datum": "18.11.",
-    "stufe": "sonstiges",
-    "summary": "Alemannia Aachen empfängt am Samstag den SV Waldhof Mannheim, beide Teams trennt ein Punkt. Aachen verlor zuletzt 0:1 in Essen, Mannheim siegte 2:1 gegen Fortuna Köln."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "adbd98445d",
-  "schluessel": "wurzburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Würzburg",
-  "klubs": [
-   "Würzburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Wir sind zu Recht in dieser Liga!“ Bei den Würzburger Kickers wächst das Selbstvertrauen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNUlIbmx6bkt5dS1hR1QzVHNuaUNNbGNTYm5pRzdBSjBlLVZPTlhTTXp3OEM5U01SdG9iUjdqNkRZMmQ3NXUwdGNEbjhrVHFfbVBxWm1BTDdta0p2Yzk0WmkxcFVhYjN5bENrZmpmTmpNYlFQcXRud0JTcWR3Ym96MXVYM2lnMHlCcE5xWWdRZWQ1Y2hBOVZZeDlsZTFaNWI4anpzdF9KR19LcHF2US0xcVpjaUNRdHg2MjhhZWFqaDV0WlA3YXhBNGVtZEVSbGpWNFZ4dnFsZzVMeldCaTVUWDFPMEhZbDNHcUE?oc=5",
-    "aid": "794887a1d5",
-    "titel": "„Wir sind zu Recht in dieser Liga!“ Bei den Würzburger Kickers wächst das Selbstvertrauen",
-    "quelle": "Main-Post",
-    "beschr": " „Wir sind zu Recht in dieser Liga!“ Bei den Würzburger Kickers wächst das Selbstvertrauen &nbsp;&nbsp; Main-Post ",
-    "zeit": "2026-11-29T15:29"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "a1cdb75fed",
-    "titel": "Regensburg gegen Würzburg: Zwei Teams in der Tabellenmitte treffen aufeinander",
-    "datum": "18.11.",
-    "stufe": "sonstiges",
-    "summary": "Regensburg empfängt am Samstag um 14:00 Uhr Würzburg. Beide Teams verloren zuletzt und liegen in der Tabelle nah beieinander."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "6814586e9e",
-  "schluessel": "duisburg|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Duisburg",
-  "klubs": [
-   "Duisburg"
-  ],
-  "stufe": "rueckkehr",
-  "klasse": "verletzung",
-  "titel": "MSV Duisburg: Zwischen Comeback und Entwicklung – so sehen Viet und Ens ihre Situation",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQXpTdkg2ME4tMFpXUkVuVnlOZ3RIbzktV1NlaFJLbnpkQ1pibnlUVzRwSFF4bEVtd1RKeTE1VFlVaEkyR3kwcVJ3TmgxWTBLQ2RtdzdfcnV5QVU1UmtDM0JMaTJ5R2s4cXRjM3dJRGJQVXU1UlRLTEFkQ1ZvcFJ2bzR5eE9QNGxpbUNEYWpNbjZYYzJNbkRkVGFBZjdwcnlFZmg2WHFRd25EMDNieHEwU1JhX2Q2QmFQX1FRNmxJZGZ3WWJpOTRhZw?oc=5",
-    "aid": "91ece9ac6f",
-    "titel": "MSV Duisburg: Zwischen Comeback und Entwicklung – so sehen Viet und Ens ihre Situation",
-    "quelle": "RevierSport online",
-    "beschr": " MSV Duisburg: Zwischen Comeback und Entwicklung – so sehen Viet und Ens ihre Situation &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-11-29T12:07"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "15c70a6feb",
-    "titel": "Duisburg ohne Noß und Bulic nach Großaspach",
-    "datum": "24.11.",
-    "stufe": "ausfall",
-    "summary": "Duisburg reist ohne den angeschlagenen Conor Noß und den gelbgesperrten Kapitän Rasim Bulic nach Großaspach. Noß war gegen Rostock ausgewechselt worden, Bulic sah seine fünfte Gelbe Karte."
-   },
-   {
-    "id": "edd5889c4c",
-    "titel": "Düsseldorf: Wekesser verletzt sich im Pokalderby gegen Duisburg",
-    "datum": "19.11.",
-    "stufe": "verletzung",
-    "summary": "Düsseldorfs Erik Wekesser musste im Landespokal-Viertelfinale gegen Duisburg nach 20 Minuten ohne gegnerische Einwirkung raus. Die Schwere der Verletzung ist unklar."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "02b0af87bc",
-  "schluessel": "duisburg|kader",
-  "person": "",
-  "spieler": [],
-  "klub": "Duisburg",
-  "klubs": [
-   "Duisburg"
-  ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "MSV Duisburg: Vereinsrekord ausgebaut – Hirsch-Elf trotzt Personalsorgen: „Sind eine Fußballfamilie“",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVHFPa1NJUDdGdU9zaThMOGtyNTUwbjVhVjRlSk4xYzZneThvalctbFhROWVFZTJXZHFCS2ZRTFk3X2M1RGxqektOSmhyclRiaXFaVHFaZ3Y4Y3kxNkItQjRMcHU2dTlaSkJBTWNmRFdBdXBuN3paZW1INmF2djBUVzF0a0xRWUJodkFjblBjb1hZTWR0aXlwbGxTVkRralhJU29ZaENvLTNzMnVReGxzZm9leDdLT1J4WURwSldxakpmOWl1NkJneEtBZ1NNQjJvQTdlRERWNkYtRzBma2lINA?oc=5",
-    "aid": "db97070f90",
-    "titel": "MSV Duisburg: Vereinsrekord ausgebaut – Hirsch-Elf trotzt Personalsorgen: „Sind eine Fußballfamilie“",
-    "quelle": "RevierSport online",
-    "beschr": " MSV Duisburg: Vereinsrekord ausgebaut – Hirsch-Elf trotzt Personalsorgen: „Sind eine Fußballfamilie“ &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-11-29T07:37"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "a5083cdbe4",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rot-Weiss Essen: Zwei Profis heute in der Reserve – im Sommer wird es Veränderungen geben",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmg0TjBHUUlyMFdPNmhJSHE5ZVUtWFpwMU9UM2t0UUozS2VLR3lxX2Y5UThwcHVuMklnZUxnZXlBMktpTjJ6QUpxSFlPd0lZbV94WmFERi12U2FDa0tqQ05EaWVoenQ2NkVHVUozSno3eG05alZCbE8zY25yeTliT3pwRmhvV0lQQjA0dldmbXpGNkFBb3k5VW1jM0pBYkxDVVZ1VHVNbDYxdnk5UXJjZld2UzZHVUNQUGpneVBQVVB6UG5NWVoyd0Zvc3VKeG84V19fbw?oc=5",
-    "aid": "4af33f8674",
-    "titel": "Rot-Weiss Essen: Zwei Profis heute in der Reserve – im Sommer wird es Veränderungen geben",
-    "quelle": "WAZ | Westdeutsche Allgemeine Zeitung",
-    "beschr": " Rot-Weiss Essen: Zwei Profis heute in der Reserve – im Sommer wird es Veränderungen geben &nbsp;&nbsp; WAZ | Westdeutsche Allgemeine Zeitung ",
-    "zeit": "2026-11-29T06:00"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "2bcb4e593c",
-  "schluessel": "rw essen|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "fraglich",
-  "klasse": "verletzung",
-  "titel": "RWE: Sorgen um Aiman Dardari, bei Max Geschwill gibt es eine Entscheidung",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWlkweWgwcnRJUS1waUdMMVRNeDliQmNwSTZ4UEZHWXpRM3ZyYjR6OTg2dGhXd0cya3pSWVpwOXNCdVpmRjI2LWlUTnh0RVhtWUZDLU9fcVd3TlRuUi1teElsR0hma2xYWE8tVVg5eldkSW1vSkotYnlET0JfcnB5YlRONzlzazJHbVF5U1F5NUczNFA0clBRSkVCVWl0RHRvZ2w1dUFhMHFhQjYxQ0ZHZmc1N0F6RzdJMDRnVDZRVjZVLUxBWF9ZLWtzelBSeGs?oc=5",
-    "aid": "a6c716344d",
-    "titel": "RWE: Sorgen um Aiman Dardari, bei Max Geschwill gibt es eine Entscheidung",
-    "quelle": "WAZ | Westdeutsche Allgemeine Zeitung",
-    "beschr": " RWE: Sorgen um Aiman Dardari, bei Max Geschwill gibt es eine Entscheidung &nbsp;&nbsp; WAZ | Westdeutsche Allgemeine Zeitung ",
-    "zeit": "2026-11-29T11:08"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "9d4d29a3e8",
-  "schluessel": "rw essen|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "geruecht",
-  "klasse": "transfer",
-  "titel": "Rot-Weiss Essen: Die imposante Siegesserie verändert auch die Transferpläne im Winter",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYXY2NVJuODZSbkE0UEEzMkhoMWExamp5cFFYQzZFQl9BSmdTNV9BSXY4NVByd0lfZVZmVlRzWnFJazhKNTc4QlAzOXVZNnNwMnl3RVo0NDhLak1TY1UwWVI4QTJTeDd4NHdCZElrWENpSHhMYlQ0M0JZNkFsRFd6VTFNNFFUY0x4ZUpiUUlZT2ZhWFVWNXFrTjQ3b3ktUm9rWVA4bXNsYlhVeVF5Y2xtUFNnRUxlZ0xWWml1WjRHQko5b28zV0lldkg4cVNsUGhmMmhV?oc=5",
-    "aid": "f69656c8a5",
-    "titel": "Rot-Weiss Essen: Die imposante Siegesserie verändert auch die Transferpläne im Winter",
-    "quelle": "WAZ | Westdeutsche Allgemeine Zeitung",
-    "beschr": " Rot-Weiss Essen: Die imposante Siegesserie verändert auch die Transferpläne im Winter &nbsp;&nbsp; WAZ | Westdeutsche Allgemeine Zeitung ",
-    "zeit": "2026-11-29T13:47"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "bafebe4db6",
-    "titel": "RWE sucht Mittelstürmer: Otto und vier weitere Kandidaten im Blick",
-    "datum": "27.11.",
-    "stufe": "geruecht",
-    "summary": "Rot-Weiss Essen sucht für das neue Jahr einen kopfballstarken, torgefährlichen Mittelstürmer. Laut WAZ kommen unter anderem Kai Brünker und Viktoria Kölns David Otto in Frage."
-   },
-   {
-    "id": "724c766441",
-    "titel": "RWE plant Offensivverstärkung: Dennis Kaygin im Blick",
-    "datum": "17.11.",
-    "stufe": "geruecht",
-    "summary": "Rot-Weiss Essen hat laut WAZ weiter Interesse an Ingolstadts Dennis Kaygin für die Offensive. Dessen Vertrag läuft im Sommer aus, im Winter wäre eine überschaubare Ablöse fällig."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "c8def64926",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rot-Weiss Essen pulverisiert Etappenziel und spielt wie ein Aufsteiger – Koschinat mahnt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQXzdQSDlJOS10STRWbTJNdm5kTFY0NS1CaWVVOWVXemNXbVNHUmlyaGhkMXJKbmRBUm50YkdZS2UzaUdoY1p5aTItX3FBeEU1S2hUeDRFY0tDdFZCT0gxeWRQUkZNbHRLRGYzcW9tU2lpWTQ5bnJjblFudklKYU5EaTVaZ0dZMThzNVJ3MWRSWmlUdkNfZmlBcTcwRnZHV3RleDV6VTFPcjFPUE0xNDBPMmxTRnZ0aGpMWXVVNnJKaElSR1RuakxObjA1SWUxSEQyYTV5YkpvQ0N0eUo2R2xST19rZw?oc=5",
-    "aid": "0128a95665",
-    "titel": "Rot-Weiss Essen pulverisiert Etappenziel und spielt wie ein Aufsteiger – Koschinat mahnt",
-    "quelle": "WAZ | Westdeutsche Allgemeine Zeitung",
-    "beschr": " Rot-Weiss Essen pulverisiert Etappenziel und spielt wie ein Aufsteiger – Koschinat mahnt &nbsp;&nbsp; WAZ | Westdeutsche Allgemeine Zeitung ",
-    "zeit": "2026-11-29T15:02"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "bb49137ba0",
-  "schluessel": "munster|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "Verls Kapitän Kijewski nach 0:0 in Münster: „Wichtiger Schritt in die richtige Richtung“",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSU0zczVJcC1tekFXLWxlVGlCZ3QtZDEwRjRNLW5qZ3NKbmpTenhNSmw3RXotR05Qb0NLRFpma3NHZE1FM29ydDJXTFRfWlFGTmpHdUFSbXg1QmtqUzJMa1lMcmVobG92d01lbzlfNktwYXJxREpuNWlZVF95a0oxLVZOem5ENHNhdW9OOXlIYlRBWHdEWHdwdndMNDVJaHBSTldDRVJJSmRJR3hoVUJTRXFhNGZqRGMzUzRxZTVXaHRud0l0clNhRDA1Ulp2Q3RFdDlUUDdPdFI2MVdqbTJyOE9WYXg0OHVIWGNZTElzb3k?oc=5",
-    "aid": "35160372c0",
-    "titel": "Verls Kapitän Kijewski nach 0:0 in Münster: „Wichtiger Schritt in die richtige Richtung“",
-    "quelle": "Die Glocke",
-    "beschr": " Verls Kapitän Kijewski nach 0:0 in Münster: „Wichtiger Schritt in die richtige Richtung“ &nbsp;&nbsp; Die Glocke ",
-    "zeit": "2026-11-29T12:49"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "8c638d5def",
-    "titel": "Münster nach 0:0 gegen Verl: Wörle vor der Entscheidung",
-    "datum": "28.11.",
-    "stufe": "spielbericht",
-    "summary": "Nach dem 0:0 gegen Verl steht Münsters Trainer Thomas Wörle vor dem Aus. Am Sonntag tagen die Gremien zur Krisensitzung."
-   },
-   {
-    "id": "68b90b357d",
-    "titel": "Münster und Verl trennen sich torlos im Kellerduell",
-    "datum": "28.11.",
-    "stufe": "spielbericht",
-    "summary": "Preußen Münster und der SC Verl trennen sich im Kellerduell 0:0 und beenden beide ihre Niederlagenserie. Münster ist 16., Verl 18., Trainer Thomas Wörle bleibt unter Druck."
-   },
-   {
-    "id": "212305520f",
-    "titel": "Hoffenheim II überrollt Münster mit 4:0",
-    "datum": "21.11.",
-    "stufe": "spielbericht",
-    "summary": "Hoffenheim II besiegt Preußen Münster in der 3. Liga mit 4:0. Dulic, Makanda, Fields und Zor treffen für die Gastgeber."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "f3750e1f82",
-  "schluessel": "mannheim|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "SV Waldhof Mannheim: Wie es zum Rätsel um Boyds Phantom-Sperre kam",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR1E4eDJHVm4zVEZwTk9lQmN0NThScHdCcE9FU3ByM2xBXzVwTlR0aEtfYWRJcUhFTWZvbm9OTEVpUDVrZE9uMUppZXVpTF85MUIyaW0xRHJ1QTBENHg0RFNiUll6UHM4OGtLdmZfbHBycFpyMV9uRTdXdW9fRGpCQkctMm0wRFctZlBVNjMxTmNiUDJqaHZZZFFKU0w5ZDh2UGdIYldSNjBiMkdfdzN0T09FeDhNTVdMTFZEWDNDMnpmdU1GX2ltNWNJdGFQdw?oc=5",
-    "aid": "3ab92f2007",
-    "titel": "SV Waldhof Mannheim: Wie es zum Rätsel um Boyds Phantom-Sperre kam",
-    "quelle": "Rhein-Neckar-Zeitung",
-    "beschr": " SV Waldhof Mannheim: Wie es zum Rätsel um Boyds Phantom-Sperre kam &nbsp;&nbsp; Rhein-Neckar-Zeitung ",
-    "zeit": "2026-11-29T15:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "cbe52cba10",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Über die ganze Strecke war das viel zu wenig\": Fortuna-Düsseldorf-Kapitän Hendrix kritisiert Auftritt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVlJUjFuM0hVQlpnRzhVOGQweWZkZTRlMlJ1elJKQ1hfb0dzdVc5NTNrLTBEdkRMN3h4MVNFNE8xMC1Db3J2M3VoQ0otVDZ1OE1ob2MtLWVaTWxPdDVNenJYenZKQUdwTWNEV0FXdVl3WUFhQXFIT0VabWNpM3RPQktWRFlWT2V3VTFNaVVCNVVmVzI0ZGFQWWFZc3huRzQwVjNMNEJxYW84RFdpU0FrWmF3ZkF0QQ?oc=5",
-    "aid": "18b144bc6a",
-    "titel": "\"Über die ganze Strecke war das viel zu wenig\": Fortuna-Düsseldorf-Kapitän Hendrix kritisiert Auftritt",
-    "quelle": "GMX",
-    "beschr": " \"Über die ganze Strecke war das viel zu wenig\": Fortuna-Düsseldorf-Kapitän Hendrix kritisiert Auftritt &nbsp;&nbsp; GMX ",
-    "zeit": "2026-11-28T20:51"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-29T17:40",
-  "archiv": [
-   {
-    "id": "56b4f4abe2",
-    "titel": "Düsseldorfs Risch erklärt die Wende unter Langeneke",
-    "datum": "24.11.",
-    "stufe": "sonstiges",
-    "summary": "Düsseldorfs Linksverteidiger Sascha Risch führt die zwei Siege unter Trainer Jens Langeneke auf eine bessere Grundeinstellung zurück. Die Fortuna ist nach 14 Spielen Elfter mit elf Punkten Rückstand auf die Top 3."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "9a6821445a",
   "schluessel": "verl|sonstiges",
   "person": "",
@@ -627,7 +26,7 @@
   "status": "n",
   "erstmals": "2026-11-29T22:33",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "873912cba6",
@@ -671,7 +70,7 @@
     "summary": "Fortuna Köln gewinnt das Achtelfinale des Mittelrheinpokals mit 5:0 beim Bonner SC. Suheyel Najar feiert nach zwei Kreuzbandrissen sein Pflichtspiel-Comeback."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "cf61d83180",
@@ -709,7 +108,7 @@
   "status": "n",
   "erstmals": "2026-11-29T22:33",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "5f8e78da3e",
@@ -738,7 +137,7 @@
   "status": "n",
   "erstmals": "2026-11-29T22:33",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "4682e59117",
@@ -775,6 +174,134 @@
     "summary": "Der SV Meppen verliert bei Fortuna Köln 1:2 und beendet eine Serie von sechs ungeschlagenen Spielen. Nach Kasra Ghawilus Führung leitet ein Patzer von Torwart Julius Pünt die Wende ein."
    }
   ],
+  "versuche": 2
+ },
+ {
+  "id": "3e399d25d0",
+  "schluessel": "wurzburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Würzburg",
+  "klubs": [
+   "Würzburg",
+   "Düsseldorf"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Kraus abgezockt ins lange Eck: Würzburg bezwingt Düsseldorf | 3. Liga - Highlights by MagentaSport | Video",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFExbVdxbENNNk85akVZWXdwUkliQ05qWU5feXJHendLY3RITjQ4S0o3cXFIWjdqd2FOLWpUYUVvNGRDUnNIZmlRQzlaYnZBd1VTOXBVbTJPcG5RUjFtSGtDUy1xWjRwR3UwVGpaODVENDZnNlRTalRpN0FqbmhrNzdQUlA5UFBVbmpPWWUtaUtlSXJiaGdNdnY5Z2I?oc=5",
+    "aid": "79bd23c832",
+    "titel": "Kraus abgezockt ins lange Eck: Würzburg bezwingt Düsseldorf | 3. Liga - Highlights by MagentaSport | Video",
+    "quelle": "Kicker",
+    "beschr": " Kraus abgezockt ins lange Eck: Würzburg bezwingt Düsseldorf | 3. Liga - Highlights by MagentaSport | Video &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-11-28T18:37"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T02:45",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "950fb40d59",
+  "schluessel": "munster|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster",
+   "Verl"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Kijewski-Handspiel nicht geahndet: Münster und Verl trennen sich torlos | 3. Liga - Highlights by MagentaSport | Video",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVW1hcFd2dVROdDd2SDEteWhONjdwM3pKNm1mMFM1RUkyNEgzaXBnT0pnQ3A1M2pQR3J6TEEzdUNhZDl0bnkyT0YydzhjSDhzY2o3a21qOGlJaEMzRzJ2eXdhc1lqM0ZlenkzYk9YMENHWkU2bW1ORnc3cVh1TTFNX3duS1VSY1ZoOUVZdC00V3JweUhtVmR2VTlJMTBxZkM2S0laSkRjQlowY2s?oc=5",
+    "aid": "b1cc8f616c",
+    "titel": "Kijewski-Handspiel nicht geahndet: Münster und Verl trennen sich torlos | 3. Liga - Highlights by MagentaSport | Video",
+    "quelle": "Kicker",
+    "beschr": " Kijewski-Handspiel nicht geahndet: Münster und Verl trennen sich torlos | 3. Liga - Highlights by MagentaSport | Video &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-11-28T18:42"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T02:45",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "fb08446bdd",
+  "schluessel": "aachen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Aachen",
+  "klubs": [
+   "Aachen",
+   "Saarbrücken"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Trotz Fehlschuss aufs freie Tor: Aachen nimmt drei Punkte aus Saarbrücken mit",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU25WeVhtZ2x4WjQ0SUMyRU1BaEZsd0Ewb3JCN0pnN091amFpSFE2SDVQRGhTMi1EWWpMOFIxUzA1Y0ZDcWN6eXI0eThkQXJUV20yNlpSUFlJT0JYTXllZ3FEQ1NkU2RDWUVaNWRSdjlJTFNheXh4a2I4YWFDRnI0QjA2cWtDQ3BEZGZzUjVNdGdzZ1ppNkdaRHlHQU9oSnNfdE5CVVNDTGNENkJRMUttQ0VyOA?oc=5",
+    "aid": "27c9a9c30b",
+    "titel": "Trotz Fehlschuss aufs freie Tor: Aachen nimmt drei Punkte aus Saarbrücken mit",
+    "quelle": "Kicker",
+    "beschr": " Trotz Fehlschuss aufs freie Tor: Aachen nimmt drei Punkte aus Saarbrücken mit &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-11-28T18:44"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T02:45",
+  "archiv": [
+   {
+    "id": "8bdbd472d4",
+    "titel": "Saarbrücken empfängt Aachen: Topspiel mit zwei formstarken Teams",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Der 1. FC Saarbrücken empfängt Alemannia Aachen zum Topspiel der 3. Liga. Beide Teams haben 23 Punkte und sieben Siege auf dem Konto."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "a45e3db661",
+  "schluessel": "rostock|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Rostock",
+  "klubs": [
+   "Rostock",
+   "Münster"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Ex-Hansa-Coach Brinkmann wird bei Ligakonkurrent Preußen Münster als Trainer gehandelt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOajR6Rm91b2NXQTFqSF9OSXI5R2xBU0tQVFo5YWo5Nnh2VU5ScXdHdkxfSEFnQ0JQczN0cm9wVnFnZkgyRDdfak8yYTZQam1KamVXWXFtUzRtZ1ZZUmxUZG52dXhzLVNVeTlSRzB3dVBkNHF5QzhZdFAyUFcxUjZVcjQzUTVJZjVrTXpKMlROYTFDdXBnS3czMlZkLUIzOEd5Z2doMHNVQ1BrSVV0aWhpVUhHNGhTNnRLdGtxS3B6eWhiVm5SdTlPa0psRHhXWURNaGNYeHpVbzJJM2NEWWszQ1hoQVdoUEtCdEVEWm04VmFxb2gwSGNOZA?oc=5",
+    "aid": "6b09e32f16",
+    "titel": "Ex-Hansa-Coach Brinkmann wird bei Ligakonkurrent Preußen Münster als Trainer gehandelt",
+    "quelle": "Ostsee Zeitung",
+    "beschr": " Ex-Hansa-Coach Brinkmann wird bei Ligakonkurrent Preußen Münster als Trainer gehandelt &nbsp;&nbsp; Ostsee Zeitung ",
+    "zeit": "2026-11-29T21:11"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T02:45",
+  "archiv": [],
   "versuche": 1
  }
 ]
