@@ -291,64 +291,6 @@
   "versuche": 2
  },
  {
-  "id": "77b64c66ba",
-  "schluessel": "bochum|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum"
-  ],
-  "stufe": "vollzogen",
-  "klasse": "transfer",
-  "titel": "VfL Bochum: Diskussionen um die perfekte Mittelfeldbesetzung – wohin mit Patino?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHlqM3lWZUZ6YkN2YlZJNUFHWVM0LXFOb3BKMkhTT3FfWDFaTWdGV255alUycjhpYWpKdFNBa2haYVIycDJ2YkxBLWgxUjJOSU9NeDRGSlBFdHhBQUgyX2hVbXB2OTc0UFFzdzJRUWZXVEpMV2kyS2V1WjdRNEZGQk1PNkZqRnJWWjdmUk1wckR0OHBRbXhwRXFZTnpXcXVVQ1lmOFRMZV94dEVPTWFRMTlwWmtqZ2o0bVJENmxxVW40MjlFNXE1WHI5M2xxVmM?oc=5",
-    "aid": "dae708b28f",
-    "titel": "VfL Bochum: Diskussionen um die perfekte Mittelfeldbesetzung – wohin mit Patino?",
-    "quelle": "WAZ | Westdeutsche Allgemeine Zeitung",
-    "beschr": " VfL Bochum: Diskussionen um die perfekte Mittelfeldbesetzung – wohin mit Patino? &nbsp;&nbsp; WAZ | Westdeutsche Allgemeine Zeitung ",
-    "zeit": "2026-11-30T12:32"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-30T15:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "61de9ddc65",
-  "schluessel": "karlsruhe|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "verletzung",
-  "klasse": "verletzung",
-  "titel": "Knieverletzung: KSC mehrere Monate ohne Tremoulet",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/knieverletzung-ksc-mehrere-monate-ohne-tremoulet-1276610/artikel#omrss",
-    "aid": "ee9abc40db",
-    "titel": "Knieverletzung: KSC mehrere Monate ohne Tremoulet",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Bereits nach drei Minuten musste Sandro Tremoulet im vergangenen Spiel des Karlsruher SC bei Hertha BSC ausgewechselt werden. Nun verkündete der KSC die bittere Diagnose.",
-    "zeit": "2026-11-30T16:22"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-30T18:01",
-  "archiv": [],
-  "versuche": 1
- },
- {
   "id": "0d1d69da10",
   "schluessel": "wolfsburg|sonstiges",
   "person": "",
@@ -406,7 +348,7 @@
   "status": "n",
   "erstmals": "2026-11-30T18:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "df0efe8af5",
@@ -444,7 +386,7 @@
     "summary": "Dynamo Dresden spielt im Pokal-Achtelfinale am 1. Dezember gegen den VfB Stuttgart und muss auf fünf Profis verzichten. Trainer Thomas Stamm setzt voraussichtlich auf ein 4-2-1-3 mit drei Angreifern."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "e8cad0ec94",
@@ -637,7 +579,7 @@
     "summary": "Kiel trifft im DFB-Pokal-Achtelfinale am Dienstag auf den 1. FC Köln. Trainer Mitch Kniat, der 2025 mit Bielefeld das Finale erreichte, soll nach dem 3:0 gegen Kaiserslautern die nächste Überraschung ermöglichen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "69aa7816ae",
@@ -695,7 +637,7 @@
   "status": "n",
   "erstmals": "2026-11-30T18:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "7d36a4c496",
@@ -724,7 +666,7 @@
   "status": "u",
   "erstmals": "2026-11-30T18:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a699547719",
@@ -856,6 +798,473 @@
     "summary": "Osnabrück tritt am Sonntag um 13:30 Uhr beim punktgleichen Karlsruher SC an und will nach der sechsten Saisonniederlage die Wende schaffen. Karlsruhe stellt mit 24 Gegentoren die schwächste Defensive der 2. Bundesliga."
    }
   ],
+  "versuche": 2
+ },
+ {
+  "id": "2c95175790",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Kornetka adelt Ehlers: \"Absoluter Vorzeigeprofi\"",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/kornetka-adelt-ehlers-absoluter-vorzeigeprofi-1276305/artikel#omrss",
+    "aid": "a87b6aa247",
+    "titel": "Kornetka adelt Ehlers: \"Absoluter Vorzeigeprofi\"",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Auch gegen Wolfsburgs Millionen-Ensemble tat Kevin Ehlers das, was er am besten kann: den Laden im Braunschweiger Abwehrzentrum zusammenhalten. Mit seiner Torbeteiligung zum späten 1:1 sicherte er der Eintracht gegen den VfL noch einen Punkt.",
+    "zeit": "2026-11-30T18:49"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [],
   "versuche": 1
+ },
+ {
+  "id": "f9d4ff03fd",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Herthas Adewumi: Im Eins-gegen-eins zum Eckpfeiler",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/herthas-adewumi-im-eins-gegen-eins-zum-eckpfeiler-1276538/artikel#omrss",
+    "aid": "4ccf4f5130",
+    "titel": "Herthas Adewumi: Im Eins-gegen-eins zum Eckpfeiler",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Am Dienstag gastiert Hertha BSC im Achtelfinale des DFB-Pokals beim FC Bayern München. Dabei setzt Trainer Stefan Leitl auch auf die zuletzt so überzeugende Offensive und damit auch auf  Oluwaseun Adewumi, der mittlerweile eine wichtige Stütze im Team ist.",
+    "zeit": "2026-11-30T18:45"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "6da2ed3fc4",
+    "titel": "Hertha: 15 Eigengewächse, aber nur drei tragen die Last",
+    "datum": "28.11.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC stellt mit 15 Eigengewächsen den Ligabestwert, doch Gersbeck, Gechter und Eitschberger sammeln über 83 Prozent der Einsatzminuten. Dortmund soll Interesse an Gechter haben, Trainer Leitl will ihn halten."
+   },
+   {
+    "id": "0cafd35445",
+    "titel": "Hertha: Leitl fehlen drei Siege zum Babbel-Rekord",
+    "datum": "26.11.",
+    "stufe": "sonstiges",
+    "summary": "Herthas Trainer Stefan Leitl hat seit Februar 2025 einen Punkteschnitt von 1,79 und liegt hinter Markus Babbel (1,84) auf Rang zwei. Mit drei Siegen gegen Karlsruhe, Hannover und Darmstadt würde er den Rekord übertreffen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "3dbff0fb56",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Mit alten Heidenheimer Tugenden raus aus der 75-tägigen Durststrecke",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGhVWFlvZUNNeEVlRm5saUhaS01PUnZhMU1EeWFiZ2tsM3pjZXA4UWJkbnZIWjdIZU80SDhHODlXSHlVYm5xT2xreXVhVmtYbXFvWVNUMVp4NFRhb01pNXpsbkRZTEtQQzdCZ0d0a1BBU1hLSUVYYjAyNkpCbS1NWW1XX1BfNXhMVTNvcWFtNlpKRzVUUVNocFhtd1JuVUhxeFdSdWlmX3dfd1k?oc=5",
+    "aid": "e96af18799",
+    "titel": "Mit alten Heidenheimer Tugenden raus aus der 75-tägigen Durststrecke",
+    "quelle": "kicker",
+    "beschr": " Mit alten Heidenheimer Tugenden raus aus der 75-tägigen Durststrecke &nbsp;&nbsp; kicker ",
+    "zeit": "2026-11-29T22:22"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "4feb04782b",
+    "titel": "Heidenheim: Schmidt fordert nach Mitgliederversammlung mehr Effizienz",
+    "datum": "18.11.",
+    "stufe": "sonstiges",
+    "summary": "Der 1. FC Heidenheim hat auf der Mitgliederversammlung einen neuen Aufsichtsrat gewählt und den Vorstand um Holger Sanwald bestätigt. Trainer Frank Schmidt forderte nach sechs sieglosen Spielen mehr Effizienz."
+   }
+  ]
+ },
+ {
+  "id": "0d4e79e1f4",
+  "schluessel": "kaiserslautern|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kaiserslautern",
+  "klubs": [
+   "Kaiserslautern"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Krisenstimmung\" bei Kaiserslautern und die Hintergründe | Moritz Kreilinger ordnet ein | Video",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObDFyTGk2Rm0yLXJ5ZFdEeFlZOHpjTnRhcHVkZXFDNVNVM1lHd0NTZWxaWUc5N2F1cEtEdzc5bi1kMmRtWU1JLUtGZGw4c3BSazNpQUIwVTh2YmdJczdQR0xyZXowSGZjanM1YzFnajZJTGxqUXU4Mm0wQ2lzR2xPbFNhWVRsY2xUVWJGX1RQUUh0bHRRYlE?oc=5",
+    "aid": "eae72f5e82",
+    "titel": "\"Krisenstimmung\" bei Kaiserslautern und die Hintergründe | Moritz Kreilinger ordnet ein | Video",
+    "quelle": "Kicker",
+    "beschr": " \"Krisenstimmung\" bei Kaiserslautern und die Hintergründe | Moritz Kreilinger ordnet ein | Video &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-11-30T15:23"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "19ff114da9",
+    "titel": "Kiel empfängt mit Kaiserslautern die beste Defensive der Liga",
+    "datum": "28.11.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel empfängt am Sonnabend den 1. FC Kaiserslautern, der gemeinsam mit Hertha die beste Defensive der Liga stellt. Der FCK hat erst zwölf Tore erzielt, das letzte Duell in Kiel gewannen die Störche im April mit 3:0."
+   },
+   {
+    "id": "73d04959c8",
+    "titel": "Kiel gegen Kaiserslautern: Schlusslicht vor schwerer Aufgabe",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel empfängt am Samstag den 1. FC Kaiserslautern und braucht nach drei Niederlagen in Folge dringend Punkte. Der FCK steht mit 14 Punkten mehr auf Rang fünf und hat die stärkste Defensive der Begegnung."
+   }
+  ]
+ },
+ {
+  "id": "1a0550c89a",
+  "schluessel": "stuttgart|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Stuttgart",
+  "klubs": [
+   "Stuttgart"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "DFB-Pokal: Vor Pokal-Spiel in Stuttgart: Elfmeter sind Thema bei Dynamo",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU21reTR4MlZXV2FEUU1NdFpvMU5rUnFnM3hEY0tRLXVYcFFTVVJXal9xU0pWSmZqbWFQNThfYTY5empsTVdONHM4amhScmQ2YUIyZmM0SUxLU0ZBNWxhMmp5WHdFSVdNbVRHZ2EyZExDVWJZV09uUTRKZmJpRWhaSXVXTm5oTWM5aUY0cGZsd2pJR0xZcEZNcTFKcw?oc=5",
+    "aid": "f7e16af934",
+    "titel": "DFB-Pokal: Vor Pokal-Spiel in Stuttgart: Elfmeter sind Thema bei Dynamo",
+    "quelle": "DIE ZEIT",
+    "beschr": " DFB-Pokal: Vor Pokal-Spiel in Stuttgart: Elfmeter sind Thema bei Dynamo &nbsp;&nbsp; DIE ZEIT ",
+    "zeit": "2026-11-30T15:14"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": []
+ },
+ {
+  "id": "cdca45405e",
+  "schluessel": "hannover|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Wagner-Testspiel bei Hannover 96: Talent Demir trifft, Okon feiert nächsten Sieg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOazNvUGFBbmFvMVFmNTY2RVA5MXVucW1UQWFtc0MwQzVma0NpT0lBWktSeUhNeEdkaldtVUpVMm53d3Fud1ZnMVU3Und2RndPVk9xRDhUYnVONnB0cDVOSUxManR2aHNJZE42WlpkLVBYall1SldDQnZiV2hIUjNpZ3h4aTNIM2pZSTR4NWVwNVFZYXhrMUhzZHktVFFBeG9WZXFyZVpBU0J1ckMyYjZSRmZ3QzNoVl9ibUw3WGhVOHY4WDlsYU02V3NZTjJpeFJ0Z3dRS2VzMHFGMVRUZ2dpZlEtVmZ5NXM?oc=5",
+    "aid": "898e38383e",
+    "titel": "Wagner-Testspiel bei Hannover 96: Talent Demir trifft, Okon feiert nächsten Sieg",
+    "quelle": "Neue Presse",
+    "beschr": " Wagner-Testspiel bei Hannover 96: Talent Demir trifft, Okon feiert nächsten Sieg &nbsp;&nbsp; Neue Presse ",
+    "zeit": "2026-11-30T19:34"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "c52b8b5a01",
+    "titel": "Joker Bundu schießt Hannover 96 zum 1:0 in Osnabrück",
+    "datum": "29.11.",
+    "stufe": "spielbericht",
+    "summary": "Hannover 96 gewinnt beim VfL Osnabrück 1:0, Joker Mustapha Bundu trifft in der 72. Minute. Es ist das erste Zu-null-Spiel unter Trainer Sandro Wagner."
+   },
+   {
+    "id": "c446e6f152",
+    "titel": "Taibi trifft spät: Hannover 96 dreht Spiel gegen Fürth",
+    "datum": "21.11.",
+    "stufe": "spielbericht",
+    "summary": "Hannover 96 gewinnt gegen Greuther Fürth 2:1, Waniss Taibi trifft in der Nachspielzeit. Benjamin Källman verletzte sich früh und musste humpelnd raus."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "cb96a72823",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "96 die erste Mannschaft, die Hertha schlägt? „Ja, wir haben den Ehrgeiz ...“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzVBSTJkekRzSElDZkgyMHpaN1ZPbERGaWJpNWRFTDA0MHRHeDN4NXFIRVEyRVBTbkdFdHh5eUJQWGx1OE84d3Q1NzN0UVdqWmhnckhjM1lkTG9FRndTYXZwMERXUkwzUUxmOGZmendVRndKa1o0YVZJenF0UTA0anBxQVpqQ0dqNVR2V1hXeWFoZWE2WmFyNDZFOUdJX1R2Yzd5UUNMbjhGN0c5NTlFeGZ4c0swb2l2bzJSYzg4UVBqQ3pQUGpPODZsSS0?oc=5",
+    "aid": "4a044c30da",
+    "titel": "96 die erste Mannschaft, die Hertha schlägt? „Ja, wir haben den Ehrgeiz ...“",
+    "quelle": "Neue Presse",
+    "beschr": " 96 die erste Mannschaft, die Hertha schlägt? „Ja, wir haben den Ehrgeiz ...“ &nbsp;&nbsp; Neue Presse ",
+    "zeit": "2026-11-30T18:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "6da2ed3fc4",
+    "titel": "Hertha: 15 Eigengewächse, aber nur drei tragen die Last",
+    "datum": "28.11.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC stellt mit 15 Eigengewächsen den Ligabestwert, doch Gersbeck, Gechter und Eitschberger sammeln über 83 Prozent der Einsatzminuten. Dortmund soll Interesse an Gechter haben, Trainer Leitl will ihn halten."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "75e0999caf",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha",
+   "Bayern"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Wie Hertha BSC im Höhenflug beim kriselnden FC Bayern die Sensation schaffen will",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnhZNmhvSWdoa0RWcUJzRGdiYVVpWDVLbDY2MzdWQjZtQURsN0JNSGZoWTVvRDNnRGpNb2RpZF9QMVBVczVkaGxkX0tsd2dlZUl3ZWlnX3U4dE1wREFwTzkyWHlFRHJTNWhIUlUyOWZ3Zk02dVlsSVROdEJpT2syeVBMTkZkUEZCa2hHSFJzOHd2ZXdIV0ZWbkNTLUYyUDFhNlItSldYbXIxUDRUdmRqUTNBWjROZzdBQU1UOU1tV2wyUk5HeXlPaEppd01VS0t5ZEE?oc=5",
+    "aid": "3565310fca",
+    "titel": "Wie Hertha BSC im Höhenflug beim kriselnden FC Bayern die Sensation schaffen will",
+    "quelle": "Hamburger Abendblatt",
+    "beschr": " Wie Hertha BSC im Höhenflug beim kriselnden FC Bayern die Sensation schaffen will &nbsp;&nbsp; Hamburger Abendblatt ",
+    "zeit": "2026-11-30T16:30"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "54530b894e",
+    "titel": "Hertha will Bayern im Pokal ärgern: „Wir haben nichts zu verlieren“",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC reist als Spitzenreiter der zweiten Liga zum Pokal-Achtelfinale beim FC Bayern. Mittelfeldmann Paul Seguin kündigt einen mutigen Auftritt an und will die sieglosen Bayern ärgern."
+   },
+   {
+    "id": "b71e14f8fb",
+    "titel": "Hertha will Serie gegen Karlsruhe ausbauen",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Tabellenführer Hertha BSC empfängt nach vier Siegen in Folge den Karlsruher SC. Der KSC steht mit zwölf Punkten auf Rang 15 und hat 24 Gegentore kassiert."
+   },
+   {
+    "id": "c3f01185bf",
+    "titel": "Hertha BSC: Opta-Daten belegen die Tabellenführung der Berliner",
+    "datum": "19.11.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC führt die 2. Bundesliga nach elf Spielen mit 31 Punkten an. Opta-Daten zeigen deutliche Steigerungen bei Intensität und Defensive gegenüber der Vorsaison."
+   }
+  ]
+ },
+ {
+  "id": "5e0b417c30",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWVsT2Z2VmNkSEI4M3VWMGFwYXZkZE9UODJlUkROcG1BQmZ0V2RrQ0V5QUdfdVllcF9LRTN3S0JFeFRPRXlqLXFBTE9OaUw5NDlVNmIzRlpqeDN3UnFfcUlnVHRQMkE4cW9GMHhwVUg5RUJDUTRDTEtrUjRyZjVGTnVQZUVfdGJ0Q203a09JTTBtOFRxbVcySVI2WmZzYnhxR2lfVHNadFFvN2UwRnc?oc=5",
+    "aid": "d5c0eea662",
+    "titel": "Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein",
+    "quelle": "Sky.de",
+    "beschr": " Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-11-30T11:07"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "b71e14f8fb",
+    "titel": "Hertha will Serie gegen Karlsruhe ausbauen",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Tabellenführer Hertha BSC empfängt nach vier Siegen in Folge den Karlsruher SC. Der KSC steht mit zwölf Punkten auf Rang 15 und hat 24 Gegentore kassiert."
+   }
+  ]
+ },
+ {
+  "id": "505c8304e3",
+  "schluessel": "bayern|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Bayern",
+  "klubs": [
+   "Bayern",
+   "Hertha"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "17:30 SAT.1 Bayern - FC Bayern unter Druck: Droht gegen Hertha das frühe Pokal-Aus?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVA3OFBzLWswUHZscnNBcHZsQzhIVXNGdmFqSkxUcks4SlRuLVVUOTgwSUFvS3lTTUg1LXVpTDRDblE3T3kzYmFlQVFId3JqcEgwMFNjVjU4ZXNsYTdaM1JsWkJ5Ukx4MDBxZmQ4Y21TblE5em51RGxncnRlM1hURGtQWjI0dFROWkJqYkJ4dUExZ3RaZXl5NFcwaDcxVmVHUkMxSWJvUmpOdUFna2lNbE8xdXplRTB5M3pwcS1USEJQX2c?oc=5",
+    "aid": "dad9f0b6b4",
+    "titel": "17:30 SAT.1 Bayern - FC Bayern unter Druck: Droht gegen Hertha das frühe Pokal-Aus?",
+    "quelle": "Joyn",
+    "beschr": " 17:30 SAT.1 Bayern - FC Bayern unter Druck: Droht gegen Hertha das frühe Pokal-Aus? &nbsp;&nbsp; Joyn ",
+    "zeit": "2026-11-30T19:36"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "34bcbcf8a8",
+  "schluessel": "bielefeld|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Ein Punkt bleibt im Ronhof: Zähes Ringen gegen Bielefeld",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYktxOHN0cjBGOFFWcllWUDBqVnNJcUpkSmRFQU5xOHZpZHdaYUNXMzIwZ1A5QWpVNXBzV1FHa3VNRmR1dVNIYkt5UWhIanVqaHZ0SmRFQi1jSE5wWEF0Vk5XcTRZSWZOSjhjWExNWnppdDFjRklkeEV5enB5cVpUR3hfREFxOTVJM0VLYldLZ0dxSGhNbDRWS0dPNXpGZEVlRk13ak1TZlM?oc=5",
+    "aid": "323b8c7c18",
+    "titel": "Ein Punkt bleibt im Ronhof: Zähes Ringen gegen Bielefeld",
+    "quelle": "Franken Fernsehen",
+    "beschr": " Ein Punkt bleibt im Ronhof: Zähes Ringen gegen Bielefeld &nbsp;&nbsp; Franken Fernsehen ",
+    "zeit": "2026-11-30T16:50"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "be8b4b5295",
+    "titel": "Magdeburg: Vier Nationalspieler kehren vor Bielefeld-Spiel spät zurück",
+    "datum": "17.11.",
+    "stufe": "sonstiges",
+    "summary": "Magdeburg muss vor dem Spiel in Bielefeld am Freitag auf vier Nationalspieler verzichten, die erst spät zurückkehren. Trainer Sander kritisiert die Freitagsansetzung nach der Länderspielpause."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "c732a2a8a9",
+  "schluessel": "darmstadt|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Darmstadt",
+  "klubs": [
+   "Darmstadt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Borussia Mönchengladbach: Isac Lidberg nur Joker gegen Darmstadt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2dWNlF4M01YS1BaSWIwazgzdXVIM2xpVXVQNGpGQnpyeEtvNHFhTzBMTU04LUxmdTlZVHpOYTZad3ZwODBhZ0RHWFlNQVZvQ1BYRW9MZ3dwTmxlZ29jY3BFQ29BdGtmeC1XZkkwX000VWJycUZfZFhoS0JTdW5EdkJURnMzc09obFdzSHh2OW95OGl3SW5BMDZENTBYcTR4Qmc5NHU3Q3packd6ZWlpQ29SYkl1T2p2X0Jya1QwSmJFQQ?oc=5",
+    "aid": "5c7d8cd3c3",
+    "titel": "Borussia Mönchengladbach: Isac Lidberg nur Joker gegen Darmstadt",
+    "quelle": "BILD",
+    "beschr": " Borussia Mönchengladbach: Isac Lidberg nur Joker gegen Darmstadt &nbsp;&nbsp; BILD ",
+    "zeit": "2026-11-30T13:52"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T21:01",
+  "archiv": [
+   {
+    "id": "1440adca65",
+    "titel": "Bochum vor Darmstadt: Hofmann trifft gerne gegen die Lilien",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Vor dem Heimspiel gegen Darmstadt am 27. November rückt Bochums Stürmer Philipp Hofmann in den Fokus, der gegen die Lilien zehnmal traf. Bochum hat die Liga-Bestwerte in der Defensive nach der Pause, aber nur elf Saisontore."
+   },
+   {
+    "id": "c23a312d35",
+    "titel": "Darmstadt: Fernie warnt vor dem Schlafwandeln im Abstiegskampf",
+    "datum": "20.11.",
+    "stufe": "sonstiges",
+    "summary": "Darmstadts Sportchef Paul Fernie stellt sich vor dem Heimspiel gegen Heidenheim hinter Trainer Florian Kohfeldt. Er warnt vor Schlafwandeln im Abstiegskampf, der Klub steht auf Rang 17."
+   },
+   {
+    "id": "85ad76c6a0",
+    "titel": "Darmstadt empfängt Heidenheim zum Freitagsspiel am Böllenfalltor",
+    "datum": "18.11.",
+    "stufe": "sonstiges",
+    "summary": "Darmstadt empfängt am Freitag um 18:30 Uhr Heidenheim zum 12. Spieltag der 2. Bundesliga. Der SV 98 steht mit neun Punkten auf Rang 17, der FCH ist seit sechs Spielen sieglos und Siebter."
+   }
+  ]
  }
 ]
