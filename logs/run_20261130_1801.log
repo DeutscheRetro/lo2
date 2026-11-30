@@ -1,0 +1,311 @@
+2026-11-30 18:01:26,638 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-11-30 18:01:26,639 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-11-30 18:01:26,639 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-11-30 18:01:26,639 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-11-30 18:01:26,639 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-11-30 18:01:36,136 INFO 💶 Budget: dieser Lauf 3.884 $ | heute 0.00 $ | Monat 0.23 / 8 $
+2026-11-30 18:01:36,147 INFO URL-Cache geladen: 18936 bekannte URLs (letzte 30 Tage)
+2026-11-30 18:01:36,147 INFO === LO Generator startet – max. 50 Artikel ===
+2026-11-30 18:01:36,147 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-11-30 18:01:36,389 INFO Feed: https://www.sport.de/rss/news/
+2026-11-30 18:01:37,133 INFO Feed: https://www.11freunde.de/feed
+2026-11-30 18:01:38,388 INFO S2 blacklist: Was ihr am Wochenende verpasst habt
+2026-11-30 18:01:38,389 INFO S2 kein BL-Klub im Titel: IK Sirius, Schalke 04, Kolo Muani: Das geschah am Wochenende
+2026-11-30 18:01:38,389 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:39,047 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-11-30 18:01:39,047 INFO BL-Spielerliste geladen: 0 Namen
+2026-11-30 18:01:39,047 INFO S3 keyword miss: Ziehung in Dortmund: Viertelfinale im DFB-Pokal wird am 13. 
+2026-11-30 18:01:39,047 INFO S2 blacklist: FC Bayern gegen Hertha BSC: Wo läuft das Pokalspiel live im 
+2026-11-30 18:01:39,050 INFO S3 keyword miss: DFB-Pokal-Quoten: Die Kombi, wenn alle Bundesligisten gegen 
+2026-11-30 18:01:39,051 INFO S2 kein BL-Klub im Titel: Für den Abstiegskampf in der Bundesliga - Gladbach braucht e
+2026-11-30 18:01:39,051 INFO S2 blacklist: DFB-Pokal live: VfB Stuttgart vs. Dynamo Dresden im Free-TV,
+2026-11-30 18:01:39,052 INFO S2 kein BL-Klub im Titel: Schalke 04 vs. BVB: Zahlen, Fakten, Hundebiss - alles Wichti
+2026-11-30 18:01:39,053 INFO S2 kein BL-Klub im Titel: SC Paderborn schreibt Geschichte: Acht Fakten zu acht Toren
+2026-11-30 18:01:39,053 INFO S2 blacklist: Verliert Viktoria Köln seine Kultur bei einem Aufstieg? Das 
+2026-11-30 18:01:39,053 INFO S2 blacklist: VfB Stuttgart vs. Dynamo Dresden: DFB-Pokal live im TV und L
+2026-11-30 18:01:39,053 INFO S2 blacklist: Holstein Kiel gegen 1. FC Köln: DFB-Pokal live im TV und Liv
+2026-11-30 18:01:39,054 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:39,547 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:39,818 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:40,287 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:40,615 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:41,016 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:41,206 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:41,506 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:41,925 INFO S2 blacklist: Fußball-Regionalliga Nordost: FCM II: Mentalität ist Trumpf
+2026-11-30 18:01:41,926 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:42,383 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:42,757 INFO S3 keyword miss: Der Salzufler Ex-Armine Thomas Helmer soll mit Ehefrau in de
+2026-11-30 18:01:42,759 INFO S2 blacklist: Theesens U19 gibt eine 3:0-Führung her
+2026-11-30 18:01:42,760 INFO S3 keyword miss: Mit 20 Fotos: Erst „Schlafwagen-Fußball“, dann 5:1! SVÖ II d
+2026-11-30 18:01:42,761 INFO S2 kein BL-Klub im Titel: Bayer Leverkusen News: Notfall beim Dortmund-Spiel: Ruhe in 
+2026-11-30 18:01:42,761 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:43,196 INFO S2 blacklist: VfB Stuttgart gegen Dynamo Dresden live: Wo läuft das DFB-Po
+2026-11-30 18:01:43,196 INFO S2 blacklist: Dynamo Dresden: Frauenteam siegt in Chemnitz durch drei beso
+2026-11-30 18:01:43,200 INFO S2 blacklist: VfB Stuttgart gegen Dynamo Dresden: Wo läuft das Pokalspiel 
+2026-11-30 18:01:43,202 INFO S3 keyword miss: Was zeichnet eine Ultra-Szene aus? "Das geht weit über den S
+2026-11-30 18:01:43,205 INFO S2 blacklist: 450 Fans bei Dynamo-Spiel festgehalten – jetzt gibt es polit
+2026-11-30 18:01:43,209 INFO S3 keyword miss: Ermittler: Ultras sollen sich im Fanprojekt getroffen haben 
+2026-11-30 18:01:43,211 INFO S2 blacklist: Polizei in Dresden am 30.11.2026: Aktuelle Meldungen in und 
+2026-11-30 18:01:43,213 INFO S2 kein BL-Klub im Titel: Hochrisikospiel beim VfB Stuttgart: Hoeneß erwartet gewaltig
+2026-11-30 18:01:43,216 INFO S3 keyword miss: Chemnitzer Fußballfans nach Solidaritätsaktion mit Dresdner 
+2026-11-30 18:01:43,217 INFO S3 keyword miss: Prämie, Polizei, Undav-Wende? Wissenswertes zum VfB-Duell
+2026-11-30 18:01:43,219 INFO S2 kein BL-Klub im Titel: Pokalduell beim VfB Stuttgart: Dynamo trainiert Elfmeter
+2026-11-30 18:01:43,224 INFO S2 blacklist: Fußball heute live im TV kostenlos: VfB Stuttgart gegen Dyna
+2026-11-30 18:01:43,224 INFO S2 blacklist: Polizeimeldung Dresden, 30.11.2026: Verdacht der Bildung kri
+2026-11-30 18:01:43,224 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:43,479 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:43,757 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:44,057 INFO S2 blacklist: 1. Frauen: 3:1 gegen Walddörfer SV
+2026-11-30 18:01:44,059 INFO S3 keyword miss: Frei­burgs Na­tio­nal­spie­ler Phil­ipp Treu er­zählt von se
+2026-11-30 18:01:44,059 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:44,348 INFO S2 blacklist: Amanal Petros erneut "Läufer des Jahres"
+2026-11-30 18:01:44,348 INFO S2 Liveticker übersprungen: Handball im Liveticker: Wie schlagen sich Hannovers Recken g
+2026-11-30 18:01:44,349 INFO S3 keyword miss: Niclas Füllkrug: DFB-Karriere, Steckbrief und News
+2026-11-30 18:01:44,350 INFO S2 blacklist: Oberliga: Germania Egestorf verzweifelt am Aluminium, Hemmin
+2026-11-30 18:01:44,351 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:44,804 INFO S2 kein BL-Klub im Titel: Uff Achse: Pokalspiel beim FC Bayern
+2026-11-30 18:01:44,805 INFO S2 kein BL-Klub im Titel: FC Bayern: Letztmals vor über zehn Jahren - Ungewohnte Fan-S
+2026-11-30 18:01:44,808 INFO S2 blacklist: DFB-Pokal im Free-TV: Dieser Sender zeigt Viertelfinale zwis
+2026-11-30 18:01:44,810 INFO S3 keyword miss: Leverkusen verlängert vorzeitig mit Jungstar Maza
+2026-11-30 18:01:44,812 INFO S2 kein BL-Klub im Titel: "Situation ist brenzlig": Matthäus-Warnung für den FC Bayern
+2026-11-30 18:01:44,815 INFO S3 keyword miss: Wenn Leitl die Wahl hätte: Lieber Aufstieg als Pokalfinale
+2026-11-30 18:01:44,817 INFO S3 keyword miss: „Kopf hoch, Brust nach vorne“: Kompanys „Final“-Motto
+2026-11-30 18:01:44,824 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:45,099 INFO S2 kein BL-Klub im Titel: «Riesen-Chance» in Kiel: Wohl kaum Rotation beim 1. FC Köln
+2026-11-30 18:01:45,101 INFO S2 kein BL-Klub im Titel: 1. FC Köln: Schwäbe fällt im DFB-Pokal aus
+2026-11-30 18:01:45,105 INFO S3 keyword miss: Wagner vor DFB-Pokal: "Wir haben eine Riesenchance weiterzut
+2026-11-30 18:01:45,106 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:45,365 INFO S3 keyword miss: Chancen, Zweifel und Emotionen: Ex-Nationalspieler Stindl er
+2026-11-30 18:01:45,366 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:45,644 INFO S2 blacklist: BFV-Magazin: Alle Spiele, alle Tore – 21. Spieltag in der Re
+2026-11-30 18:01:45,646 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:45,968 INFO S2 kein BL-Klub im Titel: Die Pressekonferenz vor dem Pokalspiel der Lilien in Gladbac
+2026-11-30 18:01:45,969 INFO S2 kein BL-Klub im Titel: DFB-Pokal - Gladbach will im Pokal Selbstvertrauen tanken - 
+2026-11-30 18:01:45,969 INFO S2 kein BL-Klub im Titel: Borussia Mönchengladbach: Blessin plant Pokal-Coup mit Fleck
+2026-11-30 18:01:45,970 INFO S2 kein BL-Klub im Titel: Pokal-Achtelfinale in Gladbach: Lilien haben Elfmeterschieße
+2026-11-30 18:01:45,974 INFO S2 kein BL-Klub im Titel: „Wird eine Rotation geben“: Gladbach-Profi vor Rückkehr – Bl
+2026-11-30 18:01:45,977 INFO S2 kein BL-Klub im Titel: Borussia Mönchengladbach: Blessin verkündet Rückkehr im DFB-
+2026-11-30 18:01:45,978 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:46,326 INFO S2 blacklist: „Ich bin ein Ruhrpott-Junge“: So läuft es für Ex-VfL-Stürmer
+2026-11-30 18:01:46,326 INFO S2 blacklist: Spielereignisse | 1. FC Saarbrücken - VfL Bochum 1:2 | 13. S
+2026-11-30 18:01:46,327 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:46,587 INFO S3 keyword miss: MSV schaut in die Röhre, RWE und Fortuna ziehen in Meisterru
+2026-11-30 18:01:46,588 INFO S2 blacklist: Vier MSV-Talente: Erst Profi-Berufung, dann Gruppensieg mit 
+2026-11-30 18:01:46,590 INFO S3 keyword miss: Übernimmt ein Ex-Kapitän des SSV Jahn beim nächsten Gegner d
+2026-11-30 18:01:46,590 INFO S2 blacklist: S04 U19: Trotz "Endspiel" vor dem Aus: Beste Abwehr Deutschl
+2026-11-30 18:01:46,591 INFO S3 keyword miss: Leuchtrakete auf Zuschauer: Hecking kritisiert Fußball-Fans
+2026-11-30 18:01:46,593 INFO S3 keyword miss: Rüdiger Ziehl: Bilanz als Trainer & Spieler – Gegner, Traine
+2026-11-30 18:01:46,593 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-11-30 18:01:46,900 INFO S2 kein BL-Klub im Titel: FC Bayern setzt sich durch: Keine Playoffs in der Bundesliga
+2026-11-30 18:01:46,903 INFO S3 keyword miss: Ansteigende Form: Das macht den MTV Gifhorn aktuell so stark
+2026-11-30 18:01:46,903 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-11-30 18:01:47,087 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-11-30 18:01:47,268 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-11-30 18:01:47,456 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-11-30 18:01:47,645 INFO S3 keyword miss: DFB-Pokal-Viertelfinale: Wann findet die Auslosung statt?
+2026-11-30 18:01:47,645 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-11-30 18:01:47,828 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-11-30 18:01:48,008 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-11-30 18:01:48,198 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-11-30 18:01:48,372 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-11-30 18:01:48,551 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-11-30 18:01:48,876 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-11-30 18:01:49,217 INFO Eingelesen: 105 Schlagzeilen nach den Gratis-Filtern
+2026-11-30 18:01:49,286 INFO S5 schon berichtet (Magdeburg schlägt Cottbus 2:1 und springt auf): Magdeburg nach Sieg im Ostduell mit Cottbus auf Platz zwei
+2026-11-30 18:01:49,286 INFO S5 Randthema: Zurück zum Offensiv-Mut: Sonst drohen dem VfL Wolfsburg ungemütliche W
+2026-11-30 18:01:49,287 INFO S5 Sammelartikel: Bielefeld kompakt: Bielefelder Printen, neuer Zweck für alten Supermar
+2026-11-30 18:01:49,287 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: (Video) War der Polizeieinsatz gegen Dynamo-Fans angemessen?
+2026-11-30 18:01:49,287 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Ermittlungen gegen Ultras Dynamo: Wann ist eine Fangruppierung eine kr
+2026-11-30 18:01:49,288 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Hoeneß erwartet trotz Polizeieinsatz laute Dynamo-Fans
+2026-11-30 18:01:49,288 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Raid on Dynamo Ultras Leads to Follow-Up in the State Legislature
+2026-11-30 18:01:49,288 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Weiterer Beschuldigter der Ultras Dynamo in Untersuchungshaft
+2026-11-30 18:01:49,288 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Hoeneß Expects Loud Dynamo Fans Despite Police Presence
+2026-11-30 18:01:49,288 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Dynamo läutet den Dezember ein 💫🏆 | #PodCannstatt 435 ⚪🔴
+2026-11-30 18:01:49,288 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Mega-Razzia bei Ultras Dynamo: Fanprojekt-Leiter übt heftige Kritik, U
+2026-11-30 18:01:49,290 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Der FC-Kader für Kiel: Doppeltes Torwart-Debüt nach Schwäbe-Ausfall
+2026-11-30 18:01:49,290 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Ostfriese wieder da: Rosenboom kehrt mit Tor zurück - nun DFB-Pokal mi
+2026-11-30 18:01:49,290 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Jens Martens traut SV Todesfelde und Kaltenkirchener TS Klassenerhalt 
+2026-11-30 18:01:49,291 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Kaum Rotation, aber Sorgen um den Kapitän: So geht der FC ins Pokal-Ac
+2026-11-30 18:01:49,291 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: U21 verschenkt zwei Punkte gegen CSC Kassel
+2026-11-30 18:01:49,292 INFO S5 Randthema: 20.000 Tickets, 1,8-Millionen-Spiel, Ausraster: Fakten zum Pokal-Hit d
+2026-11-30 18:01:49,292 INFO S5: 87 neue Geschichten, 1 schon berichtet, 0 zu wartenden Geschichten ergänzt, 12 warten
+2026-11-30 18:04:21,492 INFO S6 aussortiert (prio_0): Matchfacts: Wiedersehen nach vier Jahren
+2026-11-30 18:04:21,492 INFO S6 aussortiert (doppelt): 2. Fußball-Bundesliga - Knieverletzung: KSC monatelang ohne Trémoulet 
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_1): Razzia bei Dynamo Dresden: Das sind die Hintergründe - Fragen und Antw
+2026-11-30 18:04:21,493 INFO S6 aussortiert (doppelt): DFB-Pokal gegen den FC Bayern - Hertha voller Motivation: "Bock, dort 
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_1): Noten für Arminia: Keeper Kersken absolviert die wenige Arbeit tadello
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_0): Einbruch bei Ex-Arminen Robin Hack: Familie war zu Hause
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_0): Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen 
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_1): Dynamo-Achtelfinale in Stuttgart: Stimmungsboykott der Fanlager?
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_1): Dynamo Dresden: Wie die Razzia den Fansupport im DFB-Pokal verändern k
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_1): Dresden: Razzia bei Dynamo-Ultras hat Nachspiel im Landtag
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_0): Februar 1992: Als Dynamo Dresden in Stuttgart den VfB und Matthias Sam
+2026-11-30 18:04:21,493 INFO S6 aussortiert (prio_1): Polizei: Ultras von Dynamo Dresden machen Straftaten zur Machtdemonstr
+2026-11-30 18:04:21,494 INFO S6 aussortiert (prio_1): Fan-Boykott in Stuttgart?: Dynamo muss im Pokalkracher den Elefanten i
+2026-11-30 18:04:21,494 INFO S6 aussortiert (prio_0): Live ab 16 Uhr: Die Pressekonferenz vor dem DFB-Pokal-Achtelfinale
+2026-11-30 18:04:21,494 INFO S6 aussortiert (prio_1): Razzia gegen Dynamo-Ultras in Dresden: Was passiert ist und welche Fol
+2026-11-30 18:04:21,494 INFO S6 aussortiert (prio_1): Schwere Vorwürfe gegen Ultras bei Dynamo Dresden
+2026-11-30 18:04:21,494 INFO S6 aussortiert (doppelt): Ahead of the Cup Match in Stuttgart: Penalties Are a Hot Topic at Dyna
+2026-11-30 18:04:21,494 INFO S6 aussortiert (doppelt): Sturz beim VfB Stuttgart: Stiller gegen Dresden fraglich
+2026-11-30 18:04:21,494 INFO S6 aussortiert (prio_1): Nach Razzia gegen Ultras Dynamo: Steht die Mannschaft in Stuttgart ohn
+2026-11-30 18:04:21,494 INFO S6 aussortiert (prio_1): Ultras Dynamo: Weiterer Beschuldigter in Dresden in Haft
+2026-11-30 18:04:21,494 INFO S6 aussortiert (prio_0): Siegreiche Heimauftritte der Junioren
+2026-11-30 18:04:21,494 INFO S6 aussortiert (doppelt): Leuchtrakete auf Eintracht-Fans – Wolfsburg-Boss Hecking rechnet mit e
+2026-11-30 18:04:21,494 INFO S6 aussortiert (doppelt): Raketen und Randale beim Derby: Der VfL Wolfsburg kündigt Konsequenzen
+2026-11-30 18:04:21,494 INFO S6 aussortiert (doppelt): "El Mittellandkanalico": Eintracht wertvoller Punktgewinn
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_1): Polizei-Razzia nach St. Pauli-Spiel: Planen die Dynamo-Fans nun einen 
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_0): Pressekonferenz vor dem Auswärtsspiel bei Hannover 96
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_0): Neue Repression in Hannover – 186 Verfahren nach Razzia bei kurdischem
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_0): 120 Minuten Eishockey ohne Gegentor: Die Hannover Scorpions sind (wied
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_1): DFB-Pokal-Achtelfinale vor rot-weißer Kulisse!
+2026-11-30 18:04:21,495 INFO S6 aussortiert (doppelt): "Momentum": Hertha BSC wagt Kampfansage an den FC Bayern
+2026-11-30 18:04:21,495 INFO S6 aussortiert (doppelt): Hertha glaubt an die Pokal-Sensation: "Wir haben definitiv ein Momentu
+2026-11-30 18:04:21,495 INFO S6 aussortiert (doppelt): DFB-Pokal: Hertha glaubt an den Bayern-Coup: „Wir haben ein Momentum“
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_1): Bayern-Trainer Kompany outet sich vor Pokal-Duell als Hertha-Fan
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_1): FC Bayern vs. Hertha BSC: Tipp, Vorhersage & Wettquoten | 01.12.2026
+2026-11-30 18:04:21,495 INFO S6 aussortiert (prio_0): Das Achtelfinale im DFB-Pokal – Bayern vs. Hertha und Frankfurt vs. BV
+2026-11-30 18:04:21,496 INFO S6 aussortiert (prio_0): Live: Holstein Kiel gegen den 1. FC Köln am 1.12.2026
+2026-11-30 18:04:21,496 INFO S6 aussortiert (doppelt): Kniats Pokal-Kribbeln: Holstein Kiel plant gegen den 1. FC Köln den nä
+2026-11-30 18:04:21,496 INFO S6 aussortiert (doppelt): Meniskusriss beim KSC: Trémoulet fehlt monatelang
+2026-11-30 18:04:21,496 INFO S6 aussortiert (prio_0): Leidenschaft für Bildung und Sport: Fürths Vize-OB Markus Braun überra
+2026-11-30 18:04:21,496 INFO S6 aussortiert (doppelt): Woran ist Markus Braun gestorben? Fürths Zweiter Bürgermeister starb u
+2026-11-30 18:04:21,496 INFO S6 aussortiert (doppelt): Fürth nimmt Abschied: Bürgermeister Markus Braun unerwartet verstorben
+2026-11-30 18:04:21,496 INFO S6 aussortiert (prio_1): Ticketverkauf für Heimspiele gegen Darmstadt und Heidenheim startet
+2026-11-30 18:04:21,496 INFO S6 aussortiert (prio_0): SV Darmstadt 98: U21 im Heimspiel gegen Kassel lange spielbestimmend
+2026-11-30 18:04:21,496 INFO S6 aussortiert (prio_0): Borussia Mönchengladbach vs. SV Darmstadt: Tipp, Vorhersage & Wettquot
+2026-11-30 18:04:21,496 INFO S6 aussortiert (doppelt): Gladbach vs. Darmstadt Tipp, Prognose & Quoten 01.12.2026 - DFB Pokal
+2026-11-30 18:04:21,496 INFO S6 aussortiert (prio_0): Österreich: Schon 6 Scorer! Ex-Bochumer steuert auf die Meisterschaft 
+2026-11-30 18:04:24,473 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Bayern-Ausfälle als Hertha-Chance? Berliner träumen von der 
+2026-11-30 18:04:27,055 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): DFB-Pokal: Olise-Hoffnung gegen Hertha da! Aber zwei Bayern-
+2026-11-30 18:04:27,460 INFO S7 kein Volltext (too_short_15_words): VfB Stuttgart bangt vor DFB-Pokalspiel gegen Dynamo Dresden 
+2026-11-30 18:04:27,711 INFO S7 Ersatzquellen für "VfB Stuttgart bangt vor DFB-Pokalspiel gegen Dynam": 0 passende Treffer
+2026-11-30 18:04:27,711 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): VfB Stuttgart bangt vor DFB-Pokalspiel gegen Dynamo Dresden 
+2026-11-30 18:04:28,559 INFO S7 kein Volltext (too_short_8_words): Rothenhagen oder Weiner gegen 1. FC Köln? Holstein-Trainer K
+2026-11-30 18:04:28,822 INFO S7 Ersatzquellen für "Rothenhagen oder Weiner gegen 1. FC Köln? Holstein": 0 passende Treffer
+2026-11-30 18:04:28,822 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rothenhagen oder Weiner gegen 1. FC Köln? Holstein-Trainer K
+2026-11-30 18:04:31,301 INFO S6.5 schon berichtet (Dynamo Dresden im Pokal-Achtelfinale: Drei An): VfB Stuttgart gegen Dynamo Dresden: Bredlow steht im Tor – a
+2026-11-30 18:04:33,616 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): Aufstellungs-Tipp: So könnte Borussias Startelf gegen den SV
+2026-11-30 18:04:36,643 INFO S7 schreiben (Prio 3, 1 Quellen): Nach Gesichtsfraktur: St. Pauli-Abgang hat OP gut überstande
+2026-11-30 18:04:45,446 INFO   Kandidat: Bochums Karol Mets nach Gesichtsfraktur erfolgreich operiert
+2026-11-30 18:04:48,174 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): Pokal-Achtelfinale für Darmstadt: Lilien wollen Gladbach ärg
+2026-11-30 18:04:53,000 INFO S7 schreiben (Prio 3, 1 Quellen): VfB: Stiller-Einsatz gegen Dresden fraglich
+2026-11-30 18:05:02,221 INFO S7 verworfen (kein_bl_hauptklub): Stiller-Einsatz im Pokal gegen Dresden wackelt nach Sturz
+2026-11-30 18:05:02,443 INFO S7 Ersatzquellen für "Knieverletzung: KSC mehrere Monate ohne Tremoulet": 0 passende Treffer
+2026-11-30 18:05:02,443 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Knieverletzung: KSC mehrere Monate ohne Tremoulet
+2026-11-30 18:05:05,925 WARNING discarding data: None
+2026-11-30 18:05:05,926 INFO S7 kein Volltext (trafilatura_returned_empty): KSC-Verteidiger Sandro fällt nach Meniskusriss monatelang au
+2026-11-30 18:05:06,125 INFO S7 Ersatzquellen für "KSC-Verteidiger Sandro fällt nach Meniskusriss mon": 0 passende Treffer
+2026-11-30 18:05:06,125 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): KSC-Verteidiger Sandro fällt nach Meniskusriss monatelang au
+2026-11-30 18:05:08,696 INFO S7 kein Volltext (too_short_27_words): Nach OP-Diagnose bei Tremoulet: KSC sucht im Winter nach ein
+2026-11-30 18:05:08,895 INFO S7 Ersatzquellen für "Nach OP-Diagnose bei Tremoulet: KSC sucht im Winte": 0 passende Treffer
+2026-11-30 18:05:08,895 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Nach OP-Diagnose bei Tremoulet: KSC sucht im Winter nach ein
+2026-11-30 18:05:10,136 INFO S7 kein Volltext (likely_paywall): Dynamo-Dresden-Blog: Vor Pokal-Highlight in Stuttgart - so i
+2026-11-30 18:05:10,398 INFO S7 Ersatzquellen für "Dynamo-Dresden-Blog: Vor Pokal-Highlight in Stuttg": 0 passende Treffer
+2026-11-30 18:05:10,398 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Dynamo-Dresden-Blog: Vor Pokal-Highlight in Stuttgart - so i
+2026-11-30 18:05:13,587 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): Im Achtelfinale gegen SV Darmstadt 98: Bolin vor Gladbach-Rü
+2026-11-30 18:05:16,196 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Bayern-Aufstellung im Pokal-Kracher gegen Hertha: Kompany ma
+2026-11-30 18:05:16,623 INFO S7 kein Volltext (too_short_15_words): FC Bayern: Michael Olise vor Pokal-Comeback gegen Hertha BSC
+2026-11-30 18:05:16,917 INFO S7 Ersatzquellen für "FC Bayern: Michael Olise vor Pokal-Comeback gegen ": 0 passende Treffer
+2026-11-30 18:05:16,918 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): FC Bayern: Michael Olise vor Pokal-Comeback gegen Hertha BSC
+2026-11-30 18:05:17,448 INFO S7 Ersatzquellen für "Aufstellung | VfL Bochum - FC Augsburg : | Achtelf": 0 passende Treffer
+2026-11-30 18:05:17,448 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Aufstellung | VfL Bochum - FC Augsburg : | Achtelfinale | DF
+2026-11-30 18:05:18,092 WARNING discarding data: None
+2026-11-30 18:05:18,093 INFO S7 kein Volltext (trafilatura_returned_empty): Fürth bei Comeback von Klaus mit Remis gegen Bielefeld
+2026-11-30 18:05:18,343 INFO S7 Ersatzquellen für "Fürth bei Comeback von Klaus mit Remis gegen Biele": 2 passende Treffer
+2026-11-30 18:05:20,589 INFO S7 kein Volltext (seite_zu_alt): Fürth bei Comeback von Klaus mit Remis gegen Bielefeld
+2026-11-30 18:05:20,589 INFO S7 Ersatzquelle liefert Text (236 Wörter, 1 Quellen): Fürth bei Comeback von Klaus mit Remis gegen Bielefeld
+2026-11-30 18:05:22,287 INFO S6.5 schon berichtet (Fürth tut sich offensiv schwer: 0:0 gegen Bie): Fürth bei Comeback von Klaus mit Remis gegen Bielefeld
+2026-11-30 18:05:25,484 INFO S6.5 schon berichtet (Leitl lobt Brekalo nach 4:0 gegen Karlsruhe: ): „Ich würde sagen: Hertha spielt überragenden Fußball!“
+2026-11-30 18:05:28,698 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): DFB-Pokal: DFB-Pokal: Hertha hofft auf Überraschung in Münch
+2026-11-30 18:05:30,949 INFO S6.5 schon berichtet (Dynamo Dresden im Pokal-Achtelfinale: Drei An): „Wertvoller und wichtiger Wettbewerb“
+2026-11-30 18:05:32,452 INFO S7 kein Volltext (too_short_39_words): VfL Osnabrück: Warum es in dieser Saison kaum Impulse von de
+2026-11-30 18:05:32,703 INFO S7 Ersatzquellen für "VfL Osnabrück: Warum es in dieser Saison kaum Impu": 0 passende Treffer
+2026-11-30 18:05:32,703 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): VfL Osnabrück: Warum es in dieser Saison kaum Impulse von de
+2026-11-30 18:05:33,329 INFO S7 kein Volltext (too_short_36_words): Sensation? Markus Babbel über Hertha in München: „Respekt mu
+2026-11-30 18:05:33,541 INFO S7 Ersatzquellen für "Sensation? Markus Babbel über Hertha in München: „": 0 passende Treffer
+2026-11-30 18:05:33,541 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Sensation? Markus Babbel über Hertha in München: „Respekt mu
+2026-11-30 18:05:36,390 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): Gegen Darmstadt 98: Warum ein Pokal-Sieg für Gladbach so wic
+2026-11-30 18:05:37,127 INFO S7 kein Volltext (too_short_8_words): „Unglaublich, riesig“: Kollegen schwärmen von Ime Okon – abe
+2026-11-30 18:05:37,318 INFO S7 Ersatzquellen für "„Unglaublich, riesig“: Kollegen schwärmen von Ime ": 0 passende Treffer
+2026-11-30 18:05:37,318 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): „Unglaublich, riesig“: Kollegen schwärmen von Ime Okon – abe
+2026-11-30 18:05:40,230 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): SV Darmstadt 98 im DFB-Pokal gegen Gladbach gefordert
+2026-11-30 18:05:42,349 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Bayern-Angst vor DFB-Pokal-Aus und Kimmich-Schelte: "Die Bay
+2026-11-30 18:05:45,066 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Fußball heute FC Bayern Vorschau: Hertha kommt mit 14 Siegen
+2026-11-30 18:05:48,061 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): Darmstadt im DFB-Pokal: «Auf dem Papier keine Chance»
+2026-11-30 18:05:52,169 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): „Wir verteilen keine Geschenke“: Darum wird es für Gladbachs
+2026-11-30 18:05:52,385 INFO S7 Ersatzquellen für "Abwehrmann Arnold: Das Signal an Angely und Co. - ": 0 passende Treffer
+2026-11-30 18:05:52,385 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Abwehrmann Arnold: Das Signal an Angely und Co. - und jetzt 
+2026-11-30 18:05:55,194 INFO S7 schreiben (Prio 2, 1 Quellen): Hannover 96: Ime Okon im Winter weg?
+2026-11-30 18:06:04,193 INFO   Kandidat: Hannover 96: Okon unzufrieden mit Nebenrolle, Winterabgang m
+2026-11-30 18:06:06,613 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Beton anrühren oder Vollgas-Fußball: Wie tritt Hertha in Mün
+2026-11-30 18:06:09,110 INFO S6.5 schon berichtet (Dynamo Dresden im Pokal-Achtelfinale: Drei An): Dynamo in Stuttgart ohne Fan-Support? Das sagt Coach Stamm d
+2026-11-30 18:06:10,506 INFO S7 kein Volltext (too_short_41_words): DFB-Pokal: Vor Pokal-Spiel in Stuttgart – Elfmeter sind Them
+2026-11-30 18:06:10,776 INFO S7 Ersatzquellen für "DFB-Pokal: Vor Pokal-Spiel in Stuttgart – Elfmeter": 1 passende Treffer
+2026-11-30 18:06:11,161 INFO S7 Ersatzquelle liefert Text (489 Wörter, 1 Quellen): DFB-Pokal: Vor Pokal-Spiel in Stuttgart – Elfmeter sind Them
+2026-11-30 18:06:12,854 INFO S6.5 schon berichtet (Dynamo Dresden im Pokal-Achtelfinale: Drei An): DFB-Pokal: Vor Pokal-Spiel in Stuttgart – Elfmeter sind Them
+2026-11-30 18:06:14,810 INFO S7 kein Volltext (too_short_44_words): Vor dem Pokal-Achtelfinale in Mönchengladbach: Darmstadt 98 
+2026-11-30 18:06:15,026 INFO S7 Ersatzquellen für "Vor dem Pokal-Achtelfinale in Mönchengladbach: Dar": 1 passende Treffer
+2026-11-30 18:06:15,397 INFO S7 kein Volltext (too_short_44_words): Pokal-Achtelfinale in Gladbach: Lilien haben Elfmeterschieße
+2026-11-30 18:06:15,397 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Vor dem Pokal-Achtelfinale in Mönchengladbach: Darmstadt 98 
+2026-11-30 18:06:15,822 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-11-30 18:06:16,060 INFO S7 Ersatzquellen für "Wie der erfahrenste Jungprofi Pinto Pedrosa die Un": 0 passende Treffer
+2026-11-30 18:06:16,060 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Wie der erfahrenste Jungprofi Pinto Pedrosa die Unruhe beim 
+2026-11-30 18:06:19,995 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Bayern vs Hertha BSC Prognosen: FCB sucht einen Befreiungssc
+2026-11-30 18:06:21,146 INFO S7 kein Volltext (too_short_36_words): Gladbach-Krise auf allen Ebenen: Warum das Pokalspiel gegen 
+2026-11-30 18:06:21,367 INFO S7 Ersatzquellen für "Gladbach-Krise auf allen Ebenen: Warum das Pokalsp": 0 passende Treffer
+2026-11-30 18:06:21,367 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Gladbach-Krise auf allen Ebenen: Warum das Pokalspiel gegen 
+2026-11-30 18:06:22,031 INFO S7 kein Volltext (too_short_8_words): „Saison kaputt“ bei Hannover 96? Sportdirektor Gabor Ruhr se
+2026-11-30 18:06:22,256 INFO S7 Ersatzquellen für "„Saison kaputt“ bei Hannover 96? Sportdirektor Gab": 0 passende Treffer
+2026-11-30 18:06:22,256 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): „Saison kaputt“ bei Hannover 96? Sportdirektor Gabor Ruhr se
+2026-11-30 18:06:23,259 INFO S7 kein Volltext (too_short_40_words): Hertha-Trainer Leitl ist vor Bayern-Kracher selbstbewusst
+2026-11-30 18:06:23,483 INFO S7 Ersatzquellen für "Hertha-Trainer Leitl ist vor Bayern-Kracher selbst": 0 passende Treffer
+2026-11-30 18:06:23,483 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hertha-Trainer Leitl ist vor Bayern-Kracher selbstbewusst
+2026-11-30 18:06:24,170 INFO S7 kein Volltext (too_short_31_words): Hasebe als Vorbild: Wird VfL-Kapitän Arnold jetzt dauerhaft 
+2026-11-30 18:06:24,363 INFO S7 Ersatzquellen für "Hasebe als Vorbild: Wird VfL-Kapitän Arnold jetzt ": 0 passende Treffer
+2026-11-30 18:06:24,364 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hasebe als Vorbild: Wird VfL-Kapitän Arnold jetzt dauerhaft 
+2026-11-30 18:06:25,079 INFO S7 kein Volltext (too_short_29_words): Die Dynamo-Dresden-Razzia und die Folgen für St. Pauli
+2026-11-30 18:06:25,409 INFO S7 Ersatzquellen für "Die Dynamo-Dresden-Razzia und die Folgen für St. P": 0 passende Treffer
+2026-11-30 18:06:25,409 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Die Dynamo-Dresden-Razzia und die Folgen für St. Pauli
+2026-11-30 18:06:25,847 ERROR lxml parsing failed: Document is empty
+2026-11-30 18:06:25,847 ERROR lxml parser bytestring Document is empty
+2026-11-30 18:06:25,847 ERROR lxml parsing failed: Document is empty
+2026-11-30 18:06:25,847 ERROR lxml parser bytestring Document is empty
+2026-11-30 18:06:25,847 ERROR empty HTML tree: None
+2026-11-30 18:06:25,847 WARNING discarding data: None
+2026-11-30 18:06:25,849 INFO S7 kein Volltext (trafilatura_returned_empty): „Ausnahmespieler“ Brekalo soll Hertha zum Coup führen – Komp
+2026-11-30 18:06:26,058 INFO S7 Ersatzquellen für "„Ausnahmespieler“ Brekalo soll Hertha zum Coup füh": 0 passende Treffer
+2026-11-30 18:06:26,058 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Ausnahmespieler“ Brekalo soll Hertha zum Coup führen – Komp
+2026-11-30 18:06:27,174 INFO S7 kein Volltext (too_short_68_words): Nach langer Durststrecke: St. Pauli-Stürmer verpasst Erfolgs
+2026-11-30 18:06:27,383 INFO S7 Ersatzquellen für "Nach langer Durststrecke: St. Pauli-Stürmer verpas": 0 passende Treffer
+2026-11-30 18:06:27,383 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Nach langer Durststrecke: St. Pauli-Stürmer verpasst Erfolgs
+2026-11-30 18:06:27,693 INFO S7 Ersatzquellen für "Atik lobt Garcia MacNulty: "Es ist geil, dass so e": 0 passende Treffer
+2026-11-30 18:06:27,693 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Atik lobt Garcia MacNulty: "Es ist geil, dass so einer da re
+2026-11-30 18:06:31,389 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Mitten in der Krise! Bayern droht ein Zuschauer-Debakel im D
+2026-11-30 18:06:31,970 INFO S7 kein Volltext (too_short_34_words): VfL Bochum: Diskussionen um die perfekte Mittelfeldbesetzung
+2026-11-30 18:06:32,175 INFO S7 Ersatzquellen für "VfL Bochum: Diskussionen um die perfekte Mittelfel": 1 passende Treffer
+2026-11-30 18:06:32,718 INFO S7 kein Volltext (too_short_43_words): VfL Bochum: Diskussionen um die perfekte Mittelfeldbesetzung
+2026-11-30 18:06:32,718 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Bochum: Diskussionen um die perfekte Mittelfeldbesetzung
+2026-11-30 18:06:33,653 INFO S7 kein Volltext (too_short_48_words): Hannover 96: Flexible Stars! Sandro Wagner zaubert die Perso
+2026-11-30 18:06:33,866 INFO S7 Ersatzquellen für "Hannover 96: Flexible Stars! Sandro Wagner zaubert": 0 passende Treffer
+2026-11-30 18:06:33,866 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hannover 96: Flexible Stars! Sandro Wagner zaubert die Perso
+2026-11-30 18:06:34,989 INFO S7 kein Volltext (seite_zu_alt): ran Fußball - Kompany beeindruckt von Hertha BSC: "Schaue sc
+2026-11-30 18:06:35,225 INFO S7 Ersatzquellen für "ran Fußball - Kompany beeindruckt von Hertha BSC: ": 0 passende Treffer
+2026-11-30 18:06:35,225 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): ran Fußball - Kompany beeindruckt von Hertha BSC: "Schaue sc
+2026-11-30 18:06:35,723 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-11-30 18:06:35,960 INFO S7 Ersatzquellen für "Warum Thomas Keller doppelt zuversichtlich mit Dyn": 0 passende Treffer
+2026-11-30 18:06:35,961 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Warum Thomas Keller doppelt zuversichtlich mit Dynamo Dresde
+2026-11-30 18:06:36,452 INFO S7 kein Volltext (too_short_15_words): Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein
+2026-11-30 18:06:36,670 INFO S7 Ersatzquellen für "Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BS": 0 passende Treffer
+2026-11-30 18:06:36,670 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein
+2026-11-30 18:06:41,660 INFO S6.5 schon berichtet (Hertha will Bayern im Pokal ärgern: „Wir habe): Zu gut für Liga 2: Herthas Bayern-Hoffnung heißt Brekalo
+2026-11-30 18:06:41,663 INFO S9.5 FinalCheck: 2/2 durch
+2026-11-30 18:06:42,326 INFO Veröffentlicht: Bochums Karol Mets nach Gesichtsfraktur erfolgreich operiert
+2026-11-30 18:06:42,373 INFO Veröffentlicht: Hannover 96: Okon unzufrieden mit Nebenrolle, Winterabgang m
+2026-11-30 18:06:42,379 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-11-30 18:06:42,382 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 3.884 $) | heute 0.00 $ | Monat 0.23 / 8 $ | konferenz (abo) 2× 0.000 $, dublette (abo) 26× 0.000 $, schreiben (abo) 3× 0.000 $
+2026-11-30 18:06:42,382 INFO 🎫 Abo-Verbrauch: 57,485 Tokens rein (davon Cache gelesen 2,788), 25,643 raus, API-Gegenwert 0.35 $ | konferenz 2×: 8,196/20,759, dublette 26×: 29,501/836, schreiben 3×: 19,788/4,048
+2026-11-30 18:06:42,393 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-11-30 18:06:42,393 INFO URL-Cache gespeichert: 19117 URLs
+2026-11-30 18:06:42,393 INFO === Fertig. 2 neue Artikel. feed.json: 260 ===
+2026-11-30 18:06:42,393 INFO Stats: {"ts": "20261130_1801", "ingested": 179, "s2_pre_filter": 50, "s3_relevance": 21, "s4_dedup_early": 0, "gesammelt": 105, "geschichten_neu": 87, "s5_archiv_doppelt": 1, "s5_zusammengefuehrt": 0, "s6_aussortiert": 46, "s7_geschrieben": 3, "s7_verworfen": 24, "s5_fulltext_fail": 27, "s8_qa_rejected": 0, "published": 2, "s5_randthema": 3, "s5_ohne_bezug": 13, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 3.8839, "heute_usd": 0.0, "monat_usd": 0.2322, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 2, "usd": 0.0}, "dublette (abo)": {"anzahl": 26, "usd": 0.0}, "schreiben (abo)": {"anzahl": 3, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 2, "ein": 2086, "cache_schreiben": 6110, "cache_lesen": 0, "aus": 20759, "api_wert_usd": 0.1181}, "dublette": {"aufrufe": 26, "ein": 52, "cache_schreiben": 29449, "cache_lesen": 0, "aus": 836, "api_wert_usd": 0.1262}, "schreiben": {"aufrufe": 3, "ein": 6, "cache_schreiben": 16994, "cache_lesen": 2788, "aus": 4048, "api_wert_usd": 0.1087}}}}

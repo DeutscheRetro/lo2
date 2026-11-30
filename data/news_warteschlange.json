@@ -1,101 +1,5 @@
 [
  {
-  "id": "0dc950a57d",
-  "schluessel": "bayern|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern",
-   "Hertha"
-  ],
-  "stufe": "rueckkehr",
-  "klasse": "verletzung",
-  "titel": "FC Bayern: Michael Olise vor Pokal-Comeback gegen Hertha BSC",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGlQOV9rdlUtVXUxcW9CaUpQUlMyYUh6c0M4eG5QQ2YtS05vQlZBeUkySVVMUzl6R2ItZy05X01mWjN3cGlSTTNid3VaQlJnZ3ROZkc2TmRwVFhxRmFvbVVCbW9jZm5HOUZuOTg2NGFlR3Q1ZlRsMXpOcy04UTlSTjdmOC01RkhBSS1jSnNJallIX0JvTFJEVHNybExCRDhiemlNdTh0YWdWWDliRURVVUZn?oc=5",
-    "aid": "5949bc34be",
-    "titel": "FC Bayern: Michael Olise vor Pokal-Comeback gegen Hertha BSC",
-    "quelle": "Sky.de",
-    "beschr": " FC Bayern: Michael Olise vor Pokal-Comeback gegen Hertha BSC &nbsp;&nbsp; Sky.de ",
-    "zeit": "2026-11-30T11:04"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-30T12:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "83aa06dff3",
-  "schluessel": "hertha|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVExud0JKMWN4N2wxZjhrMkJUM294am1yMHJsa2VrT0tneDBiS1AxT0tlYThQM3VDeGdBSWp5V25pb19uQzIwR3Y2NWVKT2dETnk3SWM2eEpsaXdyUEFKQk5yWlNQMElBVzF3M3Bwc3Z0MWhhZFBVNHJqZkR2ekMwcDZtT3JNTGVTNXFvVFl5TFp3MVlFOGw5Tkg3Tk1DcWZ5d1E?oc=5",
-    "aid": "ece0100cef",
-    "titel": "Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein",
-    "quelle": "Sky.de",
-    "beschr": " Vincent Kompany schätzt DFB-Pokal-Gegner Hertha BSC ein &nbsp;&nbsp; Sky.de ",
-    "zeit": "2026-11-30T11:04"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-11-30T12:01",
-  "archiv": [
-   {
-    "id": "b71e14f8fb",
-    "titel": "Hertha will Serie gegen Karlsruhe ausbauen",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Tabellenführer Hertha BSC empfängt nach vier Siegen in Folge den Karlsruher SC. Der KSC steht mit zwölf Punkten auf Rang 15 und hat 24 Gegentore kassiert."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "244b63e5de",
-  "schluessel": "bochum|kader",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum"
-  ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "Aufstellung | VfL Bochum - FC Augsburg : | Achtelfinale | DFB-Pokal 2026/27",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUWpBQW0wVkV0RlNBWDVEVFdzcFU5TDgwbktCaGtDaEl4RXFFczZrV24wOE9ETktDZU0ySVY1MUtnT3dubU1FSUFzVWt1V2VwdUlZVWJWTkRKSWh3X0xyTGhoV2UzS3QycFA4d2x5dmlwWmt4TWdqZFJhMzBYMEIwQS1uY1M?oc=5",
-    "aid": "d2d5c52fd1",
-    "titel": "Aufstellung | VfL Bochum - FC Augsburg : | Achtelfinale | DFB-Pokal 2026/27",
-    "quelle": "Kicker",
-    "beschr": " Aufstellung | VfL Bochum - FC Augsburg : | Achtelfinale | DFB-Pokal 2026/27 &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-11-30T09:59"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-11-30T12:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "fc9d27905d",
   "schluessel": "cottbus|sonstiges",
   "person": "",
@@ -124,7 +28,7 @@
   "status": "n",
   "erstmals": "2026-11-30T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "49f6e958a8",
@@ -153,7 +57,7 @@
   "status": "n",
   "erstmals": "2026-11-30T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "286118fcf4",
@@ -182,7 +86,7 @@
   "status": "n",
   "erstmals": "2026-11-30T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "66c08cbb00",
@@ -220,7 +124,7 @@
     "summary": "Dynamo Dresden zeigt sich überrascht vom großen Polizeieinsatz nach dem 2:1 gegen St. Pauli, über den der Klub vorab nicht informiert wurde. Geschäftsführer Stephan Zimmermann zweifelt die Verhältnismäßigkeit an, andere Fanlager solidarisieren sich."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "473d242e3c",
@@ -258,7 +162,7 @@
     "summary": "St. Paulis Trainer Marcel Rapp steht nach dem 1:2 bei Dynamo Dresden in der Kritik, weil sein Zitat über fehlende individuelle Qualität Dresden motiviert haben soll. Sky-Experte Torsten Mattuschka rügte ihn, Dresdens Thomas Keller bestätigte einen gewissen Ansporn."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "b975833ade",
@@ -302,7 +206,7 @@
     "summary": "Karol Mets ist mit dem VfL Bochum ans Millerntor zurückgekehrt und hat 0:2 gegen St. Pauli verloren. Der Este lobte den Empfang der Fans und erkannte den Sieg des Gegners als verdient an."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "4c17398490",
@@ -339,7 +243,7 @@
     "summary": "Hertha BSC führt die 2. Bundesliga nach elf Spielen mit 31 Punkten an. Opta-Daten zeigen deutliche Steigerungen bei Intensität und Defensive gegenüber der Vorsaison."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a1c6de70d6",
@@ -384,7 +288,7 @@
     "summary": "Herthas Trainer Stefan Leitl hat seit Februar 2025 einen Punkteschnitt von 1,79 und liegt hinter Markus Babbel (1,84) auf Rang zwei. Mit drei Siegen gegen Karlsruhe, Hannover und Darmstadt würde er den Rekord übertreffen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "77b64c66ba",
@@ -413,6 +317,545 @@
   "status": "n",
   "erstmals": "2026-11-30T15:01",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "61de9ddc65",
+  "schluessel": "karlsruhe|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "verletzung",
+  "klasse": "verletzung",
+  "titel": "Knieverletzung: KSC mehrere Monate ohne Tremoulet",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/knieverletzung-ksc-mehrere-monate-ohne-tremoulet-1276610/artikel#omrss",
+    "aid": "ee9abc40db",
+    "titel": "Knieverletzung: KSC mehrere Monate ohne Tremoulet",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Bereits nach drei Minuten musste Sandro Tremoulet im vergangenen Spiel des Karlsruher SC bei Hertha BSC ausgewechselt werden. Nun verkündete der KSC die bittere Diagnose.",
+    "zeit": "2026-11-30T16:22"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "0d1d69da10",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Braunschweig"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Abwehrmann Arnold: Das Signal an Angely und Co. - und jetzt zurück auf die Sechs?",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/abwehrmann-arnold-das-signal-an-angely-und-co-und-jetzt-zurueck-auf-die-sechs-1276537/artikel#omrss",
+    "aid": "2916135925",
+    "titel": "Abwehrmann Arnold: Das Signal an Angely und Co. - und jetzt zurück auf die Sechs?",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Maximilian Arnold hat schon viel erlebt beim VfL Wolfsburg, nun kam ein weiteres Kapitel hinzu: Der Kapitän spielte beim 1:1 in Braunschweig als Innenverteidiger. Eine Rolle für die Zukunft? Wohl kaum. Und doch war es ein Signal von Trainer Tobias Strobl an die etatmäßigen Abwehrspieler.",
+    "zeit": "2026-11-30T15:58"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "36739ffe99",
+  "schluessel": "stuttgart|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Stuttgart",
+  "klubs": [
+   "Stuttgart",
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfB Stuttgart bangt vor DFB-Pokalspiel gegen Dynamo Dresden um Angelo Stiller",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ0IxWmpqby1wc2lha1NPSTBqV2tySzFvMTRUSmwwLS1VTUFvd05xS042LW1keDZ2MWY0OGhTZzkxZUJhM0s5dWV4eXEwTGF0TkRNbDhQUl9IdVlqYWd5QUhDRm5jTFEtV3BFQ0I5VVkxa21MaC1zSGJSdE5SLVhfRTRyWUh2QXpNNEF3S3lUdENRN1RMM0F0cGY0bVVrVURYOFFaYXo5ZkJrdW5xaVg4NE01SW44ZUcyWDc3RDd4X3J0VmtWWDh2V2tn?oc=5",
+    "aid": "dd474da993",
+    "titel": "VfB Stuttgart bangt vor DFB-Pokalspiel gegen Dynamo Dresden um Angelo Stiller",
+    "quelle": "Sky.de",
+    "beschr": " VfB Stuttgart bangt vor DFB-Pokalspiel gegen Dynamo Dresden um Angelo Stiller &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-11-30T17:02"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "df0efe8af5",
+  "schluessel": "dresden|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden",
+   "Stuttgart"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Dynamo-Dresden-Blog: Vor Pokal-Highlight in Stuttgart - so ist die Personallage der SGD",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOUt1S0c2cVE0d0dLaFBOTlpRZlFhSVhQX1FIVmNzSmpvZ0lJdXRjLUZTSF85ei0zZURhRHpyMF9QTS1URVlVRE5Tbmp6ZEhGRWF0MFhtLUNnWmdjNkkyMlZDeEluYnNhal9VT1VVUlFxUHBTdGhyRmNSWFRxNlFsdE9BeDJZLWpZOFowbGRJQkpQX2VfZ1pFRFhaSy1QU0JjUGtoWEo2eDZUOFhXOFA4LV85VExHM2xYam1VTDdmZnFrU0pWR215b2VUQU5qbWZVZkNRdWdBS3UyckdmbFFYQ3BZbFI2QXhL?oc=5",
+    "aid": "0cff9c041b",
+    "titel": "Dynamo-Dresden-Blog: Vor Pokal-Highlight in Stuttgart - so ist die Personallage der SGD",
+    "quelle": "TAG24",
+    "beschr": " Dynamo-Dresden-Blog: Vor Pokal-Highlight in Stuttgart - so ist die Personallage der SGD &nbsp;&nbsp; TAG24 ",
+    "zeit": "2026-11-30T14:58"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "df28e9cf2a",
+    "titel": "Dynamo Dresden im Pokal-Achtelfinale: Drei Angreifer gegen Stuttgart",
+    "datum": "30.11.",
+    "stufe": "kader",
+    "summary": "Dynamo Dresden spielt im Pokal-Achtelfinale am 1. Dezember gegen den VfB Stuttgart und muss auf fünf Profis verzichten. Trainer Thomas Stamm setzt voraussichtlich auf ein 4-2-1-3 mit drei Angreifern."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "e8cad0ec94",
+  "schluessel": "hannover|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "„Saison kaputt“ bei Hannover 96? Sportdirektor Gabor Ruhr setzt den ersten Transferkonter",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUUk0WkdzM1ZFZ09GYzV6OWF1RGtfU3hkb3VMUEtYZUdHTDNhdlhNaTNGcW5jbWRDd1o1V3J0NDNBbTlab2U4YTNGbjBwYXZfdnN1cmtvaGlhb3pnaUxKcVRzTkUyUmotXzFNS1Q4TmNkX0F1QWx4OElNQlQ2WWV4MnpwVm44US1kWXhiLXNobVpPZTI3QlBpWE92ckk0Q3RuRUxpMGY3NU9OTDJMSUNwTDY4OW1mMUU0QnRkWWF5cVVJNDlFYXYzYnVCR1JjTGZPZ0Z5RkQ3VnZZek45aHZvUHlBdERLQlJTODBySWVEYm0?oc=5",
+    "aid": "fa35fdb7c3",
+    "titel": "„Saison kaputt“ bei Hannover 96? Sportdirektor Gabor Ruhr setzt den ersten Transferkonter",
+    "quelle": "Neue Presse",
+    "beschr": " „Saison kaputt“ bei Hannover 96? Sportdirektor Gabor Ruhr setzt den ersten Transferkonter &nbsp;&nbsp; Neue Presse ",
+    "zeit": "2026-11-30T14:49"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "4ead61d51a",
+    "titel": "Hannover 96: Kommt Davie Selke im Winter wieder ins Gespräch?",
+    "datum": "24.11.",
+    "stufe": "geruecht",
+    "summary": "Hannover 96 sucht im Winter einen Stürmer, laut Hannoverscher Allgemeiner Zeitung ist Davie Selke von Istanbul Basaksehir wieder ein Thema. Der neue Sportchef Gabor Ruhr ist direkt gefordert."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "2fd3de1994",
+  "schluessel": "hannover|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Hannover 96: Flexible Stars! Sandro Wagner zaubert die Personalnot weg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaV9kVDdyNldoM3lYVXNyZHlLT3MyUHFEVmpTT2ZPeDJVU05LdUxpQXFvbmd4aHhmWXgyOGZ5Sk40QWI2cFRHSGRDTllPRWFDa1V1QUItamRhY3dXWVlHT01SMnlEcDJoYkpTUTVSUks0b0FpREptektMWms3UDJtUDczR1lweEtBOTNkdG9NRVNZSkRZWVNRYlpSeVppd1lXeUktS1lvazdHV0M0dGlsbWlCeE5JY0QzZVQycmNVTnlYTUVoV0FR?oc=5",
+    "aid": "fced2faa04",
+    "titel": "Hannover 96: Flexible Stars! Sandro Wagner zaubert die Personalnot weg",
+    "quelle": "BILD",
+    "beschr": " Hannover 96: Flexible Stars! Sandro Wagner zaubert die Personalnot weg &nbsp;&nbsp; BILD ",
+    "zeit": "2026-11-30T12:23"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "8722fa6e26",
+    "titel": "Hannover 96 reist mit Rückenwind nach Osnabrück, Källmann fehlt",
+    "datum": "26.11.",
+    "stufe": "kader",
+    "summary": "Hannover 96 spielt am Samstag um 20:30 Uhr in Osnabrück und muss auf den verletzten Källmann verzichten. Zuletzt gewann 96 durch ein spätes Tor von Taibi und liegt auf Rang neun."
+   },
+   {
+    "id": "4bb196ed24",
+    "titel": "Hannover 96 trennt sich von Kaderplaner Paul Wagner",
+    "datum": "19.11.",
+    "stufe": "kader",
+    "summary": "Hannover 96 und Kaderplaner Paul Wagner trennen sich im Einvernehmen, die Stelle wird nicht nachbesetzt. Die Aufgaben übernimmt der neue Sportdirektor Gabor Ruhr."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "f51ff7da37",
+  "schluessel": "hannover|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "„Unglaublich, riesig“: Kollegen schwärmen von Ime Okon – aber verlässt er Hannover 96 im Winter?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdEFXNjlOMV9GR19yT0F4NXVoR3M1Snh6a0F1VzMyU28wcjJFblVPUGlkcFcwLVNCUVYzc1NUSG5HTW45VmEzS1ZGY0NTVlVFZURIZW1yUjA4bmJhOXNuTjR4dVQzRU0tQWE5OVVTajFiMVVaeUk3SnJsaC1mNnBKZUxSdU5tSWhEakFCUkhkVFNxR0NoMmtGWXRGdHJDbHhGZ1hvTDEtVHNvY0Nkam13aHBQVXpZMThhUmZUaUxtb2d3V3FMWnpOZEttZkdpQlRjMklTMkluQ21EUEJZcURwVzZVWQ?oc=5",
+    "aid": "c3a739bc7a",
+    "titel": "„Unglaublich, riesig“: Kollegen schwärmen von Ime Okon – aber verlässt er Hannover 96 im Winter?",
+    "quelle": "Neue Presse",
+    "beschr": " „Unglaublich, riesig“: Kollegen schwärmen von Ime Okon – aber verlässt er Hannover 96 im Winter? &nbsp;&nbsp; Neue Presse ",
+    "zeit": "2026-11-30T16:38"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "a569c1a87a",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha",
+   "Bayern"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Sensation? Markus Babbel über Hertha in München: „Respekt muss da sein, aber ...“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFpsQ3BlZlp5ZENVaHo4c0VjNzdhbXhmelpMS1hEelYyUVNOZ3pMaE1KaUM1b0lPMERvNVFjUFlhMDRjdTB5eWVPTFNzYjZEZkRDNHUzc3VEVmxqYXlsa052OHE5WGVOSVFXMjVJUjUtdkI0MnNDN3lzWlNjVG44N05SSWUxU3NqZ2VYNmVCcjM3eEJxQXg3UjNCZ2MwVGJIMXVVZk1IbHRjclBaVy1BS0hYTEZFdzloem9tSnRtb1Vva2t3NkZ6YU51QzQ5X0hU?oc=5",
+    "aid": "aeba57ac0a",
+    "titel": "Sensation? Markus Babbel über Hertha in München: „Respekt muss da sein, aber ...“",
+    "quelle": "Berliner Morgenpost",
+    "beschr": " Sensation? Markus Babbel über Hertha in München: „Respekt muss da sein, aber ...“ &nbsp;&nbsp; Berliner Morgenpost ",
+    "zeit": "2026-11-30T17:05"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "54530b894e",
+    "titel": "Hertha will Bayern im Pokal ärgern: „Wir haben nichts zu verlieren“",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC reist als Spitzenreiter der zweiten Liga zum Pokal-Achtelfinale beim FC Bayern. Mittelfeldmann Paul Seguin kündigt einen mutigen Auftritt an und will die sieglosen Bayern ärgern."
+   },
+   {
+    "id": "c086a6c95d",
+    "titel": "Hertha: Nilsson trifft nach langer Wartezeit erstmals",
+    "datum": "26.11.",
+    "stufe": "sonstiges",
+    "summary": "Herthas Stürmer Gustaf Nilsson erzielte in Cottbus beim 4:0 sein erstes Tor für die Berliner. Trainer Stefan Leitl muss im Heimspiel gegen Karlsruhe zwischen ihm und Sebastian Grönning entscheiden."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "32112059bb",
+  "schluessel": "koln|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Köln",
+  "klubs": [
+   "Köln",
+   "Kiel"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rothenhagen oder Weiner gegen 1. FC Köln? Holstein-Trainer Kniat lässt Torwart-Frage offen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMGJqVkVYaFgxRXZDTHNaLTFXSU5FU2hPUXpteWYtcWx4U0tNbXFXczB0ZVZKMEZsbm1kc21SeWNyU0VSWFZRVEFRYXV5LXp4eEE0N3NQa3Nxd3NIRzEtYlZvalZoVDFvNGhHdjJWVnlUOVZFTzd1ZnhNbGN1RjRxZ3JDdGNSOWdSbGhXY215bmJoS19PVjIyUFpYNXFoSkRpQ084eWZmdnNnbUVqUmM5MVNEaHAzanZ0OE43V3VVY0dpOGkzR1E4T01RYUF5WmE2bXRPU3YyZHEydTZTNm9mT3FGcXFWdUxvQXlOVG1WeTVpcm510gGQAkFVX3lxTE1GTVUyUE1BZ0d0QXZaWlZZeTBGYlZjSTlXcmxDaVdTUGZPRlNoNGdaaUF4WVZ0WEwySGZoaTFlRF9FUFFPTklHd0hQcThGdExDSjhmQzI4el8xcHZ3by1Tdlc2VFducmpJeTRxUHdpcTVUZjZOVnAwS1B5UG1oYVhyRmpYWl9CQVV4Ti1kX3BBTXBoNEtpLUx5Zml4N2ZSdlM5MFFTemdrWFlTS1E5ZlJTaFhIOC1KWkxfZEhCVm9HWGJhbHVEd0s2RVg2VllWSXdwaGxQS2JYZWxvbDVKeVd5c2NHbEE4VnRDa1c4WmFycW10U1BheGF2UHdsRXlzUzFidUVGUEtsZ3A4VGI1Tlgz?oc=5",
+    "aid": "6db00d28bc",
+    "titel": "Rothenhagen oder Weiner gegen 1. FC Köln? Holstein-Trainer Kniat lässt Torwart-Frage offen",
+    "quelle": "Kieler Nachrichten",
+    "beschr": " Rothenhagen oder Weiner gegen 1. FC Köln? Holstein-Trainer Kniat lässt Torwart-Frage offen &nbsp;&nbsp; Kieler Nachrichten ",
+    "zeit": "2026-11-30T16:58"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "386c9cb241",
+    "titel": "Kiel gegen Köln: Pokalerfahrener Kniat soll Überraschung bringen",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Kiel trifft im DFB-Pokal-Achtelfinale am Dienstag auf den 1. FC Köln. Trainer Mitch Kniat, der 2025 mit Bielefeld das Finale erreichte, soll nach dem 3:0 gegen Kaiserslautern die nächste Überraschung ermöglichen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "69aa7816ae",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Wie der erfahrenste Jungprofi Pinto Pedrosa die Unruhe beim KSC wahrnimmt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVAwSUlaZFdUdGpyS1lYODBveHpjOHFqdzhDUzdORVdYS3dTR0pTQmZuMVZiT3ZRdU9nZFJkUkkyUExjRmtoaGNIbWtGQmd1S0l6QXZxbmxqTXFVWlN2SDhpTXkzOUswSTR6WDlqY09Bd3c0LVpHQlB1a2wzRjc1UzYyVWhmRFVjZlAwV1hCcXVaWjRDVm9OTQ?oc=5",
+    "aid": "dbe96f26a3",
+    "titel": "Wie der erfahrenste Jungprofi Pinto Pedrosa die Unruhe beim KSC wahrnimmt",
+    "quelle": "Badische Neueste Nachrichten",
+    "beschr": " Wie der erfahrenste Jungprofi Pinto Pedrosa die Unruhe beim KSC wahrnimmt &nbsp;&nbsp; Badische Neueste Nachrichten ",
+    "zeit": "2026-11-30T15:13"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "1d5467f2e5",
+  "schluessel": "karlsruhe|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "KSC-Verteidiger Sandro fällt nach Meniskusriss monatelang aus",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxeFlFeVZIU3JCbHM0ckVLbG4ycmFJVnd6RGJYLXFPeGc4bkx1dUVCb1RzNmk2SXVwQlV0bEF0dHJ5M1NtR3h3SVF5dFNCYUFyR2pQMjVTUWUxYUNfcXo2WmwzeWlRLWZaczhJRlRybmNNNkhJdWNBaHBR?oc=5",
+    "aid": "d9fb867282",
+    "titel": "KSC-Verteidiger Sandro fällt nach Meniskusriss monatelang aus",
+    "quelle": "die neue welle",
+    "beschr": " KSC-Verteidiger Sandro fällt nach Meniskusriss monatelang aus &nbsp;&nbsp; die neue welle ",
+    "zeit": "2026-11-30T15:57"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "7d36a4c496",
+  "schluessel": "karlsruhe|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "verletzung",
+  "klasse": "verletzung",
+  "titel": "Nach OP-Diagnose bei Tremoulet: KSC sucht im Winter nach einem Ersatz",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVR4NmxGcXRoSGFZTDkzVkRaYno4cDF6azFUdlhIVUI4ZlcxcXlWb2pqcjlSWkI4M1hRREtLb1NwbWhfeEo2OWZiS2JpTjB4RF9wZDNyV1Q1cTNQUkp3dGRfWEU2S1ZYS3d5VDJqVWo2RWxyRHdqcDBvaTBpRnpPQ1JPUS1ZRkZyUTM0bV9JSFNGbHd4VlVn?oc=5",
+    "aid": "cfe4091c12",
+    "titel": "Nach OP-Diagnose bei Tremoulet: KSC sucht im Winter nach einem Ersatz",
+    "quelle": "Badische Neueste Nachrichten",
+    "beschr": " Nach OP-Diagnose bei Tremoulet: KSC sucht im Winter nach einem Ersatz &nbsp;&nbsp; Badische Neueste Nachrichten ",
+    "zeit": "2026-11-30T15:32"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "a699547719",
+  "schluessel": "darmstadt|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Darmstadt",
+  "klubs": [
+   "Darmstadt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Vor dem Pokal-Achtelfinale in Mönchengladbach: Darmstadt 98 hat Elfmeterschießen geübt -",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVHZvQ2ZWaFRSSUFXMXJkTHc5U3BVNDNMN3NxVUE5N2xkdUw1cmd1dkd1R3NoQW1fN1pLa3BPYTM4N0JKbzlWcEN0MXNxalUzcGVWOUp1ajlPM2wtem9ORlFrMzlZRG1IbzA0M3ItWUdJZWVCbVlQN0JLa09uYmtWMHFhZ3NhMkMwRnBtam9EWjYzYTZqSkZSMWxBUVdDbklVYUdHU3NSak5KbTd5c0I0UEVLOXhweWpzNFNLV010SzN3MW5jN0J1dkV5TUFNRHJ2SF9scThaUHU2S1poNjh0Z0J6dkdBVmtQUVdHSmJicmVtUGRXSDBhcEh0T3hpU203eDBRQVVKeTM1QQ?oc=5",
+    "aid": "9eb81ab00e",
+    "titel": "Vor dem Pokal-Achtelfinale in Mönchengladbach: Darmstadt 98 hat Elfmeterschießen geübt -",
+    "quelle": "hessenschau.de",
+    "beschr": " Vor dem Pokal-Achtelfinale in Mönchengladbach: Darmstadt 98 hat Elfmeterschießen geübt - &nbsp;&nbsp; hessenschau.de ",
+    "zeit": "2026-11-30T15:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "1440adca65",
+    "titel": "Bochum vor Darmstadt: Hofmann trifft gerne gegen die Lilien",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Vor dem Heimspiel gegen Darmstadt am 27. November rückt Bochums Stürmer Philipp Hofmann in den Fokus, der gegen die Lilien zehnmal traf. Bochum hat die Liga-Bestwerte in der Defensive nach der Pause, aber nur elf Saisontore."
+   },
+   {
+    "id": "c23a312d35",
+    "titel": "Darmstadt: Fernie warnt vor dem Schlafwandeln im Abstiegskampf",
+    "datum": "20.11.",
+    "stufe": "sonstiges",
+    "summary": "Darmstadts Sportchef Paul Fernie stellt sich vor dem Heimspiel gegen Heidenheim hinter Trainer Florian Kohfeldt. Er warnt vor Schlafwandeln im Abstiegskampf, der Klub steht auf Rang 17."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "6c7ecf8f09",
+  "schluessel": "darmstadt|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Darmstadt",
+  "klubs": [
+   "Darmstadt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Gladbach-Krise auf allen Ebenen: Warum das Pokalspiel gegen Darmstadt so wichtig ist",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZnNJVjJUdzVEYkpkejhkVVJfUGxydmtyT1JhdS1fdGZkQkdyXzQzS2xtTVlzWXI2Q0pfSmY4NE5QUDFLV080a2NSR3RlTS1SNnpzNGpRYnhEd1BCWnFoLWZFeHRYS0xiWFo4RFBZcGxnYW9lOUhkdGdWYVdwdURITnZXeUhhSkJtb0ppZU1GS0c2bGZmaEdlZ3hSelJSR0ptTjhuTDBrOUFNa0FabllpZDZzS1ZWWElGcVlJVFpZRXZfMklqbmFlNWdLekFpaUtLY0dUWS1xeDVrYmw3VFlCa2E4WEFkT3JUUHluNA?oc=5",
+    "aid": "29cead9910",
+    "titel": "Gladbach-Krise auf allen Ebenen: Warum das Pokalspiel gegen Darmstadt so wichtig ist",
+    "quelle": "WAZ",
+    "beschr": " Gladbach-Krise auf allen Ebenen: Warum das Pokalspiel gegen Darmstadt so wichtig ist &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-11-30T14:50"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "1440adca65",
+    "titel": "Bochum vor Darmstadt: Hofmann trifft gerne gegen die Lilien",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Vor dem Heimspiel gegen Darmstadt am 27. November rückt Bochums Stürmer Philipp Hofmann in den Fokus, der gegen die Lilien zehnmal traf. Bochum hat die Liga-Bestwerte in der Defensive nach der Pause, aber nur elf Saisontore."
+   },
+   {
+    "id": "c23a312d35",
+    "titel": "Darmstadt: Fernie warnt vor dem Schlafwandeln im Abstiegskampf",
+    "datum": "20.11.",
+    "stufe": "sonstiges",
+    "summary": "Darmstadts Sportchef Paul Fernie stellt sich vor dem Heimspiel gegen Heidenheim hinter Trainer Florian Kohfeldt. Er warnt vor Schlafwandeln im Abstiegskampf, der Klub steht auf Rang 17."
+   },
+   {
+    "id": "85ad76c6a0",
+    "titel": "Darmstadt empfängt Heidenheim zum Freitagsspiel am Böllenfalltor",
+    "datum": "18.11.",
+    "stufe": "sonstiges",
+    "summary": "Darmstadt empfängt am Freitag um 18:30 Uhr Heidenheim zum 12. Spieltag der 2. Bundesliga. Der SV 98 steht mit neun Punkten auf Rang 17, der FCH ist seit sechs Spielen sieglos und Siebter."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "8ab35df8e2",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Osnabrück: Warum es in dieser Saison kaum Impulse von der Bank gibt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaktHMGJCcTlKdmlzTkR2b2JRdmVjaVFXbTB5RzJMbVgtcEg4dHAtLTVzSGp4MnN5X0wwejg0NWxFN1lJVmtkLVFBalJnWGdaNU44RnI2YXdjTnQycXZSQkplUlo4d1dBNnE5MENzNmpfZTZ2Zk03WmJhbDhwR21UdUZGVG04QnZra1JaaVd1Um5pM25nZVNadlc4dlRnWHBJLTRPLVJkdnJ4LUZVdWFJ?oc=5",
+    "aid": "43cd919a18",
+    "titel": "VfL Osnabrück: Warum es in dieser Saison kaum Impulse von der Bank gibt",
+    "quelle": "noz.de",
+    "beschr": " VfL Osnabrück: Warum es in dieser Saison kaum Impulse von der Bank gibt &nbsp;&nbsp; noz.de ",
+    "zeit": "2026-11-30T17:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-11-30T18:01",
+  "archiv": [
+   {
+    "id": "955684ce9f",
+    "titel": "Osnabrück will in Karlsruhe die Trendwende schaffen",
+    "datum": "19.11.",
+    "stufe": "sonstiges",
+    "summary": "Osnabrück tritt am Sonntag um 13:30 Uhr beim punktgleichen Karlsruher SC an und will nach der sechsten Saisonniederlage die Wende schaffen. Karlsruhe stellt mit 24 Gegentoren die schwächste Defensive der 2. Bundesliga."
+   }
+  ],
   "versuche": 1
  }
 ]

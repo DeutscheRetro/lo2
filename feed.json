@@ -1,7 +1,62 @@
 [
   {
+    "id": "cdaece6ceb",
+    "titel": "Hannover 96: Okon unzufrieden mit Nebenrolle, Winterabgang möglich",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "30.11.2026 18:06",
+    "wappen_url": "logos/hannover.png",
+    "vereine": [
+      "Hannover"
+    ],
+    "anriss": "Hannover 96 muss sich im Winter womöglich mit einem Abgang von Innenverteidiger Ime Okon beschäftigen. Nach Informationen der Bild ist der 22-Jährige mit seiner Nebenrolle in dieser Saison alles andere als glücklich. Okon stand bislang nur ein einziges Mal in der Startelf und kam zu",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hannover",
+    "pfad": "artikel/hannover-96-okon-unzufrieden-mit-nebenrolle-winterabgang-moeglich-cdaece6ceb.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre ein Okon-Verkauf im Winter ein guter Deal für Hannover 96?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "6f28a8892a",
+    "titel": "Bochums Karol Mets nach Gesichtsfraktur erfolgreich operiert",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "30.11.2026 18:04",
+    "wappen_url": "logos/bochum.png",
+    "vereine": [
+      "Bochum"
+    ],
+    "anriss": "Bochums Innenverteidiger Karol Mets hat die Operation nach seiner Gesichtsfraktur gut überstanden. Der Eingriff fand am Montag statt. Im DFB-Pokal gegen Augsburg am Mittwoch fehlt der 33-Jährige auf jeden Fall. Mets hatte sich beim 2:0-Sieg gegen Darmstadt in einem Zweikampf in der Nachspielzeit verletzt. Die",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Bochum",
+    "pfad": "artikel/bochums-karol-mets-nach-gesichtsfraktur-erfolgreich-operiert-6f28a8892a.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "9c651f9152",
-    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "titel": "Hecking kritisiert Wolfsburger Anhänger nach Randale in Braunschweig",
     "kategorie": "news",
     "badge": "News",
     "badge_bg": "#e8c000",
@@ -12,7 +67,7 @@
       "Braunschweig",
       "Wolfsburg"
     ],
-    "anriss": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 bei Eintracht Braunschweig das Verhalten einiger Wolfsburger Anhänger scharf kritisiert. Im Gästebereich wurden laut Polizeibericht unter anderem Toilettenanlagen und Zaunelemente zerstört sowie Sitzschalen in Brand gesetzt. „Anscheinend gehört es jetzt zu jedem Spiel dazu, wenn Mannschaften wenige Kilometer",
+    "anriss": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 im Zweitliga-Duell bei Eintracht Braunschweig am Sonntag das Verhalten einiger Wolfsburger Anhänger scharf kritisiert. Im Gästebereich wurden laut Polizeibericht unter anderem Toilettenanlagen und Zaunelemente zerstört sowie Sitzschalen in Brand gesetzt. „Anscheinend gehört es jetzt zu jedem Spiel dazu,",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Wolfsburg",
@@ -23,7 +78,7 @@
   },
   {
     "id": "7f5d2c6572",
-    "titel": "St. Pauli kritisiert Polizeieinsatz bei Dresdner Fanprojekt",
+    "titel": "St. Pauli kritisiert Polizeieinsatz im Dresdner Fanprojekt",
     "kategorie": "news",
     "badge": "News",
     "badge_bg": "#e8c000",
