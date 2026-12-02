@@ -1,94 +1,5 @@
 [
  {
-  "id": "39bcf18380",
-  "schluessel": "munster|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster",
-   "Verl"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "Mit Video: Zähes Ringen ohne Sieger: Münster und Verl beenden Niederlagenserie",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QTTM1eG4wS0pxRmQ0ZDNPZ3lMZU54b3BuQWpsRmZiOC1VWGNhTmwwTU9rTkRWeENwNl9fTHF5NWYyZHR5NVc1Tm5yMzZzTl9sVFh4bmRiejJaZmwzMXRTYzVHdWcwa1B5OGZFeEpEdU5YSlRsR3c?oc=5",
-    "aid": "fa2b7b3f4b",
-    "titel": "Mit Video: Zähes Ringen ohne Sieger: Münster und Verl beenden Niederlagenserie",
-    "quelle": "Kicker",
-    "beschr": " Mit Video: Zähes Ringen ohne Sieger: Münster und Verl beenden Niederlagenserie &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-11-28T16:18"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "8c638d5def",
-    "titel": "Münster nach 0:0 gegen Verl: Wörle vor der Entscheidung",
-    "datum": "28.11.",
-    "stufe": "spielbericht",
-    "summary": "Nach dem 0:0 gegen Verl steht Münsters Trainer Thomas Wörle vor dem Aus. Am Sonntag tagen die Gremien zur Krisensitzung."
-   },
-   {
-    "id": "68b90b357d",
-    "titel": "Münster und Verl trennen sich torlos im Kellerduell",
-    "datum": "28.11.",
-    "stufe": "spielbericht",
-    "summary": "Preußen Münster und der SC Verl trennen sich im Kellerduell 0:0 und beenden beide ihre Niederlagenserie. Münster ist 16., Verl 18., Trainer Thomas Wörle bleibt unter Druck."
-   },
-   {
-    "id": "212305520f",
-    "titel": "Hoffenheim II überrollt Münster mit 4:0",
-    "datum": "21.11.",
-    "stufe": "spielbericht",
-    "summary": "Hoffenheim II besiegt Preußen Münster in der 3. Liga mit 4:0. Dulic, Makanda, Fields und Zor treffen für die Gastgeber."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "3b7bf2f4c0",
-  "schluessel": "saarbrucken|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "sportarena Clubheim mit Mladen Cvjetinovic vom 1.FC Saarbrücken",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Eb3N3WG41bU4zMUIxc2hOVXRSN0tCQ0JMUjNCUFlCWUJSTkotUmg3bURIUnRrbXpDdEFtZzN0YWkzTkIwT1gwdmlKT3BoaFlEdUZoY0RWbFBuQkUtNlpkTGxB?oc=5",
-    "aid": "5f38029086",
-    "titel": "sportarena Clubheim mit Mladen Cvjetinovic vom 1.FC Saarbrücken",
-    "quelle": "SR.de",
-    "beschr": " sportarena Clubheim mit Mladen Cvjetinovic vom 1.FC Saarbrücken &nbsp;&nbsp; SR.de ",
-    "zeit": "2026-12-01T05:56"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "8bdbd472d4",
-    "titel": "Saarbrücken empfängt Aachen: Topspiel mit zwei formstarken Teams",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Der 1. FC Saarbrücken empfängt Alemannia Aachen zum Topspiel der 3. Liga. Beide Teams haben 23 Punkte und sieben Siege auf dem Konto."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "7042c45b2d",
   "schluessel": "verl|sonstiges",
   "person": "",
@@ -115,298 +26,6 @@
   "status": "n",
   "erstmals": "2026-12-01T10:12",
   "archiv": [],
-  "versuche": 1
- },
- {
-  "id": "77211d679f",
-  "schluessel": "meppen|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Meppen",
-  "klubs": [
-   "Meppen"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "SV Meppen zeigt gute Reaktion zur Vorwoche und punktet dank „Huntelaar-Moment“",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYl8tOVF6dnBzVldtRmJ4YlcwYjl2emwzUmVyYUtlNFhTRnpIa2tyY2kzRE9DbW96N0pTOU5JUGdQZkZBZHo0eFg5Y0tnMlduV3BFRmdiZXlBd21QbXBpdTgwOTZGOUFmZmMwZkRocVItSy1FZ3MtTTNjdm9aalBzYjM3Ni14dlNLYy12NzRWMjJwOFh2eEhkaWVpdUE3QTBZazB5bGhVVlBKN1g2c3RtVDJ0MmR1dw?oc=5",
-    "aid": "0286036c6c",
-    "titel": "SV Meppen zeigt gute Reaktion zur Vorwoche und punktet dank „Huntelaar-Moment“",
-    "quelle": "noz.de",
-    "beschr": " SV Meppen zeigt gute Reaktion zur Vorwoche und punktet dank „Huntelaar-Moment“ &nbsp;&nbsp; noz.de ",
-    "zeit": "2026-12-01T06:45"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "3c7ed0bc7c",
-    "titel": "Wehen Wiesbaden verpasst gegen Meppen den Sieg",
-    "datum": "29.11.",
-    "stufe": "spielbericht",
-    "summary": "Wehen Wiesbaden und Meppen trennen sich am 15. Spieltag 1:1. Hübner traf in der 31. Minute, Sprekelmeyer glich in der 73. Minute aus."
-   },
-   {
-    "id": "67356ac209",
-    "titel": "Meppen verliert bei Fortuna Köln nach Pünt-Patzer 1:2",
-    "datum": "22.11.",
-    "stufe": "spielbericht",
-    "summary": "Der SV Meppen verliert bei Fortuna Köln 1:2 und beendet eine Serie von sechs ungeschlagenen Spielen. Nach Kasra Ghawilus Führung leitet ein Patzer von Torwart Julius Pünt die Wende ein."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "e132768989",
-  "schluessel": "fortuna koln|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Fortuna Köln",
-  "klubs": [
-   "Fortuna Köln"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Wegen DFB-Zitat: Fortuna Köln legt Einspruch gegen Geerkens-Sperre ein",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/wegen-dfb-zitat-fortuna-koeln-legt-einspruch-gegen-geerkens-sperre-ein-1276132/artikel#omrss",
-    "aid": "c28017876e",
-    "titel": "Wegen DFB-Zitat: Fortuna Köln legt Einspruch gegen Geerkens-Sperre ein",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Mit einer Fehlentscheidung kippte das Kölner Drittliga-Derby am Sonntag. Jetzt wehrt sich Fortuna Köln gegen die automatische Sperre gegen Tom Geerkens. Interessant ist dabei vor allem die Begründung des Klubs.",
-    "zeit": "2026-12-01T13:50"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "cead58dcef",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "U-21-Trainer Schulze-Marmeling steigt in Münster zum Chefcoach auf",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/u-21-trainer-schulze-marmeling-steigt-in-muenster-zum-chefcoach-auf-1276796/artikel#omrss",
-    "aid": "777dbd7e7f",
-    "titel": "U-21-Trainer Schulze-Marmeling steigt in Münster zum Chefcoach auf",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Schon im Frühjahr 2025 und 2026 war Kieran Schulze-Marmeling als Interimstrainer beim SC Preußen Münster tätig. Nun übernimmt der 37-Jährige offiziell als Cheftrainer beim Drittligisten, der sich am Sonntagvormittag von Thomas Wörle getrennt hatte.",
-    "zeit": "2026-12-01T11:37"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "c25a1ca1e4",
-  "schluessel": "aachen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Aachen",
-  "klubs": [
-   "Aachen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Mehdi Loune ist wieder auf den Beinen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1FuR2dUbXpEZkU0dWJ6X25wVVVsbjB3MnpHbmFhbHBOa3dWc2Y1WXNUenlOMzFFaUpaU1FIR21QaDVLQ3lHMzBJS2sycS1mb2FEOV9RSGNGcVFxQ3lONGUyTGRRNjlSY0FvQ2hNS3JCR2xFZWZQNXZqWThSaF84LXo1RU5JRjUwT2w1NzA4Y2p6OWdHWk9NaFRlZ2pSc1Q4d0hfRzg3QXZYR25TS0FVSjNXSHdWYjA?oc=5",
-    "aid": "7fd9dd939a",
-    "titel": "Mehdi Loune ist wieder auf den Beinen",
-    "quelle": "Aachener Zeitung",
-    "beschr": " Mehdi Loune ist wieder auf den Beinen &nbsp;&nbsp; Aachener Zeitung ",
-    "zeit": "2026-12-01T20:00"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "f7499046c1",
-  "schluessel": "rw essen|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Rot-Weiss Essen: Offensivmann fällt für den Rest des Jahres aus",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3daa2lpUGVJY3lua1MtcjRCdE04RFN6MUhCVVJCZ2s0OE1CREZQcDhMczRJSjdxQUptejdTZGhUUnpxSjJKS2YwbG9icElVNldEeU94WkNmano5UEd0dTJRdkw2RFZVbDdMdTA2TGxQVWdWR3hPNC1tbWdrZmhYRUpMakZGRTBOVjMxS1pCaVhQNElHSkQtVXM2ekE1MzBnS1Itc0dLZlNHUi1pU0JXUDRSaw?oc=5",
-    "aid": "17ddd1cdf7",
-    "titel": "Rot-Weiss Essen: Offensivmann fällt für den Rest des Jahres aus",
-    "quelle": "RevierSport online",
-    "beschr": " Rot-Weiss Essen: Offensivmann fällt für den Rest des Jahres aus &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-12-01T11:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "b318cd9986",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Preußen Münster: Schulze-Marmeling \"voller Energie\" – Kittner will \"alle Steine umdrehen\"",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaTZKc3hNVDEtZnl1ME11Y3hvRmw2ZU0tbVowXzg2RFJCS3J4MkRyX0RaRU5YalVSeFJBQ0pvT0h4eDUzOHhpNTljd1NwQkdQRmFrRG45dUtFT1BjUWEyYUZlWGc2QzIzckxxRWRudkdmZndZOUdFdVN3ZXdUZlU0bF94TV9XcHVUQldWZWVYNGh3dDlGZUw1MDVoVVNVbktkbE5xd2hpUFBFSkRNYllkQ01yUlhSZzhuMlVXbnJpcVlWdGlHMlBZQXV4Vl8xai1ycXhpSUVDcHc?oc=5",
-    "aid": "5e5159e21e",
-    "titel": "Preußen Münster: Schulze-Marmeling \"voller Energie\" – Kittner will \"alle Steine umdrehen\"",
-    "quelle": "RevierSport online",
-    "beschr": " Preußen Münster: Schulze-Marmeling \"voller Energie\" – Kittner will \"alle Steine umdrehen\" &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-12-02T06:07"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "8ed6ba74ae",
-  "schluessel": "rw essen|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "verletzung",
-  "klasse": "verletzung",
-  "titel": "RWE: Jahres-Aus für Aiman Dardari – auch Nachwuchstalent verletzt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOakF3Z2cxTFYtUHBwYm91WWFTdTZFVnB6V3VQZ0ViQXp0MHBFa0dsenI1NEhGakVCSTBzRS1ONmVFWGRjMEJpZUhRTTlSUE1oQV9TUU9ncUlGZElzTTlTblllYmVWLTJTNVJENFhRcnA3ZzY3a2t2c1gyZkRDbUtMWUlBTHl3ZXI5SXhUeFVYVzN6cnhsd1dMZmg3YkZRb09kVHJpSlVsaFBUb1VFSDMyamN5NnFkYkdIUWdoZVpwbmtXSXNQ?oc=5",
-    "aid": "39395d0165",
-    "titel": "RWE: Jahres-Aus für Aiman Dardari – auch Nachwuchstalent verletzt",
-    "quelle": "WAZ",
-    "beschr": " RWE: Jahres-Aus für Aiman Dardari – auch Nachwuchstalent verletzt &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-01T10:57"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "164aad4b62",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Die beste Lösung für uns“: Preußen Münster setzt voll auf Kieran Schulze-Marmeling",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckppRmhyWWFNT2pWWTBlZzYtLUpremlSd2hpUkt2U0kwNWhaQkR1SFBFYkNCLTU0b2xKNzRnTFh6ZGFja2RUcDY4U2FERDMzbXBzRE1OeUktN3BQMVphQS1BQkRwa3AyUGs4Yjdodzl2VmdRQUhDUVR3WlRWd0ZBXzRybWVoWEVkUzZQTllhb0VNcEtodTFOUjRtOEJuRV9xLXRVS1FEUDNzanlMeWJFU2dHdWQzYUtIV3R2NDkzY29wREdHM25PN1lDTFYzYnl3bUN5bDZaYUhVZ1otbVdwSHZmZ0ZaOUZBM1doSw?oc=5",
-    "aid": "de861b365f",
-    "titel": "„Die beste Lösung für uns“: Preußen Münster setzt voll auf Kieran Schulze-Marmeling",
-    "quelle": "Die Glocke",
-    "beschr": " „Die beste Lösung für uns“: Preußen Münster setzt voll auf Kieran Schulze-Marmeling &nbsp;&nbsp; Die Glocke ",
-    "zeit": "2026-12-01T20:45"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [
-   {
-    "id": "e4bbd8bc68",
-    "titel": "Münster vertagt Entscheidung: Wörle bekommt gegen Verl sein Finale",
-    "datum": "22.11.",
-    "stufe": "sonstiges",
-    "summary": "Münster lässt Trainer Thomas Wörle nach dem 0:4 in Hoffenheim vorerst im Amt. Bei einer Niederlage gegen Verl am Samstag soll es sein letztes Spiel sein."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "0dca4c5178",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "SV Waldhof Mannheim: Warum Beetz wohl ein Bekenntnis zu Zuber und Schober vermeidet",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbGhWbXNjN3VjVG5pV3ktZ3lSa09NRUM5MUxyWE1VS3Rnc0d3dUwtUzhEZXU0MEt4UjlCdlpjcl9ldlNScWpISzlzTVVCTEdiSlVXbkI3dW9kMGxaY0NIcF9KMURPc2M0RlF5RWlYLVB6cEg4bHFJVlJHY2VlNnN5VzU4QnRZLVJfNEZvMzhJRWM1OTUyYktSeE1rRHZZUFJxaDd0V3FVT1NfQkJHb0Q5cVNNanlqWGs0UkdhZ3lwd0w4REVVNmNNVUN0cE90d3FENU9HQ0ttX1hFSDVGdEpSUTRNbw?oc=5",
-    "aid": "d9b91955f3",
-    "titel": "SV Waldhof Mannheim: Warum Beetz wohl ein Bekenntnis zu Zuber und Schober vermeidet",
-    "quelle": "Rhein-Neckar-Zeitung",
-    "beschr": " SV Waldhof Mannheim: Warum Beetz wohl ein Bekenntnis zu Zuber und Schober vermeidet &nbsp;&nbsp; Rhein-Neckar-Zeitung ",
-    "zeit": "2026-12-02T04:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-02T06:17",
-  "archiv": [
-   {
-    "id": "6c8403c1aa",
-    "titel": "Stuttgart II reist mit Rückenwind zum SV Waldhof Mannheim",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Stuttgart II reist nach zwei Siegen in Folge und einem 5:0 gegen Ingolstadt zum SV Waldhof Mannheim. Beide Teams haben sechs Siege und liegen zwei Punkte auseinander."
-   }
-  ],
   "versuche": 2
  },
  {
@@ -436,7 +55,7 @@
   "status": "n",
   "erstmals": "2026-12-02T13:14",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "260870ecd8",
@@ -466,6 +85,200 @@
   "status": "n",
   "erstmals": "2026-12-02T13:14",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "b82ef5569c",
+  "schluessel": "fortuna koln|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Fortuna Köln",
+  "klubs": [
+   "Fortuna Köln",
+   "Rostock"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Einspruch abgelehnt: Geerkens fehlt Fortuna Köln gegen Rostock",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/einspruch-abgelehnt-geerkens-fehlt-fortuna-koeln-gegen-rostock-1277132/artikel#omrss",
+    "aid": "fd3d5bbd2a",
+    "titel": "Einspruch abgelehnt: Geerkens fehlt Fortuna Köln gegen Rostock",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "Der Platzverweis von Tom Geerkens gab dem Kölner Stadtderby in der 3. Liga eine Wende - für die Fortuna zum Negativen. Auch der Einspruch gegen die Sperre hatte keinen Erfolg.",
+    "zeit": "2026-12-02T13:13"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-02T16:54",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "36de2e8377",
+  "schluessel": "duisburg|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg",
+   "Mannheim"
+  ],
+  "stufe": "rueckkehr",
+  "klasse": "verletzung",
+  "titel": "MSV Duisburg: Zwei Rückkehrer gegen Mannheim - ein Langzeitverletzter steht wieder auf dem Platz",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYlNJTDk1Wkl2bk5FWVo5Nmp0WF84VVlSaGFXc3hUQmtsYVY5OEFHY2Faa0RSYUV1cXo2aEFyUVJHMW8wWklsZk9sWllSUGFaRUF6enNWYTctLXhaaHMyb29LNWNZek1UY3VDdTA5eHR1cGZhZzNWVWVXTzJJOF8tbVdfRFA0Tld4a0k3c0E2ZXhtLU4yV3FpZ1J2RGkwMVhYX1pKcWJpN3BXOFJiWDdjdmJwTHV5M0l0YjdSLVJyNlhSb3liMVV4OThYWVEyRWVpS2lsclFB?oc=5",
+    "aid": "ea02c45d43",
+    "titel": "MSV Duisburg: Zwei Rückkehrer gegen Mannheim - ein Langzeitverletzter steht wieder auf dem Platz",
+    "quelle": "RevierSport online",
+    "beschr": " MSV Duisburg: Zwei Rückkehrer gegen Mannheim - ein Langzeitverletzter steht wieder auf dem Platz &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-02T13:52"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-02T16:54",
+  "archiv": [
+   {
+    "id": "15c70a6feb",
+    "titel": "Duisburg ohne Noß und Bulic nach Großaspach",
+    "datum": "24.11.",
+    "stufe": "ausfall",
+    "summary": "Duisburg reist ohne den angeschlagenen Conor Noß und den gelbgesperrten Kapitän Rasim Bulic nach Großaspach. Noß war gegen Rostock ausgewechselt worden, Bulic sah seine fünfte Gelbe Karte."
+   },
+   {
+    "id": "edd5889c4c",
+    "titel": "Düsseldorf: Wekesser verletzt sich im Pokalderby gegen Duisburg",
+    "datum": "19.11.",
+    "stufe": "verletzung",
+    "summary": "Düsseldorfs Erik Wekesser musste im Landespokal-Viertelfinale gegen Duisburg nach 20 Minuten ohne gegnerische Einwirkung raus. Die Schwere der Verletzung ist unklar."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "9321302753",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen",
+   "Meppen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Neidhart schwärmt von RWE – aber warnt auch vor Meppen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV1lLQ3ZWMmpLNUFrT191djZwTEplSTVOX1NzeTRsbDlHREY3TFJvZlB6T0xsUG45NEtELXZKNUw3NFk3cmQ4bXJLVERBTzA1SGNwZzJnV0JEaHlacmR3VlNvV3BOZF9Md1RqeEYwbDVhcjNiUERBdm9mYWhBbTFSRHVlUTRPUDZJS0lyZzFnakFkcWszZjBQRlNweVF3RTN4cU5MYlJ0c21NVmFLaDk0QkpXRGRDWnBKZWlZQ0lJVTZJS0VLODhvNHd4T3Q?oc=5",
+    "aid": "04610cbfc4",
+    "titel": "Rot-Weiss Essen: Neidhart schwärmt von RWE – aber warnt auch vor Meppen",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: Neidhart schwärmt von RWE – aber warnt auch vor Meppen &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-02T13:28"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-02T16:54",
+  "archiv": [
+   {
+    "id": "f8aabd22db",
+    "titel": "Verl vor Essen: Schwächste Abwehr trifft auf beste Defensive",
+    "datum": "18.11.",
+    "stufe": "sonstiges",
+    "summary": "Der SC Verl empfängt Rot-Weiss Essen mit vier Niederlagen in Folge und der schwächsten Abwehr im direkten Vergleich. Essen stellt mit 13 Gegentoren die beste Defensive der 3. Liga."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "5fc7f756a9",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "#MSVSVW | Die virtuelle PK mit Dietmar Hirsch zum Mannheim-Spiel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnhsQ0tIeVV1cDNBNjQ1WlBBNmZkSHJrUFV0UmNUZU0ydllXY0lxYWN3T3FnVVBwZld3TXFMTVdkU2I2cEM0OExydVpweURrZDFBa0hZdmxaRS1LRkJ5a3dmeXNjUjZiYUlkckNYTVdGeEtrNlNwVGZobE5IMUtaX3A1WEJoM1NydVpIVmFyWkZjNldyVEFtTUEwTVNaS3JmRDIxakF0bHFGMm5F?oc=5",
+    "aid": "58255a8e6e",
+    "titel": "#MSVSVW | Die virtuelle PK mit Dietmar Hirsch zum Mannheim-Spiel",
+    "quelle": "MSV Duisburg",
+    "beschr": " #MSVSVW | Die virtuelle PK mit Dietmar Hirsch zum Mannheim-Spiel &nbsp;&nbsp; MSV Duisburg ",
+    "zeit": "2026-12-02T15:15"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-02T16:54",
+  "archiv": [
+   {
+    "id": "d9a5b08d9a",
+    "titel": "Aachen empfängt Mannheim: Duell zweier Teams mit je sechs Siegen",
+    "datum": "18.11.",
+    "stufe": "sonstiges",
+    "summary": "Alemannia Aachen empfängt am Samstag den SV Waldhof Mannheim, beide Teams trennt ein Punkt. Aachen verlor zuletzt 0:1 in Essen, Mannheim siegte 2:1 gegen Fortuna Köln."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "76fa2b6bb6",
+  "schluessel": "munster|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Drei schnelle Tore nach der Halbzeit: Hoffenheims Reserve fertigt Münster ab",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1NiUlFCMndYYmNTNW90VXVEVFlFTXhsQVZyTFFYOHRWdmU3TnVlOUc5QV9OWl81ajFQYnlfQ2pmWUI2dXc2LXV3YVFrZEYxNzdnNFMzdFVZQnJ1ZEZ6Y2YzNDh0Tldwc1N5UE9jWmthWExpWWduMTREdnZRaWNKVlVzbC0wUQ?oc=5",
+    "aid": "f2386b0fac",
+    "titel": "Drei schnelle Tore nach der Halbzeit: Hoffenheims Reserve fertigt Münster ab",
+    "quelle": "kicker.ch",
+    "beschr": " Drei schnelle Tore nach der Halbzeit: Hoffenheims Reserve fertigt Münster ab &nbsp;&nbsp; kicker.ch ",
+    "zeit": "2026-12-01T19:58"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-02T16:54",
+  "archiv": [
+   {
+    "id": "e4bbd8bc68",
+    "titel": "Münster vertagt Entscheidung: Wörle bekommt gegen Verl sein Finale",
+    "datum": "22.11.",
+    "stufe": "sonstiges",
+    "summary": "Münster lässt Trainer Thomas Wörle nach dem 0:4 in Hoffenheim vorerst im Amt. Bei einer Niederlage gegen Verl am Samstag soll es sein letztes Spiel sein."
+   },
+   {
+    "id": "af269a4411",
+    "titel": "Hoffenheim II empfängt Münster: Duell der Plätze neun und 14",
+    "datum": "19.11.",
+    "stufe": "sonstiges",
+    "summary": "Hoffenheim II trifft am 21. November um 14:00 Uhr im Dietmar-Hopp-Stadion auf Preußen Münster. Die Gastgeber liegen mit 19 Punkten auf Rang neun, Münster mit 15 Zählern auf Platz 14."
+   }
+  ],
   "versuche": 1
  }
 ]
