@@ -1,43 +1,5 @@
 [
  {
-  "id": "70a8816b51",
-  "schluessel": "aachen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Aachen",
-  "klubs": [
-   "Aachen",
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Alemannia Aachen gegen TSV Havelse",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2lOTlJKb0RYVEtya0h3QWU5UTZnbXc4NTY4UlQ2RjJDWEdlellFbmJ0MHBFTXJIb3NCbUF0WTlUR3dsN2R5Rm9Jd3l2SDRmVDBXQVFjODhuU2RmR1pBckF6b0ttQnk4aV9zZTNlTTdpYkJnLUdWaWxxMXhfX2VFRTRwMXkxWlltbzJnbENESTVpeEVzU1JxQkNqUk9Dc3g4eWtUZ0tjVQ?oc=5",
-    "aid": "90a43cad2b",
-    "titel": "Alemannia Aachen gegen TSV Havelse",
-    "quelle": "WDR",
-    "beschr": " Alemannia Aachen gegen TSV Havelse &nbsp;&nbsp; WDR ",
-    "zeit": "2026-11-30T23:20"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-01T05:25",
-  "archiv": [
-   {
-    "id": "d9a5b08d9a",
-    "titel": "Aachen empfängt Mannheim: Duell zweier Teams mit je sechs Siegen",
-    "datum": "18.11.",
-    "stufe": "sonstiges",
-    "summary": "Alemannia Aachen empfängt am Samstag den SV Waldhof Mannheim, beide Teams trennt ein Punkt. Aachen verlor zuletzt 0:1 in Essen, Mannheim siegte 2:1 gegen Fortuna Köln."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "3284d06997",
   "schluessel": "verl|sonstiges",
   "person": "",
@@ -232,8 +194,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 3,
+  "status": "n",
   "erstmals": "2026-12-01T10:12",
   "archiv": [
    {
@@ -257,7 +219,8 @@
     "stufe": "spielbericht",
     "summary": "Hoffenheim II besiegt Preußen Münster in der 3. Liga mit 4:0. Dulic, Makanda, Fields und Zor treffen für die Gastgeber."
    }
-  ]
+  ],
+  "versuche": 1
  },
  {
   "id": "3b7bf2f4c0",
@@ -282,8 +245,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-01T10:12",
   "archiv": [
    {
@@ -293,349 +256,8 @@
     "stufe": "sonstiges",
     "summary": "Der 1. FC Saarbrücken empfängt Alemannia Aachen zum Topspiel der 3. Liga. Beide Teams haben 23 Punkte und sieben Siege auf dem Konto."
    }
-  ]
- },
- {
-  "id": "2cc4e6d6ca",
-  "schluessel": "saarbrucken|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "1. FC Saarbrücken - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVG1SeWw2UGNlOHlQZkZWeHMzc3owNlliYVlxQUI1RFg1VDZoTTJFNE5RRHNsa2lKeXpUMUZTaExjLVFMeUphMHJIUjNoTUZic1VwQ3RNWENfVU5OUHFYVmp3NmZseDc4QmR2QklJazBzOHlWUXhuekJXempYNC12XzRWNFFXaTNvTHJZZHVDWUJsemtDVEc1UmVsbi1IMEFiX2ZJUVc0Z1loanhVdGowRDZrV2JiLVNpcGRKUHdB?oc=5",
-    "aid": "25f117f0b3",
-    "titel": "1. FC Saarbrücken - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates",
-    "quelle": "Eurosport",
-    "beschr": " 1. FC Saarbrücken - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates &nbsp;&nbsp; Eurosport ",
-    "zeit": "2026-11-30T22:17"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "8bdbd472d4",
-    "titel": "Saarbrücken empfängt Aachen: Topspiel mit zwei formstarken Teams",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Der 1. FC Saarbrücken empfängt Alemannia Aachen zum Topspiel der 3. Liga. Beide Teams haben 23 Punkte und sieben Siege auf dem Konto."
-   }
-  ]
- },
- {
-  "id": "c7d2be39bf",
-  "schluessel": "aachen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Aachen",
-  "klubs": [
-   "Aachen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Alemannias Co-Trainer: Weiterbildung im Ausland",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGx6blpNdG5teW1TelhOQ2xQbjN3dExHYUxqS3UzbmtZdFBmc1ZQaERSYURCSTk0UndKSEo5T0lYMG95SExzbXFYZVJrTHM0ZVEzNnh2SDJ0cXJEaG1Tc1E0TWt1QTQ0LTdCbWdaRlBUYTZ3bmVqWENnZGhpOVBlVmlUeERYMVdwV1NYdVhSSnZIdTdtRTNwZzJNNk0wdEhwME5UM1dzbHBHd3pnM3IzeVZCdlFKUTZESkZOeF9seEd3bms?oc=5",
-    "aid": "00b2807dc7",
-    "titel": "Alemannias Co-Trainer: Weiterbildung im Ausland",
-    "quelle": "Aachener Zeitung",
-    "beschr": " Alemannias Co-Trainer: Weiterbildung im Ausland &nbsp;&nbsp; Aachener Zeitung ",
-    "zeit": "2026-12-01T09:51"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": []
- },
- {
-  "id": "b48f8d8166",
-  "schluessel": "aachen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Aachen",
-  "klubs": [
-   "Aachen",
-   "Fortuna Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Alemannia muss nach Elsdorf - Vichttal empfängt Fortuna Köln",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlZfekhkbWlJU1B5LVRVV3ktdm9HTXhLV0dwYkpGNHF0QmhadDBERUNaVFBoTWNuNUs1cUMtRnZLRVlhWG9ieVprX2w2ZFg1VUJDMHhsNnRvRmlzR1A3TnF2aDVRa01hTDFyOGY3Y1lwOWZfQ3hOZFdJNGVVN09VMDFjQkZiTWpFT3gtQjMzdU41R0tHNzVTcmlEb3JSMnduakh3?oc=5",
-    "aid": "8c08128105",
-    "titel": "Alemannia muss nach Elsdorf - Vichttal empfängt Fortuna Köln",
-    "quelle": "Antenne AC",
-    "beschr": " Alemannia muss nach Elsdorf - Vichttal empfängt Fortuna Köln &nbsp;&nbsp; Antenne AC ",
-    "zeit": "2026-12-01T08:35"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "8bdbd472d4",
-    "titel": "Saarbrücken empfängt Aachen: Topspiel mit zwei formstarken Teams",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Der 1. FC Saarbrücken empfängt Alemannia Aachen zum Topspiel der 3. Liga. Beide Teams haben 23 Punkte und sieben Siege auf dem Konto."
-   }
-  ]
- },
- {
-  "id": "32efb1b23a",
-  "schluessel": "aachen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Aachen",
-  "klubs": [
-   "Aachen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Alemmnia Aachen kommt zum SC Elsdorf: \"Der Mannschaftschat explodiert\"",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGRTSXA5dnpkTjFOS3JDY2xtSnY3YzVKNnVxaWVIMno4dG4zbHhYcEVGR3V4YVdSS1lQYnhIRkxLazFHV0wtY1c4Y1JkWTFNQnRZQ3ZramUzZHFsQWhCb0Y1TF82emdZV19Fa0s3S19LekcxbUNmYmI0aGplRndFX1AzZFJUVXlUcndBeG0zSVRBQlNJV1JBMzJ0MzRaeS1QaktZ?oc=5",
-    "aid": "df75f92287",
-    "titel": "Alemmnia Aachen kommt zum SC Elsdorf: \"Der Mannschaftschat explodiert\"",
-    "quelle": "FuPa ⚽️",
-    "beschr": " Alemmnia Aachen kommt zum SC Elsdorf: \"Der Mannschaftschat explodiert\" &nbsp;&nbsp; FuPa ⚽️ ",
-    "zeit": "2026-12-01T07:20"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": []
- },
- {
-  "id": "c0dee6d7f0",
-  "schluessel": "wurzburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Würzburg",
-  "klubs": [
-   "Würzburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Mittelfeldspieler packt aus: Bouchama verrät Fortunas Matchplan – und erklärt, warum er in Würzburg nicht aufging",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOenNHWWJVX0g2M3VfNjhIajMxRUtQSktSTVJCM2Vma0lORHV2RVQ5ZFhjWkk4elRJYXZES0RyaURxRnZIb25LREsyMld2cG93WjdVNHctbkQ3Qnp6NVd2RXN0Y3NyUVJvMjlWQjdXaXJXN214NDJ4RjgyRUUyQ2lwN0N6ejJIbmtwUmpRZ01xNVRJUzM2ZEsyb0JQTGpsOGM5eXhoMlFZTF9HendJbFI5ZHljQVFiNjNuWEJQNFF5alZCZXBNUG83MHI4Mk93Q21SRzJIcVl3?oc=5",
-    "aid": "c13c320577",
-    "titel": "Mittelfeldspieler packt aus: Bouchama verrät Fortunas Matchplan – und erklärt, warum er in Würzburg nicht aufging",
-    "quelle": "RP Online",
-    "beschr": " Mittelfeldspieler packt aus: Bouchama verrät Fortunas Matchplan – und erklärt, warum er in Würzburg nicht aufging &nbsp;&nbsp; RP Online ",
-    "zeit": "2026-12-01T09:30"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "a1cdb75fed",
-    "titel": "Regensburg gegen Würzburg: Zwei Teams in der Tabellenmitte treffen aufeinander",
-    "datum": "18.11.",
-    "stufe": "sonstiges",
-    "summary": "Regensburg empfängt am Samstag um 14:00 Uhr Würzburg. Beide Teams verloren zuletzt und liegen in der Tabelle nah beieinander."
-   }
-  ]
- },
- {
-  "id": "eb86758e56",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hansa Rostock ist chancenlos gegen Spitzenreiter 1. FC Magdeburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjVKZ1VLUTBSeS16Z0RnRGdIQVVGbXZaTVB5ZjBxZVBFQ0l2dGkzRnhQbXk1ZnJtOU51VWRoRndGWDJQc1ZaUXcwb2t1c1N4aXp1V3ZLbS11akpGODhLY0VwemFtWjRMRkJVWDRidUwwNVlLUkcwc09mMlQ4WXhjN3VQeVNmVEFUc3cxNGR1S3ZkOFBHbUdRWlB6dmU0M1hCTjdESjhn?oc=5",
-    "aid": "ece4c0901d",
-    "titel": "Hansa Rostock ist chancenlos gegen Spitzenreiter 1. FC Magdeburg",
-    "quelle": "Nordkurier",
-    "beschr": " Hansa Rostock ist chancenlos gegen Spitzenreiter 1. FC Magdeburg &nbsp;&nbsp; Nordkurier ",
-    "zeit": "2026-12-01T06:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "053754865d",
-    "titel": "Hansa Rostock gegen Havelse: Beide Teams suchen die Wende",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Hansa Rostock trifft als Tabellenzwölfter mit 19 Punkten auf den TSV Havelse, der nach der 1:6-Niederlage gegen Viktoria Köln auf Rang 20 steht. Beide Teams gewannen aus den letzten fünf Partien nur einmal."
-   },
-   {
-    "id": "318e4a7d63",
-    "titel": "Hansa Rostock: 13 Punkte Rückstand auf die direkten Aufstiegsplätze",
-    "datum": "24.11.",
-    "stufe": "sonstiges",
-    "summary": "Hansa Rostock liegt als Zwölfter 13 Punkte hinter den direkten Aufstiegsplätzen. Trainer André Breitenreiter verweist nach dem 0:2 in Duisburg auf fehlende Key Moments, am Sonnabend kommt Schlusslicht Havelse."
-   },
-   {
-    "id": "3a2191f044",
-    "titel": "Hansa Rostock vor dem Spiel der Wahrheit in Duisburg",
-    "datum": "20.11.",
-    "stufe": "sonstiges",
-    "summary": "Hansa Rostock spielt am Sonntag beim MSV Duisburg und hat gegen die aktuellen Top-5-Teams bislang nur zwei Punkte aus drei Spielen geholt. Gegentore fielen mehrfach über den zweiten Pfosten."
-   }
-  ]
- },
- {
-  "id": "c8a0159dc0",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "OZ-Weihnachstaktion „Helfen bringt Freude“: Erste Spenden in Rostock und Bad Doberan",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUTVOdU5ZcmJQQk82NlVpRk50cmhMSFlTekRaaWxVOVFWeHhwQ2NfN2l6X2pwXzBORkZVdWxhcHQ5QUFGTk9kc0ZLa0c2dzlxQnQwbUZrUVc4WWZCMjhFaW5LbksxODlMeE0tOTdhVEI5bTJ2RDlfbWdCRTZTd3JaWFQwelFEbF9GY1BfUnZYNzY2SFg2OXZ1ajZEZUZvNjItR19sTWVna2VGbWZLRkgxRVotN0hDZ2FVQjJvZm1uVnNSZ0pGSGtFOUdvYXpxSTVpTHVxLTFJeWR6dm9EbTVaTlV4dmNWVm9XdjZtMGJ3aGnSAYwCQVVfeXFMTTVlbDlieGlEWmtyR05zeHVlUFVnNWU4UUtTZ210TUU5WFpnOVRsTkk5Zmt4ZzBxenU4RFpzMURVYWl6RkFELXJWUUxEMDVBZDFDeUl0cE93WXNBRGJNM054eTFscFZpRVl4SGRaM29hZWl2UHlZMXJSWUFqU1czY2J4MFFxNXN4SlBYTkd5WTlXbkdvQnJta29mSjB2cVpWSE9KdldMdEY5ODRNc0JlRWsxTHRHaGpEcHI0NEhDNTRBRnhYOHJxZ0R3bFdRX29VMy1SdDZZWXlmSFVKZDJPcjFPcFVya3BLcTdqMGhJaUNITGpXQXB0aHRFZlJpMTVKQ1p5QkRqT2ZFYzZaOQ?oc=5",
-    "aid": "1c940f4e13",
-    "titel": "OZ-Weihnachstaktion „Helfen bringt Freude“: Erste Spenden in Rostock und Bad Doberan",
-    "quelle": "Ostsee Zeitung",
-    "beschr": " OZ-Weihnachstaktion „Helfen bringt Freude“: Erste Spenden in Rostock und Bad Doberan &nbsp;&nbsp; Ostsee Zeitung ",
-    "zeit": "2026-11-30T11:10"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "053754865d",
-    "titel": "Hansa Rostock gegen Havelse: Beide Teams suchen die Wende",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Hansa Rostock trifft als Tabellenzwölfter mit 19 Punkten auf den TSV Havelse, der nach der 1:6-Niederlage gegen Viktoria Köln auf Rang 20 steht. Beide Teams gewannen aus den letzten fünf Partien nur einmal."
-   },
-   {
-    "id": "3a2191f044",
-    "titel": "Hansa Rostock vor dem Spiel der Wahrheit in Duisburg",
-    "datum": "20.11.",
-    "stufe": "sonstiges",
-    "summary": "Hansa Rostock spielt am Sonntag beim MSV Duisburg und hat gegen die aktuellen Top-5-Teams bislang nur zwei Punkte aus drei Spielen geholt. Gegentore fielen mehrfach über den zweiten Pfosten."
-   }
-  ]
- },
- {
-  "id": "69cfc3e736",
-  "schluessel": "regensburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Regensburg",
-  "klubs": [
-   "Regensburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "OTH Regensburg baut Netzwerk für Spitzensport weiter aus",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVdkZnIyLTF1NWFicDdrTndJVGZDbHRrazBESi1pWUM4SFVFblFvUDlsOWpldHhab3NKRlVjVFJhd2JkQXdCY2N5bEJTbFJJQXZ4S0NmckFMYm9GMkczaGZ1Uy02ZzlXU0JwN1Y4OURCbU1lbVFjemhvU3FUeURwdF9oSXhzbm15SVdkeGRqeVZMN1RwZVRXUEVZXzIyazlvc2lkVkNQXzdrak9Vc09oeGpWVFdkenBSclFFVFdZZGY?oc=5",
-    "aid": "8ede03432a",
-    "titel": "OTH Regensburg baut Netzwerk für Spitzensport weiter aus",
-    "quelle": "Regensburger Nachrichten",
-    "beschr": " OTH Regensburg baut Netzwerk für Spitzensport weiter aus &nbsp;&nbsp; Regensburger Nachrichten ",
-    "zeit": "2026-12-01T09:00"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": []
- },
- {
-  "id": "b878ccbc15",
-  "schluessel": "regensburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Regensburg",
-  "klubs": [
-   "Regensburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "OTH Regensburg komplettiert Spitzensport-Netzwerk",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1R2VnVqdU1VN3hieVJMV1B6am5nSzJUYmJ3U1RYemJRT0VrR3k3cm1YTlM4S1pOSUlUeXlzY25MYVJ6Yl9sbUZ6N0YyTElJeFJxb1YyT25JcGIzdDlOZG9obmE5WU1aUVBKQ2QwYzJUMHpGS0stMXItMGpWNDRLdnR4ZTJlZUNpd0RPTHNkUmtLOHE4REJnUA?oc=5",
-    "aid": "8256e5c12d",
-    "titel": "OTH Regensburg komplettiert Spitzensport-Netzwerk",
-    "quelle": "openPR.de",
-    "beschr": " OTH Regensburg komplettiert Spitzensport-Netzwerk &nbsp;&nbsp; openPR.de ",
-    "zeit": "2026-11-30T12:01"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": []
- },
- {
-  "id": "aabe58501e",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rot-Weiss Essen: Vom Bürokaufmann zum Torjäger – Janssen hat schon einen neuen Traum",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVG9VREhpWlRGVzBKRjRScFYwbDBHanB3NTFJTmZlSEN0NDFhWl9BTHV1aWU4UlVpQW1GNUNiUlNWQkNPR0FLelRmVWtaSFM4Zm5GQ2FQU3Y1UUwyWWNBb01UbzlVSlpaak5KYUV2Y1A1ajlrNDA5VDliek1QMzl2b1JyaGdWOEhNU1JpZlNDLS0zQ1RER2ZhSGR2dlAzanA5ODRjaHllcWNBWGRDaFJlSXNIOUFqQ191UEdrN3VGbkxkbmptN3AzdnpZb3BHeFU?oc=5",
-    "aid": "6edd8b4db2",
-    "titel": "Rot-Weiss Essen: Vom Bürokaufmann zum Torjäger – Janssen hat schon einen neuen Traum",
-    "quelle": "WAZ",
-    "beschr": " Rot-Weiss Essen: Vom Bürokaufmann zum Torjäger – Janssen hat schon einen neuen Traum &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-01T07:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": []
+  "versuche": 1
  },
  {
   "id": "7042c45b2d",
@@ -660,8 +282,8 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-01T10:12",
   "archiv": []
  },
@@ -688,8 +310,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 3,
+  "status": "n",
   "erstmals": "2026-12-01T10:12",
   "archiv": [
    {
@@ -706,142 +328,255 @@
     "stufe": "spielbericht",
     "summary": "Der SV Meppen verliert bei Fortuna Köln 1:2 und beendet eine Serie von sechs ungeschlagenen Spielen. Nach Kasra Ghawilus Führung leitet ein Patzer von Torwart Julius Pünt die Wende ein."
    }
-  ]
+  ],
+  "versuche": 1
  },
  {
-  "id": "fd7ded4b38",
-  "schluessel": "mannheim|sonstiges",
+  "id": "e132768989",
+  "schluessel": "fortuna koln|verletzung",
   "person": "",
   "spieler": [],
-  "klub": "Mannheim",
+  "klub": "Fortuna Köln",
   "klubs": [
-   "Mannheim"
+   "Fortuna Köln"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Polizei bekommt neue Revierleiter: Wechsel in Mannheim und Heidelberg",
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Wegen DFB-Zitat: Fortuna Köln legt Einspruch gegen Geerkens-Sperre ein",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWjFoS1ZsVkxBUUd2aG1ENGlaM25tb1pqbi13c2FmZEI4MFJXMjVPQzlNM1RnY0RDcmJCUmswZEJxbHhneHNKQzBaUGllX0ZkU29OU0tRX21FX3puZkItVXp0QXVfZWxfZVdtNVAtbTlsQm13WWExVzJ0MHJiTnRxcFpOQlgxclNFVGJWbXVCcHZCeWlLd3dRTHVycEl1Nks5a2NvN2UxcUUtUTVCdWFyLTR0WjdXd0RoMVM5b2JXdEVLUXk0dnNkdVEtRE8xUQ?oc=5",
-    "aid": "fc6937366d",
-    "titel": "Polizei bekommt neue Revierleiter: Wechsel in Mannheim und Heidelberg",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " Polizei bekommt neue Revierleiter: Wechsel in Mannheim und Heidelberg &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-12-01T09:54"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "d9a5b08d9a",
-    "titel": "Aachen empfängt Mannheim: Duell zweier Teams mit je sechs Siegen",
-    "datum": "18.11.",
-    "stufe": "sonstiges",
-    "summary": "Alemannia Aachen empfängt am Samstag den SV Waldhof Mannheim, beide Teams trennt ein Punkt. Aachen verlor zuletzt 0:1 in Essen, Mannheim siegte 2:1 gegen Fortuna Köln."
-   }
-  ]
- },
- {
-  "id": "91cf2a793d",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Zugausfälle im Raum Mannheim: Bahn muss Ersatzbusse einsetzen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGs2MjFUVzFxbFl0OWxsNDhDQlYtSmo0OVpmWUZBLVZGLWU0SUJjTS02ZGJGMHR2RFZMdS1WbzRBdmI4TEN0cTVuaUZNSkxJY1YtOXp5ODZmSUpyZWNGRjloa0NSVnMwOTNQN01rZlRMQmxIM18xY1cwV1dCczRtOUI3Z0p3SWFDcl9DVkN5RWd2aVBJYXZZY29Rc2RrMmlucXZsNXd4NFlNUTlQb2xaWnBNeWZfZTUzUGFBa0xQRXhrUQ?oc=5",
-    "aid": "ca622d658b",
-    "titel": "Zugausfälle im Raum Mannheim: Bahn muss Ersatzbusse einsetzen",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " Zugausfälle im Raum Mannheim: Bahn muss Ersatzbusse einsetzen &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-11-30T15:55"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": [
-   {
-    "id": "d9a5b08d9a",
-    "titel": "Aachen empfängt Mannheim: Duell zweier Teams mit je sechs Siegen",
-    "datum": "18.11.",
-    "stufe": "sonstiges",
-    "summary": "Alemannia Aachen empfängt am Samstag den SV Waldhof Mannheim, beide Teams trennt ein Punkt. Aachen verlor zuletzt 0:1 in Essen, Mannheim siegte 2:1 gegen Fortuna Köln."
-   }
-  ]
- },
- {
-  "id": "7cbbbec9b4",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Polizei-News Mannheim, 01.12.26: Neue Führungskräfte für Polizeireviere Mannheim-Oststadt, Heidelberg-Mitte",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjJqUDA0QVpWQ1NKc0FMa1cxWldhZmExVm5ZVHR1dXY1bUxxR2luU3lkdUJlVE1iU09oSFdacUVDN1JUTi1MeThrcU9qaW0zQUlmQVl4ZGUyS0xhcXAwS1RUakx4QU1BbmhzTXNYMG5UMFhRMUVmWHcxRDdJWno3VDQ5UmdzMXpVTVhqOE13c1hYSTByb2cxb1dGOA?oc=5",
-    "aid": "cd6053ae67",
-    "titel": "Polizei-News Mannheim, 01.12.26: Neue Führungskräfte für Polizeireviere Mannheim-Oststadt, Heidelberg-Mitte",
-    "quelle": "News.de",
-    "beschr": " Polizei-News Mannheim, 01.12.26: Neue Führungskräfte für Polizeireviere Mannheim-Oststadt, Heidelberg-Mitte &nbsp;&nbsp; News.de ",
-    "zeit": "2026-12-01T09:33"
+    "url": "https://www.kicker.de/wegen-dfb-zitat-fortuna-koeln-legt-einspruch-gegen-geerkens-sperre-ein-1276132/artikel#omrss",
+    "aid": "c28017876e",
+    "titel": "Wegen DFB-Zitat: Fortuna Köln legt Einspruch gegen Geerkens-Sperre ein",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "Mit einer Fehlentscheidung kippte das Kölner Drittliga-Derby am Sonntag. Jetzt wehrt sich Fortuna Köln gegen die automatische Sperre gegen Tom Geerkens. Interessant ist dabei vor allem die Begründung des Klubs.",
+    "zeit": "2026-12-01T13:50"
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
-  "archiv": []
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
+  "archiv": [],
+  "versuche": 1
  },
  {
-  "id": "087b5254b5",
-  "schluessel": "viktoria koln|sonstiges",
+  "id": "cead58dcef",
+  "schluessel": "munster|sonstiges",
   "person": "",
   "spieler": [],
-  "klub": "Viktoria Köln",
+  "klub": "Münster",
   "klubs": [
-   "Viktoria Köln"
+   "Münster"
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Traumlos im Flugzeug verfolgt: Erkelenz empfängt Viktoria Köln",
+  "titel": "U-21-Trainer Schulze-Marmeling steigt in Münster zum Chefcoach auf",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVh5cW5sMXhJN05tYWFXN19UZGhsVmZjbER0bldPVmdGWlpKc2FKeGJQU3djMS1uWWRmWTZwQVMtU3VFejhlWGVBb2g2YVNhakdwZHF0VEdvODZucW5XQ0M4V0s3b0R0MHFFTmhyTUZ2NFZJczhmaVNaSHFCYVZ6MklPUHdNR09YUjBvbUppXzAxenlRLXdrcXFqMUYxZw?oc=5",
-    "aid": "47cc45ac6d",
-    "titel": "Traumlos im Flugzeug verfolgt: Erkelenz empfängt Viktoria Köln",
-    "quelle": "FuPa ⚽️",
-    "beschr": " Traumlos im Flugzeug verfolgt: Erkelenz empfängt Viktoria Köln &nbsp;&nbsp; FuPa ⚽️ ",
-    "zeit": "2026-12-01T08:49"
+    "url": "https://www.kicker.de/u-21-trainer-schulze-marmeling-steigt-in-muenster-zum-chefcoach-auf-1276796/artikel#omrss",
+    "aid": "777dbd7e7f",
+    "titel": "U-21-Trainer Schulze-Marmeling steigt in Münster zum Chefcoach auf",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "Schon im Frühjahr 2025 und 2026 war Kieran Schulze-Marmeling als Interimstrainer beim SC Preußen Münster tätig. Nun übernimmt der 37-Jährige offiziell als Cheftrainer beim Drittligisten, der sich am Sonntagvormittag von Thomas Wörle getrennt hatte.",
+    "zeit": "2026-12-01T11:37"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "c25a1ca1e4",
+  "schluessel": "aachen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Aachen",
+  "klubs": [
+   "Aachen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Mehdi Loune ist wieder auf den Beinen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1FuR2dUbXpEZkU0dWJ6X25wVVVsbjB3MnpHbmFhbHBOa3dWc2Y1WXNUenlOMzFFaUpaU1FIR21QaDVLQ3lHMzBJS2sycS1mb2FEOV9RSGNGcVFxQ3lONGUyTGRRNjlSY0FvQ2hNS3JCR2xFZWZQNXZqWThSaF84LXo1RU5JRjUwT2w1NzA4Y2p6OWdHWk9NaFRlZ2pSc1Q4d0hfRzg3QXZYR25TS0FVSjNXSHdWYjA?oc=5",
+    "aid": "7fd9dd939a",
+    "titel": "Mehdi Loune ist wieder auf den Beinen",
+    "quelle": "Aachener Zeitung",
+    "beschr": " Mehdi Loune ist wieder auf den Beinen &nbsp;&nbsp; Aachener Zeitung ",
+    "zeit": "2026-12-01T20:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "f7499046c1",
+  "schluessel": "rw essen|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Rot-Weiss Essen: Offensivmann fällt für den Rest des Jahres aus",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3daa2lpUGVJY3lua1MtcjRCdE04RFN6MUhCVVJCZ2s0OE1CREZQcDhMczRJSjdxQUptejdTZGhUUnpxSjJKS2YwbG9icElVNldEeU94WkNmano5UEd0dTJRdkw2RFZVbDdMdTA2TGxQVWdWR3hPNC1tbWdrZmhYRUpMakZGRTBOVjMxS1pCaVhQNElHSkQtVXM2ekE1MzBnS1Itc0dLZlNHUi1pU0JXUDRSaw?oc=5",
+    "aid": "17ddd1cdf7",
+    "titel": "Rot-Weiss Essen: Offensivmann fällt für den Rest des Jahres aus",
+    "quelle": "RevierSport online",
+    "beschr": " Rot-Weiss Essen: Offensivmann fällt für den Rest des Jahres aus &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-01T11:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "b318cd9986",
+  "schluessel": "munster|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Preußen Münster: Schulze-Marmeling \"voller Energie\" – Kittner will \"alle Steine umdrehen\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaTZKc3hNVDEtZnl1ME11Y3hvRmw2ZU0tbVowXzg2RFJCS3J4MkRyX0RaRU5YalVSeFJBQ0pvT0h4eDUzOHhpNTljd1NwQkdQRmFrRG45dUtFT1BjUWEyYUZlWGc2QzIzckxxRWRudkdmZndZOUdFdVN3ZXdUZlU0bF94TV9XcHVUQldWZWVYNGh3dDlGZUw1MDVoVVNVbktkbE5xd2hpUFBFSkRNYllkQ01yUlhSZzhuMlVXbnJpcVlWdGlHMlBZQXV4Vl8xai1ycXhpSUVDcHc?oc=5",
+    "aid": "5e5159e21e",
+    "titel": "Preußen Münster: Schulze-Marmeling \"voller Energie\" – Kittner will \"alle Steine umdrehen\"",
+    "quelle": "RevierSport online",
+    "beschr": " Preußen Münster: Schulze-Marmeling \"voller Energie\" – Kittner will \"alle Steine umdrehen\" &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-02T06:07"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "8ed6ba74ae",
+  "schluessel": "rw essen|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "verletzung",
+  "klasse": "verletzung",
+  "titel": "RWE: Jahres-Aus für Aiman Dardari – auch Nachwuchstalent verletzt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOakF3Z2cxTFYtUHBwYm91WWFTdTZFVnB6V3VQZ0ViQXp0MHBFa0dsenI1NEhGakVCSTBzRS1ONmVFWGRjMEJpZUhRTTlSUE1oQV9TUU9ncUlGZElzTTlTblllYmVWLTJTNVJENFhRcnA3ZzY3a2t2c1gyZkRDbUtMWUlBTHl3ZXI5SXhUeFVYVzN6cnhsd1dMZmg3YkZRb09kVHJpSlVsaFBUb1VFSDMyamN5NnFkYkdIUWdoZVpwbmtXSXNQ?oc=5",
+    "aid": "39395d0165",
+    "titel": "RWE: Jahres-Aus für Aiman Dardari – auch Nachwuchstalent verletzt",
+    "quelle": "WAZ",
+    "beschr": " RWE: Jahres-Aus für Aiman Dardari – auch Nachwuchstalent verletzt &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-01T10:57"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "164aad4b62",
+  "schluessel": "munster|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "„Die beste Lösung für uns“: Preußen Münster setzt voll auf Kieran Schulze-Marmeling",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckppRmhyWWFNT2pWWTBlZzYtLUpremlSd2hpUkt2U0kwNWhaQkR1SFBFYkNCLTU0b2xKNzRnTFh6ZGFja2RUcDY4U2FERDMzbXBzRE1OeUktN3BQMVphQS1BQkRwa3AyUGs4Yjdodzl2VmdRQUhDUVR3WlRWd0ZBXzRybWVoWEVkUzZQTllhb0VNcEtodTFOUjRtOEJuRV9xLXRVS1FEUDNzanlMeWJFU2dHdWQzYUtIV3R2NDkzY29wREdHM25PN1lDTFYzYnl3bUN5bDZaYUhVZ1otbVdwSHZmZ0ZaOUZBM1doSw?oc=5",
+    "aid": "de861b365f",
+    "titel": "„Die beste Lösung für uns“: Preußen Münster setzt voll auf Kieran Schulze-Marmeling",
+    "quelle": "Die Glocke",
+    "beschr": " „Die beste Lösung für uns“: Preußen Münster setzt voll auf Kieran Schulze-Marmeling &nbsp;&nbsp; Die Glocke ",
+    "zeit": "2026-12-01T20:45"
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-01T10:12",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
   "archiv": [
    {
-    "id": "ba4a757623",
-    "titel": "Havelse empfängt Tabellenführer Viktoria Köln zum Freitagsspiel",
-    "datum": "17.11.",
+    "id": "e4bbd8bc68",
+    "titel": "Münster vertagt Entscheidung: Wörle bekommt gegen Verl sein Finale",
+    "datum": "22.11.",
     "stufe": "sonstiges",
-    "summary": "Havelse empfängt am Freitag Tabellenführer Viktoria Köln. Das Schlusslicht stellt mit 29 Gegentoren die schwächste Defensive der Liga, Köln holte elf Punkte aus fünf Spielen."
+    "summary": "Münster lässt Trainer Thomas Wörle nach dem 0:4 in Hoffenheim vorerst im Amt. Bei einer Niederlage gegen Verl am Samstag soll es sein letztes Spiel sein."
    }
-  ]
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "0dca4c5178",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SV Waldhof Mannheim: Warum Beetz wohl ein Bekenntnis zu Zuber und Schober vermeidet",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbGhWbXNjN3VjVG5pV3ktZ3lSa09NRUM5MUxyWE1VS3Rnc0d3dUwtUzhEZXU0MEt4UjlCdlpjcl9ldlNScWpISzlzTVVCTEdiSlVXbkI3dW9kMGxaY0NIcF9KMURPc2M0RlF5RWlYLVB6cEg4bHFJVlJHY2VlNnN5VzU4QnRZLVJfNEZvMzhJRWM1OTUyYktSeE1rRHZZUFJxaDd0V3FVT1NfQkJHb0Q5cVNNanlqWGs0UkdhZ3lwd0w4REVVNmNNVUN0cE90d3FENU9HQ0ttX1hFSDVGdEpSUTRNbw?oc=5",
+    "aid": "d9b91955f3",
+    "titel": "SV Waldhof Mannheim: Warum Beetz wohl ein Bekenntnis zu Zuber und Schober vermeidet",
+    "quelle": "Rhein-Neckar-Zeitung",
+    "beschr": " SV Waldhof Mannheim: Warum Beetz wohl ein Bekenntnis zu Zuber und Schober vermeidet &nbsp;&nbsp; Rhein-Neckar-Zeitung ",
+    "zeit": "2026-12-02T04:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-02T06:17",
+  "archiv": [
+   {
+    "id": "6c8403c1aa",
+    "titel": "Stuttgart II reist mit Rückenwind zum SV Waldhof Mannheim",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Stuttgart II reist nach zwei Siegen in Folge und einem 5:0 gegen Ingolstadt zum SV Waldhof Mannheim. Beide Teams haben sechs Siege und liegen zwei Punkte auseinander."
+   }
+  ],
+  "versuche": 1
  }
 ]
