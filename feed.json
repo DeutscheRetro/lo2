@@ -1,5 +1,122 @@
 [
   {
+    "id": "6e7e6542b1",
+    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "02.12.2026 12:08",
+    "wappen_url": "logos/cottbus.png",
+    "vereine": [
+      "Cottbus",
+      "Dresden",
+      "Magdeburg"
+    ],
+    "anriss": "Energie Cottbus ist nach 13 Spielen auf den letzten Platz der 2. Liga abgerutscht. Trainer Pele Wollitz hält den Klassenerhalt für den Aufsteiger trotzdem für möglich und verweist auf den 1. FC Magdeburg und Dynamo Dresden. Beide Klubs standen zum selben Zeitpunkt der Vorsaison im",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Cottbus",
+    "pfad": "artikel/cottbus-am-tabellenende-wollitz-verweist-auf-magdeburg-und-dresden-6e7e6542b1.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Wollitz recht, dass Cottbus noch den Klassenerhalt schaffen kann?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "60a827520e",
+    "titel": "KSC nach 0:4 bei Hertha: „Die Alarmglocken sind an bei uns“",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "02.12.2026 12:08",
+    "wappen_url": "logos/karlsruhe.png",
+    "vereine": [
+      "Hertha",
+      "Karlsruhe"
+    ],
+    "anriss": "Der Karlsruher SC hat bei Tabellenführer Hertha BSC mit 0:4 verloren und steckt weiter mitten im Abstiegskampf. Nach einer ordentlichen ersten Halbzeit war der KSC nach dem Seitenwechsel phasenweise überfordert. Die Berliner haben in dieser Saison alle Heimspiele gewonnen. Die Partie begann unglücklich für die",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Karlsruhe",
+    "pfad": "artikel/ksc-nach-0-4-bei-hertha-die-alarmglocken-sind-an-bei-uns-60a827520e.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "b493ae4a63",
+    "titel": "Nilsson nach Foul an Urbig: „Natürlich war das keine Absicht“",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "02.12.2026 12:07",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha"
+    ],
+    "anriss": "Herthas Stürmer Gustaf Nilsson hat nach dem Foul an Bayern-Torwart Jonas Urbig im DFB-Pokal einen Vorsatz zurückgewiesen. Er habe sich noch auf dem Platz entschuldigt, sagte der Schwede nach der 1:6-Niederlage im Achtelfinale. Urbig konnte nach dem Tritt gegen den Kopf nicht weiterspielen und wurde",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/nilsson-nach-foul-an-urbig-natuerlich-war-das-keine-absicht-b493ae4a63.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Kompany recht mit seiner Kritik an Nilssons Einsteigen?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "a1ec58d20a",
+    "titel": "Bielefeld bangt gegen Dresden um Torjäger Grodowski",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "02.12.2026 12:07",
+    "wappen_url": "logos/bielefeld.png",
+    "vereine": [
+      "Bielefeld",
+      "Dresden"
+    ],
+    "anriss": "Arminia Bielefeld muss vor dem Heimspiel gegen Dynamo Dresden am Freitag (18.30 Uhr) um Stürmer Joel Grodowski bangen. Der beste Torschütze der Ostwestfalen fehlte am Dienstag im Training. Grodowski hat in dieser Saison sieben Ligatore erzielt. Beim 0:0 in Fürth wirkte er vor allem in",
+    "spielerstatus": [
+      {
+        "spieler": "Grodowski",
+        "klub": "Bielefeld",
+        "status": "fraglich",
+        "grund": "fehlte im Training, zuletzt wenig spritzig"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Bielefeld",
+    "pfad": "artikel/bielefeld-bangt-gegen-dresden-um-torjaeger-grodowski-a1ec58d20a.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "b147887a92",
     "titel": "Hertha scheitert im Pokal-Achtelfinale mit 1:6 an Bayern",
     "kategorie": "news",
@@ -11,7 +128,7 @@
     "vereine": [
       "Hertha"
     ],
-    "anriss": "Hertha BSC ist im Achtelfinale des DFB-Pokals ausgeschieden. Der Zweitliga-Tabellenführer unterlag bei Titelverteidiger Bayern München 1:6 (1:3). Bayern-Rückkehrer Michael Olise traf nach 74 Sekunden, Aleksandar Pavlovic erzielte drei Tore. Die Berliner gerieten früh in Rückstand. Nach Olises Treffer (2.) fiel das 0:2 durch ein Eigentor",
+    "anriss": "Hertha BSC ist im Achtelfinale des DFB-Pokals ausgeschieden. Der Zweitliga-Tabellenführer unterlag bei Titelverteidiger Bayern München 1:6 (1:3). Bayern-Rückkehrer Michael Olise traf nach 74 Sekunden, Aleksandar Pavlovic erzielte drei Tore. Die Berliner gerieten früh in Rückstand. Nach Olises Treffer (2.) sprang eine Ecke von Joshua Kimmich",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Hertha",
@@ -70,7 +187,7 @@
       "Magdeburg",
       "St. Pauli"
     ],
-    "anriss": "Der 1. FC Magdeburg steht nach 13 Spieltagen der 2. Bundesliga mit 26 Punkten auf Rang zwei und damit auf einem direkten Aufstiegsplatz. Der Punkteschnitt von 2,0 ist historisch ein starker Wert. Am Sonntag (13.30 Uhr, live bei Sky) tritt der FCM zum Topspiel beim",
+    "anriss": "Der 1. FC Magdeburg steht nach 13 Spieltagen der 2. Bundesliga mit 26 Punkten auf Rang zwei und damit auf einem direkten Aufstiegsplatz. Der Punkteschnitt von 2,0 ist ein hervorragender Wert. Am Sonntag (13.30 Uhr, live bei Sky) tritt der FCM zum Topspiel beim VfL",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Magdeburg",
@@ -81,7 +198,7 @@
   },
   {
     "id": "dcd0f5f169",
-    "titel": "Osnabrück will Werder-Talent Erevbenagie, Bremen mauert",
+    "titel": "Osnabrück will Werder-Talent Erevbenagie leihen, Bremen zögert",
     "kategorie": "transfer",
     "badge": "Transfer",
     "badge_bg": "#e8c000",
@@ -119,7 +236,7 @@
     "vereine": [
       "Kiel"
     ],
-    "anriss": "Holstein Kiel hat den 1. FC Köln im Achtelfinale des DFB-Pokals mit 5:2 (2:1) besiegt. Der abstiegsbedrohte Zweitligist gewann am Dienstag vor 11.700 Zuschauern im vom Umbau gezeichneten Holstein-Stadion verdient und stoppte den Aufwärtstrend der Kölner. Die Gastgeber erwischten einen Traumstart. Der Niederländer Gyan de",
+    "anriss": "Holstein Kiel hat den 1. FC Köln im Achtelfinale des DFB-Pokals mit 5:2 (2:1) besiegt. Der abstiegsbedrohte Zweitligist gewann am Dienstag vor 11.700 Zuschauern im vom Umbau gezeichneten Holstein-Stadion verdient und stoppte den Aufwärtstrend der Kölner. Die Gastgeber legten früh vor. Der Niederländer Gyan de",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Kiel",
@@ -148,7 +265,7 @@
     "vereine": [
       "Darmstadt"
     ],
-    "anriss": "Der SV Darmstadt 98 hat das Viertelfinale des DFB-Pokals erreicht. Der Zweitligist gewann am Dienstagabend im Achtelfinale bei Borussia Mönchengladbach mit 2:1. Fynn Lakenmacher erzielte in der 83. Minute den Siegtreffer per Kopf. Vor 35.828 Zuschauern im Borussia-Park blieb die Partie lange torlos. Die beste",
+    "anriss": "Der SV Darmstadt 98 hat das Viertelfinale des DFB-Pokals erreicht. Der Zweitligist gewann im Achtelfinale bei Borussia Mönchengladbach mit 2:1. Fynn Lakenmacher erzielte in der 83. Minute den Siegtreffer per Kopf. Vor 35.828 Zuschauern im Borussia-Park blieb die Partie lange torlos. Die beste Chance der",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Darmstadt",
