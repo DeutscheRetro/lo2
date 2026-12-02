@@ -1,0 +1,297 @@
+2026-12-02 06:01:24,538 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-02 06:01:24,539 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-02 06:01:24,539 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-02 06:01:24,539 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-02 06:01:24,539 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-02 06:01:33,525 INFO 💶 Budget: dieser Lauf 0.037 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-02 06:01:33,542 INFO URL-Cache geladen: 18243 bekannte URLs (letzte 30 Tage)
+2026-12-02 06:01:33,542 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-02 06:01:33,542 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-02 06:01:33,831 INFO Feed: https://www.sport.de/rss/news/
+2026-12-02 06:01:34,073 INFO Feed: https://www.11freunde.de/feed
+2026-12-02 06:01:35,332 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:36,019 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-02 06:01:36,019 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-02 06:01:36,019 INFO S3 keyword miss: "Alle nach Düsseldorf, alle in Schwarz" – fällt der Drittlig
+2026-12-02 06:01:36,021 INFO S2 kein BL-Klub im Titel: Zweitligist wirft Mönchengladbach aus dem Pokal
+2026-12-02 06:01:36,022 INFO S2 kein BL-Klub im Titel: SV Elversberg – FC Schalke 04 1:2
+2026-12-02 06:01:36,026 INFO S3 keyword miss: „Kollektives Versagen“: Kessler nagelt FC-Verlierer an die W
+2026-12-02 06:01:36,026 INFO S2 Liveticker übersprungen: DFB-Pokal-Liveticker: Klare Angelegenheit in München, zwei Z
+2026-12-02 06:01:36,028 INFO S3 keyword miss: Kniats Empfehlung: "Sauna und Eistonne"
+2026-12-02 06:01:36,032 INFO S3 keyword miss: 404 | Diese Seite existiert derzeit nicht.
+2026-12-02 06:01:36,034 INFO S3 keyword miss: 404 | Diese Seite existiert derzeit nicht.
+2026-12-02 06:01:36,034 INFO S2 Liveticker übersprungen: Liveticker | Eintracht Braunschweig - VfL Wolfsburg | Spielt
+2026-12-02 06:01:36,037 INFO S2 Liveticker übersprungen: DFB-Pokal-Liveticker: München nutzt direkt die erste Möglich
+2026-12-02 06:01:36,038 INFO S3 keyword miss: Fussball: 2 Bundesliga
+2026-12-02 06:01:36,040 INFO S3 keyword miss: Fußball: 2. Bundesliga im TV - Sendung
+2026-12-02 06:01:36,041 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:36,446 INFO S3 keyword miss: Erneute Musiala-Verletzung – Kompany hatte wohl Bedenken
+2026-12-02 06:01:36,446 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:36,777 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:37,307 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:37,757 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:38,145 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:38,339 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:38,671 INFO S3 keyword miss: Prä­mie und Über­tra­gung: Alle Infos zum Po­kal­spiel zwi­s
+2026-12-02 06:01:38,672 INFO S2 Liveticker übersprungen: 1. FC Kaiserslautern gegen SC Freiburg Liveticker - DFB-Poka
+2026-12-02 06:01:38,674 INFO S2 blacklist: 14. Spieltag: 1.FC Kaiserslautern vs. SpVgg Greuther Fürth
+2026-12-02 06:01:38,674 INFO S2 blacklist: DFB-Pokal Sendetermin Sky Sport 2 02.12.2026 17:30 Uhr: 1. F
+2026-12-02 06:01:38,679 INFO S3 keyword miss: Lautern-Legende Axel Roos erklärt, warum kein Spieler aus de
+2026-12-02 06:01:38,682 INFO S3 keyword miss: "Ein Meister der Taktik!": Kaisterslautern-Legende Roos über
+2026-12-02 06:01:38,682 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:39,073 INFO S2 blacklist: 1. FC Magdeburg II - 1. FC Lokomotive Leipzig: Lok Leipzig i
+2026-12-02 06:01:39,074 INFO S2 blacklist: Fußball-Regionalliga Nordost: FCM-Frauen: Nur ein kleiner Ma
+2026-12-02 06:01:39,078 INFO S2 kein BL-Klub im Titel: Weihnachten in Blau-Gelb: Darauf freuen sich Fans von Lok Le
+2026-12-02 06:01:39,079 INFO S2 blacklist: Sogar im Free-TV! Wie kann ich Bayern gegen Hertha heute liv
+2026-12-02 06:01:39,082 INFO S3 keyword miss: DFB-Pokal Torschützenliste 2026/27: Tore, Vorlagen & Scorer
+2026-12-02 06:01:39,084 INFO S3 keyword miss: DFB-Pokal Turnierbaum 2026/27: alle Runden & Ergebnisse
+2026-12-02 06:01:39,085 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:39,611 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:39,880 INFO S2 blacklist: 14. Spieltag: Arminia Bielefeld - SG Dynamo Dresden - Armini
+2026-12-02 06:01:39,884 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:40,387 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:40,707 INFO S3 keyword miss: Lasse Sobiech: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-12-02 06:01:40,710 INFO S3 keyword miss: Saalwette: Kaulitz-Zwillinge suchen in Show ihre „Drillinge“
+2026-12-02 06:01:40,711 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:40,952 INFO S3 keyword miss: „Das hat gescheppert“ - so geht es Alexander Rossipal
+2026-12-02 06:01:40,952 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:41,198 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:41,501 INFO S2 kein BL-Klub im Titel: Spielinfo | TSV Havelse - SC Paderborn 07 : | 13. Spieltag |
+2026-12-02 06:01:41,505 INFO S3 keyword miss: Manfred Pohlschmidt II: Bilanz gegen Gegenspieler, Trainer &
+2026-12-02 06:01:41,507 INFO S3 keyword miss: Abstiegsbedrohter Bremer SV sitzt bei Schlusslicht Norderste
+2026-12-02 06:01:41,509 INFO S3 keyword miss: Timo Hildebrand: Bilanz gegen Gegenspieler, Trainer & Verein
+2026-12-02 06:01:41,509 INFO S2 blacklist: Bremer Fußball: Großer Wirbel um 40-Meter-Tor in der Landesl
+2026-12-02 06:01:41,511 INFO S3 keyword miss: Yunus Mallı: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-12-02 06:01:41,513 INFO S3 keyword miss: „Pottkieker“: Wir haben die Wachtelei im Wachtelhof getestet
+2026-12-02 06:01:41,513 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:41,894 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:42,253 INFO S2 Liveticker übersprungen: Liveticker Holstein Kiel - 1. FC Köln 5:2 | Achtelfinale, DF
+2026-12-02 06:01:42,264 INFO S2 blacklist: 5:2 Pokalcoup gegen Köln: Trainerwechsel bei Holstein Kiel z
+2026-12-02 06:01:42,282 INFO S2 blacklist: Holstein-Keeper Weiner: "Überragende Leistung der Mannschaft
+2026-12-02 06:01:42,289 INFO S2 kein BL-Klub im Titel: VfB flucht und zittert gegen SGD: Zweitliga-Kellerkind Kiel 
+2026-12-02 06:01:42,290 INFO S2 kein BL-Klub im Titel: Pokalaus in Kiel: 1. FC Köln - "Kollektives Versagen" statt 
+2026-12-02 06:01:42,290 INFO S2 kein BL-Klub im Titel: "Lange nicht so schlecht": Sportboss des 1. FC Köln schimpft
+2026-12-02 06:01:42,296 INFO S2 kein BL-Klub im Titel: 1. FC Köln fliegt hochkant aus dem Pokal
+2026-12-02 06:01:42,301 INFO S2 blacklist: 14. Spieltag: Karlsruher SC - Holstein Kiel - Karlsruher SC 
+2026-12-02 06:01:42,307 INFO S2 kein BL-Klub im Titel: Gyan de Regt mit Hattrick: Kiel wirft den 1. FC Köln aus dem
+2026-12-02 06:01:42,308 INFO S2 Liveticker übersprungen: Holstein Kiel - 1. FC Köln Liveticker, 01.12.2026
+2026-12-02 06:01:42,309 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:42,713 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:42,976 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:43,313 INFO S2 Liveticker übersprungen: Gladbach - Darmstadt: DFB-Pokal-Liveticker heute
+2026-12-02 06:01:43,317 INFO S3 keyword miss: "Ich kann allen zurufen, dass wir leben"
+2026-12-02 06:01:43,321 INFO S2 kein BL-Klub im Titel: Smit und Lakenmacher schießen Gladbach raus
+2026-12-02 06:01:43,323 INFO S2 kein BL-Klub im Titel: Drei Thesen zum Spiel gegen Gladbach
+2026-12-02 06:01:43,327 INFO S3 keyword miss: Folge 12 - DFB-Pokal - Achtelfinale
+2026-12-02 06:01:43,329 INFO S2 blacklist: Zweitligist siegt kurios: Gladbach blamiert sich im DFB-Poka
+2026-12-02 06:01:43,331 INFO S3 keyword miss: "Historischer Tag": Pokal-Fan Kohfeldt schwärmt nach Coup
+2026-12-02 06:01:43,332 INFO S2 kein BL-Klub im Titel: Gladbach-Einzelkritik: Acht Vieren und eine Fünf bei Pokal-A
+2026-12-02 06:01:43,340 INFO S2 kein BL-Klub im Titel: „Absurd! Absurd!“: Kommentator redet sich wegen Gladbach-Ent
+2026-12-02 06:01:43,344 INFO S2 kein BL-Klub im Titel: „Skandal“ und „Scham“: Gladbach-Klartext nach Pokal-Aus
+2026-12-02 06:01:43,348 INFO S2 kein BL-Klub im Titel: Gladbach-Aus im Pokal! DAS gab es seit 39 Jahren nicht mehr
+2026-12-02 06:01:43,349 INFO S2 kein BL-Klub im Titel: Bitteres Gladbach-Aus: Außenseiter schafft Pokal-Coup
+2026-12-02 06:01:43,351 INFO S3 keyword miss: Batz: ''Will nicht jedes Mal hier stehen und mich entschuldi
+2026-12-02 06:01:43,357 INFO S2 kein BL-Klub im Titel: „Es ist bitter und nervt“: Borussia Mönchengladbach nach Pok
+2026-12-02 06:01:43,360 INFO S2 Liveticker übersprungen: DFB-Pokal-Liveticker: Bayern trotzt Verletzungsschock, Darms
+2026-12-02 06:01:43,360 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:43,712 INFO S2 blacklist: VfL Bochum – FC Augsburg: Läuft das DFB-Pokalspiel im Free-T
+2026-12-02 06:01:43,721 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:44,011 INFO S3 keyword miss: DFB-Pokal: Knifflige Aufgabe: Leipzig will gegen Leverkusen 
+2026-12-02 06:01:44,019 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-02 06:01:44,418 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-02 06:01:44,608 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-02 06:01:44,806 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-02 06:01:44,999 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-02 06:01:45,359 INFO S1 Medienseite ohne Artikeltext: Wohlgemuth über Fans: "Nicht geschrien, aber nach vorne geda
+2026-12-02 06:01:45,359 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-02 06:01:45,544 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-02 06:01:45,741 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-02 06:01:45,937 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-02 06:01:46,128 INFO S1 Medienseite ohne Artikeltext: "Schädelbrummen" bei Urbig: Spielt jetzt der "ewige Ulle"?
+2026-12-02 06:01:46,131 INFO S1 Medienseite ohne Artikeltext: Hainer feiert Pavlovics Dreierpack: "Zum letzten Mal in der 
+2026-12-02 06:01:46,131 INFO S1 Medienseite ohne Artikeltext: Der Olise-Effekt und neue Verletzungssorgen beim FC Bayern
+2026-12-02 06:01:46,132 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-02 06:01:46,325 INFO S1 Medienseite ohne Artikeltext: Meffert ertauscht Weihnachtsgeschenke: "Wird schwer, 20 El-M
+2026-12-02 06:01:46,326 INFO S1 Medienseite ohne Artikeltext: Zieler enttäuscht: "Das ist eine Floskel, aber ..."
+2026-12-02 06:01:46,326 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-02 06:01:46,519 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-02 06:01:46,751 INFO Eingelesen: 120 Schlagzeilen nach den Gratis-Filtern
+2026-12-02 06:01:46,881 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: 13. Spieltag: KSV-FCK | Rückfall in alte Zeiten: FCK verliert 0:3 bei 
+2026-12-02 06:01:46,883 INFO S5 Sammelartikel: Bielefeld kompakt: Tragödie bei Wohnungsbrand, Kunstrasen-Brandanschla
+2026-12-02 06:01:46,883 INFO S5 Sammelartikel: Bielefeld kompakt: Problematische Parkgewohnheiten, tödlicher Wohnungs
+2026-12-02 06:01:46,885 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Pokal-Blamage in Kiel: Peinliches FC-Aus: „Ich verstehe es nicht“
+2026-12-02 06:01:46,885 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Kieler Held Gyan de Regt nach Pokal-Coup: "Schönes Gefühl"
+2026-12-02 06:01:46,886 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: „20 Stück wird schwer“: Kiel-Profi erledigt Weihnachts-„Einkauf“ in FC
+2026-12-02 06:01:46,886 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Pokal-Blamage im Norden: Kieler Störche knipsen FC die Lichter aus
+2026-12-02 06:01:46,886 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Note geben: Wie bewertet ihr die FC-Profis gegen Kiel?
+2026-12-02 06:01:46,887 INFO S5 Randthema: Meffert ertauscht Weihnachtsgeschenke: "Wird schwer, 20 El-Mala-Trikot
+2026-12-02 06:01:46,890 INFO S5: 97 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 15 warten
+2026-12-02 06:04:34,828 INFO S6 aussortiert (prio_0): Karlsruher SC - Holstein Kiel Wett Tipp & Quoten 05.12.2026
+2026-12-02 06:04:34,828 INFO S6 aussortiert (prio_0): Hannover 96 - Hertha BSC Wett Tipp & Quoten 05.12.2026
+2026-12-02 06:04:34,828 INFO S6 aussortiert (prio_0): Debakel: Zweitligist wirft Köln raus – VfB zittert lange
+2026-12-02 06:04:34,828 INFO S6 aussortiert (prio_0): Gladbach scheitert im Pokal an Darmstadt – Olise & Pavlovic glänzen be
+2026-12-02 06:04:34,828 INFO S6 aussortiert (prio_0): 1. FC Kaiserslautern - SpVgg Greuther Fürth Wett Tipp & Quoten 05.12.2
+2026-12-02 06:04:34,828 INFO S6 aussortiert (doppelt): Solo, Hacke und Olise: FC Bayern schockt Hertha-Überflieger nach 68 Se
+2026-12-02 06:04:34,828 INFO S6 aussortiert (prio_0): SV Darmstadt 98 - Eintracht Braunschweig Wett Tipp & Quoten 06.12.2026
+2026-12-02 06:04:34,829 INFO S6 aussortiert (prio_0): 1. FC Nürnberg - VfL Bochum 1848 Wett Tipp & Quoten 05.12.2026
+2026-12-02 06:04:34,829 INFO S6 aussortiert (prio_0): 12. Spieltag: Hannover 96 vs. SpVgg Greuther Fürth 2:1 (0:1)
+2026-12-02 06:04:34,829 INFO S6 aussortiert (doppelt): Dank Rückkehrer Michael Olise und Dreierpacker Aleksandar Pavlovic: FC
+2026-12-02 06:04:34,829 INFO S6 aussortiert (prio_0): Kroos rechnet knallhart mit Union-Sportchef Heldt ab
+2026-12-02 06:04:34,829 INFO S6 aussortiert (prio_0): DFB-Pokal: Holstein Kiel wirft 1. FC Köln mit 5:2 raus – Stuttgart sie
+2026-12-02 06:04:34,829 INFO S6 aussortiert (prio_0): Blick in die Zahlen: Was ist der Zwei-Punkte-Schnitt des FCM wert?
+2026-12-02 06:04:34,830 INFO S6 aussortiert (doppelt): Vorschau DFB-Pokal: 1. FC Kaiserslautern - SC Freiburg
+2026-12-02 06:04:34,830 INFO S6 aussortiert (prio_0): 1. FC Kaiserslautern - SC Paderborn 07 Kader & Aufstellungen: 2. Bunde
+2026-12-02 06:04:34,830 INFO S6 aussortiert (doppelt): Fußball-Bundesliga: SC Freiburg Favorit im Pokal-Achtelfinale in Kaise
+2026-12-02 06:04:34,830 INFO S6 aussortiert (prio_0): Kaiserslautern vs. Freiburg Tipp, Prognose & Quoten 02.12.2026 - DFB P
+2026-12-02 06:04:34,830 INFO S6 aussortiert (prio_0): 1. FC Kaiserslautern – SC Freiburg: Wett-Tipp, Quoten & Vorschau zum D
+2026-12-02 06:04:34,830 INFO S6 aussortiert (prio_0): SC Paderborn – 1. FC Magdeburg 4:3
+2026-12-02 06:04:34,830 INFO S6 aussortiert (prio_0): Eintracht Braunschweig - 1. FC Nürnberg | Weitere Spiele: Fußball Live
+2026-12-02 06:04:34,831 INFO S6 aussortiert (prio_0): News, Sport: Kiel wirft Köln aus dem DFB-Pokal - Stuttgart schlägt Dre
+2026-12-02 06:04:34,831 INFO S6 aussortiert (prio_0): Lok Leipzig fordert Reife vor Duell mit Magdeburg
+2026-12-02 06:04:34,831 INFO S6 aussortiert (doppelt): FC Bayern gegen Hertha im DFB-Pokal: Warum Co-Trainer Andreas Schumach
+2026-12-02 06:04:34,831 INFO S6 aussortiert (prio_0): FC Bayern - Hertha BSC Wett-Tipps » Wettquoten & Prognose (01.12.2026)
+2026-12-02 06:04:34,831 INFO S6 aussortiert (prio_0): Arminia Bielefeld siegt in Unna beim großen Indoor-Masters: Viele Foto
+2026-12-02 06:04:34,831 INFO S6 aussortiert (prio_0): Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen 
+2026-12-02 06:04:34,831 INFO S6 aussortiert (prio_0): SC Paderborn 07 - Eintracht Braunschweig Statistiken: Fußball Ergebnis
+2026-12-02 06:04:34,831 INFO S6 aussortiert (doppelt): „So verlieren wir gegen jeden Gegner“: Batz und Diks giften nach Gladb
+2026-12-02 06:04:34,832 INFO S6 aussortiert (doppelt): DFB-Pokal: Bayern überrollt Hertha BSC bei Olise-Comeback
+2026-12-02 06:04:34,832 INFO S6 aussortiert (prio_0): FC St. Pauli - 1. FC Heidenheim 1846 Wett Tipp & Quoten 06.12.2026
+2026-12-02 06:04:34,832 INFO S6 aussortiert (prio_1): Bayern-Vorstand Rouven Kasper: „Wir müssen die Clubs incentivieren, di
+2026-12-02 06:04:34,832 INFO S6 aussortiert (prio_0): DFB-Pokal: Köln blamiert sich bei Holstein Kiel, Stuttgart müht sich i
+2026-12-02 06:04:34,832 INFO S6 aussortiert (doppelt): Holstein Kiel gegen den 1. FC Köln: Die Tore
+2026-12-02 06:04:34,832 INFO S6 aussortiert (doppelt): Torreicher Pokalabend: Kiel wirft Köln aus dem DFB-Pokal
+2026-12-02 06:04:34,832 INFO S6 aussortiert (doppelt): DFB-Pokal: Holstein Kiel in heißer Schlussphase gegen Köln
+2026-12-02 06:04:34,832 INFO S6 aussortiert (doppelt): Holstein Kiel schlägt den 1. FC Köln im DFB-Pokal
+2026-12-02 06:04:34,833 INFO S6 aussortiert (doppelt): Pokalschreck Holstein Kiel schießt 1. FC Köln ab
+2026-12-02 06:04:34,833 INFO S6 aussortiert (doppelt): highlights-fc-koeln-holstein-kiel-100
+2026-12-02 06:04:34,833 INFO S6 aussortiert (doppelt): DFB-Pokal: Holstein Kiel demütigt den 1. FC Köln und zieht ins Viertel
+2026-12-02 06:04:34,833 INFO S6 aussortiert (doppelt): Holstein Kiel schmeißt im DFB-Pokal den 1. FC Köln raus: Per Blitzstar
+2026-12-02 06:04:34,833 INFO S6 aussortiert (prio_0): Kieler Gala gegen Köln, Stuttgart müht sich gegen Dresden weiter
+2026-12-02 06:04:34,833 INFO S6 aussortiert (doppelt): Holstein-Coach Kniat: "Jungs haben an den Plan geglaubt"
+2026-12-02 06:04:34,833 INFO S6 aussortiert (doppelt): Blamage im Pokal: 1. FC Köln geht bei Zweitligist Holstein Kiel unter
+2026-12-02 06:04:34,833 INFO S6 aussortiert (doppelt): Achtelfinale im DFB-Pokal: Kölner raus nach 2:5-Debakel bei Pokalschre
+2026-12-02 06:04:34,834 INFO S6 aussortiert (doppelt): „Eines meiner besten Spiele“: De Regt ballert Holstein Kiel ins Pokal-
+2026-12-02 06:04:34,834 INFO S6 aussortiert (prio_0): DFB-PokalKiel wirft schwache Kölner raus, Darmstadt unglückliche Gladb
+2026-12-02 06:04:34,834 INFO S6 aussortiert (prio_0): Sensation an der Förde: Favoritenschreck Kiel wirft Köln aus dem DFB-P
+2026-12-02 06:04:34,834 INFO S6 aussortiert (doppelt): Bilder zum Spiel des 1. FC Köln bei Holstein Kiel
+2026-12-02 06:04:34,834 INFO S6 aussortiert (doppelt): FC tritt im DFB-Pokal bei Holstein Kiel an
+2026-12-02 06:04:34,834 INFO S6 aussortiert (doppelt): Pokalschreck Kiel blamiert Köln
+2026-12-02 06:04:34,834 INFO S6 aussortiert (doppelt): Kessler wütet nach Kölns Blamage: „Kollektives Versagen“
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): Fußball DFB-Pokal: M'gladbach gegen Darmstadt - Ergebnisse - Achtelfin
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): Dreierpack de Regt: Kiel schießt wacklige Kölner aus dem Pokal
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): "Nicht würdig": Verbale Ohrfeigen nach Kölner Blamage in Kiel
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): Nach 2:5-Pleite in Kiel: Köln-Boss Kessler zerlegt die Pokal-Versager
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): DFB-Pokal: Darmstadt 98 feiert historischen Erfolg in Gladbach
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): Borussia scheitert im DFB-Pokal: SV Darmstadt 98 überrumpelt Bundeslig
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): Pokalaus im Achtelfinale: Borussia blamiert sich gegen Zweitligist Dar
+2026-12-02 06:04:34,835 INFO S6 aussortiert (doppelt): Gladbach blamiert sich gegen Darmstadt - krasser VAR-Eingriff
+2026-12-02 06:04:34,836 INFO S6 aussortiert (doppelt): SV Darmstadt 98 gelingt die Pokal-Sensation gegen Gladbach
+2026-12-02 06:04:34,836 INFO S6 aussortiert (doppelt): Gladbach blamiert sich gegen Darmstadt - schon wieder
+2026-12-02 06:04:34,836 INFO S6 aussortiert (doppelt): Achtelfinale: Katastrophale Fehler – Gladbach fliegt gegen Darmstadt r
+2026-12-02 06:04:34,836 INFO S6 aussortiert (prio_0): Bayern zurück in der Erfolgsspur, Darmstadt überrascht Gladbach
+2026-12-02 06:04:34,836 INFO S6 aussortiert (doppelt): Smit traumhaft, Lakenmacher platziert: Darmstadt kegelt Gladbach aus d
+2026-12-02 06:04:34,836 INFO S6 aussortiert (doppelt): Stöger enttäuscht, Uno patzt, Machino vergibt – Borussia lässt Konsequ
+2026-12-02 06:04:34,836 INFO S6 aussortiert (doppelt): "Ich kann allen zurufen, dass wir leben": Kohfeldt, Darmstadt und Gesc
+2026-12-02 06:04:34,837 INFO S6 aussortiert (doppelt): Milan Smit trifft sehenswert für Darmstadt im DFB-Pokal-Achtelfinale g
+2026-12-02 06:04:34,837 INFO S6 aussortiert (doppelt): Alexander Blessin analysiert DFB-Pokal-Achtelfinal-Aus mit Gladbach ge
+2026-12-02 06:04:34,837 INFO S6 aussortiert (doppelt): „Historischer Tag“: Darmstadt 98 zieht sensationell ins Pokal-Viertelf
+2026-12-02 06:04:34,837 INFO S6 aussortiert (doppelt): Bitter für Borussia Mönchengladbach: Großer VAR-Ärger bei Pokal-Aus ge
+2026-12-02 06:04:34,837 INFO S6 aussortiert (doppelt): DFB-Pokal: Schon wieder Darmstadt: Gladbach scheitert unglücklich
+2026-12-02 06:04:34,837 INFO S6 aussortiert (doppelt): Bayern und Darmstadt im Pokal-Viertelfinale
+2026-12-02 06:04:34,837 INFO S6 aussortiert (prio_1): VfL Bochum: Irre Riemann-Party und mehr – was man zum Augsburg-Kracher
+2026-12-02 06:04:34,838 INFO S6 aussortiert (doppelt): Bayern: Augsburg in Pokal-Achtelfinale in Bochum gefordert
+2026-12-02 06:04:34,838 INFO S6 aussortiert (doppelt): Revanche für 2025?: Augsburg heiß auf Pokalfight in Bochum: „Jeder Boc
+2026-12-02 06:04:34,838 INFO S6 aussortiert (doppelt): DFB-Pokal: VfL Bochum - FC Augsburg - FC Augsburg - Fórum | Página 1
+2026-12-02 06:04:34,838 INFO S6 aussortiert (doppelt): Bochum-Augsburg, Vorschau: Augsburg gewann 2 der letzten 5 Duelle
+2026-12-02 06:04:34,838 INFO S6 aussortiert (doppelt): Bayern-Stars: Unverständnis wegen Manuel Neuer!
+2026-12-02 06:04:34,838 INFO S6 aussortiert (doppelt): Matthäus: „Größter Fehler in ihrer Zeit bei Bayern“
+2026-12-02 06:04:34,838 INFO S6 aussortiert (prio_0): Polizei Osnabrück: Osnabrück: Lkw kollidiert mit Radfahrerin – 60-Jähr
+2026-12-02 06:04:34,838 INFO S6 aussortiert (doppelt): Warum Hertha-Fans in München protestierten
+2026-12-02 06:04:34,839 INFO S6 aussortiert (prio_1): Kniats Empfehlung: "Sauna und Eistonne"
+2026-12-02 06:04:35,390 WARNING discarding data: None
+2026-12-02 06:04:35,391 INFO S7 kein Volltext (trafilatura_returned_empty): Übersicht Borussia Mönchengladbach - SV Darmstadt 98 1:2 | A
+2026-12-02 06:04:41,577 INFO S7 schreiben (Prio 3, 3 Quellen): Übersicht Borussia Mönchengladbach - SV Darmstadt 98 1:2 | A
+2026-12-02 06:04:53,792 INFO   Kandidat: Darmstadt wirft Gladbach raus und zieht ins Pokal-Viertelfin
+2026-12-02 06:04:56,207 INFO S7 schreiben (Prio 3, 1 Quellen): Nach Blitzstart: FC Bayern fertigt Hertha ab - Sorgen um Urb
+2026-12-02 06:05:07,041 INFO S7 verworfen (kein_bl_hauptklub): Bayern fertigt Hertha 6:1 ab, Sorge um Urbig
+2026-12-02 06:05:09,237 INFO S6.5 schon berichtet (Darmstadt wirft Gladbach raus und zieht ins P): DFB-Pokal, Achtelfinale: Bayern und Kiel gewinnen hoch, Darm
+2026-12-02 06:05:13,224 INFO S7 schreiben (Prio 3, 1 Quellen): Kantersieg von Holstein Kiel gegen den 1. FC Köln im DFB-Pok
+2026-12-02 06:05:26,525 INFO   Kandidat: Kiel schlägt Köln im Pokal-Achtelfinale mit 5:2
+2026-12-02 06:05:27,124 INFO S7 kein Volltext (too_short_15_words): Bayern feiert Kantersieg gegen Hertha – und hat neue Verletz
+2026-12-02 06:05:27,410 INFO S7 Ersatzquellen für "Bayern feiert Kantersieg gegen Hertha – und hat ne": 2 passende Treffer
+2026-12-02 06:05:30,075 INFO S7 Ersatzquelle liefert Text (588 Wörter, 2 Quellen): Bayern feiert Kantersieg gegen Hertha – und hat neue Verletz
+2026-12-02 06:05:31,883 INFO S7 schreiben (Prio 3, 2 Quellen): Bayern feiert Kantersieg gegen Hertha – und hat neue Verletz
+2026-12-02 06:05:44,970 INFO S7 verworfen (kein_bl_hauptklub): Pavlovic-Dreierpack: Bayern fertigt Hertha 6:1 ab
+2026-12-02 06:05:47,377 WARNING discarding data: None
+2026-12-02 06:05:47,379 INFO S7 kein Volltext (trafilatura_returned_empty): Eintracht Braunschweig – VfL Wolfsburg 1:1
+2026-12-02 06:05:47,663 INFO S7 Ersatzquellen für "Eintracht Braunschweig – VfL Wolfsburg 1:1": 4 passende Treffer
+2026-12-02 06:05:48,385 WARNING discarding data: None
+2026-12-02 06:05:48,386 INFO S7 kein Volltext (trafilatura_returned_empty): SV Darmstadt 98 - Eintracht Braunschweig Wett Tipp & Quoten 
+2026-12-02 06:05:50,261 INFO S7 kein Volltext (seite_zu_alt): Eintracht Braunschweig - 1. FC Nürnberg | Weitere Spiele: Fu
+2026-12-02 06:05:50,621 INFO S7 kein Volltext (seite_zu_alt): SC Paderborn 07 - Eintracht Braunschweig Statistiken: Fußbal
+2026-12-02 06:05:50,622 INFO S7 Ersatzquelle liefert Text (295 Wörter, 1 Quellen): Eintracht Braunschweig – VfL Wolfsburg 1:1
+2026-12-02 06:05:52,385 INFO S7 schreiben (Prio 3, 1 Quellen): Eintracht Braunschweig – VfL Wolfsburg 1:1
+2026-12-02 06:05:55,340 INFO S7 verworfen (nicht_relevant): Eintracht Braunschweig – VfL Wolfsburg 1:1
+2026-12-02 06:06:07,403 WARNING discarding data: None
+2026-12-02 06:06:07,405 INFO S7 kein Volltext (trafilatura_returned_empty): 1. FC Magdeburg – FC Energie Cottbus 2:1
+2026-12-02 06:06:07,849 INFO S7 Ersatzquellen für "1. FC Magdeburg – FC Energie Cottbus 2:1": 4 passende Treffer
+2026-12-02 06:06:08,638 INFO S7 kein Volltext (too_short_6_words): SC Paderborn – 1. FC Magdeburg 4:3
+2026-12-02 06:06:11,468 INFO S7 kein Volltext (too_short_8_words): VfL Wolfsburg: So könnte die Startelf gegen den 1. FC Magdeb
+2026-12-02 06:06:11,469 INFO S7 Ersatzquelle liefert Text (724 Wörter, 2 Quellen): 1. FC Magdeburg – FC Energie Cottbus 2:1
+2026-12-02 06:06:15,419 INFO S7 schreiben (Prio 3, 2 Quellen): 1. FC Magdeburg – FC Energie Cottbus 2:1
+2026-12-02 06:06:23,358 INFO   Kandidat: Magdeburg mit Zwei-Punkte-Schnitt auf Aufstiegskurs
+2026-12-02 06:06:24,300 INFO S7 kein Volltext (too_short_6_words): VfL Osnabrück – Hannover 96 0:1
+2026-12-02 06:06:24,602 INFO S7 Ersatzquellen für "VfL Osnabrück – Hannover 96 0:1": 4 passende Treffer
+2026-12-02 06:06:25,487 WARNING discarding data: None
+2026-12-02 06:06:25,488 INFO S7 kein Volltext (trafilatura_returned_empty): Energie Cottbus - VfL Osnabrück Wett Tipp & Quoten 04.12.202
+2026-12-02 06:06:27,244 INFO S7 kein Volltext (too_short_38_words): Nach dem 0:1 gegen Hannover muss der VfL Osnabrück die Trend
+2026-12-02 06:06:27,244 INFO S7 Ersatzquelle liefert Text (707 Wörter, 2 Quellen): VfL Osnabrück – Hannover 96 0:1
+2026-12-02 06:06:28,910 INFO S7 schreiben (Prio 3, 2 Quellen): VfL Osnabrück – Hannover 96 0:1
+2026-12-02 06:06:38,491 INFO   Kandidat: Osnabrück will Werder-Talent Erevbenagie, Bremen mauert
+2026-12-02 06:06:40,305 INFO S7 kein Volltext (too_short_44_words): Olise und Diaz in der Startelf: So starten die Bayern gegen 
+2026-12-02 06:06:40,594 INFO S7 Ersatzquellen für "Olise und Diaz in der Startelf: So starten die Bay": 1 passende Treffer
+2026-12-02 06:06:40,954 WARNING discarding data: None
+2026-12-02 06:06:40,955 INFO S7 kein Volltext (trafilatura_returned_empty): Olise und Diaz starten: Bayern-Aufstellung gegen Hertha ist 
+2026-12-02 06:06:40,955 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Olise und Diaz in der Startelf: So starten die Bayern gegen 
+2026-12-02 06:06:41,588 INFO S7 kein Volltext (too_short_34_words): VfL Osnabrück: Wird Meißner rechtzeitig fit für Cottbus?
+2026-12-02 06:06:41,775 INFO S7 Ersatzquellen für "VfL Osnabrück: Wird Meißner rechtzeitig fit für Co": 0 passende Treffer
+2026-12-02 06:06:41,775 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Osnabrück: Wird Meißner rechtzeitig fit für Cottbus?
+2026-12-02 06:06:48,538 INFO S6.5 schon berichtet (Darmstadt im Pokal bei Gladbach: Schuhen im T): Aufstellungen Borussia Mönchengladbach vs Darmstadt 98: Team
+2026-12-02 06:06:49,965 INFO S7 kein Volltext (too_short_49_words): SV Darmstadt meldet längeren Ausfall im Team
+2026-12-02 06:06:50,179 INFO S7 Ersatzquellen für "SV Darmstadt meldet längeren Ausfall im Team": 0 passende Treffer
+2026-12-02 06:06:50,179 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Darmstadt meldet längeren Ausfall im Team
+2026-12-02 06:06:50,617 INFO S7 kein Volltext (too_short_8_words): VfL Wolfsburg: So könnte die Startelf gegen den 1. FC Magdeb
+2026-12-02 06:06:50,826 INFO S7 Ersatzquellen für "VfL Wolfsburg: So könnte die Startelf gegen den 1.": 0 passende Treffer
+2026-12-02 06:06:50,826 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): VfL Wolfsburg: So könnte die Startelf gegen den 1. FC Magdeb
+2026-12-02 06:06:51,495 INFO S7 kein Volltext (too_short_37_words): VfL Bochum spielt mit Karademir gegen Augsburg – Riesenchanc
+2026-12-02 06:06:51,705 INFO S7 Ersatzquellen für "VfL Bochum spielt mit Karademir gegen Augsburg – R": 0 passende Treffer
+2026-12-02 06:06:51,705 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): VfL Bochum spielt mit Karademir gegen Augsburg – Riesenchanc
+2026-12-02 06:06:52,644 INFO S7 kein Volltext (too_short_6_words): Hertha BSC – Karlsruher SC 4:0
+2026-12-02 06:06:53,096 INFO S7 Ersatzquellen für "Hertha BSC – Karlsruher SC 4:0": 4 passende Treffer
+2026-12-02 06:06:55,790 INFO S7 Ersatzquelle liefert Text (940 Wörter, 2 Quellen): Hertha BSC – Karlsruher SC 4:0
+2026-12-02 06:06:57,457 INFO S7 schreiben (Prio 3, 2 Quellen): Hertha BSC – Karlsruher SC 4:0
+2026-12-02 06:07:10,155 INFO   Kandidat: Hertha scheitert im Pokal-Achtelfinale mit 1:6 an Bayern
+2026-12-02 06:07:13,288 INFO S7 schreiben (Prio 2, 1 Quellen): Vier der nächsten fünf Spiele zu Hause: Wie Arminia den verr
+2026-12-02 06:07:16,143 INFO S7 verworfen (zu_wenig_stoff): Vier der nächsten fünf Spiele zu Hause: Wie Arminia den verr
+2026-12-02 06:07:16,816 INFO S7 kein Volltext (too_short_38_words): FC St. Pauli: Haben sich Fans auf Kaars eingeschossen? Borne
+2026-12-02 06:07:17,022 INFO S7 Ersatzquellen für "FC St. Pauli: Haben sich Fans auf Kaars eingeschos": 0 passende Treffer
+2026-12-02 06:07:17,022 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): FC St. Pauli: Haben sich Fans auf Kaars eingeschossen? Borne
+2026-12-02 06:07:17,235 INFO S7 Ersatzquellen für "Kompany kritisiert Nilsson scharf - und spricht vo": 0 passende Treffer
+2026-12-02 06:07:17,235 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Kompany kritisiert Nilsson scharf - und spricht von "logisch
+2026-12-02 06:07:21,620 INFO S7 schreiben (Prio 2, 1 Quellen): Wolfsburg bemüht sich um Bayern-Talent Tim Binder
+2026-12-02 06:07:34,842 INFO   Kandidat: Wolfsburg will Bayern-Talent Tim Binder im Winter ausleihen
+2026-12-02 06:07:34,842 INFO S7 Abo-Deckel (6 Artikel) erreicht – Rest wartet auf den nächsten Lauf
+2026-12-02 06:07:34,850 INFO S9.5 FinalCheck: 6/6 durch
+2026-12-02 06:07:35,770 INFO Veröffentlicht: Darmstadt wirft Gladbach raus und zieht ins Pokal-Viertelfin
+2026-12-02 06:07:35,830 INFO Veröffentlicht: Kiel schlägt Köln im Pokal-Achtelfinale mit 5:2
+2026-12-02 06:07:35,891 INFO Veröffentlicht: Magdeburg mit Zwei-Punkte-Schnitt auf Aufstiegskurs
+2026-12-02 06:07:35,952 INFO Veröffentlicht: Osnabrück will Werder-Talent Erevbenagie, Bremen mauert
+2026-12-02 06:07:36,013 INFO Veröffentlicht: Hertha scheitert im Pokal-Achtelfinale mit 1:6 an Bayern
+2026-12-02 06:07:36,076 INFO Veröffentlicht: Wolfsburg will Bayern-Talent Tim Binder im Winter ausleihen
+2026-12-02 06:07:36,083 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-02 06:07:36,087 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.037 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 2× 0.000 $, dublette (abo) 15× 0.000 $, schreiben (abo) 10× 0.000 $
+2026-12-02 06:07:36,087 INFO 🎫 Abo-Verbrauch: 107,756 Tokens rein (davon Cache gelesen 12,546), 39,280 raus, API-Gegenwert 0.63 $ | konferenz 2×: 8,835/23,972, dublette 15×: 18,948/881, schreiben 10×: 79,973/14,427
+2026-12-02 06:07:36,103 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-02 06:07:36,103 INFO URL-Cache gespeichert: 18282 URLs
+2026-12-02 06:07:36,103 INFO === Fertig. 6 neue Artikel. feed.json: 277 ===
+2026-12-02 06:07:36,103 INFO Stats: {"ts": "20261202_0601", "ingested": 216, "s2_pre_filter": 40, "s3_relevance": 26, "s4_dedup_early": 0, "gesammelt": 120, "geschichten_neu": 97, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 82, "s7_geschrieben": 10, "s7_verworfen": 6, "s5_fulltext_fail": 7, "s8_qa_rejected": 0, "published": 6, "s5_ohne_bezug": 6, "s5_randthema": 3, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.037, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 2, "usd": 0.0}, "dublette (abo)": {"anzahl": 15, "usd": 0.0}, "schreiben (abo)": {"anzahl": 10, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 2, "ein": 2730, "cache_schreiben": 6105, "cache_lesen": 0, "aus": 23972, "api_wert_usd": 0.1348}, "dublette": {"aufrufe": 15, "ein": 30, "cache_schreiben": 18918, "cache_lesen": 0, "aus": 881, "api_wert_usd": 0.0845}, "schreiben": {"aufrufe": 10, "ein": 20, "cache_schreiben": 67407, "cache_lesen": 12546, "aus": 14427, "api_wert_usd": 0.4152}}}}
