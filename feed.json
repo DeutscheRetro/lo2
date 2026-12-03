@@ -1,5 +1,81 @@
 [
   {
+    "id": "cf2b3d5818",
+    "titel": "Hannover: Pichler fehlt weiter, Rückkehr gegen Kaiserslautern möglich",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "03.12.2026 15:07",
+    "wappen_url": "logos/hannover.png",
+    "vereine": [
+      "Hannover",
+      "Hertha",
+      "Kaiserslautern"
+    ],
+    "anriss": "Hannover 96 muss im Top-Spiel am Samstag gegen Tabellenführer Hertha (20.30 Uhr) weiter auf Stürmer Benedikt Pichler verzichten. Der 29-Jährige fehlt wegen Wadeproblemen seit mehr als sechs Wochen. Ob er 2026 noch einmal spielt, ist fraglich. Trainer Sandro Wagner wollte keine feste Prognose abgeben. „Man",
+    "spielerstatus": [
+      {
+        "spieler": "Pichler",
+        "klub": "Hannover",
+        "status": "faellt_aus",
+        "grund": "Wadeprobleme"
+      },
+      {
+        "spieler": "Källman",
+        "klub": "Hannover",
+        "status": "faellt_aus",
+        "grund": "strukturelle Muskelverletzung"
+      },
+      {
+        "spieler": "Etcibasi",
+        "klub": "Hannover",
+        "status": "faellt_aus",
+        "grund": "Knieprobleme"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Hannover",
+    "pfad": "artikel/hannover-pichler-fehlt-weiter-rueckkehr-gegen-kaiserslautern-moeglich-cf2b3d5818.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "5c6adb8608",
+    "titel": "Osnabrück bindet Innenverteidiger Theo Janotta langfristig",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "03.12.2026 15:06",
+    "wappen_url": "logos/osnabrueck.png",
+    "vereine": [
+      "Osnabrück"
+    ],
+    "anriss": "Der VfL Osnabrück hat Innenverteidiger Theo Janotta langfristig an sich gebunden. Der 23 Jahre alte Abwehrspieler war im Sommer 2025 von Blau-Weiß Lohne an die Bremer Brücke gewechselt. Der Klub gab die Verlängerung offiziell bekannt. Janotta bestritt in seiner ersten Saison 16 Spiele in der",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Osnabrück",
+    "pfad": "artikel/osnabrueck-bindet-innenverteidiger-theo-janotta-langfristig-5c6adb8608.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Ist Janottas langfristige Bindung ein guter Deal für Osnabrück?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "1611f94239",
     "titel": "Matthäus outet sich als Fan von Herthas Deyo Zeefuik",
     "kategorie": "news",
