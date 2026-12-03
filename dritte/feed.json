@@ -1,5 +1,97 @@
 [
   {
+    "id": "60e0a329dc",
+    "titel": "Fortuna Köln legt Einspruch gegen Geerkens-Sperre ein",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "03.12.2026 17:19",
+    "wappen_url": "logos/fortunakoeln.png",
+    "vereine": [
+      "Fortuna Köln",
+      "Rostock"
+    ],
+    "anriss": "Fortuna Köln will die automatische Sperre für Mittelfeldspieler Tom Geerkens kippen. Der Aufsteiger hat nach der Gelb-Roten Karte im Derby bei Viktoria Köln Einspruch eingelegt. Ziel ist die vollständige Aufhebung der Sperre vor dem Heimspiel gegen Hansa Rostock. Der Klub stützt sich auf die nachträgliche",
+    "spielerstatus": [
+      {
+        "spieler": "Geerkens",
+        "klub": "Fortuna Köln",
+        "status": "fraglich",
+        "grund": "Einspruch gegen Sperre nach Gelb-Rot eingelegt"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Fortuna Köln",
+    "pfad": "artikel/fortuna-koeln-legt-einspruch-gegen-geerkens-sperre-ein-60e0a329dc.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "2c9cb13e5b",
+    "titel": "Regensburg gegen Münster: Zwei Teams im Tabellenkeller suchen den Sieg",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "03.12.2026 17:19",
+    "wappen_url": "logos/regensburg.png",
+    "vereine": [
+      "Münster",
+      "Regensburg"
+    ],
+    "anriss": "Der SC Preußen Münster will beim SSV Jahn Regensburg nach vier Spielen ohne Sieg wieder einen Erfolg landen. Die Gastgeber stehen mit 17 Punkten auf Platz 14, Münster liegt einen Zähler dahinter auf Rang 16. Regensburg kam zuletzt gegen den FC Ingolstadt 04 zu einem",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Regensburg",
+    "pfad": "artikel/regensburg-gegen-muenster-zwei-teams-im-tabellenkeller-suchen-den-sieg-2c9cb13e5b.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "68e9903ba8",
+    "titel": "Hansa Rostock vor Köln-Spiel: Krankheitswelle trifft Wallner und Karada",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "03.12.2026 17:18",
+    "wappen_url": "logos/rostock.png",
+    "vereine": [
+      "Havelse",
+      "Rostock"
+    ],
+    "anriss": "Hansa Rostock muss vor dem Auswärtsspiel bei Fortuna Köln am Samstag (14 Uhr) um mehrere Spieler bangen. Lukas Wallner fehlte am Donnerstag wegen eines Magen-Darm-Virus im Training, auch Ouassim Karada musste in den vergangenen beiden Tagen passen. Trainer André Breitenreiter nannte darüber hinaus weitere angeschlagene",
+    "spielerstatus": [
+      {
+        "spieler": "Wallner",
+        "klub": "Rostock",
+        "status": "fraglich",
+        "grund": "Magen-Darm-Virus, fehlte im Training"
+      },
+      {
+        "spieler": "Karada",
+        "klub": "Rostock",
+        "status": "fraglich",
+        "grund": "zwei Tage krank nicht im Training"
+      }
+    ],
+    "formation": "\"\"",
+    "hauptklub": "Rostock",
+    "pfad": "artikel/hansa-rostock-vor-koeln-spiel-krankheitswelle-trifft-wallner-und-68e9903ba8.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "a2aeaac570",
     "titel": "Düsseldorf plant ohne Sauck und Gonçalves: Leihe und Abschied im Winter",
     "kategorie": "transfer",
