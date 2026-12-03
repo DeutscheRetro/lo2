@@ -1,7 +1,73 @@
 [
   {
+    "id": "82b816700a",
+    "titel": "Osnabrück vor Kellerduell in Cottbus: Schultz fordert mehr Torgefahr",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "03.12.2026 18:04",
+    "wappen_url": "logos/osnabrueck.png",
+    "vereine": [
+      "Cottbus",
+      "Hannover",
+      "Osnabrück"
+    ],
+    "anriss": "Der VfL Osnabrück gastiert am Freitagabend im Kellerduell des 14. Spieltags der 2. Bundesliga bei Energie Cottbus. Trainer Timo Schultz fordert vor dem Spiel mehr Torgefahr, denn seine Mannschaft wartet seit vier Ligaspielen auf einen eigenen Treffer. Schultz sieht dabei nicht nur die Offensivspieler in",
+    "spielerstatus": [
+      {
+        "spieler": "Meißner",
+        "klub": "Osnabrück",
+        "status": "fraglich",
+        "grund": "Sprunggelenksverletzung, Rückkehr ins Training erwartet"
+      },
+      {
+        "spieler": "Wagner",
+        "klub": "Osnabrück",
+        "status": "faellt_aus",
+        "grund": "Knieverletzung"
+      },
+      {
+        "spieler": "Manu",
+        "klub": "Cottbus",
+        "status": "spielt",
+        "grund": "Gelbsperre abgesessen"
+      },
+      {
+        "spieler": "Doumbia",
+        "klub": "Cottbus",
+        "status": "faellt_aus",
+        "grund": "fehlt weiterhin"
+      },
+      {
+        "spieler": "Guttau",
+        "klub": "Cottbus",
+        "status": "faellt_aus",
+        "grund": "fehlt weiterhin"
+      },
+      {
+        "spieler": "Guwara",
+        "klub": "Cottbus",
+        "status": "faellt_aus",
+        "grund": "fehlt weiterhin"
+      },
+      {
+        "spieler": "Copado",
+        "klub": "Cottbus",
+        "status": "fraglich",
+        "grund": "Einsatz offen"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Osnabrück",
+    "pfad": "artikel/osnabrueck-vor-kellerduell-in-cottbus-schultz-fordert-mehr-torgefahr-82b816700a.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "cf2b3d5818",
-    "titel": "Hannover: Pichler fehlt weiter, Rückkehr gegen Kaiserslautern möglich",
+    "titel": "Hannover: Pichler fehlt gegen Hertha, Comeback 2026 nur im Idealfall",
     "kategorie": "verletzung",
     "badge": "Verletzung",
     "badge_bg": "#e53935",
