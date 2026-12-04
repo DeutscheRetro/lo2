@@ -1,5 +1,40 @@
 [
   {
+    "id": "c4183e6cf8",
+    "titel": "KSC vor Kiel: Senft zeigt Verständnis für Wanitzek, Trémoulet fällt lange aus",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "04.12.2026 09:03",
+    "wappen_url": "logos/karlsruhe.png",
+    "vereine": [
+      "Karlsruhe"
+    ],
+    "anriss": "Der Karlsruher SC geht mit Platz 16 und dem schlechtesten Torverhältnis der Liga in das Heimspiel gegen Holstein Kiel am Samstag, 5. Dezember. Trainer Maximilian Senft muss dabei auf den operierten Neuzugang Sandro Trémoulet verzichten. Zudem äußerte er sich auf der Pressekonferenz am Donnerstag zur",
+    "spielerstatus": [
+      {
+        "spieler": "Trémoulet",
+        "klub": "Karlsruhe",
+        "status": "faellt_aus",
+        "grund": "operiert, fällt längere Zeit aus"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Karlsruhe",
+    "pfad": "artikel/ksc-vor-kiel-senft-zeigt-verstaendnis-fuer-wanitzek-tremoulet-faellt-c4183e6cf8.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Wanitzek recht mit seiner Forderung nach Verstärkungen im Winter?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "febdbb61a9",
     "titel": "Nürnberg: Porstner weckt Interesse in der Bundesliga",
     "kategorie": "transfer",
