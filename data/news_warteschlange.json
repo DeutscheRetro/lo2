@@ -1,436 +1,5 @@
 [
  {
-  "id": "c7e841ad5a",
-  "schluessel": "furth|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth",
-   "Kaiserslautern"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "SpVgg (Greuther) Fürth will nach vier Auswärtsniederlagen in Kaiserslautern wieder punkten",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQlhnOE53a1RPODVuTW9BZXl3X2F6THhmOGpHMnFpbFF3NmRPVU8wdFdLaVBEdVdPUllOM04tcHRYd2draFVLREh5NHBFOTJnb1psa1YteWJITmdGQ25lQkFNUVY5TXZkSWdVM29PUHExVjhLZG9rM0xKbGdMVzg1QktUUndaNHV6R3J0b3BGTWdPcFpZZjBoN1pRanRkQ3lfbFhkX3FudHFKRTVkc2llcTlVUUtzcm5RSFJUejhNRjl5U0NDd3AydUN0amtNN2prM1NPRUJwWmZwcEFHU0tJ?oc=5",
-    "aid": "320604a5bd",
-    "titel": "SpVgg (Greuther) Fürth will nach vier Auswärtsniederlagen in Kaiserslautern wieder punkten",
-    "quelle": "NN.de",
-    "beschr": " SpVgg (Greuther) Fürth will nach vier Auswärtsniederlagen in Kaiserslautern wieder punkten &nbsp;&nbsp; NN.de ",
-    "zeit": "2026-12-03T16:32"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "23bd3be993",
-    "titel": "Fürth tut sich offensiv schwer: 0:0 gegen Bielefeld",
-    "datum": "29.11.",
-    "stufe": "spielbericht",
-    "summary": "Fürth trennt sich zu Hause von Arminia Bielefeld 0:0 und bleibt im zweiten Spiel in Folge ohne Sieg. Felix Klaus kehrte nach Problemen an der Fußsohle in die Startelf zurück."
-   },
-   {
-    "id": "c446e6f152",
-    "titel": "Taibi trifft spät: Hannover 96 dreht Spiel gegen Fürth",
-    "datum": "21.11.",
-    "stufe": "spielbericht",
-    "summary": "Hannover 96 gewinnt gegen Greuther Fürth 2:1, Waniss Taibi trifft in der Nachspielzeit. Benjamin Källman verletzte sich früh und musste humpelnd raus."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "df02eb2841",
-  "schluessel": "frankfurt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Frankfurt",
-  "klubs": [
-   "Frankfurt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Wir werden ungeschlagen sein“: Setzt der Primus im Zweitliga-Kracher gegen Star-Trainer seine Mega-Serie fort?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRC1QbXhCQ1dyT2d3YWMwYXdBZzl3QkI1T0IwTGlMSGdUbmR1RklUMlN2RUxpTFJhWWlhRHZ6MU9DcHdQT0xqTi1sQzVfMnoyUGpoWjdMUHdWMFdaTEtvaDdTUHplTVMtRjNsQzNOUmlOcDA0Uk5SSDFMWHo0dWZsUTFsM1Vib0s5bDRWT3ZDX1Z1SG5LbldzYkhFQ2xiTFVybUd5X01JRi12WTV3eGRnUlo4Z2lhcWpNUHVTejBGUkg?oc=5",
-    "aid": "c045fad032",
-    "titel": "„Wir werden ungeschlagen sein“: Setzt der Primus im Zweitliga-Kracher gegen Star-Trainer seine Mega-Serie fort?",
-    "quelle": "Frankfurter Rundschau",
-    "beschr": " „Wir werden ungeschlagen sein“: Setzt der Primus im Zweitliga-Kracher gegen Star-Trainer seine Mega-Serie fort? &nbsp;&nbsp; Frankfurter Rundschau ",
-    "zeit": "2026-12-03T17:15"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "a91f32cc94",
-  "schluessel": "bielefeld|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bielefeld",
-  "klubs": [
-   "Bielefeld",
-   "Dresden"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Arminia Bielefeld bangt vor Dresden-Spiel um Jonny Grodowski",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY3ktTFhxaEZXRDhLQ1JMOHVDbWZZZEVMMEp5NVRYSEZLX1RObjlwLUNoQ3RDWUFPY0xObHVRVWZ1OGpwZ2FDS3hOZGE5cTc0c1Jod1ZFLVo0eDNkbXN4WFBSc0dYelZCV05INm9idTZnTGQzLXVZanViOXlUR1h4UTE1M0tFQ09YS3ctWkc3SXo2eG1mY3puUnlIM0o3YThNSjRTSEVpUmVSTXNLcWNzRldhRWg1T0hvd1VVTFNTQVppV2ZaR3RfbXJOeVI1UQ?oc=5",
-    "aid": "285e9c53d4",
-    "titel": "Arminia Bielefeld bangt vor Dresden-Spiel um Jonny Grodowski",
-    "quelle": "Die Glocke",
-    "beschr": " Arminia Bielefeld bangt vor Dresden-Spiel um Jonny Grodowski &nbsp;&nbsp; Die Glocke ",
-    "zeit": "2026-12-03T17:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "b2de7a13cd",
-    "titel": "Magdeburg gastiert am Freitagabend bei Arminia Bielefeld",
-    "datum": "19.11.",
-    "stufe": "sonstiges",
-    "summary": "Der 1. FC Magdeburg spielt am Freitag, 20. November, um 18:30 Uhr bei Arminia Bielefeld. Magdeburg steht mit 20 Punkten auf Rang vier, Bielefeld mit 17 Punkten auf Platz sechs."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "4106396c75",
-  "schluessel": "dresden|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Dresden",
-  "klubs": [
-   "Dresden",
-   "Bielefeld"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Dynamo Dresden: Feiert Aaron Riedel in Bielefeld sein Zweitliga-Debüt?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOekF2dW1mUkN1QVJXVFhxSUl3NG0tVkN1Y0ZqS1JMRm51Sjd2NVNTWWdsT0o5dlJlLUEteEQ4Z2dTa0ljbmhET3BJbDVBTkJOSU1HdG94aGlzQ3dOQl9tYlljRTU2QVNmaVBxb0tWZzhqWXJjNzJ3RnBGeDZmNTB4Q3pRZU5JejRsNV82R0l1N3JNY3U3OW5tNUttUlNQNmpDSnNEZzYtY2VtTzdVV2RIMWVPXzEybG8weXFuWERfcWFhcXlxVjJNTmhGUVR0WllI0gHsAUFVX3lxTE1NQ2pyTlAxcEJrQXhpODhVTl9GNDQ0Q0tydExucEhLakpleVJva1pkdDh6a0NnekZvdjMwX2hhVUpkVHdsWDg5U2JzRW5qOFUzckVnbVdWQloyS19aeWVoMlFYUEhGbVFCR2JMSjVHSktFTUJGWTJVSnlLbDlBYWp3QzdaRnFWMTQxWDBoQ2ozUHRJWWVaYnhaMERjcmY4eGtGR2NaNldtMGtHRzdnN0tvSW5jdEtHWjB5WWdPcUlTZ2hJTWNSYkdFQ0JiTjFRVmFHOVhQVEpDOXJUTTNGTHpSN25admxsWVBacEMw?oc=5",
-    "aid": "cbcc710875",
-    "titel": "Dynamo Dresden: Feiert Aaron Riedel in Bielefeld sein Zweitliga-Debüt?",
-    "quelle": "DNN - Dresdner Neueste Nachrichten",
-    "beschr": " Dynamo Dresden: Feiert Aaron Riedel in Bielefeld sein Zweitliga-Debüt? &nbsp;&nbsp; DNN - Dresdner Neueste Nachrichten ",
-    "zeit": "2026-12-03T17:18"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "6e7e6542b1",
-    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
-   },
-   {
-    "id": "77b4f4fb6d",
-    "titel": "Dynamo Dresden reagiert mit „großer Verwunderung“ auf Polizeieinsatz",
-    "datum": "29.11.",
-    "stufe": "sonstiges",
-    "summary": "Dynamo Dresden zeigt sich überrascht vom großen Polizeieinsatz nach dem 2:1 gegen St. Pauli, über den der Klub vorab nicht informiert wurde. Geschäftsführer Stephan Zimmermann zweifelt die Verhältnismäßigkeit an, andere Fanlager solidarisieren sich."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "44a132ed9c",
-  "schluessel": "hannover|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover",
-   "Kaiserslautern"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hannover 96 gegen Kaiserslautern wieder mit Stürmer? Wagner macht Pichler Hoffnung",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZHVfcnJzNzdKZTlrcl82MWtNdGZxaHg4UzRra2NMQUN6ZmVfZDlDSHk0RzJhRnVZSE1MMTFHZURqU29WUHZjX2RZYlo2SHUwb0taeE9FandsQ3l3WXFJMjlNSE5MNktBZFJFQzdDLU1xMjJiLTFMMFltWFRlcWdiVGlMRHVxVWktc3BwSklJaWNvS1pOaWl1RFlBbVhCbVFDUE9lWEVub0szSHAySHo4NjVYQzRPby1jQVFuR01fbVU5VXJtUDJWTGt2dTk1TlJJcGprbHlRd1NPQ3ZPMVBGdFpBakR1dG5wbHNN?oc=5",
-    "aid": "0a14c81cc0",
-    "titel": "Hannover 96 gegen Kaiserslautern wieder mit Stürmer? Wagner macht Pichler Hoffnung",
-    "quelle": "Neue Presse",
-    "beschr": " Hannover 96 gegen Kaiserslautern wieder mit Stürmer? Wagner macht Pichler Hoffnung &nbsp;&nbsp; Neue Presse ",
-    "zeit": "2026-12-03T15:38"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "2db9ac32c4",
-    "titel": "Hertha BSC reist ungeschlagen und mit fünf Siegen in Folge nach Hannover",
-    "datum": "03.12.",
-    "stufe": "sonstiges",
-    "summary": "Hertha BSC reist als ungeschlagener Tabellenführer mit fünf Siegen in Folge zu Hannover 96. Die Gastgeber stehen mit 18 Punkten im Mittelfeld und gehen als Außenseiter in die Partie."
-   },
-   {
-    "id": "e67502327a",
-    "titel": "Hannover 96: Ruhr zufrieden, Verstärkungen im Winter geplant",
-    "datum": "30.11.",
-    "stufe": "sonstiges",
-    "summary": "Hannovers neuer Sportdirektor Gabor Ruhr erlebte beim 1:0 in Osnabrück einen gelungenen Einstand und lobte die Mannschaft. Im Winter sucht 96 einen Sechser und einen Mittelstürmer, Davie Selke ist Kandidat."
-   },
-   {
-    "id": "6a0e79b8ab",
-    "titel": "Hannover 96 stellt Gabor Ruhr als neuen Sportdirektor vor",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Hannover 96 hat Gabor Ruhr als neuen Sportdirektor vorgestellt, den früheren Chefscout von Norwich City und des 1. FC Köln. Er folgt auf eine Reihe von Abgängen in der Sportführung, ein Sport-Geschäftsführer wird nicht mehr besetzt."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "605de68928",
-  "schluessel": "hannover|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Zu Gast beim „NP-Anstoß“: Sportdirektor Gabor Ruhr erklärt seinen Plan mit Hannover 96",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVTlsdVdUODdWN203eE5kYU82MGdFRnNyVEd5ZjY3a3c0SldYd05Bb3BSUXVHVm9YeVF2VjVrbWxlYXM2X2tVOHgtc01RZ1hyZFl4Mk9oQ2NzUG40WlpkUDgyVTFVek1mX3U4NXJTVHJOQ2NvMUhfZXFiQzhoR2tmc2dnRUhZdUpBalJGVmpjMmVuMXVJZzRvLWhWTDZVdjRRaXB3LW0wQTRFT1FPSnJ1VjRpOWtEYk9zclB4RlU5UGxNcFpjOG5FZUlBRG4tMTlCZnlfX2lHRXU2UUtxd1RrT0tRWTlXY3NJc2NGdHY2NA?oc=5",
-    "aid": "58ef4912af",
-    "titel": "Zu Gast beim „NP-Anstoß“: Sportdirektor Gabor Ruhr erklärt seinen Plan mit Hannover 96",
-    "quelle": "Neue Presse",
-    "beschr": " Zu Gast beim „NP-Anstoß“: Sportdirektor Gabor Ruhr erklärt seinen Plan mit Hannover 96 &nbsp;&nbsp; Neue Presse ",
-    "zeit": "2026-12-03T16:30"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "e67502327a",
-    "titel": "Hannover 96: Ruhr zufrieden, Verstärkungen im Winter geplant",
-    "datum": "30.11.",
-    "stufe": "sonstiges",
-    "summary": "Hannovers neuer Sportdirektor Gabor Ruhr erlebte beim 1:0 in Osnabrück einen gelungenen Einstand und lobte die Mannschaft. Im Winter sucht 96 einen Sechser und einen Mittelstürmer, Davie Selke ist Kandidat."
-   },
-   {
-    "id": "6a0e79b8ab",
-    "titel": "Hannover 96 stellt Gabor Ruhr als neuen Sportdirektor vor",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Hannover 96 hat Gabor Ruhr als neuen Sportdirektor vorgestellt, den früheren Chefscout von Norwich City und des 1. FC Köln. Er folgt auf eine Reihe von Abgängen in der Sportführung, ein Sport-Geschäftsführer wird nicht mehr besetzt."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "d95bbf6cca",
-  "schluessel": "kiel|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Kiel",
-  "klubs": [
-   "Kiel",
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bezwingt Holstein Kiel den Auswärtsfluch? Mit Euphorie ins Kellerduell beim KSC",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXd3RWN5YnM2RmczVEt5YlhVUTNKeVhtdWRUWjdDSGhyQ2Y0bnFvbzlnTk9Lel9hQ0c4LWZtMk50bzhOS1pxQ1RTcDRiVU1xQzN1UXM5YnRld2pBeHRFakV4cG10UWF5UkJ3TGJDbmNXaWlpT3BSMkc0aWt2eG9HM3A0VkJnOEVZSkpuNm1OZURWQmlGcV8tVllZMFhUeTlsNkxmT1UtY3plbWNYd1hZemRMRXQ2bnM?oc=5",
-    "aid": "79ff696296",
-    "titel": "Bezwingt Holstein Kiel den Auswärtsfluch? Mit Euphorie ins Kellerduell beim KSC",
-    "quelle": "shz",
-    "beschr": " Bezwingt Holstein Kiel den Auswärtsfluch? Mit Euphorie ins Kellerduell beim KSC &nbsp;&nbsp; shz ",
-    "zeit": "2026-12-03T17:36"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "cf93c66b28",
-  "schluessel": "kiel|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Kiel",
-  "klubs": [
-   "Kiel",
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Holstein Kiel beim KSC: KSV-Trainer Mitch Kniat lobt seine Abwehr",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSnpySUdSZUVjVGtwbFIyR084aFkxNXZReXI3c2ZDbnJkNmtKaXF1Z2J2V19pU25oNFY0TzBKQ3V3U1VEUllwOTlnX0RTZHpqVl9zYnVsMzNnNGd3RFZwUTBabmZPUy1VM1YzaGNEbjNNcWdyTjZscm1GSUxPVy1kMUV0Q0V4eUpKV0luTjI3ejM2cldjVXlsTGxJYTFvN3RrTWFwNkE0QlFfQXBOZzRNX2pISExrRFJqc3BGU3d2d29XNFh6V1dSZXhlNkJObnY1c3fSAe4BQVVfeXFMTVEzaHg2ZDNMZUppTjM2MVpkLURvekV4a2NWRGVfOW40dlpVR0RFY0cxcHI1d0hmQ2lWSkZnU1p2VGk1M0ZwalduWW05aUoxNk9neUNzbzZUQzM3RkVhaU4tS1VHbU4wSG82N3hJQXhFWEZGNXcwOUVLVE1ydGU4dENncDhXekl5ei1yQTl1UUc4TThydGhVMWNObGpYTmRpVHl1NUJtY3VxYUNZbzg5RDduVjhQZlpzTjlydl9VeWVxVWJUY2toakNsd0k1SXc5LU11S3lyaEM3MDdzOGl0NGJVT2d5NzFEVUZuTmQ1UQ?oc=5",
-    "aid": "337c37f62f",
-    "titel": "Holstein Kiel beim KSC: KSV-Trainer Mitch Kniat lobt seine Abwehr",
-    "quelle": "Kieler Nachrichten",
-    "beschr": " Holstein Kiel beim KSC: KSV-Trainer Mitch Kniat lobt seine Abwehr &nbsp;&nbsp; Kieler Nachrichten ",
-    "zeit": "2026-12-03T16:07"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "2ea1f7248a",
-  "schluessel": "karlsruhe|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Gemeinsam führen“: KSC-Trainer Senft nimmt Kapitän Wanitzek mit in die Pflicht",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbzFUT3VkeGRKVnNKa3ZnNUdwQUVVMlJLZ25LNjZERXNTYUJBMUotQXVSUEdiU3hCb01jT0xFMVQ1QTB0TDdEQ3kxTkVsOURXZThtQnItSkNkdkdVVGN1UUR0SVZibHczWWhRT01haDV5Q1JWS3FPeFkxaGhIU21vY1BBV0lPelVPXy1LVTZMT2k1NFlab1dUN21n?oc=5",
-    "aid": "3668817157",
-    "titel": "„Gemeinsam führen“: KSC-Trainer Senft nimmt Kapitän Wanitzek mit in die Pflicht",
-    "quelle": "Badische Neueste Nachrichten",
-    "beschr": " „Gemeinsam führen“: KSC-Trainer Senft nimmt Kapitän Wanitzek mit in die Pflicht &nbsp;&nbsp; Badische Neueste Nachrichten ",
-    "zeit": "2026-12-03T15:11"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "0e61349f38",
-    "titel": "KSC-Trainer Senft sieht Handlungsbedarf in der Offensive",
-    "datum": "20.11.",
-    "stufe": "sonstiges",
-    "summary": "KSC-Trainer Maximilian Senft sieht im Winter offensiven Handlungsbedarf, Moritz Broschinski kehrt erst im Januar zurück. Louey Ben Farhat ist wegen Rückenproblemen für das Spiel gegen Osnabrück fraglich, zudem steht die Freiburger Option an."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "6f27ae995d",
-  "schluessel": "bochum|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Wieder eine gute Leistung: Worauf der VfL Bochum nun aufbauen will",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQktzWm0wOTRydV9lUGhvWF9uamtEcGJyZzBEN1plbzZ2Q2hvQkRZdUxMQjltY01DY2M3YzE5RWl0MUxVdF9OQklfN1VQWDY0SFp0cVJ4TDlpalVSWGNDdVd1d2loUnYzeE4wVGZXMUM0bW5DSHpZcnhjUXNrakh3djVjWHQ2Tkp1cEFESm5rR2RXSFhxelFSVlRYa0lyT1BWWUVRak1JbFA2dmtfTFM2a3Iwdmd2Ymx2SW8zc2ZRLTg?oc=5",
-    "aid": "1d812c37bd",
-    "titel": "Wieder eine gute Leistung: Worauf der VfL Bochum nun aufbauen will",
-    "quelle": "WAZ",
-    "beschr": " Wieder eine gute Leistung: Worauf der VfL Bochum nun aufbauen will &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-03T16:48"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "092ea95ec4",
-    "titel": "Bochum will im Pokal gegen Augsburg die nächste Überraschung",
-    "datum": "01.12.",
-    "stufe": "sonstiges",
-    "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
-   },
-   {
-    "id": "1440adca65",
-    "titel": "Bochum vor Darmstadt: Hofmann trifft gerne gegen die Lilien",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Vor dem Heimspiel gegen Darmstadt am 27. November rückt Bochums Stürmer Philipp Hofmann in den Fokus, der gegen die Lilien zehnmal traf. Bochum hat die Liga-Bestwerte in der Defensive nach der Pause, aber nur elf Saisontore."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "5487698c05",
-  "schluessel": "bochum|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "DFB-Pokal - VfL Bochum 1 - 2 Augsburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU01qY3RyWWRhUl9TRDkwa3ppRGl0emJ2eTRRTGswa254Ty10bndEN1ZVZXYzbDhaQVBwTmdxMWMzRURCLUZaQTNMWDVsLXBmZS1rV19hWmlrR0pEUWpfbEFBV1RVLUc2Mlp5RHZsdFpZdzA3TzA0Q24wR25QTlhBZw?oc=5",
-    "aid": "26058e7437",
-    "titel": "DFB-Pokal - VfL Bochum 1 - 2 Augsburg",
-    "quelle": "OneFootball",
-    "beschr": " DFB-Pokal - VfL Bochum 1 - 2 Augsburg &nbsp;&nbsp; OneFootball ",
-    "zeit": "2026-12-03T16:10"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-03T18:01",
-  "archiv": [
-   {
-    "id": "092ea95ec4",
-    "titel": "Bochum will im Pokal gegen Augsburg die nächste Überraschung",
-    "datum": "01.12.",
-    "stufe": "sonstiges",
-    "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "5ca78de89f",
   "schluessel": "bochum|sonstiges",
   "person": "",
@@ -457,7 +26,7 @@
   "status": "n",
   "erstmals": "2026-12-03T21:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "91f3216294",
@@ -499,6 +68,323 @@
     "datum": "25.11.",
     "stufe": "sonstiges",
     "summary": "Holstein Kiel empfängt am Samstag den 1. FC Kaiserslautern und braucht nach drei Niederlagen in Folge dringend Punkte. Der FCK steht mit 14 Punkten mehr auf Rang fünf und hat die stärkste Defensive der Begegnung."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "36fffaeb73",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Der FCN braucht mehr Gier bei den Standards - \"sonst wird's schwer\"",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/der-fcn-braucht-mehr-gier-bei-den-standards-sonst-wird-s-schwer-1277315/artikel#omrss",
+    "aid": "bbbce35482",
+    "titel": "Der FCN braucht mehr Gier bei den Standards - \"sonst wird's schwer\"",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Obwohl sich im Trainingsalltag des 1. FC Nürnberg viel um das Verhalten bei Standards dreht und damit die dafür notwendigen Mechanismen eigentlich sitzen müssten, bleiben die ruhenden Bälle die Achillesferse des Aufstiegsaspiranten.",
+    "zeit": "2026-12-03T21:09"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "e690dec940",
+  "schluessel": "dresden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "2. Bundesliga: Dynamo Dresden nach Pokalaus zurück im Liga-Alltag",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdmtUSmFXZi1RLTZHWDRkcnVDaWxLN0VxWDFCeGx1NEs5eUR6UUpMRTZIY0FnOHJGaDZQdXFxRnkyUTNjcXpMU0NmZTBvYzFGaU85NU1pQjFtMFI1cVgtZzVuRnlpY21FVzFGaE5BYWxPN2dRUHdtczE2NnRFeWV6SzJ3eXZadFN4bm9jM0dyZjdEX3YwRVY4eGdGdlpUbVRWcExxVVc5OHNnRGo1SElUU1JNakxkMmw1ZkRNcGRURGNXbGdtZDJQX1huNlZmM0VTYjkxT3NtM25mVXZUYmlGUk1INWJ4Ym5ENjBoenJtVE9aRGFwTFpxNlNiUUg3ZXQ3aHMxRWxOM0dXLVZOdDBWTzFDNk5ac3VfVDdFaWk1OFU?oc=5",
+    "aid": "70d504a1b6",
+    "titel": "2. Bundesliga: Dynamo Dresden nach Pokalaus zurück im Liga-Alltag",
+    "quelle": "ARD Mediathek",
+    "beschr": " 2. Bundesliga: Dynamo Dresden nach Pokalaus zurück im Liga-Alltag &nbsp;&nbsp; ARD Mediathek ",
+    "zeit": "2026-12-03T23:22"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [
+   {
+    "id": "77b4f4fb6d",
+    "titel": "Dynamo Dresden reagiert mit „großer Verwunderung“ auf Polizeieinsatz",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden zeigt sich überrascht vom großen Polizeieinsatz nach dem 2:1 gegen St. Pauli, über den der Klub vorab nicht informiert wurde. Geschäftsführer Stephan Zimmermann zweifelt die Verhältnismäßigkeit an, andere Fanlager solidarisieren sich."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "0a0321a626",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg",
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Magdeburgs MacNulty will auch gegen Ex-Klub Wolfsburg jubeln",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUllkN2EwaHAycy1CbktIU1puQXlTZG9KVXlqNW90dTZjSGxpcHlYWElpdDBTUERmZ1IySU5BSWVNbVl0TVVSR1BPOFJ1NnJ4blctZmh2WkJvUEE2a0RCaGJBZC1nSUFfNk02RnhfSk4zbUlTdUduNEtLV2FKQmxPUHBTSzUtNDljRXdNdUVfczhYT3hBX3pzVnA5dDRsOEU5SDhjbHFpVVFhVm44eUxnQ1Z5WHVPY2c4VGZFcWlhWHUtUm8?oc=5",
+    "aid": "b979408970",
+    "titel": "Magdeburgs MacNulty will auch gegen Ex-Klub Wolfsburg jubeln",
+    "quelle": "MDR.de",
+    "beschr": " Magdeburgs MacNulty will auch gegen Ex-Klub Wolfsburg jubeln &nbsp;&nbsp; MDR.de ",
+    "zeit": "2026-12-03T21:45"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [
+   {
+    "id": "2bdf1abde0",
+    "titel": "Magdeburg in Topform: FCM reist als Tabellenzweiter nach Wolfsburg",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "10ceab23b4",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "KSC-Trainer Senft zeigt Verständnis für Wanitzek-Kritik: „Die Zusammenarbeit ist was für mich zählt“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb1UyV2tQYlFFbVR4MDZvWndOUU1IaE5mb0k3T1RUeU9tS0tRczBQalFMRUZmUWNheWVkYnNvdEJ0WDRzVjEyZDZYSUZvTEcyMnd0ZDRrNC1wRzVvbDBSczJjZVBjaU9NTUE2UG9xRUFsQTljT1V0aVJJT3dBLTU1SjRiT0VjWVJaLW5hSmpXRWVRYUVxc2xTeVRscXI2TVIxRUdUNGFzOV9QdnBUSU1BZXBoSFMxdmRuZER2VDBzWGM2aEJYbVlaQzh3Q3BSMVZpWjZyOWhiZw?oc=5",
+    "aid": "c4183e6cf8",
+    "titel": "KSC-Trainer Senft zeigt Verständnis für Wanitzek-Kritik: „Die Zusammenarbeit ist was für mich zählt“",
+    "quelle": "ka-news",
+    "beschr": " KSC-Trainer Senft zeigt Verständnis für Wanitzek-Kritik: „Die Zusammenarbeit ist was für mich zählt“ &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-04T05:02"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "d85f9cd5e1",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg",
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "1. FC Nürnberg: Kurioser Zufall gegen den VfL Bochum, worauf Spielmacher Justvan hofft",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT0JDdFdjOE5SN1Z4em12akxyenlnOHZCZFBPU0JaQ0loRURwc3ZmVGJRN1piUWFKdXdrNlRDSnZjM3AzTmtZd0s2cTJKd1Bkc1BSZnVFbkwtd0czeUJzVmlIRjdIRWVUOGdoanNveTlFWlpkTmRWNW12YTNyc2FBZ01tRHd6ZVJYLTVNaDEtTjhmQy1Za1hJczN1ZHdoTlhPTWQ2dDVmbUF0RDBmYWdqVlNwakpYLW9rWjA4ZkdLZUMyZXFWeWZRWjZtUUh2UUwzUWZXX2hUc0NyYUk?oc=5",
+    "aid": "37184933a2",
+    "titel": "1. FC Nürnberg: Kurioser Zufall gegen den VfL Bochum, worauf Spielmacher Justvan hofft",
+    "quelle": "RevierSport online",
+    "beschr": " 1. FC Nürnberg: Kurioser Zufall gegen den VfL Bochum, worauf Spielmacher Justvan hofft &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-03T20:57"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "05fb0ed40c",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FCN - Bundesligisten wollen Klose-Talent: Nürnberg-Poker um Porstner",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzBYSFEzTHh4SXNXd1Qyanoybk9Ta0JkMURCRGRrTUVkN1BrWVJPVWk5QUktNlcyLTNIakVhNVBYa04yLUs3UHdNT0tsckhacElxdUNmcThyekIwV0hpdHY1VExxY1k2YjlUek1aRjdvUFRUN3R5Yi1LbWdDM1lxWnFkNTE1R1dScWxHVE54NWdLTzN4bzZ1M3NJOUNOQWlmMlA3bXZReHA5RDRVdzByU1ZQVVloYnY2cndLQVBuU2Rzc2Ny?oc=5",
+    "aid": "c1c6d6ab4b",
+    "titel": "FCN - Bundesligisten wollen Klose-Talent: Nürnberg-Poker um Porstner",
+    "quelle": "BILD",
+    "beschr": " FCN - Bundesligisten wollen Klose-Talent: Nürnberg-Poker um Porstner &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-03T18:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [
+   {
+    "id": "f343be17a6",
+    "titel": "Nürnbergs Porstner: „In dieser Liga hilft nicht immer Tiki-Taka“",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Eric Porstner fordert nach dem 1:2 gegen Braunschweig mehr Robustheit und Einsatz. Der Club holte in den letzten sechs Spielen nur acht Punkte und spielt am Freitag in Heidenheim."
+   },
+   {
+    "id": "b9fb86902c",
+    "titel": "Scobel glaubt an Nürnberger Aufstiegschance: „Gut genug“",
+    "datum": "19.11.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Piet Scobel hält sein Team für gut genug, das Niveau zu halten und oben mitzuspielen. Der 21-Jährige hat bisher sechs Tore und eine Vorlage erzielt, Nürnberg ist nach elf Spieltagen Zweiter."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "d682d4f6b6",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Nürnberg erwägt vorzeitiges Leih-Aus: Mikayil Faye spielt unter Klose kaum eine Rolle",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeFpGMlV4a2JUbU9tLUcwZE04VWh6QWhlYjhzYWp4bWFORlNDMWlFYU44dVhqNmluZ0w5c3ctMkVKUWlPS2cxTi0tSGRvTXhfRXBJTFBIaXRGTjdJLVlzUnVkS1p1eWE4QzlBNG1rc1JGcGZpa2RiSDNleDYzU1pIYXJTelk4VWZGUmxKaW9QVm5uN1l5WEc5NTY2MlRCLUxFSTdxZGttVUVwcm82Rm1fdUNSYmNKSTNqcm5WQ0hyOGfSAcYBQVVfeXFMTlpmY0lvUVNnS2xkcW1FODRoTkdhWTFPQkt1bWpGenh0WFFDMVM2YmVaT1k0RXc3d1ZIRXlLUGx3WjU3X0swX3cybF95S3BsNDJjaHYycnNEYnh2N053MGlPdm41N2lDTm5CNDlNVkFEcFJHQUdqbkZHNlB6UG05bUdSSHZQcmJsNjJ3U3ZmOEc1T2xKMEpteDdrOS01QjMwR0F0UW80djhJekV2OW5zQkdTdFJ3MGdGeklkVjFfSG1JZkdDUzB3?oc=5",
+    "aid": "13aff2de51",
+    "titel": "Nürnberg erwägt vorzeitiges Leih-Aus: Mikayil Faye spielt unter Klose kaum eine Rolle",
+    "quelle": "Tribuna.com",
+    "beschr": " Nürnberg erwägt vorzeitiges Leih-Aus: Mikayil Faye spielt unter Klose kaum eine Rolle &nbsp;&nbsp; Tribuna.com ",
+    "zeit": "2026-12-03T12:32"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [
+   {
+    "id": "f343be17a6",
+    "titel": "Nürnbergs Porstner: „In dieser Liga hilft nicht immer Tiki-Taka“",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Eric Porstner fordert nach dem 1:2 gegen Braunschweig mehr Robustheit und Einsatz. Der Club holte in den letzten sechs Spielen nur acht Punkte und spielt am Freitag in Heidenheim."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "32d1dd6cfb",
+  "schluessel": "bielefeld|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Intensiver Fight um Punkte! Das erwartet Dynamo in Bielefeld",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDN2MVlfMTlwckRlS3JIQmo5SnhuVzdzT0cwUHh5YzY3RjlYRm5RcWxvRXhhamhXLXB4RW1GOWhEMWRtcXVFTUdwOGdIUXRYUzdvOUREbHdQVTZrV3Vfd0s3cXdVNXoySzdpNEEzakRjOGhpT1J3LUplak11cDRQZ3FiclR3c1d4UTZ1ZkFsNGkxYkl6UFRmcVc1b2VvYWRPNFFCSVRmRGUzYjdCMVd2aU5pWm5xaGtraXFKU1VTSjk1Z21mZFEw?oc=5",
+    "aid": "be72463db8",
+    "titel": "Intensiver Fight um Punkte! Das erwartet Dynamo in Bielefeld",
+    "quelle": "TAG24",
+    "beschr": " Intensiver Fight um Punkte! Das erwartet Dynamo in Bielefeld &nbsp;&nbsp; TAG24 ",
+    "zeit": "2026-12-04T05:42"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "3f0466c105",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Fußball-Bundesliga: VfL Wolfsburg versinkt im Chaos",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekI4STJYWlJTQzJsWnlXblVXNDFXR0ZHVk80czRGQnEyQ3FiQlkwcUhzeTZyNThkbTBYOG9wY0dyQWY1SXhtams3Nm14MmtQOEhka2ptYTRhaWd6NUtuNkJLcGFpaWNXNFRPSWNUYThKN25HTkRUd0RUaXhTSTA3MkFmZFNzdzVuOHhTQWtaOWFvSXRlVjM5bDZIVWdMSTg2QWN1NGhkdXhtelJXREQ5aFBOWHpPYUlr?oc=5",
+    "aid": "8578845110",
+    "titel": "Fußball-Bundesliga: VfL Wolfsburg versinkt im Chaos",
+    "quelle": "NDR.de",
+    "beschr": " Fußball-Bundesliga: VfL Wolfsburg versinkt im Chaos &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-03T23:22"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-04T06:01",
+  "archiv": [
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   },
+   {
+    "id": "2bdf1abde0",
+    "titel": "Magdeburg in Topform: FCM reist als Tabellenzweiter nach Wolfsburg",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
    }
   ],
   "versuche": 1
