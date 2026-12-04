@@ -3034,5 +3034,71 @@
     },
     "published_at": "2026-12-04T17:41:29.217164",
     "source": "BILD"
+  },
+  {
+    "id": "70be011327",
+    "generated_title": "FC Ingolstadt trennt sich von Video-Analyst Yannick Schmidt",
+    "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10d2R4WE1OMWR4UVN6bUJIbzMtd1RkQ0NtMmQzb2x5RmJVS1Q3Z0haWFFvMWdGRE9iYU9xTU1GeXFVMXE4UDlLVmRReHZfR001YWJ1Y3FEOGhiY1FPdDkzcTNjd1Nwems?oc=5",
+    "fingerprint": {
+      "event_type": "news",
+      "main_club": "Ingolstadt",
+      "event_stage": "sonstiges",
+      "main_teams": [
+        "Ingolstadt"
+      ],
+      "main_players": [],
+      "summary": "Der FC Ingolstadt 04 und Video-Analyst Yannick Schmidt haben ihre Zusammenarbeit nach fast sieben Jahren beendet. Die Aufgaben werden im Trainerteam aufgeteilt, eine Nachbesetzung ist nicht vorgesehen.",
+      "one_sentence_summary": "Der FC Ingolstadt 04 und Video-Analyst Yannick Schmidt haben ihre Zusammenarbeit nach fast sieben Jahren beendet.",
+      "schluessel": "ingolstadt|sonstiges"
+    },
+    "published_at": "2026-12-04T22:51:04.153316",
+    "source": "FC Ingolstadt 04"
+  },
+  {
+    "id": "40a7444f1e",
+    "generated_title": "Fortuna Köln verpflichtet vereinslosen Torhüter Max Schreiber",
+    "original_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFpXZFZGNTVBNXZlbjRXX1l6RkRoRlZMTGRyR09XNVhnZGxQbnowbUN6UmNCNTZxWDMtYjRSZVFpQzQtd3FRYnZYMUVXR1NHSnR0bll5cUdjNnktNXBPQWpjTFRaNjBFaFdaNmdyTHZTZ1RIckhPR2hVc2o5Z0pBMVNINjZXUXVmM19ybF92LWRyUzkzNkZGMjJQZVBfV1o5ajk2NXZKVzAtVktIQ0xxRm9udDh2UzdMVXVXcXhwa1liU2dKZ3d0bDJiWEhKYk5IM1E?oc=5",
+    "fingerprint": {
+      "event_type": "transfer",
+      "main_club": "Fortuna Köln",
+      "event_stage": "vollzogen",
+      "main_teams": [
+        "Fortuna Köln"
+      ],
+      "main_players": [
+        "Max Schreiber",
+        "Lennart Winkler",
+        "Lennart Stollenwerk"
+      ],
+      "summary": "Fortuna Köln verpflichtet den vereinslosen Torhüter Max Schreiber, nachdem Lennart Winkler krank und Lennart Stollenwerk am Knie verletzt ist. Schreiber trainierte zuvor mehrfach bei den Kölnern mit.",
+      "one_sentence_summary": "Fortuna Köln verpflichtet den vereinslosen Torhüter Max Schreiber, nachdem Lennart Winkler krank und Lennart Stollenwerk am Knie verletzt ist.",
+      "schluessel": "max schreiber|transfer"
+    },
+    "published_at": "2026-12-04T22:51:04.193797",
+    "source": "Transfermarkt"
+  },
+  {
+    "id": "bed0380184",
+    "generated_title": "Duisburg schlägt Mannheim 3:1 und übernimmt die Tabellenspitze",
+    "original_url": "https://www.sport1.de/news/fussball/3-liga/2026/12/3-liga-duisburg-vorerst-wieder-tabellenfuehrer",
+    "fingerprint": {
+      "event_type": "news",
+      "main_club": "Duisburg",
+      "event_stage": "spielbericht",
+      "main_teams": [
+        "Duisburg",
+        "Mannheim"
+      ],
+      "main_players": [
+        "Lex-Tyger Lobinger",
+        "Florian Krüger",
+        "Peter Remmert"
+      ],
+      "summary": "Der MSV Duisburg schlägt Waldhof Mannheim 3:1 und übernimmt mit 38 Punkten vorerst die Tabellenspitze. Viktoria Köln kann am Samstag in Würzburg wieder vorbeiziehen.",
+      "one_sentence_summary": "Der MSV Duisburg schlägt Waldhof Mannheim 3:1 und übernimmt mit 38 Punkten vorerst die Tabellenspitze.",
+      "schluessel": "lex-tyger lobinger|spiel"
+    },
+    "published_at": "2026-12-04T22:51:04.234108",
+    "source": "SPORT1"
   }
 ]
