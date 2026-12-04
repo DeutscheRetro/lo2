@@ -1,0 +1,399 @@
+2026-12-04 17:35:12,280 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-04 17:35:12,280 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-04 17:35:12,280 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-04 17:35:12,280 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-04 17:35:12,281 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-04 17:35:22,905 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-04 17:35:22,911 INFO URL-Cache geladen: 8212 bekannte URLs (letzte 30 Tage)
+2026-12-04 17:35:22,911 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-04 17:35:22,911 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-04 17:35:23,146 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-04 17:35:23,146 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-04 17:35:23,146 INFO S3 keyword miss: "Kompass", 22/5- oder 1-2-5-Modell: Wie würdest du auf dem D
+2026-12-04 17:35:23,148 INFO Feed: https://www.sport.de/rss/news/
+2026-12-04 17:35:23,412 INFO Feed: https://www.11freunde.de/feed
+2026-12-04 17:35:24,639 INFO S2 blacklist: Was am Wochenende wichtig wird
+2026-12-04 17:35:24,640 INFO S3 keyword miss: Die schönsten Bilder des großen Sócrates: Der, der den Ton a
+2026-12-04 17:35:24,641 INFO S3 keyword miss: Panini-Papa
+2026-12-04 17:35:24,642 INFO S3 keyword miss: Lewandowski, Choupo-Moting oder Tresoldi: Wen holen die Baye
+2026-12-04 17:35:24,643 INFO S3 keyword miss: Bundesliga stimmt über 50+1 ab: Die Ausnahmen protestieren
+2026-12-04 17:35:24,644 INFO S3 keyword miss: Warum singen wir eigentlich beim Fußball?
+2026-12-04 17:35:24,645 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:25,573 INFO S2 blacklist: Fortuna Düsseldorf gegen SV Wehen Wiesbaden live im TV und S
+2026-12-04 17:35:25,575 INFO S2 blacklist: Hier läuft MSV Duisburg gegen Waldhof Mannheim heute live im
+2026-12-04 17:35:25,577 INFO S3 keyword miss: Expertentipp zum 16. Spieltag mit Yasin Zor
+2026-12-04 17:35:25,583 INFO S2 blacklist: 3. Liga 2026/27: Termine und Spielplan der 19. Saison
+2026-12-04 17:35:25,585 INFO S3 keyword miss: Unser HFC geht mutig ins Schlüsselspiel gegen Erfurt
+2026-12-04 17:35:25,585 INFO S2 blacklist: Fortuna Köln gegen Hansa Rostock live im TV und Stream: Hier
+2026-12-04 17:35:25,588 INFO S3 keyword miss: Steht der nächste Umbruch an?: Welche Fortuna-Verträge im So
+2026-12-04 17:35:25,589 INFO S2 blacklist: Drittligist mit Auswärtsspiel im eigenen Stadion
+2026-12-04 17:35:25,589 INFO S2 blacklist: Übertragung der 3. Liga 26/27: Welche Spiele laufen im Free-
+2026-12-04 17:35:25,590 INFO S3 keyword miss: Aufstiegsreform jetzt!
+2026-12-04 17:35:25,592 INFO S3 keyword miss: Kracher in Liga 3: Traditionsklubs mit Flutlicht-Hit – Tabel
+2026-12-04 17:35:25,592 INFO S2 blacklist: RWE-Spiel in Meppen im Free-TV! So sehen Sie die 3. Liga liv
+2026-12-04 17:35:25,594 INFO S2 blacklist: Fortuna Köln vs. Hansa Rostock: Übertragung live im TV und S
+2026-12-04 17:35:25,596 INFO S3 keyword miss: Handball-3. Liga: TSV Wolfschlugen erwartet starken Aufsteig
+2026-12-04 17:35:25,599 INFO S2 blacklist: Meppen gegen RW Essen: Wo läuft das Spiel live im TV und Liv
+2026-12-04 17:35:25,600 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:25,862 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:26,188 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:26,615 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:26,862 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:27,199 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:27,483 INFO S3 keyword miss: Dezemberprogramm am Saarbrücker Osthafen
+2026-12-04 17:35:27,485 INFO S3 keyword miss: Obdachlose Seniorin am Bahnhof attackiert und schwer verletz
+2026-12-04 17:35:27,485 INFO S2 kein BL-Klub im Titel: Darmstadt 98 erreicht Viertelfinale im DFB-Pokal
+2026-12-04 17:35:27,487 INFO S3 keyword miss: Bedeutende Jahresabschlüsse
+2026-12-04 17:35:27,488 INFO S2 blacklist: Nachwuchs: Vorrunden-Abschluss für U19 und U17
+2026-12-04 17:35:27,488 INFO S2 kein BL-Klub im Titel: FC Bayern spricht mit Güther
+2026-12-04 17:35:27,490 INFO S3 keyword miss: FC Homburg empfängt SGV Freiberg zum Jahresabschluss
+2026-12-04 17:35:27,491 INFO S3 keyword miss: Öffentlichkeitsfahndung 17-Jährige vermisst: Polizei sucht E
+2026-12-04 17:35:27,493 INFO S3 keyword miss: L 326 in Eiweiler: Ampeln regeln den Verkehr an wechselnden 
+2026-12-04 17:35:27,494 INFO S2 kein BL-Klub im Titel: Fußball News: Trainer-Debüt bei Union - Gladbach zu Gast in 
+2026-12-04 17:35:27,495 INFO S2 blacklist: SV Waldhof Mannheim: Was Fans vor dem Duell mit MSV Duisburg
+2026-12-04 17:35:27,495 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:27,797 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:28,070 INFO S2 Liveticker übersprungen: Liveticker am Samstag: SC Verl empfängt FC Ingolstadt im Kre
+2026-12-04 17:35:28,071 INFO S2 blacklist: U19 gegen Ingolstadt: Siegen & hoffen beim Finale um die Mei
+2026-12-04 17:35:28,072 INFO S3 keyword miss: Neue Softwarelösung für die Sponsoring-Vermarktung
+2026-12-04 17:35:28,075 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:28,351 INFO S3 keyword miss: Nicht nur wegen der Bouchama-Sperre: Bewegung im Fortuna-Mit
+2026-12-04 17:35:28,353 INFO S3 keyword miss: „Sehe keine Notwendigkeit“: Langeneke legt sich auf Torwart-
+2026-12-04 17:35:28,354 INFO S2 Liveticker übersprungen: Endspiel für Schalkes U19! Das Vorrundenfinale in Düsseldorf
+2026-12-04 17:35:28,354 INFO S2 kein BL-Klub im Titel: „Außergewöhnlich gute Technik“: Gladbachs U23 profitiert imm
+2026-12-04 17:35:28,356 INFO S3 keyword miss: „Neuss ist nicht nur meine Geburts-, sondern meine Heimatsta
+2026-12-04 17:35:28,357 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:28,618 INFO S3 keyword miss: Kleefisch tippt Spieltag 13: "Wie ein Eichhörnchen Punkte sa
+2026-12-04 17:35:28,619 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:28,864 INFO S3 keyword miss: FCM Schwerin möchte sich im Kellerduell gegen Stendal etwas 
+2026-12-04 17:35:28,867 INFO S3 keyword miss: Sie hat Höhenangst – und läuft trotzdem 140 Kilometer über d
+2026-12-04 17:35:28,869 INFO S3 keyword miss: Zwillinge geboren, Krise auf dem Platz: Kapitän Eglseder wil
+2026-12-04 17:35:28,871 INFO S3 keyword miss: Neubrandenburger Paralympics-Siegerin startet künftig für Br
+2026-12-04 17:35:28,871 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:29,113 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:29,403 INFO S2 blacklist: „Muss auch an die Spieler denken“ – MSV-Trainer Hirsch äußer
+2026-12-04 17:35:29,405 INFO S3 keyword miss: Stadionchef Mainka berichtet über Sicherheitsprobleme der Sc
+2026-12-04 17:35:29,407 INFO S3 keyword miss: Türkgücü München: Spielerboykott, Trainer und Hauptsponsor w
+2026-12-04 17:35:29,412 INFO S3 keyword miss: Weihnachtsmarkt und Rudelsingen im Wedaustadion
+2026-12-04 17:35:29,414 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:29,711 INFO S3 keyword miss: Die Schiedsrichter-Ansetzungen am 16. Spieltag
+2026-12-04 17:35:29,713 INFO S3 keyword miss: Der Drittliga-Abstiegskampf wird zum Problem für die Regiona
+2026-12-04 17:35:29,713 INFO S2 blacklist: Oberliga-Experten-Tipp mit Christian Nolte
+2026-12-04 17:35:29,714 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:30,001 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:30,237 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:30,482 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:30,772 INFO S2 blacklist: Spielstatistik | SV Meppen - VfL Bochum | 13. Spieltag | 2. 
+2026-12-04 17:35:30,775 INFO S3 keyword miss: Regionalliga-Reform: „Einmaliger Tabu-Bruch!“ Traditionsklub
+2026-12-04 17:35:30,777 INFO S2 blacklist: Letzter Spieltag vor der Winterpause in der Oberliga: Spitze
+2026-12-04 17:35:30,777 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:31,058 INFO S3 keyword miss: Adventsbasar an der Grundschule: Weihnachtsfreude in der gan
+2026-12-04 17:35:31,060 INFO S3 keyword miss: Fußball-Regionalliga Südwest: Eintracht Trier: Reifeprüfung 
+2026-12-04 17:35:31,062 INFO S3 keyword miss: J.Verlaat: Statistiken zu Toren, Vorlagen und Einsätzen nach
+2026-12-04 17:35:31,067 INFO S3 keyword miss: Adventskonzert in Seckenheim: Chormusik, Orgel und gemeinsam
+2026-12-04 17:35:31,068 INFO S2 blacklist: Handball-EM 2026: Schockmoment bei Handball-EM: Kette löst s
+2026-12-04 17:35:31,068 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:31,298 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:31,525 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:31,763 INFO S3 keyword miss: Hannovers Sportfahrplan: Das sind die Termine für das erste 
+2026-12-04 17:35:31,763 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:32,009 INFO S3 keyword miss: Tobias Werner: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-12-04 17:35:32,010 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:32,373 INFO S3 keyword miss: Ehemalige Spieler des SV Bayer rocken Junioren-Nationalmanns
+2026-12-04 17:35:32,375 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-04 17:35:32,629 INFO S3 keyword miss: Die Fußball-DNA der Cannones
+2026-12-04 17:35:32,630 INFO S2 kein BL-Klub im Titel: Revierderby zur Wiedergutmachung - S04 und BVB unter Druck
+2026-12-04 17:35:32,632 INFO S3 keyword miss: Bundesliga: Nach Pokal-Rausch: Eintracht will Erfolgswelle w
+2026-12-04 17:35:32,633 INFO S3 keyword miss: Fußball-Bundesliga: Ballzauberer El Khannouss: Für mehr Spaß
+2026-12-04 17:35:32,634 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-04 17:35:32,837 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-04 17:35:33,057 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-04 17:35:33,255 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-04 17:35:33,463 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-04 17:35:33,667 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-04 17:35:33,876 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-04 17:35:34,085 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-04 17:35:34,281 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-04 17:35:34,477 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-04 17:35:34,679 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-04 17:35:35,048 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-04 17:35:35,246 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-04 17:35:35,452 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-04 17:35:35,744 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-04 17:35:35,956 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-04 17:35:36,154 INFO Eingelesen: 129 Schlagzeilen nach den Gratis-Filtern
+2026-12-04 17:35:36,260 INFO S5 Randthema: Ticketinfos SG Sonnenhof Großaspach | Faninfos | Nachrichten | Aktuell
+2026-12-04 17:35:36,262 INFO S5 Randthema: Pop-up-Store in der Kö-Galerie: Fortuna- statt DEG-Logo - NHL irritier
+2026-12-04 17:35:36,264 INFO S5 Sammelartikel: Kreis Gütersloh kompakt: Kompromiss in Verl, Unfall in Rietberg, teure
+2026-12-04 17:35:36,264 INFO S5 Randthema: Drei Chöre bringen lateinamerikanische Weihnachtsmusik nach Mannheim
+2026-12-04 17:35:36,264 INFO S5 Randthema: Gewinnspiel: Das Phantom der Oper im Rosengarten Mannheim
+2026-12-04 17:35:36,265 INFO S5: 123 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 26 warten
+2026-12-04 17:39:03,087 INFO S6 aussortiert (prio_1): 3. Liga: Viren-Alarm in Hansa-Kabine! Jetzt gilt Faust statt Handschla
+2026-12-04 17:39:03,087 INFO S6 aussortiert (prio_0): MSV Duisburg gegen Waldhof Mannheim heute live: Wer überträgt das Frei
+2026-12-04 17:39:03,087 INFO S6 aussortiert (doppelt): 3. Liga - Saarbrücken verpflichtet Innenverteidiger Atom - Sport - SZ.
+2026-12-04 17:39:03,087 INFO S6 aussortiert (prio_0): SV Meppen gegen Rot-Weiß Essen – Tipp, Prognose & Quoten am 05.12.2026
+2026-12-04 17:39:03,087 INFO S6 aussortiert (prio_1): Unverhofft kommt oft | Profis | Nachrichten | Aktuell
+2026-12-04 17:39:03,087 INFO S6 aussortiert (prio_0): Alemannia Aachen gegen Havelse – Tipp, Prognose & Quoten am 06.12.2026
+2026-12-04 17:39:03,087 INFO S6 aussortiert (prio_0): Livestream - 3. Liga: Würzburger Kickers gegen Viktoria Köln
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_1): SV Meppen: Die ungewöhnliche Trainer-Karriere von Lucas Beniermann
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): Volleyball 3. Liga: TV Baden ist beim VV Humann Essen II zu Gast
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): SC Verl gegen Ingolstadt: Live-Stream, TV-Sender und Anstoßzeit in der
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): VfB Stuttgart II gegen Großaspach live: TV-Sender, Livestream und Anst
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): Würzburger Kickers vs. Viktoria Köln: TV-Sender, Live-Stream und Ansto
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): Fortuna Düsseldorf gegen Wehen Wiesbaden live: TV-Sender, Livestream u
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_1): 1. FC Saarbrücken veröffentlicht Faninfos zum Auswärtsspiel
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): Spielinfo | Dynamo Dresden - 1. FC Saarbrücken : | KW01 | Fußball-Vere
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): Pfefferspray-Verdacht an Schule in Saarbrücken: 39 Personen untersucht
+2026-12-04 17:39:03,088 INFO S6 aussortiert (doppelt): Großeinsatz in Saarbrücken: 39 Menschen untersucht
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): 1. Rollstuhl-Tischtennis Bundesliga: Borussias Weltmeister reisen nach
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): TSG 1899 Hoffenheim II - 1. FC Saarbrücken im Live-Stream und TV: Der 
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): 1899 Hoffenheim II - 1. FC Saarbrücken Tipp & beste Quoten | 06.12.202
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): SV Wehen Wiesbaden vs Alemannia Aachen Ergebnis (3:0): Aufstellungen &
+2026-12-04 17:39:03,088 INFO S6 aussortiert (prio_0): Spektakel im Mittelrhein-Duell: Viktoria Köln zerlegt Aachens Defensiv
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Fast abgestiegen, nun im Spitzenspiel: Burtscheid fordert Lammersdorf 
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): SG Sonnenhof Grossaspach gegen Alemannia Aachen – 3. Liga
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Alemannia Aachen - TSV Havelse Tipp & beste Quoten | 06.12.2026
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Zahlen, bitte! Statistiken aus der Saison des FC Ingolstadt – und ein 
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Aufstellung | FC Ingolstadt 04 - Bayern München 0:1 | 11. Spieltag | U
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): FC Ingolstadt 04 gegen Fortuna Köln – 3. Liga
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): In Ingolstadt kommt Carina Wüst ihrem großen Ziel einen Schritt näher
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Würzburger Kickers gegen FC Ingolstadt 04 – 3. Liga
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): FC Viktoria Köln gegen Fortuna Düsseldorf – 3. Liga
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_1): Rot-Weiss Essen: 8900 Karten für Düsseldorf verkauft, kommt noch ein K
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Fortuna & DEG wollen zuhause punkten
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): „Trägt Fortuna immer noch im Herzen“: U23 der Düsseldorfer hofft auf B
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Gerezgiher läuft allen davon: Düsseldorf gewinnt hitziges Derby gegen 
+2026-12-04 17:39:03,089 INFO S6 aussortiert (prio_0): Fortuna Düsseldorf gegen Rot-Weiß Essen – 3. Liga
+2026-12-04 17:39:03,089 INFO S6 aussortiert (doppelt): Fortuna Köln: Personal-Not im Kasten – Ex-MSV-Torwart kommt
+2026-12-04 17:39:03,090 INFO S6 aussortiert (doppelt): Offiziell: Zwei Keeper fallen aus – Fortuna Köln holt Schreiber
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): Fatkic, Voglsammer und ein überragender Krauß: Rostock schlägt dezimie
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): Hansa Rostock gegen Verl – 3. Liga
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_1): SSV Jahn Regensburg: Das neue Jahrbuch 2026 ist da
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): 14-Jähriger wechselt zu Jahn Regensburg – und die ganze Familie zieht 
+2026-12-04 17:39:03,090 INFO S6 aussortiert (doppelt): Jahn-Trainer Sascha Hildmann trifft auf seinen Ex-Verein Preußen Münst
+2026-12-04 17:39:03,090 INFO S6 aussortiert (doppelt): SC Preußen: Schulze-Marmelings Chef-Premiere ausgerechnet gegen Hildma
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): Doppelpack gegen den FC Bayern: Jugend des SSV Jahn ist am Wochenende 
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): Jahn Regensburg - 1. FC Magdeburg | Spielerstatistik | 1. Runde | DFB-
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): SG Sonnenhof Grossaspach gegen SSV Jahn Regensburg – 3. Liga
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): SSV Jahn Regensburg - SC Preußen Münster im Live-Stream und TV: Die Re
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_1): MSV Duisburg: Rasen-Dilemma wie „versteckte Kamera“ – der Stadionchef 
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_1): MSV Duisburg-Talk „Streifendienst 1902“
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): MSV Duisburg spielt gegen Mannheim
+2026-12-04 17:39:03,090 INFO S6 aussortiert (prio_0): Duell mit Vorgeschichte: Für den VfR Warbeyen wird der MSV Duisburg zu
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): MSV Duisburg will Rot-Weiss Essen zum Hinrundenabschluss ärgern
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): MSV Duisburg - SV Waldhof Mannheim
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): MSV live: Duisburg bereit für Flutlicht-Duell gegen Waldhof Mannheim
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): RWO: Derby gegen MSV Duisburg - „Wollen uns gutes Gefühl für die Winte
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): Vonne Hafenstraße - der RWE-Talk: Folgen in der Übersicht
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): MSV Duisburg gegen Waldhof Mannheim – 3. Liga
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): SV Meppen gegen MSV Duisburg – 3. Liga
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): Letztes Heimspiel des Jahres: TSG Sprockhövel erwartet „Wundertüte“ Pr
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): Preußen Münster gegen SV Wehen – 3. Liga
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): Verl gegen Havelse – 3. Liga
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): SV Meppen gegen Rot-Weiss Essen
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): 16. Spieltag: SV Meppen - Rot-Weiss Essen - Rot-Weiss Essen - Forum | 
+2026-12-04 17:39:03,091 INFO S6 aussortiert (prio_0): Pressekonferenz vor SV Meppen | 16. Spieltag | #immeRWEiter #nurderrwe
+2026-12-04 17:39:03,091 INFO S6 aussortiert (doppelt): RWE vor Meppen: Warum ein Wutausbruch im Training Koschinat besonders 
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): Wiedersehen mit Aufstiegsheld der Profis: Rot-Weiss Essen II gastiert 
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): Nach Überfall auf Schalke-Fan: Gefängnisstrafe für RWE-Ultra reduziert
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): Gästefans | FC Erzgebirge Aue – SC Verl (12.04.2026) 1:1
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): SC Verl II: Schnelle Chance zur Rehabilitierung in Aplerbeck
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_1): 3. Liga live: Wer zeigt VfB Stuttgart II gegen Aufsteiger Sonnenhof Gr
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): Heeslingen vor Meppen II: Matern warnt – und hofft aufs Wetterwunder
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): SV Waldhof Mannheim vs Hoffenheim II Ergebnis (4:1): Aufstellungen & S
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): 250 Meter Mauer: Jüdischer Friedhof in Mannheim wird instand gesetzt
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): SV Wehen Wiesbaden blickt auf 100 Jahre Vereinsgeschichte
+2026-12-04 17:39:03,092 INFO S6 aussortiert (doppelt): Hoffenheim II gegen FC Saarbrücken – 3. Liga
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): TSV Havelse – TSG Hoffenheim II: Tipp, Statistik & Vergleich
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_1): Fortuna Köln gegen Hansa Rostock live: So seht ihr das Drittliga-Duell
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_1): No-Name-Truppe auf Aufstiegskurs: Tormaschine und Talenteförderer – wi
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_0): SV Wehen gegen FC Viktoria Köln – 3. Liga
+2026-12-04 17:39:03,092 INFO S6 aussortiert (prio_1): ▶️ Würzburger Kickers vs Viktoria Köln Livestream, Tipp » Schau dir je
+2026-12-04 17:39:03,093 INFO S6 aussortiert (prio_1): Fortuna Düsseldorf gegen Wehen Wiesbaden heute live: So seht ihr das D
+2026-12-04 17:39:07,247 INFO S6.5 schon berichtet (Regensburg gegen Münster: Zwei Teams im Tabel): Die Preußen in Bayern: Ein Debüt beim SSV Jahn Regensburg
+2026-12-04 17:39:07,492 INFO S7 kein Volltext (too_short_75_words): Fortuna Köln verpflichtet vereinslosen Torhüter Schreiber – 
+2026-12-04 17:39:07,675 INFO S7 Ersatzquellen für "Fortuna Köln verpflichtet vereinslosen Torhüter Sc": 0 passende Treffer
+2026-12-04 17:39:07,675 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fortuna Köln verpflichtet vereinslosen Torhüter Schreiber – 
+2026-12-04 17:39:12,307 INFO S6.5 schon berichtet (Hansa Rostock vor Köln-Spiel: Krankheitswelle): Fortuna Köln gegen Hansa Rostock: Breitenreiter zurück, Dopp
+2026-12-04 17:39:13,996 INFO S7 kein Volltext (seite_zu_alt): MSV Duisburg vorerst wieder Drittliga-Tabellenführer
+2026-12-04 17:39:14,238 INFO S7 Ersatzquellen für "MSV Duisburg vorerst wieder Drittliga-Tabellenführ": 0 passende Treffer
+2026-12-04 17:39:14,238 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): MSV Duisburg vorerst wieder Drittliga-Tabellenführer
+2026-12-04 17:39:14,441 INFO S7 Ersatzquellen für "Giannikis suspendiert Sontheimer: "Keiner ist größ": 0 passende Treffer
+2026-12-04 17:39:14,441 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Giannikis suspendiert Sontheimer: "Keiner ist größer als die
+2026-12-04 17:39:16,531 INFO S7 schreiben (Prio 3, 1 Quellen): Überraschende Suspendierung beim 1. FC Saarbrücken – dieser 
+2026-12-04 17:39:23,008 INFO   Kandidat: Saarbrücken suspendiert Sontheimer für das Spiel in Hoffenhe
+2026-12-04 17:39:26,738 INFO S7 schreiben (Prio 3, 1 Quellen): Wie stellt Langeneke auf?: Nach Heintz-Verletzung – die mögl
+2026-12-04 17:39:35,504 INFO   Kandidat: Fortuna ohne Heintz: Bornschein rückt gegen Wiesbaden wohl i
+2026-12-04 17:39:36,308 INFO S7 kein Volltext (too_short_37_words): Marek Janssen vor seiner Rückkehr nach Meppen: „Rechne nicht
+2026-12-04 17:39:36,518 INFO S7 Ersatzquellen für "Marek Janssen vor seiner Rückkehr nach Meppen: „Re": 0 passende Treffer
+2026-12-04 17:39:36,518 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Marek Janssen vor seiner Rückkehr nach Meppen: „Rechne nicht
+2026-12-04 17:39:36,742 INFO S7 Ersatzquellen für "Erneut verletzt: Fortuna-Sorgenkind Heintz verpass": 0 passende Treffer
+2026-12-04 17:39:36,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Erneut verletzt: Fortuna-Sorgenkind Heintz verpasst nicht nu
+2026-12-04 17:39:37,130 INFO S7 kein Volltext (too_short_75_words): Fortuna Düsseldorf: Routinier fällt aus, Langeneke warnt vor
+2026-12-04 17:39:37,373 INFO S7 Ersatzquellen für "Fortuna Düsseldorf: Routinier fällt aus, Langeneke": 0 passende Treffer
+2026-12-04 17:39:37,373 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fortuna Düsseldorf: Routinier fällt aus, Langeneke warnt vor
+2026-12-04 17:39:37,629 INFO S7 Ersatzquellen für ""Suchen schon seit Sommer": Ex-U-19-Nationalspiele": 1 passende Treffer
+2026-12-04 17:39:37,918 INFO S7 kein Volltext (too_short_8_words): "Suchen schon seit Sommer": Ex-U-19-Nationalspieler Atom unt
+2026-12-04 17:39:37,918 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): "Suchen schon seit Sommer": Ex-U-19-Nationalspieler Atom unt
+2026-12-04 17:39:38,380 INFO S7 Ersatzquellen für "Aufstellung | Alemannia Aachen - TSV Havelse : | 1": 0 passende Treffer
+2026-12-04 17:39:38,380 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Aufstellung | Alemannia Aachen - TSV Havelse : | 16. Spielta
+2026-12-04 17:39:38,841 INFO S7 Ersatzquellen für "Aufstellung | SC Verl - FC Ingolstadt 04 : | 16. S": 0 passende Treffer
+2026-12-04 17:39:38,841 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Aufstellung | SC Verl - FC Ingolstadt 04 : | 16. Spieltag | 
+2026-12-04 17:39:40,985 INFO S7 kein Volltext (seite_zu_alt): Alemannia Aachen gegen Hoffenheim II – 3. Liga
+2026-12-04 17:39:43,078 INFO S7 kein Volltext (seite_zu_alt): Alemannia Aachen gegen Havelse – 3. Liga
+2026-12-04 17:39:43,393 INFO S7 Ersatzquellen für "Alemannia Aachen gegen Hoffenheim II – 3. Liga": 0 passende Treffer
+2026-12-04 17:39:43,393 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Alemannia Aachen gegen Hoffenheim II – 3. Liga
+2026-12-04 17:39:43,722 INFO S7 kein Volltext (too_short_8_words): Auswärtsspiel zu Hause: Siegt Großaspach erstmals in der Fre
+2026-12-04 17:39:43,929 INFO S7 Ersatzquellen für "Auswärtsspiel zu Hause: Siegt Großaspach erstmals ": 0 passende Treffer
+2026-12-04 17:39:43,929 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Auswärtsspiel zu Hause: Siegt Großaspach erstmals in der Fre
+2026-12-04 17:39:46,892 INFO S6.5 schon berichtet (Würzburg fordert Tabellenführer Viktoria Köln): Fußball: 3. Liga: So wollen die Würzburger Kickers Spitzenre
+2026-12-04 17:39:49,649 INFO S6.5 schon berichtet (Meppen empfängt formstarke Essener: RWE will ): "Optimismus ist angesagt": RWE will seinen Lauf im Emsland n
+2026-12-04 17:39:50,184 INFO S7 kein Volltext (too_short_31_words): Rot-Weiss Essen: Für einen Hoffnungsträger der Essener Höhen
+2026-12-04 17:39:50,384 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Für einen Hoffnungsträger der Ess": 0 passende Treffer
+2026-12-04 17:39:50,384 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Für einen Hoffnungsträger der Essener Höhen
+2026-12-04 17:39:50,836 INFO S7 kein Volltext (too_short_37_words): Rot-Weiss Essen: Engelmann spricht über RWE-Zeit, Janssen un
+2026-12-04 17:39:51,156 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Engelmann spricht über RWE-Zeit, ": 0 passende Treffer
+2026-12-04 17:39:51,156 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Engelmann spricht über RWE-Zeit, Janssen un
+2026-12-04 17:39:53,726 INFO S6.5 schon berichtet (Würzburg fordert Tabellenführer Viktoria Köln): Fußball: Würzburger Kickers wollen den Tabellenführer ärgern
+2026-12-04 17:39:57,483 INFO S6.5 schon berichtet (Aachen gegen Havelse: Sonntagabendspiel nur b): Selimbegovic vor Havelse: "Wird das schwierigste Spiel der S
+2026-12-04 17:40:02,035 INFO S6.5 schon berichtet (Regensburg gegen Münster: Zwei Teams im Tabel): Aachen träumt vom Aufstieg, Münster kämpft gegen den Absturz
+2026-12-04 17:40:02,547 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-04 17:40:02,790 INFO S7 Ersatzquellen für "Jahn Regensburg gegen Preußen Münster: Hildmann tr": 0 passende Treffer
+2026-12-04 17:40:02,790 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Jahn Regensburg gegen Preußen Münster: Hildmann trifft auf s
+2026-12-04 17:40:04,394 INFO S7 kein Volltext (too_short_63_words): Premiere für Schulze-Marmeling: Die Preußen-PK vor dem Regen
+2026-12-04 17:40:04,581 INFO S7 Ersatzquellen für "Premiere für Schulze-Marmeling: Die Preußen-PK vor": 0 passende Treffer
+2026-12-04 17:40:04,581 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Premiere für Schulze-Marmeling: Die Preußen-PK vor dem Regen
+2026-12-04 17:40:07,687 INFO S6.5 schon berichtet (Regensburg gegen Münster: Zwei Teams im Tabel): Besonderes Spiel für Sascha Hildmann: Für den SSV Jahn geht 
+2026-12-04 17:40:07,901 INFO S7 Ersatzquellen für "Essens Spätzünder Janssen: Vom Bürokaufmann zum Pr": 0 passende Treffer
+2026-12-04 17:40:07,901 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Essens Spätzünder Janssen: Vom Bürokaufmann zum Profi-Torjäg
+2026-12-04 17:40:08,441 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-04 17:40:08,682 INFO S7 Ersatzquellen für "SV Wehen Wiesbaden vor Gastspiel bei Fortuna Düsse": 0 passende Treffer
+2026-12-04 17:40:08,682 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): SV Wehen Wiesbaden vor Gastspiel bei Fortuna Düsseldorf
+2026-12-04 17:40:09,919 INFO S7 schreiben (Prio 2, 1 Quellen): SV Waldhof Mannheim reist zu heimstarkem Tabellenzweiten
+2026-12-04 17:40:16,336 INFO   Kandidat: Mannheim gastiert beim heimstarken Tabellenzweiten Duisburg
+2026-12-04 17:40:16,547 INFO S7 kein Volltext (too_short_75_words): Rot-Weiss Essen: Koschinat lässt Stürmerfrage offen, das zei
+2026-12-04 17:40:16,770 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Koschinat lässt Stürmerfrage offe": 0 passende Treffer
+2026-12-04 17:40:16,770 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Koschinat lässt Stürmerfrage offen, das zei
+2026-12-04 17:40:17,353 INFO S7 kein Volltext (seite_zu_alt): Fortuna Düsseldorf: So ist die Lage vor dem Heimspiel gegen 
+2026-12-04 17:40:17,604 INFO S7 Ersatzquellen für "Fortuna Düsseldorf: So ist die Lage vor dem Heimsp": 0 passende Treffer
+2026-12-04 17:40:17,604 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fortuna Düsseldorf: So ist die Lage vor dem Heimspiel gegen 
+2026-12-04 17:40:21,345 INFO S6.5 schon berichtet (Fortuna ohne Heintz: Bornschein rückt gegen W): Fortuna empfängt Wiesbaden
+2026-12-04 17:40:21,599 INFO S7 kein Volltext (too_short_75_words): Rot-Weiss Essen: Koschinat freut sich über "ausgewogenen Kad
+2026-12-04 17:40:21,809 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Koschinat freut sich über "ausgew": 0 passende Treffer
+2026-12-04 17:40:21,809 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Koschinat freut sich über "ausgewogenen Kad
+2026-12-04 17:40:23,598 INFO S7 kein Volltext (seite_zu_alt): SSV Jahn Regensburg gegen Preußen Münster – 3. Liga
+2026-12-04 17:40:23,846 INFO S7 Ersatzquellen für "SSV Jahn Regensburg gegen Preußen Münster – 3. Lig": 4 passende Treffer
+2026-12-04 17:40:27,790 INFO S7 kein Volltext (likely_paywall): SSV Jahn Regensburg - SC Preußen Münster im Live-Stream und 
+2026-12-04 17:40:27,791 INFO S7 Ersatzquelle liefert Text (345 Wörter, 2 Quellen): SSV Jahn Regensburg gegen Preußen Münster – 3. Liga
+2026-12-04 17:40:29,527 INFO S6.5 schon berichtet (Regensburg gegen Münster: Zwei Teams im Tabel): SSV Jahn Regensburg gegen Preußen Münster – 3. Liga
+2026-12-04 17:40:29,981 INFO S7 kein Volltext (too_short_74_words): Alemannia empfängt den Tabellenletzten
+2026-12-04 17:40:30,167 INFO S7 Ersatzquellen für "Alemannia empfängt den Tabellenletzten": 0 passende Treffer
+2026-12-04 17:40:30,167 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Alemannia empfängt den Tabellenletzten
+2026-12-04 17:40:31,390 INFO S7 kein Volltext (low_unique_content_ratio): MSV Duisburg: Vor dem Duell gegen SV Waldhof Mannheim - Die 
+2026-12-04 17:40:31,682 INFO S7 Ersatzquellen für "MSV Duisburg: Vor dem Duell gegen SV Waldhof Mannh": 1 passende Treffer
+2026-12-04 17:40:32,923 INFO S7 kein Volltext (low_unique_content_ratio): SV Waldhof Mannheim: Was Fans vor dem Duell mit MSV Duisburg
+2026-12-04 17:40:32,923 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): MSV Duisburg: Vor dem Duell gegen SV Waldhof Mannheim - Die 
+2026-12-04 17:40:34,010 INFO S7 kein Volltext (likely_paywall): Fußball heute 3. Liga: MSV Duisburg gegen Waldhof Mannheim l
+2026-12-04 17:40:34,338 INFO S7 Ersatzquellen für "Fußball heute 3. Liga: MSV Duisburg gegen Waldhof ": 2 passende Treffer
+2026-12-04 17:40:35,336 INFO S7 kein Volltext (seite_zu_alt): MSV Duisburg gegen Waldhof Mannheim – 3. Liga
+2026-12-04 17:40:35,590 INFO S7 Ersatzquelle liefert Text (243 Wörter, 1 Quellen): Fußball heute 3. Liga: MSV Duisburg gegen Waldhof Mannheim l
+2026-12-04 17:40:37,380 INFO S6.5 schon berichtet (Mannheim gastiert beim heimstarken Tabellenzw): Fußball heute 3. Liga: MSV Duisburg gegen Waldhof Mannheim l
+2026-12-04 17:40:38,518 INFO S7 kein Volltext (too_short_21_words): Meppen-Trainer Beniermann: Mit langem Atem in den Profifußba
+2026-12-04 17:40:38,764 INFO S7 Ersatzquellen für "Meppen-Trainer Beniermann: Mit langem Atem in den ": 0 passende Treffer
+2026-12-04 17:40:38,764 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Meppen-Trainer Beniermann: Mit langem Atem in den Profifußba
+2026-12-04 17:40:41,182 INFO S7 schreiben (Prio 2, 1 Quellen): Hansa Rostock: Kommt die Kogge spät im Jahr richtig in Fahrt
+2026-12-04 17:40:51,029 INFO S7.6 doppelt (Hansa Rostock vor Köln-Spiel: Krankheitswelle trif): Hansa vor Fortuna Köln: Breitenreiter plagen Krank
+2026-12-04 17:40:51,589 INFO S7 kein Volltext (too_short_36_words): Rot-Weiss Essen: Pikantes Vertragsdetail bei Viktoria Kölns 
+2026-12-04 17:40:51,793 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Pikantes Vertragsdetail bei Vikto": 0 passende Treffer
+2026-12-04 17:40:51,793 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Pikantes Vertragsdetail bei Viktoria Kölns 
+2026-12-04 17:40:52,094 INFO S7 kein Volltext (too_short_75_words): SV Meppen: Simon Engelmann über Marek Janssen, die RWE-Aufst
+2026-12-04 17:40:52,340 INFO S7 Ersatzquellen für "SV Meppen: Simon Engelmann über Marek Janssen, die": 0 passende Treffer
+2026-12-04 17:40:52,340 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): SV Meppen: Simon Engelmann über Marek Janssen, die RWE-Aufst
+2026-12-04 17:40:52,541 INFO S7 kein Volltext (too_short_75_words): SV Meppen: Viktoria, MSV und RWE nicht zu schlagen? SVM-Trai
+2026-12-04 17:40:52,761 INFO S7 Ersatzquellen für "SV Meppen: Viktoria, MSV und RWE nicht zu schlagen": 0 passende Treffer
+2026-12-04 17:40:52,761 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): SV Meppen: Viktoria, MSV und RWE nicht zu schlagen? SVM-Trai
+2026-12-04 17:40:57,209 INFO S7 schreiben (Prio 2, 1 Quellen): Fortuna Düsseldorf: Neue Bosse entscheiden über Weg in der 3
+2026-12-04 17:41:05,015 INFO   Kandidat: Fortuna: Neuer Aufsichtsrat muss über Winter-Budget entschei
+2026-12-04 17:41:08,549 INFO S6.5 schon berichtet (Fortuna Köln vor Hansa Rostock: Abstiegskampf): Fortuna Köln gegen Hansa Rostock: Aufstellung, Tipp & Statis
+2026-12-04 17:41:08,839 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-04 17:41:09,096 INFO S7 Ersatzquellen für "Schiri-Hammer bei Hansa Rostock: Kein Drittligist ": 0 passende Treffer
+2026-12-04 17:41:09,096 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Schiri-Hammer bei Hansa Rostock: Kein Drittligist wird öfter
+2026-12-04 17:41:11,878 INFO S6.5 schon berichtet (Verl will gegen Ingolstadt die Sieglosserie b): SC Verl gegen FC Ingolstadt 04: Aufstellung, Tipp & Statisti
+2026-12-04 17:41:12,100 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Waldhof Mannheim historisch vorn, doch jetzt ist de
+2026-12-04 17:41:12,563 INFO S7 Ersatzquellen für "3. Liga: Waldhof Mannheim historisch vorn, doch je": 0 passende Treffer
+2026-12-04 17:41:12,563 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 3. Liga: Waldhof Mannheim historisch vorn, doch jetzt ist de
+2026-12-04 17:41:12,947 INFO S7 Ersatzquellen für "Abiamas Blitzstart: Essener Minimalisten schlagen ": 0 passende Treffer
+2026-12-04 17:41:12,947 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Abiamas Blitzstart: Essener Minimalisten schlagen wieder zu
+2026-12-04 17:41:13,187 WARNING discarding data: None
+2026-12-04 17:41:13,188 INFO S7 kein Volltext (trafilatura_returned_empty): Angeschlagenes Schlusslicht am Tivoli: Woran es bei Havelse 
+2026-12-04 17:41:13,403 INFO S7 Ersatzquellen für "Angeschlagenes Schlusslicht am Tivoli: Woran es be": 0 passende Treffer
+2026-12-04 17:41:13,403 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Angeschlagenes Schlusslicht am Tivoli: Woran es bei Havelse 
+2026-12-04 17:41:14,005 INFO S7 Ersatzquellen für "Spielstatistik | VfL Bochum - SC Verl | KW46 | Fuß": 0 passende Treffer
+2026-12-04 17:41:14,006 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Spielstatistik | VfL Bochum - SC Verl | KW46 | Fußball-Verei
+2026-12-04 17:41:14,230 INFO S7 Ersatzquellen für "Formstarker Voglsammer sehnt den Flow herbei": 0 passende Treffer
+2026-12-04 17:41:14,230 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Formstarker Voglsammer sehnt den Flow herbei
+2026-12-04 17:41:14,973 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-04 17:41:14,974 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-04 17:41:14,974 ERROR empty HTML tree: None
+2026-12-04 17:41:14,974 WARNING discarding data: None
+2026-12-04 17:41:14,975 INFO S7 kein Volltext (trafilatura_returned_empty): Havelse vs SC Fortuna Köln Ergebnis (1:3): Aufstellungen & S
+2026-12-04 17:41:15,421 INFO S7 Ersatzquellen für "Havelse vs SC Fortuna Köln Ergebnis (1:3): Aufstel": 0 passende Treffer
+2026-12-04 17:41:15,421 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Havelse vs SC Fortuna Köln Ergebnis (1:3): Aufstellungen & S
+2026-12-04 17:41:16,038 INFO S7 kein Volltext (too_short_32_words): MSV-Vorschau
+2026-12-04 17:41:16,239 INFO S7 Ersatzquellen für "MSV-Vorschau": 0 passende Treffer
+2026-12-04 17:41:16,239 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): MSV-Vorschau
+2026-12-04 17:41:16,654 INFO S7 Ersatzquellen für "Aufstellung | FC Ingolstadt 04 - Wacker Innsbruck ": 0 passende Treffer
+2026-12-04 17:41:16,654 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Aufstellung | FC Ingolstadt 04 - Wacker Innsbruck 3:1 | KW46
+2026-12-04 17:41:17,458 INFO S7 kein Volltext (too_short_70_words): Spiel beim Ex-Verein des Trainers: Die Wölfe Würzburg haben 
+2026-12-04 17:41:17,660 INFO S7 Ersatzquellen für "Spiel beim Ex-Verein des Trainers: Die Wölfe Würzb": 0 passende Treffer
+2026-12-04 17:41:17,660 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Spiel beim Ex-Verein des Trainers: Die Wölfe Würzburg haben 
+2026-12-04 17:41:18,292 INFO S7 kein Volltext (too_short_8_words): Hansa Rostock spielt nach Plan: Was noch fehlt für den erseh
+2026-12-04 17:41:18,515 INFO S7 Ersatzquellen für "Hansa Rostock spielt nach Plan: Was noch fehlt für": 0 passende Treffer
+2026-12-04 17:41:18,515 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hansa Rostock spielt nach Plan: Was noch fehlt für den erseh
+2026-12-04 17:41:19,902 WARNING discarding data: None
+2026-12-04 17:41:19,903 INFO S7 kein Volltext (trafilatura_returned_empty): Würzburger Kickers – Wir freuen uns auf den Spitzenreiter
+2026-12-04 17:41:20,082 INFO S7 Ersatzquellen für "Würzburger Kickers – Wir freuen uns auf den Spitze": 0 passende Treffer
+2026-12-04 17:41:20,082 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Würzburger Kickers – Wir freuen uns auf den Spitzenreiter
+2026-12-04 17:41:21,031 INFO S7 kein Volltext (too_short_34_words): Fortuna Düsseldorf vor Heimspiel gegen Wiesbaden – „Umstände
+2026-12-04 17:41:21,267 INFO S7 Ersatzquellen für "Fortuna Düsseldorf vor Heimspiel gegen Wiesbaden –": 0 passende Treffer
+2026-12-04 17:41:21,268 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fortuna Düsseldorf vor Heimspiel gegen Wiesbaden – „Umstände
+2026-12-04 17:41:21,964 INFO S7 kein Volltext (too_short_37_words): Vor RWE-Wiedersehen – was Engelmann bei Janssen beeindruckt:
+2026-12-04 17:41:22,183 INFO S7 Ersatzquellen für "Vor RWE-Wiedersehen – was Engelmann bei Janssen be": 0 passende Treffer
+2026-12-04 17:41:22,183 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Vor RWE-Wiedersehen – was Engelmann bei Janssen beeindruckt:
+2026-12-04 17:41:23,236 INFO S7 kein Volltext (too_short_57_words): SC Verl will gegen Ingolstadt die Räume clever nutzen
+2026-12-04 17:41:23,472 INFO S7 Ersatzquellen für "SC Verl will gegen Ingolstadt die Räume clever nut": 0 passende Treffer
+2026-12-04 17:41:23,473 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SC Verl will gegen Ingolstadt die Räume clever nutzen
+2026-12-04 17:41:23,713 INFO S7 kein Volltext (too_short_75_words): SV Meppen: Beniermann freut sich auf Janssen-Wiedersehen, "a
+2026-12-04 17:41:23,968 INFO S7 Ersatzquellen für "SV Meppen: Beniermann freut sich auf Janssen-Wiede": 0 passende Treffer
+2026-12-04 17:41:23,968 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Meppen: Beniermann freut sich auf Janssen-Wiedersehen, "a
+2026-12-04 17:41:24,183 INFO S7 kein Volltext (too_short_75_words): SV Meppen: Engelmann über emotionale RWE-Vergangenheit, den 
+2026-12-04 17:41:24,398 INFO S7 Ersatzquellen für "SV Meppen: Engelmann über emotionale RWE-Vergangen": 0 passende Treffer
+2026-12-04 17:41:24,398 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Meppen: Engelmann über emotionale RWE-Vergangenheit, den 
+2026-12-04 17:41:25,291 INFO S7 kein Volltext (too_short_73_words): Fußball: 3. Liga: Das Phänomen Viktoria Köln: Die Würzburger
+2026-12-04 17:41:25,530 INFO S7 Ersatzquellen für "Fußball: 3. Liga: Das Phänomen Viktoria Köln: Die ": 0 passende Treffer
+2026-12-04 17:41:25,530 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fußball: 3. Liga: Das Phänomen Viktoria Köln: Die Würzburger
+2026-12-04 17:41:26,011 INFO S7 kein Volltext (too_short_32_words): RWE: Warum der SV Meppen für Essen zum Stolperstein werden k
+2026-12-04 17:41:26,238 INFO S7 Ersatzquellen für "RWE: Warum der SV Meppen für Essen zum Stolperstei": 0 passende Treffer
+2026-12-04 17:41:26,238 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): RWE: Warum der SV Meppen für Essen zum Stolperstein werden k
+2026-12-04 17:41:26,605 INFO S7 Ersatzquellen für "Nach 2:0-Führung: Passive Düsseldorfer verlieren i": 0 passende Treffer
+2026-12-04 17:41:26,605 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Nach 2:0-Führung: Passive Düsseldorfer verlieren in Ingolsta
+2026-12-04 17:41:26,821 INFO S7 kein Volltext (too_short_75_words): Waldhof Mannheim: Ein Ex-Zebra und ein alter MSV-Schreck – m
+2026-12-04 17:41:27,010 INFO S7 Ersatzquellen für "Waldhof Mannheim: Ein Ex-Zebra und ein alter MSV-S": 0 passende Treffer
+2026-12-04 17:41:27,010 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Waldhof Mannheim: Ein Ex-Zebra und ein alter MSV-Schreck – m
+2026-12-04 17:41:27,890 INFO S7 kein Volltext (too_short_61_words): Torflaute beim SC Verl: Seit Stürmer Tim Heike nicht mehr tr
+2026-12-04 17:41:28,105 INFO S7 Ersatzquellen für "Torflaute beim SC Verl: Seit Stürmer Tim Heike nic": 0 passende Treffer
+2026-12-04 17:41:28,105 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Torflaute beim SC Verl: Seit Stürmer Tim Heike nicht mehr tr
+2026-12-04 17:41:28,522 INFO S7 Ersatzquellen für "Serien gerissen: Fortuna sendet gegen Meppen ein L": 0 passende Treffer
+2026-12-04 17:41:28,522 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Serien gerissen: Fortuna sendet gegen Meppen ein Lebenszeich
+2026-12-04 17:41:28,525 INFO FinalCheck SKIP: saarbrücken/{'patrick sontheimer', 'argirios giannikis'} stage=ausfall bereits in Archiv
+2026-12-04 17:41:28,525 INFO FinalCheck SKIP: düsseldorf/{'lukas bornschein', 'dominique heintz', 'elias arden'} stage=kader bereits in Archiv
+2026-12-04 17:41:28,526 INFO S9.5 FinalCheck: 2/4 durch
+2026-12-04 17:41:29,179 INFO Veröffentlicht: Mannheim gastiert beim heimstarken Tabellenzweiten Duisburg
+2026-12-04 17:41:29,220 INFO Veröffentlicht: Fortuna: Neuer Aufsichtsrat muss über Winter-Budget entschei
+2026-12-04 17:41:29,223 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-04 17:41:29,225 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 2× 0.000 $, dublette (abo) 19× 0.000 $, schreiben (abo) 5× 0.000 $
+2026-12-04 17:41:29,225 INFO 🎫 Abo-Verbrauch: 66,888 Tokens rein (davon Cache gelesen 5,704), 35,308 raus, API-Gegenwert 0.43 $ | konferenz 2×: 9,646/28,093, dublette 19×: 22,744/1,282, schreiben 5×: 34,498/5,933
+2026-12-04 17:41:29,230 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-04 17:41:29,230 INFO URL-Cache gespeichert: 8424 URLs
+2026-12-04 17:41:29,230 INFO === Fertig. 2 neue Artikel. feed.json: 136 ===
+2026-12-04 17:41:29,230 INFO Stats: {"ts": "20261204_1735", "ingested": 212, "s2_pre_filter": 30, "s3_relevance": 43, "s4_dedup_early": 0, "gesammelt": 129, "geschichten_neu": 123, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 82, "s7_geschrieben": 5, "s7_verworfen": 14, "s5_fulltext_fail": 49, "s8_qa_rejected": 2, "published": 2, "s5_randthema": 5, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 2, "usd": 0.0}, "dublette (abo)": {"anzahl": 19, "usd": 0.0}, "schreiben (abo)": {"anzahl": 5, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 2, "ein": 3835, "cache_schreiben": 5811, "cache_lesen": 0, "aus": 28093, "api_wert_usd": 0.156}, "dublette": {"aufrufe": 19, "ein": 38, "cache_schreiben": 22706, "cache_lesen": 0, "aus": 1282, "api_wert_usd": 0.1038}, "schreiben": {"aufrufe": 5, "ein": 10, "cache_schreiben": 28784, "cache_lesen": 5704, "aus": 5933, "api_wert_usd": 0.175}}}}
