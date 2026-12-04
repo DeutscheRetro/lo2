@@ -1,5 +1,226 @@
 [
   {
+    "id": "9210352210",
+    "titel": "FCK vor Fürth: Lieberknecht fordert „Nüchternheit und Klarheit“",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "04.12.2026 18:08",
+    "wappen_url": "logos/kaiserslautern.png",
+    "vereine": [
+      "Fürth",
+      "Kaiserslautern"
+    ],
+    "anriss": "Der 1. FC Kaiserslautern empfängt am Samstag, 5. Dezember, um 13 Uhr die SpVgg Fürth. Trainer Torsten Lieberknecht fordert von seiner Mannschaft nach zwei sieglosen Ligaspielen und dem Pokal-Aus gegen den SC Freiburg wieder „Nüchternheit und Klarheit“. Sky überträgt die Partie. Die Pfälzer wollen mit",
+    "spielerstatus": [
+      {
+        "spieler": "Sahin",
+        "klub": "Kaiserslautern",
+        "status": "faellt_aus",
+        "grund": "Zerrung aus dem Pokalspiel"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Kaiserslautern",
+    "pfad": "artikel/fck-vor-fuerth-lieberknecht-fordert-nuechternheit-und-klarheit-9210352210.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Lieberknecht recht mit seiner Forderung nach „Nüchternheit und Klarheit“?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "aedbd39bda",
+    "titel": "Darmstadt will Pokal-Schwung gegen Braunschweig nutzen",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "04.12.2026 18:08",
+    "wappen_url": "logos/darmstadt.png",
+    "vereine": [
+      "Braunschweig",
+      "Darmstadt"
+    ],
+    "anriss": "Darmstadts Trainer Florian Kohfeldt will den Schwung aus dem 2:1-Pokalerfolg in Gladbach in die Liga mitnehmen. Der SV 98 steht damit erstmals seit Jahrzehnten im Viertelfinale. Am Sonntag (13.30 Uhr) empfangen die Lilien Eintracht Braunschweig am Böllenfalltor. „Das war ein großes Ding für unseren Verein.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Darmstadt",
+    "pfad": "artikel/darmstadt-will-pokal-schwung-gegen-braunschweig-nutzen-aedbd39bda.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Kohfeldt recht: Ist Darmstadts Auswärtsschwäche in der Liga Zufall?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "aa3cda99a1",
+    "titel": "Cottbus gegen Osnabrück: Kellerduell mit zwei sieglosen Teams",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "04.12.2026 18:08",
+    "wappen_url": "logos/cottbus.png",
+    "vereine": [
+      "Cottbus",
+      "Osnabrück"
+    ],
+    "anriss": "Der FC Energie Cottbus empfängt am Freitag um 18.30 Uhr den VfL Osnabrück zum Kellerduell der 2. Bundesliga. Der Tabellenletzte trifft auf den Tabellen-14., ein Punkt trennt beide Klubs. Sky Sport überträgt die Partie live, im Stream läuft sie bei WOW und über Sky Go.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Cottbus",
+    "pfad": "artikel/cottbus-gegen-osnabrueck-kellerduell-mit-zwei-sieglosen-teams-aa3cda99a1.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "3f6c624bed",
+    "titel": "Hertha: Schuler fällt mit Knieverletzung bis auf Weiteres aus",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "04.12.2026 18:07",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha"
+    ],
+    "anriss": "Herthas Stürmer Luca Schuler fällt wegen einer Knieverletzung bis auf Weiteres aus. Der 27-Jährige zog sich die Verletzung im Training zu, wie der Klub auf der Pressekonferenz mitteilte. Trainer Stefan Leitl rechnet mit einer längeren Pause, eine Prognose konnte er aber nicht abgeben. „Es wird",
+    "spielerstatus": [
+      {
+        "spieler": "Schuler",
+        "klub": "Hertha",
+        "status": "faellt_aus",
+        "grund": "Knieverletzung im Training"
+      },
+      {
+        "spieler": "Nilsson",
+        "klub": "Hertha",
+        "status": "spielt",
+        "grund": "nach muskulären Problemen wieder fit"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-schuler-faellt-mit-knieverletzung-bis-auf-weiteres-aus-3f6c624bed.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "8b9d543bce",
+    "titel": "Heidenheim bei St. Pauli: Mainka droht auszufallen, Breunig wird operiert",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "04.12.2026 18:07",
+    "wappen_url": "logos/heidenheim.png",
+    "vereine": [
+      "Heidenheim",
+      "St. Pauli"
+    ],
+    "anriss": "Der 1. FC Heidenheim muss im Auswärtsspiel beim FC St. Pauli am Sonntag (13:30 Uhr) womöglich auf Kapitän Patrick Mainka verzichten. Der Abwehrchef war laut Trainer Frank Schmidt unter der Woche krank, genau wie Christian Conteh. Sicher fehlt Angreifer Maximilian Breunig. „Da müssen wir morgen",
+    "spielerstatus": [
+      {
+        "spieler": "Mainka",
+        "klub": "Heidenheim",
+        "status": "fraglich",
+        "grund": "krank unter der Woche"
+      },
+      {
+        "spieler": "Conteh",
+        "klub": "Heidenheim",
+        "status": "fraglich",
+        "grund": "krank unter der Woche"
+      },
+      {
+        "spieler": "Breunig",
+        "klub": "Heidenheim",
+        "status": "faellt_aus",
+        "grund": "schwere Knieverletzung, Operation"
+      },
+      {
+        "spieler": "Kaufmann",
+        "klub": "Heidenheim",
+        "status": "fraglich",
+        "grund": "Wadenverletzung"
+      },
+      {
+        "spieler": "Föhrenbach",
+        "klub": "Heidenheim",
+        "status": "faellt_aus",
+        "grund": "langfristige Verletzung"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Heidenheim",
+    "pfad": "artikel/heidenheim-bei-st-pauli-mainka-droht-auszufallen-breunig-wird-operiert-8b9d543bce.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "f41a367e9c",
+    "titel": "Wolfsburg ohne Glatzel und Souza im Topspiel gegen Magdeburg",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "04.12.2026 18:06",
+    "wappen_url": "logos/wolfsburg.png",
+    "vereine": [
+      "Magdeburg",
+      "Wolfsburg"
+    ],
+    "anriss": "Der VfL Wolfsburg muss im Topspiel gegen den Tabellenzweiten 1. FC Magdeburg auf Torjäger Robert Glatzel verzichten. Trainer Tobias Strobl bestätigte am Freitag auf der Pressekonferenz, dass der Stürmer am Sonntag (13.30 Uhr) keine Option ist. Zudem fehlt der Gelb-gesperrte Mittelfeldmann Vinicius Souza. „Bobby ist",
+    "spielerstatus": [
+      {
+        "spieler": "Glatzel",
+        "klub": "Wolfsburg",
+        "status": "faellt_aus",
+        "grund": "Ausfall, Dauer unklar"
+      },
+      {
+        "spieler": "Souza",
+        "klub": "Wolfsburg",
+        "status": "faellt_aus",
+        "grund": "Gelbsperre"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Wolfsburg",
+    "pfad": "artikel/wolfsburg-ohne-glatzel-und-souza-im-topspiel-gegen-magdeburg-f41a367e9c.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "9b142a2c03",
     "titel": "Heidenheim: Breunig muss am Knie operiert werden, Schmidt befürchtet Schweres",
     "kategorie": "verletzung",
