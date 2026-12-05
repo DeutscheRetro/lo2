@@ -1,5 +1,62 @@
 [
   {
+    "id": "ea7fb95f87",
+    "titel": "Bochum beklagt „Benachteiligung“ durch Pokal-Schiedsrichter Jablonski",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "05.12.2026 09:05",
+    "wappen_url": "logos/bochum.png",
+    "vereine": [
+      "Bochum"
+    ],
+    "anriss": "Der VfL Bochum hat nach dem 1:2 im DFB-Pokal-Achtelfinale gegen den FC Augsburg Schiedsrichter Sven Jablonski scharf kritisiert. In einer Stellungnahme beklagte der Zweitligist eine „Benachteiligung“ und kündigte an, sich auch an den DFB zu wenden. Jablonski und sein Team hätten den Spielausgang laut VfL",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Bochum",
+    "pfad": "artikel/bochum-beklagt-benachteiligung-durch-pokal-schiedsrichter-jablonski-ea7fb95f87.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Bochum recht mit seiner Kritik an Schiedsrichter Jablonski?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "e89b9fb72d",
+    "titel": "Nürnberg hadert mit Effizienz: Klose spricht von „brotloser Kunst“",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "05.12.2026 09:04",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Bochum",
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Nürnberg trifft seit Mitte Oktober deutlich seltener. Vor dem Heimspiel gegen den VfL Bochum am Samstag (13 Uhr) fordert Trainer Miroslav Klose mehr Konsequenz im Abschluss. Beim 1:3 im Spiel beim 1. FC Heidenheim war der Club in vielen Phasen dominant, machte",
+    "spielerstatus": [
+      {
+        "spieler": "Zoma",
+        "klub": "Nürnberg",
+        "status": "faellt_aus",
+        "grund": "Schulter-OP, Hinrunden-Aus"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-hadert-mit-effizienz-klose-spricht-von-brotloser-kunst-e89b9fb72d.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "737bb680a1",
     "titel": "Cottbus beendet Serie: 2:1 gegen Osnabrück dank Kinsombi",
     "kategorie": "news",
