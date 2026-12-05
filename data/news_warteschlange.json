@@ -1,56 +1,5 @@
 [
  {
-  "id": "3c015357cd",
-  "schluessel": "heidenheim|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Heidenheim",
-  "klubs": [
-   "Heidenheim"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Schwere Knieverletzung: Heidenheim muss monatelang auf Breunig verzichten",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/schwere-knieverletzung-heidenheim-muss-monatelang-auf-breunig-verzichten-1277721/artikel#omrss",
-    "aid": "9ea4da72b5",
-    "titel": "Schwere Knieverletzung: Heidenheim muss monatelang auf Breunig verzichten",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Schwerer Schlag für den 1. FC Heidenheim. Angreifer Maximilian Breunig fällt nach einer Trainingsverletzung monatelang aus. Vor dem Spiel beim FC St. Pauli stehen hinter einigen Spielern noch Fragezeichen.",
-    "zeit": "2026-12-04T12:25"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-04T15:01",
-  "archiv": [
-   {
-    "id": "9b142a2c03",
-    "titel": "Heidenheim: Breunig mit Knieverletzung vor OP, Schmidt befürchtet Schlimmes",
-    "datum": "04.12.",
-    "stufe": "verletzung",
-    "summary": "Heidenheims Maximilian Breunig hat sich am Knie verletzt und sollte am Freitag operiert werden. Trainer Frank Schmidt befürchtet eine schwerwiegende Verletzung."
-   },
-   {
-    "id": "f21d8b1178",
-    "titel": "St. Pauli: Wer ersetzt den gesperrten Fujita gegen Heidenheim?",
-    "datum": "30.11.",
-    "stufe": "ausfall",
-    "summary": "St. Paulis Joel Chima Fujita fehlt gegen Heidenheim wegen seiner fünften Gelben Karte. Trainer Marcel Rapp hat mit Sam Klein, Mathias Rasmussen und Connor Metcalfe drei Optionen."
-   },
-   {
-    "id": "1ce36475d4",
-    "titel": "Heidenheim gegen Nürnberg: Zoma fehlt dem Tabellenzweiten",
-    "datum": "26.11.",
-    "stufe": "ausfall",
-    "summary": "Heidenheim empfängt in der Voith-Arena den Tabellenzweiten Nürnberg, Anstoß ist um 18.30 Uhr. Nürnbergs Torjäger Mohamed Ali Zoma fällt mit einer Schulterverletzung aus."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "0d68956d63",
   "schluessel": "karlsruhe|sonstiges",
   "person": "",
@@ -86,7 +35,7 @@
     "summary": "Der Karlsruher SC will gegen Holstein Kiel nach drei Spielen ohne Sieg die Trendwende schaffen. Karlsruhe ist mit 12 Punkten 16., Kiel mit 11 Punkten 17."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "6178a27c46",
@@ -115,7 +64,7 @@
   "status": "n",
   "erstmals": "2026-12-04T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "25054c63e5",
@@ -144,57 +93,6 @@
   "status": "n",
   "erstmals": "2026-12-04T15:01",
   "archiv": [],
-  "versuche": 1
- },
- {
-  "id": "b61b288180",
-  "schluessel": "furth|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Sahin fehlt FCK beim Heim­spiel gegen Fürth",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUVNPeGNGaTF0S0RuN3FzYUZ3TjdXMWsxWmo4Y3MtZkQtdjZDTnhLYzk1SzRxRjJEenZMejdiSnp4UGJKNHE0ZENHQlBWQ3JPdkF2OXNzTnBqSEZkVWF6eGtiZC0xWWR0dzg1TDhzNTR2cXhVbExsZTR3SlNLbnNUQmxXRFpuRGl2WkwxeTY2MDFtdExLalE2aGFDSzlBb2M3eVZjZ1ZKdVE?oc=5",
-    "aid": "4c07e147c6",
-    "titel": "Sahin fehlt FCK beim Heim­spiel gegen Fürth",
-    "quelle": "Die Rheinpfalz",
-    "beschr": " Sahin fehlt FCK beim Heim­spiel gegen Fürth &nbsp;&nbsp; Die Rheinpfalz ",
-    "zeit": "2026-12-04T14:53"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-04T15:01",
-  "archiv": [
-   {
-    "id": "436815e56b",
-    "titel": "Fürths Kapitän Klaus vor Comeback gegen Bielefeld",
-    "datum": "27.11.",
-    "stufe": "rueckkehr",
-    "summary": "Fürths Kapitän Felix Klaus steht nach einer Sehnenreizung im Fuß vor dem Comeback und ist laut Trainer Heiko Vogel eine „sehr wahrscheinliche Option“ gegen Bielefeld. Klaus hat die Hälfte aller Fürther Saisontore erzielt."
-   },
-   {
-    "id": "0ca731ffbd",
-    "titel": "Kersken erleidet Gehirnerschütterung: Oppermann vor Einsatz in Fürth",
-    "datum": "22.11.",
-    "stufe": "verletzung",
-    "summary": "Bielefelds Torwart Jonas Kersken hat sich beim 1:2 gegen Magdeburg eine Gehirnerschütterung zugezogen. Wie lange er ausfällt, ist offen, Leo Oppermann steht vor einem Einsatz in Fürth."
-   },
-   {
-    "id": "0be44c64b2",
-    "titel": "Fürth bangt in Hannover um Kapitän und Torjäger Klaus",
-    "datum": "19.11.",
-    "stufe": "fraglich",
-    "summary": "Fürths Kapitän und Torjäger Felix Klaus ist wegen einer Fußblessur für das Spiel bei Hannover 96 fraglich. Trainer Heiko Vogel hat noch einen Funken Resthoffnung."
-   }
-  ],
   "versuche": 2
  },
  {
@@ -224,7 +122,7 @@
   "status": "n",
   "erstmals": "2026-12-04T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "74eff5de72",
@@ -262,202 +160,6 @@
     "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
    }
   ],
-  "versuche": 1
- },
- {
-  "id": "c8c4f2ebd5",
-  "schluessel": "bochum|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Wir müssen abwarten“: Kann Club-Stratege Javier Fernandez gegen Bochum spielen?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR0VRejRpeUp0SEJnaTBPNmM1TU1aSWlXQjdkZkRTb1pPRzFxaTBCcTFhU25rTnVub0RyblZmVjhPUnhRNm1tM3B4SURLVzh1UVVHNEtsVzRYVTk3Q1NOekVWenprSy1MVzFrbXBfRndnWmd1LXAwMnkwSllHcG9ZQ0Z4RzVUQ19TeXF3emRQRy1LRkpybUNJNE5zU0FVQkFNQUs4YmR6eHlfSWd4TGFvc0JJcE53ZEIxSkJ6MHc1bnpPVFB3?oc=5",
-    "aid": "15ffd7586a",
-    "titel": "„Wir müssen abwarten“: Kann Club-Stratege Javier Fernandez gegen Bochum spielen?",
-    "quelle": "NN.de",
-    "beschr": " „Wir müssen abwarten“: Kann Club-Stratege Javier Fernandez gegen Bochum spielen? &nbsp;&nbsp; NN.de ",
-    "zeit": "2026-12-04T14:14"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-04T15:01",
-  "archiv": [
-   {
-    "id": "092ea95ec4",
-    "titel": "Bochum will im Pokal gegen Augsburg die nächste Überraschung",
-    "datum": "01.12.",
-    "stufe": "sonstiges",
-    "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
-   },
-   {
-    "id": "1440adca65",
-    "titel": "Bochum vor Darmstadt: Hofmann trifft gerne gegen die Lilien",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Vor dem Heimspiel gegen Darmstadt am 27. November rückt Bochums Stürmer Philipp Hofmann in den Fokus, der gegen die Lilien zehnmal traf. Bochum hat die Liga-Bestwerte in der Defensive nach der Pause, aber nur elf Saisontore."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "57eba0fb1b",
-  "schluessel": "wolfsburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg",
-   "Magdeburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Geduld ist gefragt: Der VfL Wolfsburg muss den 1. FC Magdeburg mit dessen Waffen bezwingen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSTI1UkJyLVVQR2xzVEJ4aXdSNjAxZkppRWp3X2ZnZ1EwTlhCOWRyOXFPdFN6NFc1MDRMeVc0bzNUcHpVUmIweER6MDJRMy1kQXRKWlpFYmFaOTJpS3oyUkZWVEZRY0VvejVlWWZzMjE0TGIyckRCTGROWFg1TlRTdUJxUkRIb0hqYkhKSk9LaXQ4VFhlVnoweU1TRDlaZnp0a2t1SmNZVEpINC04SWhyTlJtcENzYjdjTWFZa1huUVlrcHk4VmJrM2RsODVCMGhPRnFiZ1lCQ0lDZzhacEU0RGRoQldpS3JJSTZkRzFONHhnNmPSAY8CQVVfeXFMTjBMQmJzSFdpYkpWcFpSVHB0UUliNl9qdXdlS19lZGpDWWtNSkNyMUVkTEdCNF92SWRwQk5mTUFBSXVQOEF0Vm1QS1FVbW9mUllhY2dOVlBHaktSZjZ3bW5RQmxFTUFzU09TY2lfdlU0aVZ4SkdocGpvSlN1bzdHT0dHQjg4QTZyd0ZNYl92cVRPa2M1cUY0UjRRWVk0LTNsVTBraHg4V0FCdGdxNnZHYnZBbFlNU1pHaFBFMzNucGpRajNJUFdCYktRMXpSY3RSSENXaWNLUmltNFdZNHdDVTF2djFSd3djTm84WmRmMHNpMk84TWlVSUEtR094eUNKQXNSUjhSVVIyc2owU3FZcw?oc=5",
-    "aid": "7f27bd5d51",
-    "titel": "Geduld ist gefragt: Der VfL Wolfsburg muss den 1. FC Magdeburg mit dessen Waffen bezwingen",
-    "quelle": "WAZ-ONLINE.de",
-    "beschr": " Geduld ist gefragt: Der VfL Wolfsburg muss den 1. FC Magdeburg mit dessen Waffen bezwingen &nbsp;&nbsp; WAZ-ONLINE.de ",
-    "zeit": "2026-12-04T17:33"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-04T18:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "61ff90a4ac",
-  "schluessel": "magdeburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Magdeburg",
-  "klubs": [
-   "Magdeburg",
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Magdeburg kann für viele ein Vorbild sein“: VfL-Wolfsburg-Trainer Strobl schwärmt vom Gegner",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR2xlUFUzaGlBNTh6ZUFac2VBdzg4WFBaVjVqU2xzUVFjSzdsWS15OTNpdHFldGltS3hDWEMxdlNQbW44RnROU1RBTHNGQ1hnMXJpY3FfcWdyWVc2ZkZmQ0RoWmtIeEZZbk1TYWVaWGpIc2JJYkZIR1J1d0FOUmNqV2h0dWJNdjBtNEl2dmZQdjJRLTlER2ZLMnVoUGx3NFZWNDFoc0llelZaZnByd2Z6cW5YMFh4STJ1NUNPODdCNDBWbjNCQU9tdHpmWDV5UGh0M1Rhc0p6RldhWGlZUG5iMkxGaDA4bkxGTzNrT3VRNk5wNEIyNEVYatIBlAJBVV95cUxQb21BOVZmbjNXd1VFcV95QlNLNkxLNjRoaGc5b090d3VlUUhWbmRwWjFUSzZnYWlmN1lRVDhfdFpHbWoxbnQ0VnNDQjRrT2JVR3p0bkR1elBndDR4SVk0T1loR2lBVzBjT2xXUVUyd2tVOVJXVEF1a0ozTWlNS2tKMmt2VWVvWXVXb19xem5kUmNoR1daSk9kSUZpMEUzRzBkRlFKX2ZiRHI5S0dPUkh3SEMwM2NXYTZRMkYtMUVqWHppTjEtWWhuQ0JKVHVWMXhrU0VnczNQZjIxaEd3bnREbjZ5NjBXNzNOSmJWSUpvNllnTlZCRUxtdHdCS3c4OU13RFRuVlZKeWlqU21tZHVxVGc3Z0U?oc=5",
-    "aid": "e4e603ae79",
-    "titel": "„Magdeburg kann für viele ein Vorbild sein“: VfL-Wolfsburg-Trainer Strobl schwärmt vom Gegner",
-    "quelle": "WAZ-ONLINE.de",
-    "beschr": " „Magdeburg kann für viele ein Vorbild sein“: VfL-Wolfsburg-Trainer Strobl schwärmt vom Gegner &nbsp;&nbsp; WAZ-ONLINE.de ",
-    "zeit": "2026-12-04T17:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-04T18:01",
-  "archiv": [
-   {
-    "id": "37ccae49fe",
-    "titel": "Ex-Wolfsburg-Trainer Bauer traut dem FCM den Aufstieg zu",
-    "datum": "03.12.",
-    "stufe": "sonstiges",
-    "summary": "Daniel Bauer, Ex-Kapitän des FCM und freigestellter Wolfsburg-Trainer, sieht vor dem Duell am Sonntag den Druck beim VfL. Er traut Magdeburg den Aufstieg zu."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "dd9f02a45e",
-  "schluessel": "bielefeld|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Bielefeld",
-  "klubs": [
-   "Bielefeld",
-   "Dresden"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "Dynamo bei Bielefeld live: Besiegt Dresden heute den Auswärtsfluch?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0x4THVuRmdaLTZiWWFraFNUaWN1YURhQmFpd3k1TzJMVUI0YXhuUzFSVFVMTWwzZnE2cjIzV0hwaXBrT0hBczB3NnFMZjRzWU5ldUxBNlVOU0I5Z3A0eW1yT1lJbWhGbTVoSHptUEpxaFhITGVYeUpoOXkzeGFidE0zUmptdm1UR0lpdzFiYWNlbzJkTmN6cEI3V0J4dVFqcVQ3bVkwVjdfTmp3MVJSYXp3VDI5QW5rNUl4UEpKSlpDd2o3elF2ZDdRRTY4QzNU?oc=5",
-    "aid": "5f26e7f0c6",
-    "titel": "Dynamo bei Bielefeld live: Besiegt Dresden heute den Auswärtsfluch?",
-    "quelle": "TAG24",
-    "beschr": " Dynamo bei Bielefeld live: Besiegt Dresden heute den Auswärtsfluch? &nbsp;&nbsp; TAG24 ",
-    "zeit": "2026-12-04T16:28"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdW5hZUJNY2tjYm9QWERfTWlfVURqMHJDeXk3ZnE4YkxGYVdHNTY2eXdmR2otMHVBOHRIX2cyZnhpUWR4U2NVd1Y5M0t1RmMtWWlmNTliSU5md0hfTTRVazU3X1FOMnA1WXp0d01WbFY1TVdMTDBONmlVenpMaWFXNWpTWS1ZY0lLamh1dEVuZk1NdGdER2tVRE1XRVlYc2kwc3pHT1d4QVFUeGx6X3Fn?oc=5",
-    "aid": "2f86e80c1d",
-    "titel": "2. Bundesliga: Arminia Bielefeld gegen Dynamo Dresden ab 18:30 live",
-    "quelle": "Nau",
-    "beschr": " 2. Bundesliga: Arminia Bielefeld gegen Dynamo Dresden ab 18:30 live &nbsp;&nbsp; Nau ",
-    "zeit": "2026-12-04T18:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-04T18:01",
-  "archiv": [
-   {
-    "id": "23bd3be993",
-    "titel": "Fürth tut sich offensiv schwer: 0:0 gegen Bielefeld",
-    "datum": "29.11.",
-    "stufe": "spielbericht",
-    "summary": "Fürth trennt sich zu Hause von Arminia Bielefeld 0:0 und bleibt im zweiten Spiel in Folge ohne Sieg. Felix Klaus kehrte nach Problemen an der Fußsohle in die Startelf zurück."
-   },
-   {
-    "id": "bc7505bbc1",
-    "titel": "Magdeburg gewinnt in Bielefeld, Kersken verletzt raus",
-    "datum": "20.11.",
-    "stufe": "spielbericht",
-    "summary": "Der 1. FC Magdeburg gewinnt bei Arminia Bielefeld 2:1 und springt auf Relegationsplatz drei. Bielefelds Torwart Jonas Kersken musste nach einem Kopftreffer ausgewechselt werden."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "38e84a9af0",
-  "schluessel": "braunschweig|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig",
-   "Frankfurt",
-   "Darmstadt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Eintracht Braunschweig: Sind Tempelmann und Di Benedetto schon in Darmstadt dabei?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSVFJc29lQzViYzNkMzA5Rm8ydWpPb2hGRzZPbXMzRzFvMHZpOU1rVlphaHBHSTdtUGstR2FuRzFRMXJmYWFMQ2o3Uko1Y00wZVp2VW1nR1N3QnFvbmFtMDBMX1lUNzh3ZHFHSGFxUGRjSG9PQW02YW9jeHlzWkgwUnlPSFc2M252V2FHc1RpRWM3OXNUTmN5dnVSeWdCa21OZ1ZzX2pLTDdiTndfNEJFYVFrenp1UzVmdmVQZEN4dWVNTXBVQkRXd1lIRmMwZnRyMkVTZHhXOGxYNHRmSEtBVWNENjVtQkZT0gGEAkFVX3lxTE9uQWFLNFZHZy0wTW96N083YXFRYjVkVDZqUng4QjJKdTM2RHhfbW9KeWRKd1BHMUtEbkN3ejdlZjJRNWw0OXRYZzF0Z1gteTlLMVhGRzMwV0pxZHNfNmRwTUR3LXo5MFlxbWI3Wmd1aTg3Tm96aWZpVFhQbjZ3TFJuTDgxNHo5V1p1dlhYUUNlWUZ0WDR1TVJwdGxpLXZnQTJoMFBhdzdNWUVwR2lyUlAtYXdPNkFVVjBCU2x3RHppVnRZR0dlUUJMLTFXOEg5OWFfMktXb2lvbllXbEFWRnFwMjl1ZVFQQlZ4dXRaa1JydWs3OUhsRFJhWmxoZEhWRDBoSkJV?oc=5",
-    "aid": "91fe4c0cbc",
-    "titel": "Eintracht Braunschweig: Sind Tempelmann und Di Benedetto schon in Darmstadt dabei?",
-    "quelle": "WAZ-ONLINE.de",
-    "beschr": " Eintracht Braunschweig: Sind Tempelmann und Di Benedetto schon in Darmstadt dabei? &nbsp;&nbsp; WAZ-ONLINE.de ",
-    "zeit": "2026-12-04T14:43"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-04T18:01",
-  "archiv": [],
   "versuche": 2
  },
  {
@@ -502,7 +204,7 @@
     "summary": "St. Pauli-Präsident Oke Göttlich sieht keinen riesigen Bedarf für Winter-Transfers, schließt aber nichts aus. Rony Jansson könnte gegen Bochum nach Muskelverletzung zurückkehren."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "5bb3ac10c7",
@@ -540,7 +242,7 @@
     "summary": "Hannover 96 hat Gabor Ruhr als neuen Sportdirektor vorgestellt, den früheren Chefscout von Norwich City und des 1. FC Köln. Er folgt auf eine Reihe von Abgängen in der Sportführung, ein Sport-Geschäftsführer wird nicht mehr besetzt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "173be650be",
@@ -591,7 +293,7 @@
     "summary": "Tabellenführer Hertha BSC empfängt nach vier Siegen in Folge den Karlsruher SC. Der KSC steht mit zwölf Punkten auf Rang 15 und hat 24 Gegentore kassiert."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "181082c833",
@@ -635,7 +337,7 @@
     "summary": "KSC-Trainer Maximilian Senft sieht im Winter offensiven Handlungsbedarf, Moritz Broschinski kehrt erst im Januar zurück. Louey Ben Farhat ist wegen Rückenproblemen für das Spiel gegen Osnabrück fraglich, zudem steht die Freiburger Option an."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "be7424ae00",
@@ -664,52 +366,7 @@
   "status": "n",
   "erstmals": "2026-12-04T18:01",
   "archiv": [],
-  "versuche": 1
- },
- {
-  "id": "9655b85f41",
-  "schluessel": "cottbus|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Cottbus",
-  "klubs": [
-   "Cottbus",
-   "Osnabrück"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Kinsombi erlöst Cottbus: Energie dreht Kellerduell gegen Osnabrück",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/cottbus-gegen-osnabrueck-2026-bundesliga-5227239/spielbericht#omrss",
-    "aid": "e77060e790",
-    "titel": "Kinsombi erlöst Cottbus: Energie dreht Kellerduell gegen Osnabrück",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Energie Cottbus hat nach acht Spielen ohne Sieg wieder mal einen Dreier eingefahren. Im Aufsteigerduell gewannen die Lausitzer verdient mit 2:1, nachdem sie selbst erst in Rückstand gegangen waren.",
-    "zeit": "2026-12-04T20:43"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-04T21:01",
-  "archiv": [
-   {
-    "id": "aa3cda99a1",
-    "titel": "Cottbus gegen Osnabrück: Kellerduell mit zwei sieglosen Teams",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
-   },
-   {
-    "id": "6e7e6542b1",
-    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
-   }
-  ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "d817fa8161",
@@ -760,7 +417,7 @@
     "summary": "Bielefelds Torwart Jonas Kersken hat sich beim 1:2 gegen Magdeburg eine Gehirnerschütterung zugezogen. Wie lange er ausfällt, ist offen, Leo Oppermann steht vor einem Einsatz in Fürth."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "01676ecf77",
@@ -789,7 +446,7 @@
   "status": "n",
   "erstmals": "2026-12-04T21:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "72e06e41b6",
@@ -841,7 +498,7 @@
     "summary": "Eric Smith und Joel Chima Fujita überzeugen beim FC St. Pauli wieder und wecken damit erneut Wechselgedanken. Smiths Vertrag läuft im Sommer aus, das Wechselfenster öffnet im Januar."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "18cac54cda",
@@ -870,126 +527,334 @@
   "status": "n",
   "erstmals": "2026-12-04T21:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
-  "id": "d6558589e0",
-  "schluessel": "darmstadt|spiel",
+  "id": "d7008ebe60",
+  "schluessel": "bayern|sonstiges",
   "person": "",
   "spieler": [],
-  "klub": "Darmstadt",
+  "klub": "Bayern",
   "klubs": [
-   "Darmstadt",
-   "Bochum"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "Darmstadt 98 verliert in Bochum",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWt2Tl9tS0R0QUE2VGQyazdEQ09yQ2N1T2RtMEQyWW4zc1NYZ0pLeThNSndyZXJzUlY0MVZSN0VKMUZrZEUzbm9CMzVJN3BRc0pJT0RBYWQ0V2dQYU9udk1NdlhQMnlUcHhIWTI2R1U5aDRvREh5N0dXano5SWtfVjA0VFRYNFZa?oc=5",
-    "aid": "95dc07610c",
-    "titel": "Darmstadt 98 verliert in Bochum",
-    "quelle": "sportschau.de",
-    "beschr": " Darmstadt 98 verliert in Bochum &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-04T15:55"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-04T21:01",
-  "archiv": [
-   {
-    "id": "73daa43ff5",
-    "titel": "Darmstadt wirft Gladbach raus und zieht ins Pokal-Viertelfinale ein",
-    "datum": "02.12.",
-    "stufe": "spielbericht",
-    "summary": "Darmstadt 98 gewinnt im DFB-Pokal-Achtelfinale 2:1 bei Borussia Mönchengladbach. Fynn Lakenmacher köpft in der 83. Minute den Siegtreffer zum erst zweiten Viertelfinale der Vereinsgeschichte."
-   },
-   {
-    "id": "a6f7ff271f",
-    "titel": "Bochum siegt spät gegen Darmstadt und setzt sich von der Zone ab",
-    "datum": "27.11.",
-    "stufe": "spielbericht",
-    "summary": "Der VfL Bochum besiegt Darmstadt 98 mit 2:0 durch späte Tore von Philipp Hofmann und Berkan Taz. Darmstadt bleibt nach der sechsten Auswärtsniederlage auf dem Relegationsplatz."
-   },
-   {
-    "id": "dc598ddc84",
-    "titel": "Heidenheim steckt nach 1:3 in Darmstadt in der Krise",
-    "datum": "26.11.",
-    "stufe": "spielbericht",
-    "summary": "Heidenheim verlor 1:3 in Darmstadt und wartet seit dem 13. September auf einen Sieg. Trainer Frank Schmidt sieht Probleme in der Stabilität und auf der Sechserposition."
-   }
-  ]
- },
- {
-  "id": "ee35262324",
-  "schluessel": "darmstadt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Darmstadt",
-  "klubs": [
-   "Darmstadt"
+   "Bayern"
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "SV Darmstadt 98 in Hummetroth: Wiedersehensfreude bei Sulu und Stark",
+  "titel": "Hexer Ulreich verhindert Bayerns nächsten Patzer",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmQ3eHN6Uk5nQVI0WFlzLXFoSGVqNUZvSW9oQWdvaUlxUVpEUU1IN01uY1VBUFNJTThZcUoyUEJzYlFkUFpFV05UNG1QZDFpbjFzTXE1MUZ6QUVHN3JyNmhMZDI4eGh6SkZOQlRXN0Z6NDNkOUgyNFR6Y1o1eDVUdS10enBkT1JLY3JHMHZLc0hwVTZLY1V5SWJSOFFiU2lkYmZlWU5kaGJHSVE4UXc4RlJpODk2eWc2OUc4X0JzVmhVc1ZlSVhjNHNXRVNIMVpTNUE?oc=5",
-    "aid": "a29c3defa7",
-    "titel": "SV Darmstadt 98 in Hummetroth: Wiedersehensfreude bei Sulu und Stark",
-    "quelle": "Echo Online",
-    "beschr": " SV Darmstadt 98 in Hummetroth: Wiedersehensfreude bei Sulu und Stark &nbsp;&nbsp; Echo Online ",
-    "zeit": "2026-12-04T19:00"
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXBjVmtDczlsNEFXUFIwN3VfTjQtOVZmZm04UDVUemFXNlQ3RHRpbFIxemJ3SHdPYTM5M2Z0RlQ2Z2NVLXhBLTB2Q085QW9sZjUyWVZpMVlhd2JOMHdMRjBOelVLd3JMYzdJamR0Ti11RnphMmVKUUZwWTlsaHVibThYeTRmZjd4?oc=5",
+    "aid": "373811c416",
+    "titel": "Hexer Ulreich verhindert Bayerns nächsten Patzer",
+    "quelle": "Kicker",
+    "beschr": " Hexer Ulreich verhindert Bayerns nächsten Patzer &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-04T21:44"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [
+   {
+    "id": "54530b894e",
+    "titel": "Hertha will Bayern im Pokal ärgern: „Wir haben nichts zu verlieren“",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC reist als Spitzenreiter der zweiten Liga zum Pokal-Achtelfinale beim FC Bayern. Mittelfeldmann Paul Seguin kündigt einen mutigen Auftritt an und will die sieglosen Bayern ärgern."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "63db567935",
+  "schluessel": "cottbus|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Sieg nach langer Zeit: Cottbus-Trainer Wollitz - \"Die Mannschaft hat das Stadion angezündet\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnVId0NOTkdwZlZ1R2pnRU1falZJZUl2NEhydnlVT29UZTk1U1lveTU0Q0VYeUJhVXNsMDl1Q3JFZzVtU2lYVTlrLS1pWl9yWGN5Y01jbDc1c3JoUWZfTEJjNFJDRzg3YTZFSGVocEp4X1FEOHdWVVJrVFZ5aXozMzdPV2NSZXBUYThYZ1RHdnpXQmpYMWNqMUU5WkhObmJ1TnBkYkJrWDh0akdkaGNhVEg2cGZKTlAzTWRpeVJISkh1a1J2X20zcUhWS0lSX2N6c3BTSGhfTm5VMnM?oc=5",
+    "aid": "26395dfb0d",
+    "titel": "Sieg nach langer Zeit: Cottbus-Trainer Wollitz - \"Die Mannschaft hat das Stadion angezündet\"",
+    "quelle": "sportschau.de",
+    "beschr": " Sieg nach langer Zeit: Cottbus-Trainer Wollitz - \"Die Mannschaft hat das Stadion angezündet\" &nbsp;&nbsp; sportschau.de ",
+    "zeit": "2026-12-04T22:57"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [
+   {
+    "id": "1ee872792b",
+    "titel": "Magdeburg schlägt Cottbus 2:1 und springt auf Rang zwei",
+    "datum": "29.11.",
+    "stufe": "spielbericht",
+    "summary": "Der 1. FC Magdeburg gewinnt das Ostderby gegen Cottbus mit 2:1 und ist nach dem sechsten Heimsieg in Folge Zweiter. Am Sonntag wartet das Spitzenspiel beim Vierten VfL Wolfsburg."
+   },
+   {
+    "id": "850c8da753",
+    "titel": "Wollitz kritisiert Cottbus bei Standards: „Sperren, blocken, schubsen“",
+    "datum": "23.11.",
+    "stufe": "spielbericht",
+    "summary": "Nach dem 0:4 gegen Hertha kritisiert Cottbus-Trainer Claus-Dieter Wollitz das Verhalten bei Standardsituationen und die Schiedsrichterentscheidungen. Cottbus steht auf einem direkten Abstiegsplatz und spielt am Sonntag in Magdeburg."
+   },
+   {
+    "id": "6e4b1b9af5",
+    "titel": "Hertha gewinnt Derby in Cottbus 4:0 und bleibt ungeschlagen",
+    "datum": "22.11.",
+    "stufe": "spielbericht",
+    "summary": "Hertha BSC gewinnt das Derby bei Energie Cottbus mit 4:0 und bleibt Tabellenführer der Zweiten Liga. Cottbus' Fousseny Doumbia sah Rot, bei Hertha später Soufian Gouram Gelb-Rot."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "c6c2ff767f",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Cottbus' Cigerci - \"Hat heute Bock gemacht\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcm16SlFGZ2w3NjNLc0Y3dzlYakNEZWhCdWFJNmg3d3RWZGFYWkxQNjhuYkpyQlFrTUUxREpCclA1NVl0WDJLZ2FYWHRqeHVFTEdJV1I1Q29qcTN6YVJHVklyVVUzUlNwRzVVQjkyS0ZPUTAwNkpzUURNbEx1a2E5YWdYdmkzRU83LUE2SV9JS0xTbHhlbzVzUTE0T1VXUVUzanR3aEFHc3FwYzR2MHlWWVFyQQ?oc=5",
+    "aid": "00df551d1d",
+    "titel": "Cottbus' Cigerci - \"Hat heute Bock gemacht\"",
+    "quelle": "sportschau.de",
+    "beschr": " Cottbus' Cigerci - \"Hat heute Bock gemacht\" &nbsp;&nbsp; sportschau.de ",
+    "zeit": "2026-12-04T22:52"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [
+   {
+    "id": "e09451d220",
+    "titel": "Cottbus: Wollitz setzt Cigerci auf die Bank, Fans sind skeptisch",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Pele Wollitz setzt beim 0:4 gegen Hertha nicht auf Tolcay Cigerci und forciert einen defensiveren Kurs. Nach sieben sieglosen Spielen steht der Aufsteiger auf Rang 17, bei Fans wächst die Skepsis."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "c6184c21a2",
+  "schluessel": "bielefeld|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Torloser Freitagabend: Bielefelds Wörl - \"Haben gemerkt, dass keine Stimmung im Stadion ist\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNUZPejJaS3lWY1FWUnRFWk9HM2QzUkZuSDZCa0hMQkphaDgxYkY5S2szWnRrUjk1SXh3cDBuWm4zMXAydEhWTkVfM1BscUNqS0EyY1ZxWnJQVXdTcGZ5OVp2UThBMG1JRUZiY2J1OGNhb0NrVm9MZUdFd1ZpTWpGWHczeEQ0NUhKcDN4dmpzWDBsNnQ3UEZfbm50cGhPMW9DNVJiNThwVUo1S21TT2RTRU1tbEotcWZqcDFCSC1iWHBDZ1p3S0RRcVVsNHF0OG5vN3Y1NA?oc=5",
+    "aid": "232703a386",
+    "titel": "Torloser Freitagabend: Bielefelds Wörl - \"Haben gemerkt, dass keine Stimmung im Stadion ist\"",
+    "quelle": "sportschau.de",
+    "beschr": " Torloser Freitagabend: Bielefelds Wörl - \"Haben gemerkt, dass keine Stimmung im Stadion ist\" &nbsp;&nbsp; sportschau.de ",
+    "zeit": "2026-12-04T20:40"
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-04T21:01",
-  "archiv": []
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [],
+  "versuche": 1
  },
  {
-  "id": "b4588a997e",
+  "id": "c63a6bfaf5",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FCM-Coach Sander vor Wolfsburg mit leiser Kampfansage: \"Wir wollen das verteidigen\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMGpfYVBNNlNmenpvb3ZOMjYxZi13OFpQdDFZV0p4bDJIUDdld3pXUzdWcW1naFlXSmNLNFN0R1BsWEhLN09PdzB4REF5d08tN1RQNDVDYTQ4bDhXQnN4djhRT3Rqb0FiZkxqTVRZY2FmVHNMSkxfUTBnN3JMdC1aUmdLWTVCRXNaVXZWM2VkN3NCSGFxLTFoSHdQV2x2SVB4SUl4M1huc1kzOWlGbUJ4WVZqVlVsejhkWVU4?oc=5",
+    "aid": "162232fa6e",
+    "titel": "FCM-Coach Sander vor Wolfsburg mit leiser Kampfansage: \"Wir wollen das verteidigen\"",
+    "quelle": "Volksstimme",
+    "beschr": " FCM-Coach Sander vor Wolfsburg mit leiser Kampfansage: \"Wir wollen das verteidigen\" &nbsp;&nbsp; Volksstimme ",
+    "zeit": "2026-12-04T21:28"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [
+   {
+    "id": "693663a28b",
+    "titel": "MacNulty vor Wolfsburg: „In unserem Kopf ist kein Aufstieg“",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Magdeburgs Abwehrchef Anselmo García MacNulty hat in vier Spielen dreimal getroffen und will vor dem Spiel in Wolfsburg nichts vom Aufstieg wissen. Für den ehemaligen VfL-Jugendspieler ist die Partie am Sonntag etwas Besonderes."
+   },
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   },
+   {
+    "id": "2bdf1abde0",
+    "titel": "Magdeburg in Topform: FCM reist als Tabellenzweiter nach Wolfsburg",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "9db3a86182",
   "schluessel": "bochum|sonstiges",
   "person": "",
   "spieler": [],
   "klub": "Bochum",
   "klubs": [
-   "Bochum",
-   "Heidenheim"
+   "Bochum"
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "VfL Bochum gegen 1. FC Heidenheim: Tipp, Statistik & Vergleich",
+  "titel": "Lobeshymnen von Club-Trainer Klose: Schlägt gegen Bochum nun die Stunde der Teenager?",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWElhMENJbjFtV2NwSUFXUnBqYmVibHkweW1mbUI0SDNFZmlab2hKMzlUOXRfY3pyQ3pMNzBzWFBpMHdSdlBlMjlaODZBZ0Y2ZmVVc3lCMjVmX1NsckZmaW9oTEJaYUtKeng5NVlMWmlHbnBYUW5BZ2liV2FiNW1YRER3?oc=5",
-    "aid": "9210339118",
-    "titel": "VfL Bochum gegen 1. FC Heidenheim: Tipp, Statistik & Vergleich",
-    "quelle": "Bundesliga Tipphilfe",
-    "beschr": " VfL Bochum gegen 1. FC Heidenheim: Tipp, Statistik & Vergleich &nbsp;&nbsp; Bundesliga Tipphilfe ",
-    "zeit": "2026-12-04T16:28"
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1NWYnhJdkJQdzQ1amNwS3l4V1JPU1Bkel9aSUgzMk5MVTdRakd4QWdlUFJuVDM4TzZEdTlocVRfVFVkOTM4SFN6VzQ3bUgtUXIzUWpqZ0k5d1VZXzNqdkR4ODk4M1RXRmtRTUNYSlk3TnZ2OGVOVTI4Qzd5NGg0ZXM4bDdUT3hkeHhsX19qNjJTVmwwMEJyVDJPQ0I2bUp5d2lGNVIzRXdJdTBmNTV6aWpJOG5rRFFFSTFWRHNWUWw0UHhqMXc3QXpWR21MUQ?oc=5",
+    "aid": "2a9f351727",
+    "titel": "Lobeshymnen von Club-Trainer Klose: Schlägt gegen Bochum nun die Stunde der Teenager?",
+    "quelle": "NN.de",
+    "beschr": " Lobeshymnen von Club-Trainer Klose: Schlägt gegen Bochum nun die Stunde der Teenager? &nbsp;&nbsp; NN.de ",
+    "zeit": "2026-12-05T05:00"
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-04T21:01",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
   "archiv": [
    {
-    "id": "092ea95ec4",
-    "titel": "Bochum will im Pokal gegen Augsburg die nächste Überraschung",
-    "datum": "01.12.",
+    "id": "7eb284fae5",
+    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
+    "datum": "04.12.",
     "stufe": "sonstiges",
-    "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
+    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
+   },
+   {
+    "id": "1440adca65",
+    "titel": "Bochum vor Darmstadt: Hofmann trifft gerne gegen die Lilien",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Vor dem Heimspiel gegen Darmstadt am 27. November rückt Bochums Stürmer Philipp Hofmann in den Fokus, der gegen die Lilien zehnmal traf. Bochum hat die Liga-Bestwerte in der Defensive nach der Pause, aber nur elf Saisontore."
    }
-  ]
+  ],
+  "versuche": 1
  },
  {
-  "id": "96a05bc003",
+  "id": "a398b358df",
+  "schluessel": "bielefeld|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld",
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Natürlich mehr Bock, wenn die Alm brennt\" - Stimmen zu Bielefeld gegen Dresden",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTNhODVldjM1WUtSdVVqMkUxVnFIQWJwaER5OGJGM250N2dQY1JxVmw0TFltekJMNlN2OHREOWNQdGVjMVpjNEFlRXpSY0VzbDI3R28tblg0NEpWa0RvSWZRRk9TdnpoUDlxUDY3a0dFN0ladWU3TFBwb0NGcFdVN080OEZ4M0RjM0RjY0FIdDBQYVZCODdLeWUwdDlXMmZqU1JZbnhXc0otSTFGTWV5Q1BBdmFyQlZyOFRNdnp0VEZXSnVEcUlr?oc=5",
+    "aid": "4b6c789f15",
+    "titel": "\"Natürlich mehr Bock, wenn die Alm brennt\" - Stimmen zu Bielefeld gegen Dresden",
+    "quelle": "Sky.de",
+    "beschr": " \"Natürlich mehr Bock, wenn die Alm brennt\" - Stimmen zu Bielefeld gegen Dresden &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-12-04T21:50"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "a3770374ac",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus",
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Die Interviews zum Spiel Cottbus gegen Osnabrück",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamY4dFVUMHF5dXN5TUw1amxqNGxVMm9ENEZ3VVRoYWhhZEdWbEdRRzZmTG01MEVhUVl0UUFqSnhhLUgtd0Q5TjlWWFJMRFZ3TlVBcTg4cWIwV0VpNDJOS1RfNEFXVktoUGZmaHBGUnBPVllEUTdQT25HVjJsY3o1UG5PU0F1MTNaYW1VZWpwOUVHbE5xeW9USWJuQXk5dlVMZFozTA?oc=5",
+    "aid": "5044d53842",
+    "titel": "Die Interviews zum Spiel Cottbus gegen Osnabrück",
+    "quelle": "Sky.de",
+    "beschr": " Die Interviews zum Spiel Cottbus gegen Osnabrück &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-12-04T21:27"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [
+   {
+    "id": "aa3cda99a1",
+    "titel": "Cottbus gegen Osnabrück: Kellerduell mit zwei sieglosen Teams",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
+   },
+   {
+    "id": "6e7e6542b1",
+    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
+    "datum": "02.12.",
+    "stufe": "sonstiges",
+    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "5e7c8e33cf",
   "schluessel": "osnabruck|sonstiges",
   "person": "",
   "spieler": [],
@@ -999,21 +864,30 @@
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Matchcenter",
+  "titel": "Energie-Erlösung gegen Osnabrück, doch Wollitz kündigt Knallhart-Analyse an",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zbkpka2dLNE1XQ01jWVQ4Zk1SdXFZSmhrczQ3OWNncl9BWGZMVGpCbm1XVEFEcENJTWxMejZLbVRqcGZOTG55WXdCUzF3UFM1VXUzSHpsSlByVEl4cGV2UDBZVm9pMThBQzMyVElQNFB2RzhVZGRsZm5leEZWZw?oc=5",
-    "aid": "158eedc125",
-    "titel": "Matchcenter",
-    "quelle": "VfL Osnabrück",
-    "beschr": " Matchcenter &nbsp;&nbsp; VfL Osnabrück ",
-    "zeit": "2026-12-04T09:30"
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXVsc3BUdUpWMUdNQlFGZmg5R01CUVU0bVJXbTY5cXlGNm9QNWY4NzFrR0MtY2pEWjc2WWppVXBYWkU2U3U5OU9jTHc5Y1MtM1UyUXJmS1hKSGF3WkVRZVExeFRLWGNOMVBudTNzejJNY2lfSkFFMTlReUxRSkZTckQ4WDRGSHQwSnlmNDZEcmZ3TkxuNE8zWk9GN2h5VGdDQ1VjWjNxTG8wMjRLME1hemVkT3dWS2NuZjhmUC1wVHlSTW5oVWJHcmxHMk9iSmVIMUxtaVpjSW5CRTNp?oc=5",
+    "aid": "e5780f9174",
+    "titel": "Energie-Erlösung gegen Osnabrück, doch Wollitz kündigt Knallhart-Analyse an",
+    "quelle": "TAG24",
+    "beschr": " Energie-Erlösung gegen Osnabrück, doch Wollitz kündigt Knallhart-Analyse an &nbsp;&nbsp; TAG24 ",
+    "zeit": "2026-12-04T21:44"
    }
   ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-04T21:01",
-  "archiv": []
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-05T06:01",
+  "archiv": [
+   {
+    "id": "aa3cda99a1",
+    "titel": "Cottbus gegen Osnabrück: Kellerduell mit zwei sieglosen Teams",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
+   }
+  ],
+  "versuche": 1
  }
 ]
