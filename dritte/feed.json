@@ -1,5 +1,174 @@
 [
   {
+    "id": "467221de0d",
+    "titel": "Wehen Wiesbaden ohne Brandt bei Fortuna Düsseldorf: Seitz ärgert sich",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "05.12.2026 17:49",
+    "wappen_url": "logos/wiesbaden.png",
+    "vereine": [
+      "Düsseldorf",
+      "Wiesbaden"
+    ],
+    "anriss": "Der SV Wehen Wiesbaden muss im Ligaduell bei Fortuna Düsseldorf auf Max Brandt verzichten. Der Mittelfeldspieler ist nach seiner fünften Gelben Karte gesperrt. Anstoß in der Merkur Spiel-Arena ist am Samstag, 5. Dezember, um 16.30 Uhr. Im defensiven Mittelfeld übernimmt Gözüsirin den Platz von Brandt,",
+    "spielerstatus": [
+      {
+        "spieler": "Brandt",
+        "klub": "Wiesbaden",
+        "status": "faellt_aus",
+        "grund": "Gelbsperre nach fünfter Gelber Karte"
+      },
+      {
+        "spieler": "Suárez",
+        "klub": "Wiesbaden",
+        "status": "faellt_aus",
+        "grund": "Knöchelverletzung"
+      },
+      {
+        "spieler": "Karweina",
+        "klub": "Wiesbaden",
+        "status": "faellt_aus",
+        "grund": "Aufbautraining nach Oberschenkelverletzung"
+      },
+      {
+        "spieler": "Gözüsirin",
+        "klub": "Wiesbaden",
+        "status": "startelf",
+        "grund": "ersetzt gesperrten Brandt"
+      }
+    ],
+    "formation": "\"\"",
+    "hauptklub": "Wiesbaden",
+    "pfad": "artikel/wehen-wiesbaden-ohne-brandt-bei-fortuna-duesseldorf-seitz-aergert-sich-467221de0d.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "aede4d4a41",
+    "titel": "Last-Minute-Pleite in Verl: Ingolstadt verliert drei Stammkräfte",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "05.12.2026 17:49",
+    "wappen_url": "logos/ingolstadt.png",
+    "vereine": [
+      "Ingolstadt",
+      "Verl"
+    ],
+    "anriss": "Der FC Ingolstadt hat beim SC Verl mit 1:2 (1:1) verloren und ist damit im dritten Spiel in Serie ohne Sieg geblieben. Moritz Kaube köpfte die Gastgeber in der 90. Minute zum Sieg. Für den FCI kam zur Niederlage eine Reihe personeller Rückschläge hinzu. Die",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Ingolstadt",
+    "pfad": "artikel/last-minute-pleite-in-verl-ingolstadt-verliert-drei-stammkraefte-aede4d4a41.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "8af2d95b24",
+    "titel": "Rostock beendet Auswärtsflaute: 2:1 bei Fortuna Köln",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "05.12.2026 17:48",
+    "wappen_url": "logos/rostock.png",
+    "vereine": [
+      "Fortuna Köln",
+      "Rostock",
+      "Viktoria Köln"
+    ],
+    "anriss": "Hansa Rostock hat seine Serie von drei Auswärtsniederlagen beendet. Die Mannschaft von Trainer André Breitenreiter gewann am 16. Spieltag der 3. Liga bei Fortuna Köln mit 2:1 (2:0). Jonas Dirkner traf in der 14. Minute nach einer zunächst abgewehrten Ecke zur Führung. Kapitän Franz Pfanne",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Rostock",
+    "pfad": "artikel/rostock-beendet-auswaertsflaute-2-1-bei-fortuna-koeln-8af2d95b24.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "892b471929",
+    "titel": "Würzburg geht gegen Viktoria Köln mit 1:4 unter",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "05.12.2026 17:48",
+    "wappen_url": "logos/wuerzburg.png",
+    "vereine": [
+      "Viktoria Köln",
+      "Würzburg"
+    ],
+    "anriss": "Die Würzburger Kickers haben in der 3. Liga eine deutliche 1:4-Niederlage gegen Tabellenführer Viktoria Köln kassiert. Nach einer schwachen ersten Halbzeit lagen die Franken am Samstagnachmittag bereits mit 0:4 zurück. Durch die Pleite verpasste Würzburg es, weiteren Abstand zu den Abstiegsrängen zu schaffen. Die Gäste",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Würzburg",
+    "pfad": "artikel/wuerzburg-geht-gegen-viktoria-koeln-mit-1-4-unter-892b471929.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "36e8f637c1",
+    "titel": "Stuttgart II verliert 0:4 gegen Großaspach und verpasst Sprung nach oben",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "05.12.2026 17:48",
+    "wappen_url": "logos/stuttgart2.png",
+    "vereine": [
+      "Großaspach",
+      "Stuttgart II",
+      "Wiesbaden"
+    ],
+    "anriss": "Der VfB Stuttgart II hat in der 3. Liga gegen die SG Sonnenhof Großaspach 0:4 verloren und den Sprung ins obere Tabellendrittel verpasst. Marius Kunde, Loris Maier, Fabian Eisele und Noah Lorch trafen für die Gäste. Die Mannschaft von Trainer Nico Willig begann druckvoll. Tim",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Stuttgart II",
+    "pfad": "artikel/stuttgart-ii-verliert-0-4-gegen-grossaspach-und-verpasst-sprung-nach-36e8f637c1.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "70be011327",
     "titel": "FC Ingolstadt und Video-Analyst Yannick Schmidt gehen getrennte Wege",
     "kategorie": "news",
