@@ -1,5 +1,133 @@
 [
   {
+    "id": "9a54499fb8",
+    "titel": "Hottmann über seinen Weg: „Hier ist es etwas Besonderes“",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "05.12.2026 22:45",
+    "wappen_url": "logos/duesseldorf.png",
+    "vereine": [
+      "Düsseldorf",
+      "Regensburg"
+    ],
+    "anriss": "Düsseldorfs Stürmer Eric Hottmann hat im Express über seine Anfangszeit bei der Fortuna und seinen Weg in den Profifußball gesprochen. Der 26-Jährige spielt seit dem Sommer in Düsseldorf und hat dort schon Hochs und Tiefs erlebt. Zu seinen Erlebnissen zählen das Last-Minute-Tor in Münster und",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Düsseldorf",
+    "pfad": "artikel/hottmann-ueber-seinen-weg-hier-ist-es-etwas-besonderes-9a54499fb8.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "3fda7806c6",
+    "titel": "Janssen trifft: RWE gewinnt in Meppen zum sechsten Mal in Serie",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "05.12.2026 22:44",
+    "wappen_url": "logos/essen.png",
+    "vereine": [
+      "Meppen",
+      "RW Essen"
+    ],
+    "anriss": "Rot-Weiss Essen hat auch das Auswärtsspiel beim SV Meppen gewonnen und damit den sechsten Sieg in Folge in der 3. Liga gefeiert. Beim 1:0 erzielte Marek Janssen in der 27. Minute den entscheidenden Treffer. Essen bleibt im Aufstiegsrennen. Janssen nutzte einen Fehler im Meppener Spielaufbau.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "RW Essen",
+    "pfad": "artikel/janssen-trifft-rwe-gewinnt-in-meppen-zum-sechsten-mal-in-serie-3fda7806c6.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "2147f3da81",
+    "titel": "Düsseldorf und Wehen Wiesbaden trennen sich torlos 0:0",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "05.12.2026 22:43",
+    "wappen_url": "logos/duesseldorf.png",
+    "vereine": [
+      "Düsseldorf",
+      "Wiesbaden"
+    ],
+    "anriss": "Fortuna Düsseldorf und der SV Wehen Wiesbaden haben sich am 16. Spieltag der 3. Liga 0:0 getrennt. In der Partie vom Samstag fielen keine Tore. Nach Angaben der Quelle war die Begegnung am Ende ausgeglichen. Düsseldorfs Trainer Jens Langeneke schickte Torhüter Lasse Rieß sowie eine",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Düsseldorf",
+    "pfad": "artikel/duesseldorf-und-wehen-wiesbaden-trennen-sich-torlos-0-0-2147f3da81.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "ff7a5c39f4",
+    "titel": "Saarbrücken: Sontheimer in Hoffenheim aus disziplinarischen Gründen draußen",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "05.12.2026 22:43",
+    "wappen_url": "logos/saarbruecken.png",
+    "vereine": [
+      "Saarbrücken"
+    ],
+    "anriss": "Der 1. FC Saarbrücken muss beim Gastspiel bei der TSG Hoffenheim II am Sonntag (16.30 Uhr) auf Mittelfeldspieler Patrick Sontheimer verzichten. Trainer Argirios Giannikis nannte als Grund „disziplinarische Gründe“. Sontheimer ist für ein Spiel suspendiert und soll ab Montag wieder zum Team gehören. Giannikis verkündete",
+    "spielerstatus": [
+      {
+        "spieler": "Sontheimer",
+        "klub": "Saarbrücken",
+        "status": "faellt_aus",
+        "grund": "Suspendierung aus disziplinarischen Gründen"
+      },
+      {
+        "spieler": "Gleiber",
+        "klub": "Saarbrücken",
+        "status": "startelf",
+        "grund": "Giannikis kündigt Einsatz an"
+      },
+      {
+        "spieler": "Rizzuto",
+        "klub": "Saarbrücken",
+        "status": "faellt_aus",
+        "grund": "verletzt"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Saarbrücken",
+    "pfad": "artikel/saarbruecken-sontheimer-in-hoffenheim-aus-disziplinarischen-gruenden-ff7a5c39f4.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "467221de0d",
     "titel": "Wehen Wiesbaden ohne Brandt bei Fortuna Düsseldorf: Seitz ärgert sich",
     "kategorie": "aufstellung",
