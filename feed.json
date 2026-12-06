@@ -1,7 +1,125 @@
 [
   {
+    "id": "a6092598e8",
+    "titel": "Magdeburg gewinnt 3:0 in Wolfsburg und festigt Rang zwei",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "06.12.2026 18:07",
+    "wappen_url": "logos/magdeburg.png",
+    "vereine": [
+      "Magdeburg",
+      "Nürnberg",
+      "Wolfsburg"
+    ],
+    "anriss": "Der 1. FC Magdeburg hat das Spitzenspiel der 2. Bundesliga beim VfL Wolfsburg mit 3:0 (2:0) gewonnen und Aufstiegsplatz zwei gefestigt. Erstmals in seiner Zweitliga-Historie gelangen dem FCM vier Siege in Folge. Beim Tabellenfünften und Bundesliga-Absteiger begannen die Gäste mutig und hatten früh 5:1-Torschüsse verbucht.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Magdeburg",
+    "pfad": "artikel/magdeburg-gewinnt-3-0-in-wolfsburg-und-festigt-rang-zwei-a6092598e8.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "1d0bc59bed",
+    "titel": "Hertha BSC soll an Frankfurts Torwart Kauã Santos interessiert sein",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "06.12.2026 18:07",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha"
+    ],
+    "anriss": "Hertha BSC hat offenbar Interesse an Kauã Santos von Eintracht Frankfurt hinterlegt. Laut dem Eintracht-nahen Reporter Christopher Michel nimmt ein Wechsel des Torhüters bereits „konkrete Formen“ an. Santos (23) musste kurz vor Saisonstart seinen Platz räumen. Trainer Adi Hütter setzte bei dem hochtalentierten, aber fehleranfälligen",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-bsc-soll-an-frankfurts-torwart-kaua-santos-interessiert-sein-1d0bc59bed.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Kauã Santos ein guter Deal für Hertha?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "4db6021aac",
+    "titel": "St. Pauli dreht Spiel gegen Heidenheim: Nemeth und Pyrka treffen spät",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "06.12.2026 18:06",
+    "wappen_url": "logos/stpauli.png",
+    "vereine": [
+      "Heidenheim",
+      "St. Pauli"
+    ],
+    "anriss": "Der FC St. Pauli hat das Duell der Bundesliga-Absteiger gegen den 1. FC Heidenheim nach 0:1-Rückstand mit 2:1 gewonnen. Kapitän David Nemeth glich in der 79. Minute per Kopf aus, Arkadiusz Pyrka traf in der 86. Minute zum Sieg. Vor 29.367 Zuschauern am Millerntor hatte",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "St. Pauli",
+    "pfad": "artikel/st-pauli-dreht-spiel-gegen-heidenheim-nemeth-und-pyrka-treffen-spaet-4db6021aac.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "5f74d5ee6d",
+    "titel": "Nürnbergs Kalogeropoulos nach fünfter Gelber gesperrt",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "06.12.2026 18:06",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Bochum",
+      "Nürnberg"
+    ],
+    "anriss": "Nürnbergs Innenverteidiger Alexios Kalogeropoulos ist gesperrt. Beim 1:3 gegen den VfL Bochum sah der 21-Jährige wegen Meckerns seine fünfte Gelbe Karte in den vergangenen acht Spielen. Selbst nach der Verwarnung beschimpfte Kalogeropoulos weiter den Schiedsrichter, ein Platzverweis wäre möglich gewesen. Zuvor war er beim 4:4",
+    "spielerstatus": [
+      {
+        "spieler": "Kalogeropoulos",
+        "klub": "Nürnberg",
+        "status": "faellt_aus",
+        "grund": "Gelbsperre nach fünfter Verwarnung"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernbergs-kalogeropoulos-nach-fuenfter-gelber-gesperrt-5f74d5ee6d.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "107c21342f",
-    "titel": "St. Pauli gegen Heidenheim: Klein erstmals in der Startelf",
+    "titel": "Klein-Debüt missglückt: St. Pauli dreht Spiel gegen Heidenheim",
     "kategorie": "aufstellung",
     "badge": "Aufstellung",
     "badge_bg": "#2e7d32",
@@ -13,7 +131,7 @@
       "Heidenheim",
       "St. Pauli"
     ],
-    "anriss": "Der FC St. Pauli hat im Heimspiel gegen den 1. FC Heidenheim gleich auf mehreren Positionen umbauen müssen. Der junge Australier Sam Klein stand beim Anpfiff erstmals in der Startelf der Hamburger. Für den 22-Jährigen war es der erste Startelfeinsatz für die Braun-Weißen. Trainer Marcel",
+    "anriss": "Der FC St. Pauli hat das Heimspiel gegen den 1. FC Heidenheim mit 2:1 (0:1) gewonnen. Die späten Treffer erzielten Kapitän David Nemeth und Arkadiusz Pyrka. Für Sam Klein endete sein Startelfdebüt dagegen bereits zur Pause. Der Kiezclub musste seine gesamte Mittelfeldzentrale erneuern. Joel Chima",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "St. Pauli",
