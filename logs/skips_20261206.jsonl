@@ -386,3 +386,102 @@
 {"ts": "2026-12-06T12:04:37.571537", "id": "3e5c12dc07", "title": "KSC-Trainer Senft: „Werden uns auf das fokussieren, was wir kontrollieren können", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2026-12-06T12:04:38.927191", "id": "b3f565cd6f", "title": "(k+) Beste Saisonleistung: Warum der Jahresendspurt Bochum in die Karten spielt", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2026-12-06T12:04:42.821067", "id": "0d3b59c957", "title": "Erik Ahlstrand vor dem Spiel gegen den 1. FC Heidenheim", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-12-06T15:01:36.414228", "id": "a6ba6bb43f", "title": "Fussball: 2 Bundesliga", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:36.415133", "id": "5a6d36fbc9", "title": "Hier läuft VfL Wolfsburg gegen 1. FC Magdeburg JETZT live im TV und Stream", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:36.415381", "id": "0c250cbe23", "title": "Fußball heute: Übertragung der Spiele im Free-TV und Stream", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:36.415586", "id": "2b52fc5af1", "title": "Diese Spiele werden heute live im Free-TV oder Stream übertragen", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:36.415831", "id": "8c22cbf986", "title": "Schalke vs. BVB: Übertragung heute live im TV & Stream", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:36.419298", "id": "61988b1894", "title": "Fußball – 2. Bundesliga: Ergebnisse live & Tabelle am Samstag | 06.12.2026", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:36.421367", "id": "9e0d8f6507", "title": "2. Liga live im TV: Hier sehen Sie jetzt FC St. Pauli gegen den 1. FC Heidenheim", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:36.422504", "id": "7ccb4c7726", "title": "2. Fußball-Bundesliga - Ritters Vertrag, Kunzes Groll: zwiespältige Gefühle beim", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:36.426205", "id": "759d00ff61", "title": "Fussball: 2 Bundesliga", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:36.427768", "id": "58898809b7", "title": "2. Volleyball-Bundesliga: Neustrelitzer Siegesserie zu Ende", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:39.296543", "id": "9d8acef246", "title": "Drei Punkte, alte Baustellen: Der FCK-Sieg mit Fragezeichen", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:39.298322", "id": "07f680db19", "title": "2. Fußball-Bundesliga: Ritters Vertrag, Kunzes Groll: zwiespältige Gefühle beim ", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:39.299027", "id": "8d8eaffc29", "title": "Frauenfußball: Wie viel Rückstand hat der FCK im Vergleich zu den Südwestrivalen", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:39.299414", "id": "b02f303d50", "title": "FCK-U19 löst er­neut das Ti­cket für die Liga A", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:39.299651", "id": "61d2555e2c", "title": "FCK: U19 spielt Remis gegen Tabellenführer am letzten Spieltag", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:39.301429", "id": "c598d28917", "title": "1. FC Kai­sers­lau­tern be­siegt SG Dürk­heim/Spey­er II", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:39.302729", "id": "5ccc0f739c", "title": "Kapitän bleibt an Bord: Marlon Ritter verlängert", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:39.655482", "id": "3dfc827a20", "title": "Ab 17 Uhr LIVE: Das Kellerduell der Oberliga Nord im Livestream", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:40.487459", "id": "9141e5c582", "title": "Spielereignisse | SC Paderborn 07 - Arminia Bielefeld 1:1 | 14. Spieltag | U-19-", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:40.487874", "id": "4762b46d89", "title": "Spielereignisse | Arminia Bielefeld - Rot-Weiß Erfurt 3:1 | 14. Spieltag | U-17-", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:40.858872", "id": "b7cf713d5e", "title": "Dynamo besteht Stresstest in Bielefeld: Deshalb war auf der Alm nicht mehr drin", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-12-06T15:01:40.859264", "id": "1379f062cc", "title": "Seltsames Tribünenbild bei Regionalliga-Spiel: Der Grund ist Dynamo Dresden", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:40.860905", "id": "8dc3cf7c32", "title": "Adventskalender verlost Tickets für den Christmas Garden in Pillnitz", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:41.220125", "id": "5877567d36", "title": "U-17-DFB-Nachwuchsliga (Vorrunde) 2026/27, 14. Spieltag", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:41.223979", "id": "1af198f9d6", "title": "Keine Spiele im Kreis Westlausitz", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:41.933527", "id": "8f5ea97c8d", "title": "Jetzt live: St. Pauli kämpft gegen Heidenheim um Heimsieg", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-12-06T15:01:41.934998", "id": "0fed045c7d", "title": "Spiele", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:41.935343", "id": "a3e6141607", "title": "Spielereignisse | FC St. Pauli - Holstein Kiel 3:1 | 14. Spieltag | U-19-DFB-Nac", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:41.936554", "id": "64a5326b8c", "title": "Spiele & Ergebnisse - Live - Börde", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:42.404999", "id": "9545161c02", "title": "Freches Video! Hannover 96 „beerdigt“ Herthas 100-Punkte-Song", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:42.411682", "id": "255f5a502c", "title": "«Geiler Moment»: Hannover-Torwart zerstört 100-Punkte-Traum", "stage": "stage2", "reason": "batch_title_dup_96pct"}
+{"ts": "2026-12-06T15:01:42.411942", "id": "a1ecb1b50f", "title": "„Geiler Moment“: Hannover-Torwart zerstört 100-Punkte-Traum", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-12-06T15:01:42.413320", "id": "771b93cc31", "title": "Bremer SV geht mit Niederlage in die Winterpause", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:42.873124", "id": "4a6bf426b1", "title": "Union Berlin: Neuer Trainer Thorup und die Rückkehr zu den Grundtugenden – reich", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-12-06T15:01:43.318452", "id": "00102d497d", "title": "Fußballerisch «fürchterlich»: KSC hält vorerst an Senft fest", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-12-06T15:01:44.432831", "id": "921773084d", "title": "Papua New Guinea vs. Ghana Live Stream | Jetzt Anmelden | DAZN DE", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-06T15:01:44.846911", "id": "8f3600fe78", "title": "Spielereignisse | Wuppertaler SV - VfL Bochum 1:6 | 14. Spieltag | U-17-DFB-Nach", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:45.582149", "id": "3feb1c7b6d", "title": "Spielereignisse | VfL Wolfsburg - TSV Havelse 4:0 | 14. Spieltag | U-19-DFB-Nach", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-06T15:01:47.548329", "id": "97d300ac8c", "title": "Spielschema | 1. FC Heidenheim - 1. FC Kaiserslautern 3:3 | 14. Spieltag | U-17-", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-12-06T15:01:47.549965", "id": "edf4b1ad00", "title": "2. Fußball-Bundesliga: Dynamo will Normalität: Wann kehrt die Stimmung zurück?", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-12-06T15:01:47.550484", "id": "cddaa236a5", "title": "Jugendrekord mit Milo Barde und Eymen Demir: Zwei 16-Jährige mischen Hannover 96", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-12-06T15:01:47.550718", "id": "a07010795e", "title": "Spätes 3:3 gegen Hertha BSC „Geiler Moment“: Hannover-Torwart zerstört 100-Punkt", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-12-06T15:01:47.550797", "id": "72d3d1bc4c", "title": "Spektakel wie bei „Wetten, dass...?“: Was aus Herthas Remis in Hannover folgt", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-12-06T15:01:47.551318", "id": "96ad4d1c68", "title": "TuS Alveslohe feiert Masters-Premiere und träumt von der Verbandsliga", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-12-06T15:01:47.551454", "id": "7ca3f00ce9", "title": "Pedrosa im KSC-Strudel: Wie das Nachwuchstalent im Spotlight glänzt und strauche", "stage": "stage5", "reason": "nicht_fuer_uns"}
+{"ts": "2026-12-06T15:01:47.551674", "id": "8e49326e91", "title": "Lilien-U21 verliert zum Jahresabschluss – Rot für Sulu", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-12-06T15:03:23.829317", "id": "12763a9504", "title": "2. Fußball-Bundesliga - Fußballerisch „fürchterlich“: KSC hält vorerst an Senft ", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.829587", "id": "1ca16260f6", "title": "Torhüter, die Tore schießen: Butt, Chilavert ... und jetzt Hannovers Weinkauf! -", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.829755", "id": "2f8b4b851b", "title": "Hannover 96: Die irre Geschichte von 96-Held Leo Weinkauf", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.829900", "id": "056761bb86", "title": "VfL Bochum: Zoller schwärmt nach Nürnberg-Coup – das ist das neue VfL-Motto", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.830030", "id": "27d0fef03b", "title": "Jetzt live: St. Pauli kämpft gegen Heidenheim um Heimsieg", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.830143", "id": "edc99d34ef", "title": "FCK zittert sich zum 3:2 gegen Greuther Fürth: Was der Sprung auf Platz drei für", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.830254", "id": "47d413d521", "title": "Wolfsburg vs. Magdeburg heute live: Übertragung im TV & Stream", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.830355", "id": "e2259a1541", "title": "St. Pauli - Heidenheim", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.830464", "id": "62693936ab", "title": "Marlon Ritter verlängert seinen Vertrag beim FCK", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.830578", "id": "6561be4123", "title": "Fotogalerie: 14. Spieltag: 1. FC Kaiserslautern - SpVgg Fürth", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.830690", "id": "0e8187a473", "title": "1. FC Kaiserslautern würdigt Ehrenamtliche am Betzenberg", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-06T15:03:23.830841", "id": "aa77ae775f", "title": "1. FC Kaiserslautern gegen Wisla Krakau im Datenvergleich | Gruppenphase | Inter", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.830960", "id": "79693b87fb", "title": "Fuß­bal­le­risch «fürch­ter­lich»: KSC hält vor­erst an Senft fest", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.831071", "id": "846fe6f7ef", "title": "2. Fußball-Bundesliga: In Unterzahl: Kaiserslautern bezwingt Fürth", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.831192", "id": "eef7d8a1ba", "title": "Spielstatistik | 1. FC Kaiserslautern - SpVgg Greuther Fürth | 14. Spieltag | 2.", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.831296", "id": "24727b824d", "title": "Spielschema | VfL Wolfsburg - 1. FC Magdeburg : | 14. Spieltag | 2. Bundesliga 2", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.831404", "id": "9618524103", "title": "1. FC Nürnberg triumphiert beim U13-Turnier in Mühldorf am Inn", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.831511", "id": "beab4beeb5", "title": "VfL Bochum beschleunigt Nürnberger Abwärtstrend", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.831625", "id": "26128adbfd", "title": "Viel Bundesliga-Prominenz in Bielefelds Seidensticker-Halle: Arminia lädt zum Le", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-06T15:03:23.831753", "id": "910ae494cb", "title": "Spielstatistik | Arminia Bielefeld - SV Meppen | KW46 | Fußball-Vereine Freundsc", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.831860", "id": "b41005d5de", "title": "0:4 nach 25 Minuten: Arminias U21 verschläft erste Halbzeit", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.831971", "id": "581d0a4574", "title": "Dynamo Dresden ohne Ultras: Was passiert jetzt im Ostderby gegen Energie Cottbus", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-06T15:03:23.832070", "id": "a59633430a", "title": "Wende im Dynamo-Streit mit DFB! K-Block bleibt gegen Darmstadt offen", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-06T15:03:23.832168", "id": "9a9a3544ff", "title": "2. Bundesliga: SV Darmstadt 98 gegen Eintracht Braunschweig ab 13:30 live", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.832271", "id": "171c9a4959", "title": "Hugo Luis Afonso | Eintracht Braunschweig | Champions League | 2025/26 | Spieler", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.832374", "id": "56090dee9c", "title": "Darmstadt – Braunschweig Tipp, KI-Prognose & Quoten | 06.12.2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.832480", "id": "d5e7ec8886", "title": "Smith nicht im Kader! So beginnt St. Pauli gegen Heidenheim", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.832579", "id": "f76be65a97", "title": "Zwei Bundesliga-Absteiger im Duell: St. Pauli ohne Smith in der Startelf", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.832678", "id": "e58ce7f5ec", "title": "St. Pauli sucht Fujita-Ersatz gegen Heidenheim", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.832803", "id": "16f00140a2", "title": "Magischer Abend in Hannover: 96 stoppt sogar den Top-Club - und hat einen neuen ", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.832914", "id": "d70cbd5576", "title": "Hannover 96: Sandro Wagner über die dramatischen letzten Minuten – \"Verrückt\"", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833026", "id": "348e609293", "title": "«Gei­ler Mo­ment»: Hannover-​Torwart zer­stört 100-​Punkte-Traum", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833129", "id": "948a3ccf90", "title": "Hannovers Torwart crasht die Party: Herthas 100-Punkte-Traum ist vorbei", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833230", "id": "171b998030", "title": "100-Punkte für Hertha geplatzt – doch 3 Klubs dürfen weiter träumen", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.833331", "id": "195c04bc41", "title": "Wieder verletzt - die Sorgen um Hertha-Stürmer Nilsson wachsen", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833439", "id": "60fc121b9b", "title": "Holstein Kiel setzt Erfolgslauf unter Kniat fort | HL-SPORTS - Sport-News für di", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833540", "id": "3366cd4f85", "title": "Letzter! Kiel knipst desolatem KSC das Licht ab", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833645", "id": "c7f8976ae6", "title": "„Wir mussten liefern – und wir haben geliefert“: Mitch Kniat und Holstein Kiel a", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833771", "id": "caf80aae36", "title": "Holstein-Trainer Kniat: \"Wollten alle drei Spiele gewinnen\"", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833881", "id": "f280a0746d", "title": "Kiel gewinnt Kellerduell: KSC rutscht ans Tabellenende", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-06T15:03:23.833988", "id": "d7e0442de6", "title": "Mainz-Junioren schlagen Darmstadt am letzten Vorrunden-Spieltag", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.834092", "id": "b76cf05471", "title": "Darmstadt empfängt Braunschweig zum Zweitliga-Duell", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.834203", "id": "c52c29de25", "title": "Hallensport-Highlights: Pokal-Aufholjagd der Panthers Osnabrück bleibt unbelohnt", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:23.834303", "id": "59801ecd41", "title": "2. Bundesliga: VfL Wolfsburg gegen FC Magdeburg ab 13:30 live", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-06T15:03:41.351473", "id": "98e8b78252", "title": "FCH zu Gast beim FC St. Pauli: Zur Halbzeit stehts 0:1", "stage": "stage7", "reason": "in_artikel_verarbeitet"}
+{"ts": "2026-12-06T15:03:41.351645", "id": "5cdd3f68e4", "title": "2. Bundesliga: FC St. Pauli gegen FC Heidenheim ab 13:30 live", "stage": "stage7", "reason": "in_artikel_verarbeitet"}
+{"ts": "2026-12-06T15:03:45.434116", "id": "7fddb06bb8", "title": "Dynamo besteht Stresstest in Bielefeld: Deshalb war auf der Alm nicht mehr drin", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-12-06T15:03:59.547025", "id": "5defbe98f5", "title": "Sander will Magdeburgs zweiten Platz gegen Wolfsburg verteidigen", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-12-06T15:04:25.450114", "id": "75a8b81556", "title": "VfL Bochum: Steuckers trumpft mit „Qualität, Output, Disziplin und Hingabe“ auf", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-12-06T15:04:26.420260", "id": "5bbd8be067", "title": "VfL Bochum: Steuckers mit sportlicher Antwort – \"Zeigen, dass der Trainer vielle", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-12-06T15:04:28.500342", "id": "69371c2232", "title": "Kohfeldt über das Spiel von Eintracht Braunschweig", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-12-06T15:04:30.136336", "id": "43a065d9fb", "title": "Fußball heute 2. Liga: VfL Wolfsburg gegen 1. FC Magdeburg live. Was das Spitzen", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-12-06T15:04:31.768120", "id": "f28f425a3c", "title": "Doku und Jeltsch: Gerüchte um konkretes Bayern-Interesse stimmen nicht - Bericht", "stage": "stage7", "reason": "zu_wenig_quelltext"}
