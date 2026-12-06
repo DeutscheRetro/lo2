@@ -12,7 +12,7 @@
       "Düsseldorf",
       "Regensburg"
     ],
-    "anriss": "Düsseldorfs Stürmer Eric Hottmann hat im Express über seine Anfangszeit bei der Fortuna und seinen Weg in den Profifußball gesprochen. Der 26-Jährige spielt seit dem Sommer in Düsseldorf und hat dort schon Hochs und Tiefs erlebt. Zu seinen Erlebnissen zählen das Last-Minute-Tor in Münster und",
+    "anriss": "Düsseldorfs Stürmer Eric Hottmann hat im Express über seine Anfangszeit bei der Fortuna und seinen Weg in den Profifußball gesprochen. Der 26-Jährige spielt seit dem Sommer in Düsseldorf und hat dort schon Hochs und Tiefs erlebt. Dazu zählen das Last-Minute-Tor in Münster und die jüngste",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Düsseldorf",
@@ -34,7 +34,7 @@
       "Meppen",
       "RW Essen"
     ],
-    "anriss": "Rot-Weiss Essen hat auch das Auswärtsspiel beim SV Meppen gewonnen und damit den sechsten Sieg in Folge in der 3. Liga gefeiert. Beim 1:0 erzielte Marek Janssen in der 27. Minute den entscheidenden Treffer. Essen bleibt im Aufstiegsrennen. Janssen nutzte einen Fehler im Meppener Spielaufbau.",
+    "anriss": "Rot-Weiss Essen hat auch das Auswärtsspiel beim SV Meppen gewonnen und damit den sechsten Sieg in Folge in der 3. Liga gefeiert. Beim 1:0 erzielte Marek Janssen in der 27. Minute den entscheidenden Treffer. Essen bleibt im Aufstiegsrennen. Beim SVM standen Moritz Heyer und Simon",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "RW Essen",
@@ -53,7 +53,7 @@
   },
   {
     "id": "2147f3da81",
-    "titel": "Düsseldorf und Wehen Wiesbaden trennen sich torlos 0:0",
+    "titel": "Fortuna Düsseldorf und Wehen Wiesbaden trennen sich 0:0",
     "kategorie": "news",
     "badge": "News",
     "badge_bg": "#e8c000",
@@ -64,7 +64,7 @@
       "Düsseldorf",
       "Wiesbaden"
     ],
-    "anriss": "Fortuna Düsseldorf und der SV Wehen Wiesbaden haben sich am 16. Spieltag der 3. Liga 0:0 getrennt. In der Partie vom Samstag fielen keine Tore. Nach Angaben der Quelle war die Begegnung am Ende ausgeglichen. Düsseldorfs Trainer Jens Langeneke schickte Torhüter Lasse Rieß sowie eine",
+    "anriss": "Fortuna Düsseldorf und der SV Wehen Wiesbaden haben sich am 16. Spieltag der 3. Liga torlos getrennt. In der Merkur Spiel-Arena endete die am Ende ausgeglichene Partie am Samstag mit 0:0. Düsseldorfs Trainer Jens Langeneke schickte Torhüter Lasse Rieß sowie eine Viererkette mit Steven van",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Düsseldorf",
@@ -83,7 +83,7 @@
   },
   {
     "id": "ff7a5c39f4",
-    "titel": "Saarbrücken: Sontheimer in Hoffenheim aus disziplinarischen Gründen draußen",
+    "titel": "Saarbrücken: Sontheimer fehlt in Hoffenheim aus disziplinarischen Gründen",
     "kategorie": "aufstellung",
     "badge": "Aufstellung",
     "badge_bg": "#2e7d32",
@@ -93,7 +93,7 @@
     "vereine": [
       "Saarbrücken"
     ],
-    "anriss": "Der 1. FC Saarbrücken muss beim Gastspiel bei der TSG Hoffenheim II am Sonntag (16.30 Uhr) auf Mittelfeldspieler Patrick Sontheimer verzichten. Trainer Argirios Giannikis nannte als Grund „disziplinarische Gründe“. Sontheimer ist für ein Spiel suspendiert und soll ab Montag wieder zum Team gehören. Giannikis verkündete",
+    "anriss": "Der 1. FC Saarbrücken muss am Sonntag (16.30 Uhr) bei der TSG Hoffenheim II auf Mittelfeldspieler Patrick Sontheimer verzichten. Laut Trainer Argirios Giannikis fehlt er „aus disziplinarischen Gründen“. Sontheimer ist für ein Spiel suspendiert und gehört ab Montag wieder zum Team. Giannikis verkündete die Maßnahme",
     "spielerstatus": [
       {
         "spieler": "Sontheimer",
@@ -118,18 +118,12 @@
     "hauptklub": "Saarbrücken",
     "pfad": "artikel/saarbruecken-sontheimer-in-hoffenheim-aus-disziplinarischen-gruenden-ff7a5c39f4.html",
     "bild_tm": "",
-    "umfrage": {
-      "typ": "reaktion",
-      "frage": "",
-      "antworten": [
-        "💚 Gute Besserung"
-      ]
-    },
+    "umfrage": null,
     "n11": false
   },
   {
     "id": "467221de0d",
-    "titel": "Wehen Wiesbaden ohne Brandt bei Fortuna Düsseldorf: Seitz ärgert sich",
+    "titel": "Wehen Wiesbaden ohne Brandt in Düsseldorf: Seitz sieht genug Alternativen",
     "kategorie": "aufstellung",
     "badge": "Aufstellung",
     "badge_bg": "#2e7d32",
@@ -140,7 +134,7 @@
       "Düsseldorf",
       "Wiesbaden"
     ],
-    "anriss": "Der SV Wehen Wiesbaden muss im Ligaduell bei Fortuna Düsseldorf auf Max Brandt verzichten. Der Mittelfeldspieler ist nach seiner fünften Gelben Karte gesperrt. Anstoß in der Merkur Spiel-Arena ist am Samstag, 5. Dezember, um 16.30 Uhr. Im defensiven Mittelfeld übernimmt Gözüsirin den Platz von Brandt,",
+    "anriss": "Der SV Wehen Wiesbaden muss im Ligaduell bei Fortuna Düsseldorf auf Max Brandt verzichten. Der Mittelfeldspieler ist nach seiner fünften Gelben Karte gesperrt. Anstoß in der Merkur Spiel-Arena ist am Samstag, 5. Dezember, um 16.30 Uhr. Trainer Jochen Seitz behält das System bei. Im defensiven",
     "spielerstatus": [
       {
         "spieler": "Brandt",
@@ -187,7 +181,7 @@
       "Ingolstadt",
       "Verl"
     ],
-    "anriss": "Der FC Ingolstadt hat beim SC Verl mit 1:2 (1:1) verloren und ist damit im dritten Spiel in Serie ohne Sieg geblieben. Moritz Kaube köpfte die Gastgeber in der 90. Minute zum Sieg. Für den FCI kam zur Niederlage eine Reihe personeller Rückschläge hinzu. Die",
+    "anriss": "Der FC Ingolstadt hat beim SC Verl mit 1:2 (1:1) verloren und ist damit im dritten Spiel in Serie ohne Sieg geblieben. Moritz Kaube köpfte die Gastgeber in der 90. Minute zum Sieg. Zur Niederlage kamen für den FCI mehrere personelle Rückschläge. Die Verler gingen",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Ingolstadt",
@@ -218,7 +212,7 @@
       "Rostock",
       "Viktoria Köln"
     ],
-    "anriss": "Hansa Rostock hat seine Serie von drei Auswärtsniederlagen beendet. Die Mannschaft von Trainer André Breitenreiter gewann am 16. Spieltag der 3. Liga bei Fortuna Köln mit 2:1 (2:0). Jonas Dirkner traf in der 14. Minute nach einer zunächst abgewehrten Ecke zur Führung. Kapitän Franz Pfanne",
+    "anriss": "Hansa Rostock hat seine Serie von drei Auswärtsniederlagen beendet. Die Mannschaft von Trainer André Breitenreiter gewann am 16. Spieltag der 3. Liga bei Fortuna Köln mit 2:1 (2:0). Rostock war in der ersten Hälfte klar überlegen. Andreas Voglsammer (4.) und David Kopacz (13.) scheiterten zunächst",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Rostock",
@@ -248,7 +242,7 @@
       "Viktoria Köln",
       "Würzburg"
     ],
-    "anriss": "Die Würzburger Kickers haben in der 3. Liga eine deutliche 1:4-Niederlage gegen Tabellenführer Viktoria Köln kassiert. Nach einer schwachen ersten Halbzeit lagen die Franken am Samstagnachmittag bereits mit 0:4 zurück. Durch die Pleite verpasste Würzburg es, weiteren Abstand zu den Abstiegsrängen zu schaffen. Die Gäste",
+    "anriss": "Die Würzburger Kickers haben in der 3. Liga eine deutliche 1:4-Niederlage gegen Viktoria Köln kassiert. Nach einer schwachen ersten Halbzeit lagen die Franken am Samstagnachmittag schon nach 36 Minuten mit 0:4 zurück. Die Gäste übernahmen früh die Kontrolle. Nach einem Fehlpass von Tim Kraus schalteten",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Würzburg",
@@ -279,7 +273,7 @@
       "Stuttgart II",
       "Wiesbaden"
     ],
-    "anriss": "Der VfB Stuttgart II hat in der 3. Liga gegen die SG Sonnenhof Großaspach 0:4 verloren und den Sprung ins obere Tabellendrittel verpasst. Marius Kunde, Loris Maier, Fabian Eisele und Noah Lorch trafen für die Gäste. Die Mannschaft von Trainer Nico Willig begann druckvoll. Tim",
+    "anriss": "Der VfB Stuttgart II hat in der 3. Liga gegen die SG Sonnenhof Großaspach 0:4 verloren und den Sprung ins obere Tabellendrittel verpasst. Marius Kunde, Loris Maier, Fabian Eisele und Noah Lorch trafen für die abstiegsgefährdeten Gäste. Die Mannschaft von Trainer Nico Willig begann gegen",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Stuttgart II",
