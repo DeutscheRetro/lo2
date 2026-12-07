@@ -1,5 +1,122 @@
 [
   {
+    "id": "41df57f6c7",
+    "titel": "Fortuna bei Tabellenführer Viktoria Köln: Doppelwechsel in der Abwehr möglich",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "07.12.2026 22:22",
+    "wappen_url": "logos/duesseldorf.png",
+    "vereine": [
+      "Düsseldorf",
+      "Viktoria Köln"
+    ],
+    "anriss": "Fortuna Düsseldorf tritt am Freitag (19 Uhr) bei Tabellenführer Viktoria Köln an. Nach Einschätzung von RP Online könnte Trainer Langeneke in der Defensive gleich zweimal wechseln. Auf der rechten Abwehrseite hatte zuletzt van der Sloot die Nase vorn. Es bleibt aber ein enges Duell mit",
+    "spielerstatus": [
+      {
+        "spieler": "Heintz",
+        "klub": "Düsseldorf",
+        "status": "faellt_aus",
+        "grund": "Verletzung"
+      },
+      {
+        "spieler": "Bouchama",
+        "klub": "Düsseldorf",
+        "status": "spielt",
+        "grund": "Gelbsperre abgesessen"
+      }
+    ],
+    "formation": "4-2-3-1",
+    "hauptklub": "Düsseldorf",
+    "pfad": "artikel/fortuna-bei-tabellenfuehrer-viktoria-koeln-doppelwechsel-in-der-41df57f6c7.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "707b95990c",
+    "titel": "Aachen überrollt Havelse: Schroers trifft dreifach beim 5:1",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "07.12.2026 22:21",
+    "wappen_url": "logos/aachen.png",
+    "vereine": [
+      "Aachen",
+      "Havelse"
+    ],
+    "anriss": "Alemannia Aachen hat im letzten Heimspiel des Jahres den TSV Havelse mit 5:1 besiegt. Mann des Abends war Stürmer Mika Schroers, der am Sonntagabend auf dem Tivoli dreimal traf. Dabei lief zunächst nicht alles rund. Nach einer starken Anfangsphase ließ die Alemannia nach und kassierte",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Aachen",
+    "pfad": "artikel/aachen-ueberrollt-havelse-schroers-trifft-dreifach-beim-5-1-707b95990c.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "dc21d2d3bb",
+    "titel": "MSV Duisburg vor dem Derby: „Wir werden unsere Tore machen“",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "07.12.2026 22:21",
+    "wappen_url": "logos/duisburg.png",
+    "vereine": [
+      "Duisburg",
+      "Mannheim",
+      "RW Essen"
+    ],
+    "anriss": "Der MSV Duisburg geht mit breiter Brust ins Derby gegen Rot-Weiss Essen. Nach dem 3:1 gegen den SV Waldhof Mannheim behauptet der Klub gemeinsam mit Viktoria Köln die Spitzenposition in der 3. Liga. Duisburg führt mit 38 Punkten, Essen folgt als Tabellendritter mit zwei Zählern",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Duisburg",
+    "pfad": "artikel/msv-duisburg-vor-dem-derby-wir-werden-unsere-tore-machen-dc21d2d3bb.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Fleckstein recht: Wird es Zeit für einen Derbysieg?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "fa044bf04d",
+    "titel": "Waldhof Mannheim stellt Trainer Rui Mota nach Duisburg-Pleite frei",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "07.12.2026 22:20",
+    "wappen_url": "logos/mannheim.png",
+    "vereine": [
+      "Duisburg",
+      "Mannheim"
+    ],
+    "anriss": "Der SV Waldhof Mannheim hat sich von Trainer Rui Mota getrennt. Wie der Drittligist am Montag mitteilte, entschied der Aufsichtsrat, den 47 Jahre alten Portugiesen mit sofortiger Wirkung freizustellen. Das 1:3 am Freitagabend beim MSV Duisburg war Motas letztes Spiel. Für das Heimspiel am Samstag",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Mannheim",
+    "pfad": "artikel/waldhof-mannheim-stellt-trainer-rui-mota-nach-duisburg-pleite-frei-fa044bf04d.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "6d4e51fcec",
     "titel": "Saarbrücken verliert auch bei Hoffenheim II und rutscht auf Rang acht",
     "kategorie": "news",
