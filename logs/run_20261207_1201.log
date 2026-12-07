@@ -1,0 +1,138 @@
+2026-12-07 12:01:42,819 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-07 12:01:42,819 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-07 12:01:42,820 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-07 12:01:42,820 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-07 12:01:42,820 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-07 12:01:55,220 INFO 💶 Budget: dieser Lauf 0.046 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-07 12:01:55,241 INFO URL-Cache geladen: 19375 bekannte URLs (letzte 30 Tage)
+2026-12-07 12:01:55,241 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-07 12:01:55,241 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-07 12:01:55,573 INFO Feed: https://www.sport.de/rss/news/
+2026-12-07 12:01:55,830 INFO Feed: https://www.11freunde.de/feed
+2026-12-07 12:01:57,273 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-07 12:01:57,273 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-07 12:01:57,273 INFO S3 keyword miss: Netzreaktionen zum Revierderby: „Gregor Kobel ist der Harry 
+2026-12-07 12:01:57,273 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:01:57,638 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:01:58,021 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:01:58,458 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:01:58,889 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:01:59,201 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:01:59,453 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:01:59,716 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:00,168 INFO S3 keyword miss: FCK: U21 gewinnt zum Abschluss der Vorrunde zweites Spiel in
+2026-12-07 12:02:00,169 INFO S2 blacklist: FCK: U17 verpasst in Heidenheim haarscharf Einzug in die Mei
+2026-12-07 12:02:00,173 INFO S3 keyword miss: Werner Kohlmeyer: Bilanz gegen Gegenspieler, Trainer & Verei
+2026-12-07 12:02:00,173 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:00,625 INFO S2 kein BL-Klub im Titel: Sensationeller Lauf beim Überraschungsteam: Eine Leihgabe de
+2026-12-07 12:02:00,637 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:01,127 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:01,552 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:01,873 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:02,288 INFO S2 blacklist: In der Oberliga: SC Hemmingen-Westerfeld trotzt Eintracht Br
+2026-12-07 12:02:02,290 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:02,571 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:03,104 INFO S3 keyword miss: Pyrkas großer St.-Pauli-Moment nach schwacher erster Hälfte
+2026-12-07 12:02:03,109 INFO S3 keyword miss: MillernTon-Adventskalender 2026 – Tür 7
+2026-12-07 12:02:03,109 INFO S2 blacklist: Highlights Kompakt: Neue Hymne und Heimsieg: Toller Nikolaus
+2026-12-07 12:02:03,115 INFO S2 blacklist: Spielereignisse | SpVg Aurich - FC St. Pauli 0:1 | 14. Spiel
+2026-12-07 12:02:03,118 INFO S3 keyword miss: „100 Prozent“ – Kocadal-Vertreter finden richtigen Worte, No
+2026-12-07 12:02:03,120 INFO S3 keyword miss: Ret­tig at­ta­ckiert Bay­ern und ver­rät Musiala-​Episode be
+2026-12-07 12:02:03,121 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:03,452 INFO S2 kein BL-Klub im Titel: Personal-Update beim SC Paderborn: Duo fehlt, bleibt Dilip B
+2026-12-07 12:02:03,454 INFO S2 kein BL-Klub im Titel: Borussia Dortmund-Aktie: Starke Perspektiven! Aktienanalyse
+2026-12-07 12:02:03,455 INFO S2 blacklist: Regionalliga Nord | Spieltag - Tabelle - News - Statistiken
+2026-12-07 12:02:03,455 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:03,900 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:04,292 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:04,727 INFO S2 kein BL-Klub im Titel: Tribüne statt Stammplatz: Konoplia ist unter Blessin außen v
+2026-12-07 12:02:04,728 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:05,106 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:05,549 INFO S3 keyword miss: Nach "brutal wichtigem" Sieg: Kohfeldt mit Gute-Laune-Befehl
+2026-12-07 12:02:05,553 INFO S3 keyword miss: Zweitliga-Trainer rechnet nach Sieg mit Schiedsrichter ab: "
+2026-12-07 12:02:05,556 INFO S2 blacklist: Torjäger SV Darmstadt 98 | 6. Spieltag | Regionalliga Süd (2
+2026-12-07 12:02:05,557 INFO S2 blacklist: Torjäger SV Darmstadt 98 | 16. Spieltag | Regionalliga Süd (
+2026-12-07 12:02:05,558 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:05,927 INFO S2 blacklist: Regionalliga: Niederlagen für Gütersloh und Wiedenbrück
+2026-12-07 12:02:05,929 INFO S3 keyword miss: Wahl in ARD-Sendung: Nächstes Elversberg-Traumtor ist im Ren
+2026-12-07 12:02:05,931 INFO S3 keyword miss: Wales oder Türkei: Wie sich Deutschlands Gruppe für die EM-Q
+2026-12-07 12:02:05,934 INFO S3 keyword miss: DFB-Pokal schließt erstmals alle NRW-Klubs vom Viertelfinale
+2026-12-07 12:02:05,934 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:06,371 INFO S2 blacklist: Spielereignisse | Fortuna Düsseldorf - FC Schalke 04 1:0 | 1
+2026-12-07 12:02:06,371 INFO S2 blacklist: Polizei Osnabrück: Ostercappeln-Venne: Zweifamilienhaus nach
+2026-12-07 12:02:06,372 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-07 12:02:06,894 INFO S3 keyword miss: Schwegler schließt Trainerdiskussion um Strobl aus
+2026-12-07 12:02:06,894 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-07 12:02:07,107 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-07 12:02:07,325 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-07 12:02:07,544 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-07 12:02:07,757 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-07 12:02:07,970 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-07 12:02:08,197 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-07 12:02:08,416 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-07 12:02:08,630 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-07 12:02:08,854 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-07 12:02:09,066 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-07 12:02:09,327 INFO Eingelesen: 66 Schlagzeilen nach den Gratis-Filtern
+2026-12-07 12:02:09,397 INFO S5 schon berichtet (Fürth verliert in Kaiserslautern trotz Aufhol): Eigentlich okay, aber...: Die Kleeblatt-Noten nach dem 2:3 b
+2026-12-07 12:02:09,398 INFO S5 schon berichtet (Magdeburg gewinnt 3:0 in Wolfsburg und festig): Nach 0:3 gegen Magdeburg: Vertrauen für Strobl: «Keine Train
+2026-12-07 12:02:09,399 INFO S5 Randthema: "Man könnte Teil von etwas Großen sein" - FCM gegen Wolfsburg im Podca
+2026-12-07 12:02:09,400 INFO S5 schon berichtet (Kohfeldt nach 1:0 gegen Braunschweig: „Bodenl): Eintracht Braunschweig: Platz 12 nach Niederlage gegen SV Da
+2026-12-07 12:02:09,401 INFO S5 Fan-Wahl/Nachwuchs: Spielschema | Arminia Bielefeld - Rot-Weiß Erfurt 3:1 | 14. Spieltag |
+2026-12-07 12:02:09,402 INFO S5 Sammelartikel: video-zweite-bundesliga-fc-st-pauli-1-fc-heidenheim-zusammenfassung-10
+2026-12-07 12:02:09,404 INFO S5 schon berichtet (St. Pauli dreht Spiel gegen Heidenheim: Nemet): 1.FC Heidenheim: Was kommt nach dem 2:1 gegen FC St. Pauli?
+2026-12-07 12:02:09,405 INFO S5 Randthema: Hertha BSC stellt Sondertrikot für Stiftung vor
+2026-12-07 12:02:09,405 INFO S5 Sammelartikel: video-zweite-bundesliga-hannover-96-hertha-bsc-berlin-zusammenfassung-
+2026-12-07 12:02:09,406 INFO S5 Fan-Wahl/Nachwuchs: Spielschema | SV Darmstadt 98 - TSG Hoffenheim 2:4 | 14. Spieltag | U-
+2026-12-07 12:02:09,406 INFO S5 Fan-Wahl/Nachwuchs: Spielschema | VfL Bochum - FC Viktoria Köln 3:3 | 14. Spieltag | U-19-
+2026-12-07 12:02:09,407 INFO S5: 49 neue Geschichten, 4 schon berichtet, 0 zu wartenden Geschichten ergänzt, 13 warten
+2026-12-07 12:03:46,518 INFO S7 kein Volltext (seite_zu_alt): 14. Spieltag: FCK-Fürth | Murphy trifft und fliegt: Lautern 
+2026-12-07 12:03:47,874 INFO S7 kein Volltext (too_short_43_words): Murphy trifft und fliegt: Lautern rettet Sieg gegen Fürth in
+2026-12-07 12:03:48,124 INFO S7 Ersatzquellen für "14. Spieltag: FCK-Fürth | Murphy trifft und fliegt": 0 passende Treffer
+2026-12-07 12:03:48,124 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 14. Spieltag: FCK-Fürth | Murphy trifft und fliegt: Lautern 
+2026-12-07 12:03:49,083 WARNING discarding data: None
+2026-12-07 12:03:49,084 INFO S7 kein Volltext (trafilatura_returned_empty): video-zweite-bundesliga-darmstadt-98-eintracht-braunschweig-
+2026-12-07 12:03:49,382 INFO S7 Ersatzquellen für "video-zweite-bundesliga-darmstadt-98-eintracht-bra": 0 passende Treffer
+2026-12-07 12:03:49,382 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): video-zweite-bundesliga-darmstadt-98-eintracht-braunschweig-
+2026-12-07 12:03:50,373 WARNING discarding data: None
+2026-12-07 12:03:50,374 INFO S7 kein Volltext (trafilatura_returned_empty): video-zweite-bundesliga-1-fc-nuernberg-vfl-bochum-100
+2026-12-07 12:03:50,736 INFO S7 Ersatzquellen für "video-zweite-bundesliga-1-fc-nuernberg-vfl-bochum-": 0 passende Treffer
+2026-12-07 12:03:50,736 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): video-zweite-bundesliga-1-fc-nuernberg-vfl-bochum-100
+2026-12-07 12:03:54,151 INFO S7 kein Volltext (too_short_64_words): 2. Bundesliga: Hannover mit irrer Aufholjagd gegen Hertha
+2026-12-07 12:03:54,391 INFO S7 Ersatzquellen für "2. Bundesliga: Hannover mit irrer Aufholjagd gegen": 0 passende Treffer
+2026-12-07 12:03:54,391 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 2. Bundesliga: Hannover mit irrer Aufholjagd gegen Hertha
+2026-12-07 12:03:55,679 INFO S7 kein Volltext (too_short_33_words): Keine Stimmung, keine Tore: Bielefeld und Dresden mit müdem 
+2026-12-07 12:03:55,927 INFO S7 Ersatzquellen für "Keine Stimmung, keine Tore: Bielefeld und Dresden ": 0 passende Treffer
+2026-12-07 12:03:55,927 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Keine Stimmung, keine Tore: Bielefeld und Dresden mit müdem 
+2026-12-07 12:03:57,189 INFO S7 kein Volltext (too_short_36_words): Frühe Führung reicht: Darmstadt setzt Aufwärtstrend gegen Br
+2026-12-07 12:03:57,423 INFO S7 Ersatzquellen für "Frühe Führung reicht: Darmstadt setzt Aufwärtstren": 0 passende Treffer
+2026-12-07 12:03:57,423 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Frühe Führung reicht: Darmstadt setzt Aufwärtstrend gegen Br
+2026-12-07 12:03:58,552 INFO S7 kein Volltext (too_short_40_words): Cottbus ackert sich gegen Osnabrück aus dem Tabellenkeller
+2026-12-07 12:03:58,749 INFO S7 Ersatzquellen für "Cottbus ackert sich gegen Osnabrück aus dem Tabell": 0 passende Treffer
+2026-12-07 12:03:58,749 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Cottbus ackert sich gegen Osnabrück aus dem Tabellenkeller
+2026-12-07 12:04:00,092 INFO S7 kein Volltext (too_short_38_words): Kniat-Elf verlässt Abstiegsränge: Kiels Frühstart reicht geg
+2026-12-07 12:04:00,340 INFO S7 Ersatzquellen für "Kniat-Elf verlässt Abstiegsränge: Kiels Frühstart ": 0 passende Treffer
+2026-12-07 12:04:00,340 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Kniat-Elf verlässt Abstiegsränge: Kiels Frühstart reicht geg
+2026-12-07 12:04:02,550 INFO S7 kein Volltext (seite_zu_alt): Thierry Tazemeta wird ein Roter Teufel - 1. FC Kaiserslauter
+2026-12-07 12:04:02,782 INFO S7 Ersatzquellen für "Thierry Tazemeta wird ein Roter Teufel - 1. FC Kai": 0 passende Treffer
+2026-12-07 12:04:02,782 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Thierry Tazemeta wird ein Roter Teufel - 1. FC Kaiserslauter
+2026-12-07 12:04:03,318 INFO S7 Ersatzquellen für "Balzis Kullerball entscheidet: KSC stürzt im Kelle": 0 passende Treffer
+2026-12-07 12:04:03,318 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Balzis Kullerball entscheidet: KSC stürzt im Kellerduell geg
+2026-12-07 12:04:04,697 INFO S7 kein Volltext (too_short_9_words): Pressekonferenz Darmstadt - Braunschweig
+2026-12-07 12:04:04,960 INFO S7 Ersatzquellen für "Pressekonferenz Darmstadt - Braunschweig": 0 passende Treffer
+2026-12-07 12:04:04,960 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Pressekonferenz Darmstadt - Braunschweig
+2026-12-07 12:04:05,407 INFO S7 kein Volltext (too_short_15_words): ''Werden nicht jedes Spiel gewinnen, können es aber'' - Stim
+2026-12-07 12:04:05,805 INFO S7 Ersatzquellen für "''Werden nicht jedes Spiel gewinnen, können es abe": 1 passende Treffer
+2026-12-07 12:04:06,182 INFO S7 kein Volltext (too_short_15_words): Smit lässt Darmstadt gegen Braunschweig jubeln
+2026-12-07 12:04:06,182 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): ''Werden nicht jedes Spiel gewinnen, können es aber'' - Stim
+2026-12-07 12:04:06,655 INFO S7 kein Volltext (too_short_15_words): ''Manchmal sind wir auch sprachlos'' - Stimmen zu Wolfsburg 
+2026-12-07 12:04:06,884 INFO S7 Ersatzquellen für "''Manchmal sind wir auch sprachlos'' - Stimmen zu ": 0 passende Treffer
+2026-12-07 12:04:06,884 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): ''Manchmal sind wir auch sprachlos'' - Stimmen zu Wolfsburg 
+2026-12-07 12:04:06,892 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-07 12:04:06,900 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-07 12:04:06,905 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.046 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $
+2026-12-07 12:04:06,905 INFO 🎫 Abo-Verbrauch: 4,756 Tokens rein (davon Cache gelesen 0), 12,306 raus, API-Gegenwert 0.07 $ | konferenz 1×: 4,756/12,306
+2026-12-07 12:04:06,923 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-07 12:04:06,923 INFO URL-Cache gespeichert: 19477 URLs
+2026-12-07 12:04:06,923 INFO === Fertig. 0 neue Artikel. feed.json: 328 ===
+2026-12-07 12:04:06,924 INFO Stats: {"ts": "20261207_1201", "ingested": 102, "s2_pre_filter": 22, "s3_relevance": 13, "s4_dedup_early": 0, "gesammelt": 66, "geschichten_neu": 49, "s5_archiv_doppelt": 4, "s5_zusammengefuehrt": 0, "s6_aussortiert": 0, "s7_geschrieben": 0, "s7_verworfen": 0, "s5_fulltext_fail": 13, "s8_qa_rejected": 0, "published": 0, "s5_randthema": 7, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0457, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 4746, "cache_lesen": 0, "aus": 12306, "api_wert_usd": 0.071}}}}
