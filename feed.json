@@ -1,5 +1,91 @@
 [
   {
+    "id": "39481f2cd6",
+    "titel": "Wolfsburg hält nach 0:3 gegen Magdeburg an Trainer Strobl fest",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "07.12.2026 15:07",
+    "wappen_url": "logos/wolfsburg.png",
+    "vereine": [
+      "Magdeburg",
+      "Wolfsburg"
+    ],
+    "anriss": "Trainer Tobias Strobl bleibt beim VfL Wolfsburg trotz der 0:3-Heimniederlage im Spitzenspiel gegen den 1. FC Magdeburg im Amt. Sportdirektor Pirmin Schwegler stellte sich auf Nachfrage hinter den Coach. „Wir führen keine Trainerdiskussion“, sagte Schwegler. Strobl selbst sprach von „einem Schuss vor den Bug. Da",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Wolfsburg",
+    "pfad": "artikel/wolfsburg-haelt-nach-0-3-gegen-magdeburg-an-trainer-strobl-fest-39481f2cd6.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "4c130d2270",
+    "titel": "St. Pauli: Smith fehlt mit Hüftbeuger-Verletzung, Fujita zurück",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "07.12.2026 15:06",
+    "wappen_url": "logos/stpauli.png",
+    "vereine": [
+      "Heidenheim",
+      "St. Pauli"
+    ],
+    "anriss": "St. Paulis Mittelfeldspieler Eric Smith hat sich kurzfristig vor dem Spiel gegen Heidenheim im Training verletzt. Der Schwede erlitt eine muskuläre Verletzung am Hüftbeuger, wie die MOPO berichtet. St. Pauli gewann die Partie am Sonntag mit 2:1. Dass Smith nicht in der Startelf stand, sorgte",
+    "spielerstatus": [
+      {
+        "spieler": "Smith",
+        "klub": "St. Pauli",
+        "status": "fraglich",
+        "grund": "Muskelverletzung am Hüftbeuger"
+      },
+      {
+        "spieler": "Fujita",
+        "klub": "St. Pauli",
+        "status": "spielt",
+        "grund": "Sperre abgesessen"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "St. Pauli",
+    "pfad": "artikel/st-pauli-smith-fehlt-mit-hueftbeuger-verletzung-fujita-zurueck-4c130d2270.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "fce12c8d27",
+    "titel": "Hertha nach Pokal-Aus und 3:3: Verletzungen und Müdigkeit bremsen Spitzenreiter",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "07.12.2026 15:06",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Darmstadt",
+      "Hannover",
+      "Hertha"
+    ],
+    "anriss": "Hertha BSC hat nach einem historischen Saisonstart erste Rückschläge erlebt. Nach dem 1:6 im Pokal-Achtelfinale bei Bayern folgte vier Tage später ein 3:3 bei Hannover 96. Trainer Stefan Leitl muss zudem mit mehreren Ausfällen planen. In der 16. Pflichtspiel-Partie der Saison endete damit die Serie",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-nach-pokal-aus-und-3-3-verletzungen-und-muedigkeit-bremsen-fce12c8d27.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "f2bc7a137e",
     "titel": "Kohfeldt nach 1:0 gegen Braunschweig: „Bodenlose Schiedsrichter-Leistung“",
     "kategorie": "interview",
