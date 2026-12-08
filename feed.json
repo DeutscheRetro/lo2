@@ -1,5 +1,69 @@
 [
   {
+    "id": "706ecb0698",
+    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "08.12.2026 21:03",
+    "wappen_url": "logos/karlsruhe.png",
+    "vereine": [
+      "Braunschweig",
+      "Karlsruhe"
+    ],
+    "anriss": "Der Karlsruher SC reist als Tabellenletzter zu Eintracht Braunschweig. Trainer Maximilian Senft steht vor dem Spiel am Samstag (12. Dezember) unter Druck. Geschäftsführer Mario Eggimann hat ihm für diese Partie den Rücken gestärkt. Nach der Niederlage gegen das bisherige Schlusslicht aus Kiel haben die Karlsruher",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Karlsruhe",
+    "pfad": "artikel/ksc-trainer-senft-vor-braunschweig-spiel-unter-druck-706ecb0698.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Eggimann recht, an Trainer Senft festzuhalten?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "fe03872c23",
+    "titel": "Kiel muss bis Jahresende auf John Tolkin verzichten",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "08.12.2026 21:03",
+    "wappen_url": "logos/kiel.png",
+    "vereine": [
+      "Karlsruhe",
+      "Kiel"
+    ],
+    "anriss": "Holstein Kiel muss den Rest des Jahres auf Verteidiger John Tolkin verzichten. Der Amerikaner zog sich beim 1:0 im Spiel beim Karlsruher SC nach Vereinsangaben eine Jochbeinfraktur zu. Der 24-Jährige war zuletzt auf der linken Abwehrseite gesetzt. Für die Kieler ist der Ausfall deshalb ein",
+    "spielerstatus": [
+      {
+        "spieler": "Tolkin",
+        "klub": "Kiel",
+        "status": "faellt_aus",
+        "grund": "Jochbeinfraktur"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Kiel",
+    "pfad": "artikel/kiel-muss-bis-jahresende-auf-john-tolkin-verzichten-fe03872c23.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "41eff5f460",
     "titel": "Darmstadt muss bei Spitzenreiter Hertha ohne Milan Smit auskommen",
     "kategorie": "aufstellung",
