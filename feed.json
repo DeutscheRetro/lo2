@@ -1,5 +1,85 @@
 [
   {
+    "id": "f27ee415d2",
+    "titel": "Nürnberg: Drei Youngster hoffen gegen Magdeburg auf die Startelf",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "08.12.2026 06:03",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Bochum",
+      "Magdeburg",
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Nürnberg muss im Top-Spiel gegen den 1. FC Magdeburg am Freitagabend auf Javier Fernandez und Alexios Kalogeropoulos verzichten. Beide sind gesperrt. Damit rücken die Youngster Marc Kornwachs Barjuan, Marko Soldic und Kristian Mandic in den Fokus. Fernandez sah im Heimspiel gegen den",
+    "spielerstatus": [
+      {
+        "spieler": "Fernandez",
+        "klub": "Nürnberg",
+        "status": "faellt_aus",
+        "grund": "Gelb-Rote Karte gegen Bochum"
+      },
+      {
+        "spieler": "Kalogeropoulos",
+        "klub": "Nürnberg",
+        "status": "faellt_aus",
+        "grund": "gesperrt"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-drei-youngster-hoffen-gegen-magdeburg-auf-die-startelf-f27ee415d2.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "9da82d0312",
+    "titel": "Michelbrink weckt Interesse von Wolfsburg, Groningen und Colorado",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "08.12.2026 06:03",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Cottbus",
+      "Hertha",
+      "Wolfsburg"
+    ],
+    "anriss": "Lukas Michelbrink, von Hertha BSC an Energie Cottbus verliehener Mittelfeldspieler, ist bei mehreren Klubs gefragt. Nach Informationen von Sky liegen für den 21-Jährigen konkrete Anfragen aus dem In- und Ausland vor. Interesse sollen der VfL Wolfsburg, der niederländische Erstligist FC Groningen und die Colorado Rapids",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/michelbrink-weckt-interesse-von-wolfsburg-groningen-und-colorado-9da82d0312.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "1089683599",
+    "titel": "Kiel gewinnt unter Mitch Kniat alle drei Spiele der englischen Woche",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "08.12.2026 06:03",
+    "wappen_url": "logos/kiel.png",
+    "vereine": [
+      "Kiel"
+    ],
+    "anriss": "Holstein Kiel hat die englische Woche mit drei Siegen aus drei Spielen abgeschlossen. Unter dem neuen Cheftrainer Mitch Kniat präsentieren sich die Störche kompakt, zielstrebig und deutlich stabiler als in den Wochen zuvor. Kniat setzt nach eigener Lesart auf eine Rückbesinnung auf fußballerische Grundtugenden. „Basics",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Kiel",
+    "pfad": "artikel/kiel-gewinnt-unter-mitch-kniat-alle-drei-spiele-der-englischen-woche-1089683599.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "abfda9a65a",
     "titel": "Eggimann stellt sich hinter KSC-Trainer Senft",
     "kategorie": "interview",
