@@ -1,5 +1,77 @@
 [
   {
+    "id": "41eff5f460",
+    "titel": "Darmstadt muss bei Spitzenreiter Hertha ohne Milan Smit auskommen",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "08.12.2026 18:04",
+    "wappen_url": "logos/darmstadt.png",
+    "vereine": [
+      "Darmstadt",
+      "Hertha"
+    ],
+    "anriss": "Der SV Darmstadt 98 muss im Auswärtsspiel bei Spitzenreiter Hertha BSC auf Stürmer Milan Smit verzichten. Der Niederländer sah am vergangenen Wochenende seine fünfte Gelbe Karte und ist deshalb gesperrt. Die Partie in Berlin wird am Samstag, dem 12. Dezember, um 13 Uhr angepfiffen. Smit",
+    "spielerstatus": [
+      {
+        "spieler": "Smit",
+        "klub": "Darmstadt",
+        "status": "faellt_aus",
+        "grund": "Gelbsperre nach fünfter Gelber Karte"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Darmstadt",
+    "pfad": "artikel/darmstadt-muss-bei-spitzenreiter-hertha-ohne-milan-smit-auskommen-41eff5f460.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "8cebdd7bf3",
+    "titel": "St. Pauli: Smith fehlt in Osnabrück, Comeback gegen Hertha offen",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "08.12.2026 18:03",
+    "wappen_url": "logos/stpauli.png",
+    "vereine": [
+      "Heidenheim",
+      "Hertha",
+      "Osnabrück",
+      "St. Pauli"
+    ],
+    "anriss": "St. Paulis Mittelfeldspieler Eric Smith wird im Auswärtsspiel beim VfL Osnabrück am Sonntag (13.30 Uhr) mit ziemlicher Sicherheit fehlen. Der schwedische Nationalspieler hatte sich Ende vergangener Woche im Training eine Verletzung am Hüftbeuger zugezogen. Dafür kehrt Joel Chima Fujita nach seiner Gelb-Sperre zurück. Schon beim",
+    "spielerstatus": [
+      {
+        "spieler": "Smith",
+        "klub": "St. Pauli",
+        "status": "faellt_aus",
+        "grund": "Hüftbeuger-Verletzung"
+      },
+      {
+        "spieler": "Fujita",
+        "klub": "St. Pauli",
+        "status": "spielt",
+        "grund": "Gelb-Sperre abgesessen"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "St. Pauli",
+    "pfad": "artikel/st-pauli-smith-fehlt-in-osnabrueck-comeback-gegen-hertha-offen-8cebdd7bf3.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "8ac987994e",
     "titel": "St. Pauli: Bornemann verteidigt Talent Series gegen Rapps Kritik",
     "kategorie": "interview",
@@ -40,7 +112,7 @@
     "vereine": [
       "Karlsruhe"
     ],
-    "anriss": "Der Karlsruher SC beschäftigt sich mit Johan Lepenant vom FC Nantes. Laut But! beobachtet der Zweitligist den 24-jährigen Mittelfeldspieler und könnte im Januar ein konkretes Angebot vorlegen. Bislang handelt es sich nur um eine Spur, von einer Einigung ist der Transfer weit entfernt. Lepenants Vertrag",
+    "anriss": "Der Karlsruher SC beschäftigt sich mit Johan Lepenant vom FC Nantes. Laut But! beobachtet der Zweitligist den 24-jährigen Mittelfeldspieler und könnte im Januar ein konkretes Angebot vorlegen. Bislang handelt es sich nur um eine Spur, von einer Einigung ist der Transfer weit entfernt. Der KSC",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Karlsruhe",
@@ -58,7 +130,7 @@
   },
   {
     "id": "60a83b670b",
-    "titel": "Göttlich warnt vor Scheitern der Regionalliga-Reform: „Eine Katastrophe“",
+    "titel": "Regionalliga-Reform: Göttlich bringt Verschiebung des DFB-Bundestags ins Spiel",
     "kategorie": "interview",
     "badge": "Interview",
     "badge_bg": "#1976d2",
@@ -68,7 +140,7 @@
     "vereine": [
       "St. Pauli"
     ],
-    "anriss": "DFB-Vizepräsident Oke Göttlich, zugleich Präsident des FC St. Pauli, hat eine Verschiebung des außerordentlichen DFB-Bundestags ins Spiel gebracht. Dort soll am 18. Dezember die Reform der Regionalligen beschlossen werden. Wegen unklarer Mehrheiten stelle sich die Frage, „ob man nicht auch eine Überlegung anstellt, diesen Bundestag",
+    "anriss": "DFB-Vizepräsident Oke Göttlich, zugleich Präsident des FC St. Pauli, hat eine Verschiebung des außerordentlichen DFB-Bundestags ins Spiel gebracht. Dort soll am 18. Dezember die Reform der Regionalligen beschlossen werden. Wegen unklarer Mehrheiten müsse man sich fragen, „ob man nicht auch eine Überlegung anstellt, diesen Bundestag",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "St. Pauli",
