@@ -1,5 +1,138 @@
 [
   {
+    "id": "8b18a02ae1",
+    "titel": "Düsseldorfs Rieß nach Wackelstart im Tor angekommen",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "08.12.2026 21:00",
+    "wappen_url": "logos/duesseldorf.png",
+    "vereine": [
+      "Düsseldorf"
+    ],
+    "anriss": "Düsseldorfs Torhüter Lasse Rieß hat sich nach einem schwierigen Saisonstart bei Fortuna gefangen. Der von Mainz ohne Kaufoption ausgeliehene Keeper soll auch die beiden letzten Spiele des Jahres bestreiten, bei Spitzenreiter Viktoria Köln (Freitag, 19 Uhr) und vier Tage vor Heiligabend gegen RW Essen. Rieß",
+    "spielerstatus": [
+      {
+        "spieler": "Rieß",
+        "klub": "Düsseldorf",
+        "status": "startelf",
+        "grund": "soll in Köln und gegen Essen spielen"
+      },
+      {
+        "spieler": "Lord",
+        "klub": "Düsseldorf",
+        "status": "spielt",
+        "grund": "nach Rippenverletzung wieder im Training"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Düsseldorf",
+    "pfad": "artikel/duesseldorfs-riess-nach-wackelstart-im-tor-angekommen-8b18a02ae1.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "49567264ab",
+    "titel": "Hansa-Keeper Klewin: „Zu viel im Hinterkopf“ trotz 2:1 in Köln",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "08.12.2026 20:59",
+    "wappen_url": "logos/rostock.png",
+    "vereine": [
+      "Rostock"
+    ],
+    "anriss": "Hansa Rostocks Torwart Philipp Klewin hat nach dem 2:1-Sieg bei Fortuna Köln die Leistung der zweiten Halbzeit scharf kritisiert. In einem Video-Statement bei Instagram nannte der 33-Jährige den Auftritt „absolute Grütze“. Zuvor hatte er kurz vor Schluss mit einer Flugparade den Sieg gerettet, inklusive Pfostenkontakt",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Rostock",
+    "pfad": "artikel/hansa-keeper-klewin-zu-viel-im-hinterkopf-trotz-2-1-in-koeln-49567264ab.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Klewin recht mit seiner Kritik an Hansas zweiter Halbzeit?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "6ad6f7cf40",
+    "titel": "Zweitligisten beobachten Essens Innenverteidiger Ben Hüning",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "08.12.2026 20:59",
+    "wappen_url": "logos/essen.png",
+    "vereine": [
+      "Duisburg",
+      "RW Essen"
+    ],
+    "anriss": "Ben Hüning von Rot-Weiss Essen weckt das Interesse mehrerer Zweitligisten. Nach Informationen von Sky beobachten Vereine aus der höheren Spielklasse den 22 Jahre alten Innenverteidiger, der sich in dieser Drittliga-Saison als feste Größe etabliert hat. Der 1,90 Meter große Rechtsfuß absolvierte alle 16 Ligaspiele über",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "RW Essen",
+    "pfad": "artikel/zweitligisten-beobachten-essens-innenverteidiger-ben-huening-6ad6f7cf40.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "1fa67c4ef9",
+    "titel": "DFB bestätigt Saarbrücken die wirtschaftliche Leistungsfähigkeit",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "08.12.2026 20:59",
+    "wappen_url": "logos/saarbruecken.png",
+    "vereine": [
+      "Saarbrücken"
+    ],
+    "anriss": "Der Deutsche Fußball-Bund (DFB) hat dem 1. FC Saarbrücken die wirtschaftliche Leistungsfähigkeit für die laufende Saison 2026/2027 in vollem Umfang bestätigt. Die Prüfung erfolgte im Rahmen des Zulassungsverfahrens für die Klubs der 3. Liga. Als Grundlage wertete der DFB die Bilanz zum 30. Juni 2026",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Saarbrücken",
+    "pfad": "artikel/dfb-bestaetigt-saarbruecken-die-wirtschaftliche-leistungsfaehigkeit-1fa67c4ef9.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "c85a0cc10f",
+    "titel": "Düsseldorfs Schleusener offenbar beim SSV Ulm im Gespräch",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "08.12.2026 20:59",
+    "wappen_url": "logos/duesseldorf.png",
+    "vereine": [
+      "Düsseldorf"
+    ],
+    "anriss": "Fortuna Düsseldorfs Stürmer Fabian Schleusener wird offenbar vom SSV Ulm umworben. Laut der „Südwest Presse“ hat der Regionalligist ein Auge auf den 35-Jährigen geworfen, der erst zu dieser Saison nach Düsseldorf gewechselt war. Das Thema werde heiß gehandelt. Schon im September 2025 stand Schleusener kurz",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Düsseldorf",
+    "pfad": "artikel/duesseldorfs-schleusener-offenbar-beim-ssv-ulm-im-gespraech-c85a0cc10f.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre ein Wechsel Schleuseners nach Ulm ein guter Deal für Düsseldorf?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "41df57f6c7",
     "titel": "Fortuna bei Tabellenführer Viktoria Köln: Doppelwechsel in der Abwehr möglich",
     "kategorie": "aufstellung",
