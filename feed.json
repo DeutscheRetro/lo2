@@ -1,5 +1,116 @@
 [
   {
+    "id": "ba1c81ee88",
+    "titel": "Lieberknecht sieht keine Unruhe beim FCK vor dem Spiel in Bielefeld",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "09.12.2026 18:04",
+    "wappen_url": "logos/kaiserslautern.png",
+    "vereine": [
+      "Bielefeld",
+      "Kaiserslautern"
+    ],
+    "anriss": "Trainer Torsten Lieberknecht vom 1. FC Kaiserslautern sieht trotz Gerüchten um Fabian Kunze, Marlon Ritter und Ivan Prtajin keine Unruhe im Kader. Der Tabellendritte tritt am Freitag, 11. Dezember, bei Arminia Bielefeld an. Der 53-jährige Lieberknecht spricht von einem guten Kabinenklima. Es sei „ein kompliziertes",
+    "spielerstatus": [
+      {
+        "spieler": "Murphy",
+        "klub": "Kaiserslautern",
+        "status": "faellt_aus",
+        "grund": "Gelb-Rot-Sperre nach Spiel in Fürth"
+      },
+      {
+        "spieler": "Sahin",
+        "klub": "Kaiserslautern",
+        "status": "fraglich",
+        "grund": "Zerrung noch nicht auskuriert"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Kaiserslautern",
+    "pfad": "artikel/lieberknecht-sieht-keine-unruhe-beim-fck-vor-dem-spiel-in-bielefeld-ba1c81ee88.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "fe3af5a5b9",
+    "titel": "Braunschweig ohne Junior Zé und Uphoff gegen Karlsruhe",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "09.12.2026 18:03",
+    "wappen_url": "logos/braunschweig.png",
+    "vereine": [
+      "Braunschweig",
+      "Karlsruhe"
+    ],
+    "anriss": "Eintracht Braunschweig muss vor dem Kellerduell mit dem Karlsruher SC am Samstag (12. Dezember, 13 Uhr) zwei weitere Ausfälle verkraften. Für Offensivspieler Junior Zé und Ersatzkeeper Benjamin Uphoff ist das Fußballjahr 2026 beendet. Wie der „Kicker“ unter Berufung auf Vereinsangaben berichtet, wurde der 20 Jahre",
+    "spielerstatus": [
+      {
+        "spieler": "Zé",
+        "klub": "Braunschweig",
+        "status": "faellt_aus",
+        "grund": "Zehen-Operation, Jahr beendet"
+      },
+      {
+        "spieler": "Uphoff",
+        "klub": "Braunschweig",
+        "status": "faellt_aus",
+        "grund": "leichte Verletzung, fehlt bis 2027"
+      },
+      {
+        "spieler": "Sané",
+        "klub": "Braunschweig",
+        "status": "fraglich",
+        "grund": "krankheitsbedingt im Training gefehlt"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Braunschweig",
+    "pfad": "artikel/braunschweig-ohne-junior-ze-und-uphoff-gegen-karlsruhe-fe3af5a5b9.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "f2f0b309e3",
+    "titel": "Klose weist Justvans Forderung nach Umschaltspiel zurück",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "09.12.2026 18:03",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Bochum",
+      "Nürnberg"
+    ],
+    "anriss": "Nürnbergs Trainer Miroslav Klose hat die Forderung von Spielmacher Julian Justvan nach einer taktischen Anpassung zurückgewiesen. Nach drei Niederlagen in Serie hatte Justvan angeregt, dem Gegner öfter den Ball zu überlassen. Der Club holte aus den vergangenen sieben Spielen nur zwei Siege. Nach der 1:3-Niederlage",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/klose-weist-justvans-forderung-nach-umschaltspiel-zurueck-f2f0b309e3.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Klose recht mit seiner Absage an Justvans Umschaltidee?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "3e2a52381d",
     "titel": "Dynamo Dresden rechnet im Derby gegen Cottbus mit Stille im K-Block",
     "kategorie": "news",
@@ -12,7 +123,7 @@
       "Cottbus",
       "Dresden"
     ],
-    "anriss": "Dynamo Dresden stellt sich im Ost-Derby der 2. Bundesliga gegen Energie Cottbus auf eine ungewohnt leise Kulisse ein. Nach BILD-Informationen wird es am Samstagabend (20.30 Uhr) aus dem K-Block keinen Support der aktiven Fanszene geben. Es ist das erste Heimspiel der Sachsen nach der Polizei-Razzia",
+    "anriss": "Dynamo Dresden stellt sich im Ost-Derby der 2. Bundesliga gegen Energie Cottbus auf eine ungewohnt leise Kulisse ein. Nach BILD-Informationen wird es am Samstagabend (20.30 Uhr) zumindest aus dem K-Block keinen Support der aktiven Fanszene geben. Es ist das erste Heimspiel der Sachsen nach der",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Dresden",
