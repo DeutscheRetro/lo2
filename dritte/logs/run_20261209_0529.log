@@ -1,0 +1,172 @@
+2026-12-09 05:29:50,785 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-09 05:29:50,786 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-09 05:29:50,786 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-09 05:29:50,786 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-09 05:29:50,786 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-09 05:29:58,308 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-09 05:29:58,317 INFO URL-Cache geladen: 9129 bekannte URLs (letzte 30 Tage)
+2026-12-09 05:29:58,317 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-09 05:29:58,317 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-09 05:29:58,552 INFO Feed: https://www.sport.de/rss/news/
+2026-12-09 05:29:58,944 INFO Feed: https://www.11freunde.de/feed
+2026-12-09 05:29:59,912 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:00,874 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-09 05:30:00,874 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-09 05:30:00,874 INFO S3 keyword miss: Die Halbfinal-Partien im Westfalenpokal sind angesetzt
+2026-12-09 05:30:00,875 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:01,246 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:01,621 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:02,060 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:02,388 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:02,937 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:03,231 INFO S3 keyword miss: Auslandsfußball: Französischem Erstligisten droht Zwangsabst
+2026-12-09 05:30:03,233 INFO S3 keyword miss: Formel-1-Finale: Millionenschwere Strafe: McLaren fordert Üb
+2026-12-09 05:30:03,233 INFO S2 kein BL-Klub im Titel: Champions League: Borussia Dortmund mit Personalsorgen vor I
+2026-12-09 05:30:03,235 INFO S3 keyword miss: Motorsport: Tochter von Mika Häkkinen fährt für McLaren in F
+2026-12-09 05:30:03,235 INFO S2 blacklist: „Beschissene Situation“: Bayern-Klartext nach dem Desaster
+2026-12-09 05:30:03,237 INFO S3 keyword miss: „Fiasko“ und „Debakel“ - Pressestimmen zur Bayern-Pleite
+2026-12-09 05:30:03,238 INFO S3 keyword miss: Sindarow nach Sieg am 21. Geburtstag vor Titel bei Schach-WM
+2026-12-09 05:30:03,240 INFO S3 keyword miss: Prüfung zum AfD-Verbot im Saarland: Länder ziehen mit
+2026-12-09 05:30:03,240 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:03,542 INFO S3 keyword miss: Matchwinner Holtmann: Effiziente Bochumer bestrafen fehlerha
+2026-12-09 05:30:03,542 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:03,851 INFO S3 keyword miss: Abwehrchef Neuberger bleibt Illertissen erhalten
+2026-12-09 05:30:03,852 INFO S3 keyword miss: Livestream - Videos
+2026-12-09 05:30:03,853 INFO S2 blacklist: Harry Wood FC 27 Bewertung: 63 GES, Werte & Spielstile | All
+2026-12-09 05:30:03,853 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:04,227 INFO S3 keyword miss: Traumstrände und Kakteen: Curaçao entdecken: Karibikstrände,
+2026-12-09 05:30:04,228 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:04,596 INFO S2 kein BL-Klub im Titel: Sie ist 85, er 86 – und die beiden verpassen kein einziges H
+2026-12-09 05:30:04,599 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:04,919 INFO S2 blacklist: Victor Adeboyejo FC 27 Bewertung: 64 GES, Werte & Spielstile
+2026-12-09 05:30:04,920 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:05,250 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:05,573 INFO S3 keyword miss: Valeri Domovchiyski: Statistiken zu Toren, Vorlagen und Eins
+2026-12-09 05:30:05,574 INFO S3 keyword miss: Paula Reimann: Alle Spiele 2026/27 – Einsätze, Tore & Vorlag
+2026-12-09 05:30:05,576 INFO S3 keyword miss: News aus dem Fußball: SGV Heilbronn-Freiberg trennt sich von
+2026-12-09 05:30:05,576 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:05,857 INFO S3 keyword miss: HSG Gevelsberg-Silschede sucht neuen Cheftrainer: Warum Yann
+2026-12-09 05:30:05,857 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:06,181 INFO S3 keyword miss: ‚Ete‘ Beer feiert 80. Geburtstag!
+2026-12-09 05:30:06,181 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:06,489 INFO S3 keyword miss: Torhüter SC Wiedenbrück | Regionalliga West (2008-2012) 2010
+2026-12-09 05:30:06,489 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:06,777 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:07,183 INFO S3 keyword miss: Milosz Brzozowski: Statistiken zu Toren, Vorlagen und Einsät
+2026-12-09 05:30:07,185 INFO S3 keyword miss: Jovic mit Tor und Vorlage: Remis zwischen Athen und Galatasa
+2026-12-09 05:30:07,185 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:07,567 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:07,841 INFO S3 keyword miss: Fanprotest nach Polizeieinsatz gegen Ultras Dynamo
+2026-12-09 05:30:07,842 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:08,104 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:08,363 INFO S3 keyword miss: 3. Kreisklasse Verden 2022/23 - Tabelle
+2026-12-09 05:30:08,364 INFO S2 blacklist: Marthine Östenstad | Eintracht Frankfurt | DFB-Pokal Frauen 
+2026-12-09 05:30:08,365 INFO S3 keyword miss: Liam Kennedy | Celtic Glasgow | Europa League | 2026/27 | Sp
+2026-12-09 05:30:08,367 INFO S3 keyword miss: Gelbe Karten und Platzverweise AS St. Etienne | 4. Spieltag 
+2026-12-09 05:30:08,367 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:08,624 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:08,901 INFO S3 keyword miss: Bilder: Diese bekannten Menschen sind bei der Wahl in Sachse
+2026-12-09 05:30:08,902 INFO S2 kein BL-Klub im Titel: Aufstellungs-Tipp: So könnte Borussias Startelf gegen Eintra
+2026-12-09 05:30:08,902 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 05:30:09,184 INFO S3 keyword miss: Champions League: Rudelbildung und Rote Karten: Hitzige Schl
+2026-12-09 05:30:09,184 INFO S2 kein BL-Klub im Titel: Champions League: BVB will Kräfteverschleiß gegen Inter trot
+2026-12-09 05:30:09,185 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-09 05:30:09,229 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-09 05:30:09,366 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-09 05:30:09,410 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-09 05:30:09,546 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-09 05:30:09,587 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-09 05:30:09,730 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-09 05:30:09,866 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-09 05:30:10,174 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-09 05:30:10,311 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-09 05:30:10,365 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-09 05:30:10,642 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-09 05:30:10,785 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-09 05:30:10,941 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-09 05:30:11,474 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-09 05:30:11,736 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-09 05:30:12,266 INFO Eingelesen: 17 Schlagzeilen nach den Gratis-Filtern
+2026-12-09 05:30:12,281 INFO S5 Randthema: Mitgliederversammlung bei Rot-Weiss Essen: Finanzhoch aber Zoff um Mit
+2026-12-09 05:30:12,282 INFO S5: 16 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 13 warten
+2026-12-09 05:31:05,588 INFO S6 aussortiert (prio_0): 1. FC Saarbrücken - Würzburger Kickers Wett Tipp & Quoten 12.12.2026
+2026-12-09 05:31:05,588 INFO S6 aussortiert (prio_0): Viktoria Köln - Fortuna Düsseldorf Wett Tipp & Quoten 11.12.2026
+2026-12-09 05:31:05,588 INFO S6 aussortiert (prio_0): Highlights von ERC Ingolstadt - Schwenninger Wild Wings | Eishockey - 
+2026-12-09 05:31:05,588 INFO S6 aussortiert (prio_0): Rostock Seawolves: TJ Crockett trifft Last-Second gegen Chemnitz – Pla
+2026-12-09 05:31:05,588 INFO S6 aussortiert (prio_0): SV Wehen Wiesbaden - VfB Stuttgart II Wett Tipp & Quoten 12.12.2026
+2026-12-09 05:31:05,589 INFO S6 aussortiert (prio_0): Rot-Weiss Essen - MSV Duisburg Wett Tipp & Quoten 12.12.2026
+2026-12-09 05:31:05,589 INFO S6 aussortiert (prio_1): Nach Hakenkreuz-Skandal in England: Sind Bundeswehr-Soldaten unter den
+2026-12-09 05:31:05,589 INFO S6 aussortiert (prio_0): Hansa Inside: Wer im Herbst bei Rostock überzeugt hat
+2026-12-09 05:31:05,589 INFO S6 aussortiert (prio_0): Jahnstudio vom 8. Dezember 2026
+2026-12-09 05:31:05,589 INFO S6 aussortiert (prio_0): Sport im Westen - Rot-Weiss Essen gegen MSV Duisburg - hier anschauen
+2026-12-09 05:31:05,589 INFO S6 aussortiert (prio_0): Handball-Held Roggisch: Was Heiner Brand 2007 verpatzte
+2026-12-09 05:31:07,730 INFO S7 kein Volltext (seite_zu_alt): Desolater Auftritt - Hansa Rostock geht bei Viktoria Köln un
+2026-12-09 05:31:07,983 INFO S7 Ersatzquellen für "Desolater Auftritt - Hansa Rostock geht bei Viktor": 0 passende Treffer
+2026-12-09 05:31:07,984 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Desolater Auftritt - Hansa Rostock geht bei Viktoria Köln un
+2026-12-09 05:31:08,344 WARNING discarding data: None
+2026-12-09 05:31:08,345 INFO S7 kein Volltext (trafilatura_returned_empty): Alemannia verspielt Führung, aber: „Wir müssen weiter mutig 
+2026-12-09 05:31:08,598 INFO S7 Ersatzquellen für "Alemannia verspielt Führung, aber: „Wir müssen wei": 0 passende Treffer
+2026-12-09 05:31:08,598 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Alemannia verspielt Führung, aber: „Wir müssen weiter mutig 
+2026-12-09 05:31:11,637 INFO S6.5 schon berichtet (Fortuna bei Tabellenführer Viktoria Köln: Dop): Erneuter Wechsel möglich: Ohne eine Stammkraft zum Spitzenre
+2026-12-09 05:31:12,159 INFO S7 kein Volltext (too_short_33_words): Rot-Weiss Essen: Vor dem Derby gegen den MSV Duisburg – so s
+2026-12-09 05:31:12,462 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Vor dem Derby gegen den MSV Duisb": 0 passende Treffer
+2026-12-09 05:31:12,462 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Vor dem Derby gegen den MSV Duisburg – so s
+2026-12-09 05:31:12,912 ERROR lxml parsing failed: Document is empty
+2026-12-09 05:31:12,912 ERROR lxml parser bytestring Document is empty
+2026-12-09 05:31:12,912 ERROR lxml parsing failed: Document is empty
+2026-12-09 05:31:12,912 ERROR lxml parser bytestring Document is empty
+2026-12-09 05:31:12,912 ERROR empty HTML tree: None
+2026-12-09 05:31:12,912 WARNING discarding data: None
+2026-12-09 05:31:12,913 INFO S7 kein Volltext (trafilatura_returned_empty): Spektakel im Mittelrhein-Duell: Viktoria Köln zerlegt Aachen
+2026-12-09 05:31:13,165 INFO S7 Ersatzquellen für "Spektakel im Mittelrhein-Duell: Viktoria Köln zerl": 0 passende Treffer
+2026-12-09 05:31:13,165 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Spektakel im Mittelrhein-Duell: Viktoria Köln zerlegt Aachen
+2026-12-09 05:31:13,386 ERROR lxml parsing failed: Document is empty
+2026-12-09 05:31:13,386 ERROR lxml parser bytestring Document is empty
+2026-12-09 05:31:13,386 ERROR lxml parsing failed: Document is empty
+2026-12-09 05:31:13,386 ERROR lxml parser bytestring Document is empty
+2026-12-09 05:31:13,386 ERROR empty HTML tree: None
+2026-12-09 05:31:13,386 WARNING discarding data: None
+2026-12-09 05:31:13,387 INFO S7 kein Volltext (trafilatura_returned_empty): Gjasulas spätes Tor: Hoffenheim II überholt Saarbrücken im d
+2026-12-09 05:31:13,599 INFO S7 Ersatzquellen für "Gjasulas spätes Tor: Hoffenheim II überholt Saarbr": 0 passende Treffer
+2026-12-09 05:31:13,599 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Gjasulas spätes Tor: Hoffenheim II überholt Saarbrücken im d
+2026-12-09 05:31:14,118 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-09 05:31:14,350 INFO S7 Ersatzquellen für "Sportschau 3. Liga - Viktoria überrennt auch die W": 0 passende Treffer
+2026-12-09 05:31:14,351 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Sportschau 3. Liga - Viktoria überrennt auch die Würzburger 
+2026-12-09 05:31:14,740 INFO S7 Ersatzquellen für "Fröde-Rot als Wendepunkt: Kaube köpft Verl gegen d": 0 passende Treffer
+2026-12-09 05:31:14,740 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fröde-Rot als Wendepunkt: Kaube köpft Verl gegen dezimierten
+2026-12-09 05:31:18,618 INFO S7 schreiben (Prio 2, 1 Quellen): Große Vorfreude auf Münster: Deters will Preußen rasieren!
+2026-12-09 05:31:27,939 INFO   Kandidat: Deters vor Wiedersehen mit Münster: „Geht um drei Punkte“
+2026-12-09 05:31:28,408 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-09 05:31:28,653 INFO S7 Ersatzquellen für "Rot-Weiss Essen: „Im Trainingslager krank gemeldet": 0 passende Treffer
+2026-12-09 05:31:28,653 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: „Im Trainingslager krank gemeldet“ – Pfeife
+2026-12-09 05:31:29,174 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-09 05:31:29,393 INFO S7 Ersatzquellen für "Hansa Rostock: Breitenreiter wechselt Karada und K": 0 passende Treffer
+2026-12-09 05:31:29,393 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hansa Rostock: Breitenreiter wechselt Karada und Kopacz aus 
+2026-12-09 05:31:30,195 INFO S7 kein Volltext (too_short_40_words): Warum Marek Janssen gegen den SV Meppen nicht jubelte und Si
+2026-12-09 05:31:30,438 INFO S7 Ersatzquellen für "Warum Marek Janssen gegen den SV Meppen nicht jube": 0 passende Treffer
+2026-12-09 05:31:30,438 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Warum Marek Janssen gegen den SV Meppen nicht jubelte und Si
+2026-12-09 05:31:30,801 INFO S7 kein Volltext (too_short_15_words): Acht-Tore-Spektakel! Essen überzeugt gegen Würzburg
+2026-12-09 05:31:31,241 INFO S7 Ersatzquellen für "Acht-Tore-Spektakel! Essen überzeugt gegen Würzbur": 0 passende Treffer
+2026-12-09 05:31:31,241 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Acht-Tore-Spektakel! Essen überzeugt gegen Würzburg
+2026-12-09 05:31:31,649 INFO S7 kein Volltext (too_short_39_words): RWE vor Kracher gegen den MSV: Duisburg-Ass sprach vor Wechs
+2026-12-09 05:31:31,942 INFO S7 Ersatzquellen für "RWE vor Kracher gegen den MSV: Duisburg-Ass sprach": 0 passende Treffer
+2026-12-09 05:31:31,942 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): RWE vor Kracher gegen den MSV: Duisburg-Ass sprach vor Wechs
+2026-12-09 05:31:32,194 INFO S7 Ersatzquellen für ""Schönes Nebenprodukt": RWE geht mit Golz-Rekord i": 0 passende Treffer
+2026-12-09 05:31:32,194 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): "Schönes Nebenprodukt": RWE geht mit Golz-Rekord in den Revi
+2026-12-09 05:31:34,712 INFO S7 schreiben (Prio 2, 1 Quellen): Tristesse hält Einzug: Waldhof auf der Suche nach einer Pers
+2026-12-09 05:31:44,141 INFO S7.6 doppelt (Waldhof Mannheim stellt Trainer Rui Mota nach Duis): Waldhof im Midseason-Blues: Nach Mota-Aus fehlt di
+2026-12-09 05:31:44,576 INFO S7 kein Volltext (too_short_37_words): RWE: „Man weiß nie, was passiert“ - auch Essens Vorstand wec
+2026-12-09 05:31:44,789 INFO S7 Ersatzquellen für "RWE: „Man weiß nie, was passiert“ - auch Essens Vo": 0 passende Treffer
+2026-12-09 05:31:44,789 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): RWE: „Man weiß nie, was passiert“ - auch Essens Vorstand wec
+2026-12-09 05:31:45,024 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-09 05:31:45,238 INFO S7 Ersatzquellen für "Rot-Weiss Essen gegen MSV Duisburg in der Analyse:": 0 passende Treffer
+2026-12-09 05:31:45,238 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen gegen MSV Duisburg in der Analyse: Beide ste
+2026-12-09 05:31:45,240 INFO S9.5 FinalCheck: 1/1 durch
+2026-12-09 05:31:46,041 INFO Veröffentlicht: Deters vor Wiedersehen mit Münster: „Geht um drei Punkte“
+2026-12-09 05:31:46,045 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-09 05:31:46,048 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 3× 0.000 $, schreiben (abo) 2× 0.000 $
+2026-12-09 05:31:46,048 INFO 🎫 Abo-Verbrauch: 20,554 Tokens rein (davon Cache gelesen 1,426), 10,610 raus, API-Gegenwert 0.13 $ | konferenz 1×: 2,465/8,146, dublette 3×: 3,195/9, schreiben 2×: 14,894/2,455
+2026-12-09 05:31:46,055 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-09 05:31:46,055 INFO URL-Cache gespeichert: 9181 URLs
+2026-12-09 05:31:46,055 INFO === Fertig. 1 neue Artikel. feed.json: 162 ===
+2026-12-09 05:31:46,055 INFO Stats: {"ts": "20261209_0529", "ingested": 52, "s2_pre_filter": 8, "s3_relevance": 25, "s4_dedup_early": 0, "gesammelt": 17, "geschichten_neu": 16, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 11, "s7_geschrieben": 2, "s7_verworfen": 2, "s5_fulltext_fail": 15, "s8_qa_rejected": 0, "published": 1, "s5_randthema": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 3, "usd": 0.0}, "schreiben (abo)": {"anzahl": 2, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 2465, "cache_schreiben": 0, "cache_lesen": 0, "aus": 8146, "api_wert_usd": 0.0432}, "dublette": {"aufrufe": 3, "ein": 6, "cache_schreiben": 3189, "cache_lesen": 0, "aus": 9, "api_wert_usd": 0.0128}, "schreiben": {"aufrufe": 2, "ein": 4, "cache_schreiben": 13464, "cache_lesen": 1426, "aus": 2455, "api_wert_usd": 0.0785}}}}
