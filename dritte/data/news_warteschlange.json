@@ -26,7 +26,7 @@
   "status": "n",
   "erstmals": "2026-12-08T20:57",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "21984ab455",
@@ -63,7 +63,7 @@
     "summary": "Würzburg empfängt am Samstag Tabellenführer Viktoria Köln, der fünf Siege in Serie vorweist. Die Kickers stehen mit 17 Punkten auf Rang 15 und gewannen zuletzt 3:2 gegen Düsseldorf."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "2ffde61297",
@@ -92,7 +92,7 @@
   "status": "n",
   "erstmals": "2026-12-08T20:57",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "20a0ffc21e",
@@ -121,7 +121,7 @@
   "status": "n",
   "erstmals": "2026-12-08T20:57",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "97c57aa796",
@@ -159,7 +159,7 @@
     "summary": "Der 1. FC Saarbrücken spielt am Sonntag um 16:30 Uhr bei Hoffenheim II. Die TSG könnte bei einem Sieg an Saarbrücken in der Tabelle vorbeiziehen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "e0a7ae7b72",
@@ -204,7 +204,7 @@
     "summary": "Viktoria Köln trifft im Viertelfinale des Mittelrheinpokals auf den Bezirksliga-Aufsteiger Dynamo Erkelenz. Gespielt wird vom 16. bis 18. Februar, möglicherweise in Beeck."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "109479390e",
@@ -234,7 +234,7 @@
   "status": "n",
   "erstmals": "2026-12-08T20:57",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "50ac65b737",
@@ -285,7 +285,7 @@
     "summary": "Hansa Rostock liegt als Zwölfter 13 Punkte hinter den direkten Aufstiegsplätzen. Trainer André Breitenreiter verweist nach dem 0:2 in Duisburg auf fehlende Key Moments, am Sonnabend kommt Schlusslicht Havelse."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "ff9878131a",
@@ -323,7 +323,7 @@
     "summary": "Rot-Weiss Essen sucht für das neue Jahr einen kopfballstarken, torgefährlichen Mittelstürmer. Laut WAZ kommen unter anderem Kai Brünker und Viktoria Kölns David Otto in Frage."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "f31b8e8fff",
@@ -352,7 +352,7 @@
   "status": "n",
   "erstmals": "2026-12-08T20:57",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "fe06163c8f",
@@ -380,6 +380,64 @@
   "prio": 2,
   "status": "n",
   "erstmals": "2026-12-08T20:57",
+  "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "3e6d19dcca",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Tristesse hält Einzug: Waldhof auf der Suche nach einer Perspektive",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGxULTRldlQ4T2NhYXpaZGtGVWRIQXZMMlZQVGstcUszeXVRamo5LTJHQ0Z0MjZOTndWS1BMQlk2eTJSOGttTDI2RDduTEdZY0doc2ZjbExyWFR4RG9yXzNVYXFQRjd1S05kMTJnZG1IaFhwUFZBSEJUR0IxUE9aSENTc2EtRDNPblZ0VW9FbHh0Tl9hWndnSVVMa0s?oc=5",
+    "aid": "c034ffdf11",
+    "titel": "Tristesse hält Einzug: Waldhof auf der Suche nach einer Perspektive",
+    "quelle": "Liga3-Online",
+    "beschr": " Tristesse hält Einzug: Waldhof auf der Suche nach einer Perspektive &nbsp;&nbsp; Liga3-Online ",
+    "zeit": "2026-12-08T10:54"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T01:31",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "8bee0fda3f",
+  "schluessel": "munster|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Große Vorfreude auf Münster: Deters will Preußen rasieren!",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2hVTmd4LUNVU091ckM4UEszNEdocEtZdGljMzhza3dhbkFXQk5yTkdBZlY1M0lKdEdCNDBMUFY1T05PM3k5M1YxdXBvY05temR5ZTU5WHZoWFh1Y2F6Rk1JYWxYdExsNVhQa2ZWeG14TTBPX09QSWFfRkloVDl6Mmx0ZzVtN05HVUJ3dXFna1FXTjFiQ2JQYWY2Ujl2Mm9na0N2UWZTeVZycWx1UFlqQ3p0TEpTWkd2a2ow?oc=5",
+    "aid": "e8788c9134",
+    "titel": "Große Vorfreude auf Münster: Deters will Preußen rasieren!",
+    "quelle": "BILD",
+    "beschr": " Große Vorfreude auf Münster: Deters will Preußen rasieren! &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-08T21:28"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T01:31",
   "archiv": [],
   "versuche": 1
  }
