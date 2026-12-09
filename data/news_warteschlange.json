@@ -1,124 +1,5 @@
 [
  {
-  "id": "5af8d4b845",
-  "schluessel": "wolfsburg|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Wolfsburg muss auf Offensiv-Duo Glatzel & Hornby verzichten – Einmal leichte Entwarnung",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORnpaaHA5bXdnVEdRUXdnb0RkNTVFVGI2Z1FiUVZEeGlUSlR2WTBBdkN0Uk0wRS1OMmU0Vjh4R1lEWGlXbFJJeU96SHFTOFk3SWdNNmFjMk9RLVhsaXUtQWNSV3RtaU5DTmRGN19TcHptVk5xeGY5b3dyMHJGbFBOQ1VMcEpTdDRPVklPcnUtUDYwMS1PN3kxLWxtSW9JT2FzSmxqZk5pMUU4aWV6R1lucmRUd1RTVmJiSWFiWGxjOG01cFJ3cFZ4WF8yUEVJZw?oc=5",
-    "aid": "d5a7b78f16",
-    "titel": "Wolfsburg muss auf Offensiv-Duo Glatzel & Hornby verzichten – Einmal leichte Entwarnung",
-    "quelle": "Transfermarkt",
-    "beschr": " Wolfsburg muss auf Offensiv-Duo Glatzel & Hornby verzichten – Einmal leichte Entwarnung &nbsp;&nbsp; Transfermarkt ",
-    "zeit": "2026-12-08T18:10"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-08T21:01",
-  "archiv": [
-   {
-    "id": "f41a367e9c",
-    "titel": "Wolfsburg ohne Glatzel und Souza im Topspiel gegen Magdeburg",
-    "datum": "04.12.",
-    "stufe": "ausfall",
-    "summary": "Wolfsburgs Torjäger Robert Glatzel fällt für das Topspiel gegen Magdeburg aus, auch Vinicius Souza fehlt gesperrt. Ob Glatzel noch in diesem Jahr zurückkehrt, ist offen."
-   },
-   {
-    "id": "aa48c68953",
-    "titel": "Wolfsburg ohne Shiogai: Schwere Muskelverletzung im Oberschenkel",
-    "datum": "24.11.",
-    "stufe": "verletzung",
-    "summary": "Wolfsburgs Kento Shiogai hat sich beim 3:0 gegen Holstein Kiel eine schwere Muskelverletzung im hinteren linken Oberschenkel zugezogen. Er fehlt bis auf Weiteres, wahrscheinlich bis Jahresende."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "e0c89b2366",
-  "schluessel": "dresden|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Dresden",
-  "klubs": [
-   "Dresden",
-   "Cottbus"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Dynamo Dresden - Energie Cottbus: SGD droht im Derby der Ausfall von Abwehrchef Thomas Keller",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORGx2enRJMDgzTjNIb25rOGZaRXpsODFtYV90Z1BWSlNUcEswQ2FVLWtENW9QbS1fUzhlc2YtaW9IbGNXWkxXTUdfczI4WGtnNU9sQTVPZnk4UlRrdUtpY0hMV3diQWVjbkh6LUtVZGZYaUdsNlUxQmJ3cEFGS2F5WkdtdzA5Q1QxNF8wd0xDNEtYRFlmamhXYWEzWVlaZDkyS1NrR055UDMwUUtUMWhBTnpnTnY2c0JQQWpYQnZoN0FuQTFoaHlCcmt3OXhrRFhPeEdCNk1XRkFKUVlxTVE?oc=5",
-    "aid": "e4a9f160cf",
-    "titel": "Dynamo Dresden - Energie Cottbus: SGD droht im Derby der Ausfall von Abwehrchef Thomas Keller",
-    "quelle": "Lausitzer Rundschau",
-    "beschr": " Dynamo Dresden - Energie Cottbus: SGD droht im Derby der Ausfall von Abwehrchef Thomas Keller &nbsp;&nbsp; Lausitzer Rundschau ",
-    "zeit": "2026-12-08T18:30"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-08T21:01",
-  "archiv": [
-   {
-    "id": "a1ec58d20a",
-    "titel": "Bielefeld bangt gegen Dresden um Torjäger Grodowski",
-    "datum": "02.12.",
-    "stufe": "fraglich",
-    "summary": "Bielefelds Torjäger Joel Grodowski fehlte am Dienstag im Training, sein Einsatz gegen Dynamo Dresden ist offen. Der Stürmer hat sieben Ligatore erzielt und wirkte zuletzt in Fürth wenig spritzig."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "581c524ed5",
-  "schluessel": "karlsruhe|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Der KSC in der Krise: Warum es für den Cheftrainer Senft jetzt eng wird",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPald6TDVPdGhZSDdJLXBBODVwRTRweFAyRWJRLTg4d09IdGJ1dHZkWV9NT0pNRGh6RFJudlFBRWVYQnBndzdtYzZHV1pSbVJnT3pJR1FjaUZNNDNmYzNJc0pVMGVIS3doTDRWNTRtY2toNTFON2UyRURBTFlYRnBFZ1BESEcyU2RMbHZjTVlfT1VIdk1UQk81Z1lYX0Q?oc=5",
-    "aid": "19c6ac46dd",
-    "titel": "Der KSC in der Krise: Warum es für den Cheftrainer Senft jetzt eng wird",
-    "quelle": "Badische Neueste Nachrichten",
-    "beschr": " Der KSC in der Krise: Warum es für den Cheftrainer Senft jetzt eng wird &nbsp;&nbsp; Badische Neueste Nachrichten ",
-    "zeit": "2026-12-08T17:26"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-08T21:01",
-  "archiv": [
-   {
-    "id": "50ee147274",
-    "titel": "Maik Franz kritisiert KSC-Sportchef Eggimann: „Er hat sich ein bisschen geändert“",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Ex-KSC-Kapitän Maik Franz kritisiert im Fanpodcast Sportchef Mario Eggimann für den Umgang mit Freis, Eichner und Bajramovic. Den Verkauf von Budu Zivzivadze nennt er den größten Fehler der vergangenen zehn Jahre."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "64a703a3fc",
   "schluessel": "hertha|sonstiges",
   "person": "",
@@ -146,7 +27,7 @@
   "status": "n",
   "erstmals": "2026-12-09T06:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "8a83aa20ce",
@@ -183,7 +64,7 @@
     "summary": "Bielefelds Torjäger Joel Grodowski fehlte am Dienstag im Training, sein Einsatz gegen Dynamo Dresden ist offen. Der Stürmer hat sieben Ligatore erzielt und wirkte zuletzt in Fürth wenig spritzig."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "f952f0ccf8",
@@ -228,7 +109,7 @@
     "summary": "Dynamo Dresden zeigt sich überrascht vom großen Polizeieinsatz nach dem 2:1 gegen St. Pauli, über den der Klub vorab nicht informiert wurde. Geschäftsführer Stephan Zimmermann zweifelt die Verhältnismäßigkeit an, andere Fanlager solidarisieren sich."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "75404fd27e",
@@ -272,7 +153,7 @@
     "summary": "Hannover 96 hat Gabor Ruhr als neuen Sportdirektor vorgestellt, den früheren Chefscout von Norwich City und des 1. FC Köln. Er folgt auf eine Reihe von Abgängen in der Sportführung, ein Sport-Geschäftsführer wird nicht mehr besetzt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a408ff0378",
@@ -309,6 +190,131 @@
     "summary": "Magdeburgs Abwehrchef Anselmo García MacNulty hat in vier Spielen dreimal getroffen und will vor dem Spiel in Wolfsburg nichts vom Aufstieg wissen. Für den ehemaligen VfL-Jugendspieler ist die Partie am Sonntag etwas Besonderes."
    }
   ],
+  "versuche": 2
+ },
+ {
+  "id": "d425840e53",
+  "schluessel": "st. pauli|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli",
+   "Wolfsburg"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "FC St. Pauli stoppt Wolfsburg: 1:0 nach Fujita-Tor",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHhmMVRldi1PRmhqSkdxaGQtdlBSRVAtcHhtbnBlQTh0MU1ZWUZhamxXSnZHLVhORG5RSlB2S0diV3FKM3pKbGNZenZZUDVmQTR4WHJHZjVoRFBqSE4ybktQa19TYXMyMV93WjVsWG5xUWRrczR1YjRVR3RUT2lPRlpmTjVjTER3UFlib0VzRTU4X3BCS0F0X3BfUnlqX0pQ?oc=5",
+    "aid": "58c5e8f13e",
+    "titel": "FC St. Pauli stoppt Wolfsburg: 1:0 nach Fujita-Tor",
+    "quelle": "Heimatsport",
+    "beschr": " FC St. Pauli stoppt Wolfsburg: 1:0 nach Fujita-Tor &nbsp;&nbsp; Heimatsport ",
+    "zeit": "2026-12-08T17:16"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T09:01",
+  "archiv": [
+   {
+    "id": "4db6021aac",
+    "titel": "St. Pauli dreht Spiel gegen Heidenheim: Nemeth und Pyrka treffen spät",
+    "datum": "06.12.",
+    "stufe": "spielbericht",
+    "summary": "St. Pauli gewinnt gegen Heidenheim 2:1, nachdem Budu Zivzivadze die Gäste in Führung gebracht hatte. David Nemeth (79.) und Arkadiusz Pyrka (86.) drehen die Partie."
+   },
+   {
+    "id": "f8666038be",
+    "titel": "Dynamo dreht Spiel gegen St. Pauli in der Nachspielzeit",
+    "datum": "28.11.",
+    "stufe": "spielbericht",
+    "summary": "Dynamo Dresden gewinnt gegen St. Pauli 2:1, nachdem Keller per Foulelfmeter und Inanoglu in der Nachspielzeit einen 0:1-Rückstand drehen. Dresden springt mit 15 Punkten auf Platz 10."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "a48de1a481",
+  "schluessel": "hannover|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hannover 96 vor dem Spiel in Kiel: Stürmer Benedikt Pichler tastet sich weiter heran",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWDZfUWctOC11MDBCTVBOOEJMSFRKbVNxbVYyU2tlT1FWYXpPTjdxLUZuZzhhT2dqX0tWQ1VER3RBVWFmQ3lqY2N1V25mUUc2eTFWLWlabk1ZbWtUQ3hSaHd5Y29OdGltT3dJa25fTVFZSTBqNzB6TDlLa2RqWDd4VXBveUp3VjdrcXJ3eEJKUmV4QzE3Sy1QWVZEX3F2eUdCQjFJUWFEUnNHTlZmVnR2XzhiaWJneUN6Ml8tUVJxT2pRT1h4OWhzSk84S3pfbkdDMTN5TEN4VnEyTUxqZzk2d29RM0ZzNU9FMUVjT1JB?oc=5",
+    "aid": "27a67c7677",
+    "titel": "Hannover 96 vor dem Spiel in Kiel: Stürmer Benedikt Pichler tastet sich weiter heran",
+    "quelle": "Neue Presse",
+    "beschr": " Hannover 96 vor dem Spiel in Kiel: Stürmer Benedikt Pichler tastet sich weiter heran &nbsp;&nbsp; Neue Presse ",
+    "zeit": "2026-12-08T11:40"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T09:01",
+  "archiv": [
+   {
+    "id": "2db9ac32c4",
+    "titel": "Hertha BSC reist ungeschlagen und mit fünf Siegen in Folge nach Hannover",
+    "datum": "03.12.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC reist als ungeschlagener Tabellenführer mit fünf Siegen in Folge zu Hannover 96. Die Gastgeber stehen mit 18 Punkten im Mittelfeld und gehen als Außenseiter in die Partie."
+   },
+   {
+    "id": "e67502327a",
+    "titel": "Hannover 96: Ruhr zufrieden, Verstärkungen im Winter geplant",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Hannovers neuer Sportdirektor Gabor Ruhr erlebte beim 1:0 in Osnabrück einen gelungenen Einstand und lobte die Mannschaft. Im Winter sucht 96 einen Sechser und einen Mittelstürmer, Davie Selke ist Kandidat."
+   },
+   {
+    "id": "6a0e79b8ab",
+    "titel": "Hannover 96 stellt Gabor Ruhr als neuen Sportdirektor vor",
+    "datum": "25.11.",
+    "stufe": "sonstiges",
+    "summary": "Hannover 96 hat Gabor Ruhr als neuen Sportdirektor vorgestellt, den früheren Chefscout von Norwich City und des 1. FC Köln. Er folgt auf eine Reihe von Abgängen in der Sportführung, ein Sport-Geschäftsführer wird nicht mehr besetzt."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "efff5e5b0d",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Bochum lotet den Haushalt 2027 aus: Millionenverkäufe und Kürzungswelle",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPckphSUdCRHFVaVg1WnBjUUhqSmh1TEFibnc1amdPUnBQR1pNUFVvdHkyc3VENG9WUEdPd05fM05yV2xrdk9heWM2Y1p3cmRMRnI0M2VHQ2RhYmIzVGdpTEdyb3lWUzRMZjlDcHBSUGNNbG56S3pGLXlHX25ObDcyOEZOUzRqRGJXZFI2VGJ6THJKN0ZVOGZ1YUVtODNVaEtrOVo5YTlmdTRDYmp5MHJwck8ta3U5MXY4a01BQ0hKMXR0S3Jqb3Z3?oc=5",
+    "aid": "c3ab8b2ccc",
+    "titel": "Bochum lotet den Haushalt 2027 aus: Millionenverkäufe und Kürzungswelle",
+    "quelle": "WAZ",
+    "beschr": " Bochum lotet den Haushalt 2027 aus: Millionenverkäufe und Kürzungswelle &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-08T19:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T09:01",
+  "archiv": [],
   "versuche": 1
  }
 ]
