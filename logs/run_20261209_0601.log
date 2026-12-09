@@ -1,0 +1,225 @@
+2026-12-09 06:01:25,530 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-09 06:01:25,530 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-09 06:01:25,530 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-09 06:01:25,530 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-09 06:01:25,530 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-09 06:01:32,686 INFO 💶 Budget: dieser Lauf 0.049 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-09 06:01:32,703 INFO URL-Cache geladen: 19273 bekannte URLs (letzte 30 Tage)
+2026-12-09 06:01:32,703 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-09 06:01:32,703 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-09 06:01:32,907 INFO Feed: https://www.sport.de/rss/news/
+2026-12-09 06:01:33,298 INFO Feed: https://www.11freunde.de/feed
+2026-12-09 06:01:35,904 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:36,722 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-09 06:01:36,722 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-09 06:01:36,722 INFO S3 keyword miss: Die fünf Top-Tore des 14. Spieltags
+2026-12-09 06:01:36,722 INFO S2 kein BL-Klub im Titel: Geht der BVB leer aus? Bundesliga-Juwel offen für Bayern-Wec
+2026-12-09 06:01:36,723 INFO S2 Liveticker übersprungen: Im Liveticker: VfL Osnabrück unter Druck – gelingt der Heims
+2026-12-09 06:01:36,724 INFO S3 keyword miss: "Unsere Hausaufgaben gemacht" - so soll das Stadion zweitlig
+2026-12-09 06:01:36,726 INFO S2 kein BL-Klub im Titel: Schalke 04: Seit 545 Minuten ohne Bundesliga-Heimtor, Negati
+2026-12-09 06:01:36,727 INFO S3 keyword miss: Verpflichtet Schalke ein Ex-Real-Talent? Insider sorgt für K
+2026-12-09 06:01:36,728 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:37,262 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:37,594 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:37,957 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:38,251 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:38,755 INFO S3 keyword miss: Vitória de Guimarães entlässt Trainer Tiago Margarido – neun
+2026-12-09 06:01:38,756 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:38,976 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:39,322 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:39,663 INFO S2 kein BL-Klub im Titel: FC Bayern in der Königsklasse: Kompany setzt auf Olise und D
+2026-12-09 06:01:39,667 INFO S3 keyword miss: EuroCup: Niners Chemnitz siegen dank Fleming in Klaipeda
+2026-12-09 06:01:39,669 INFO S3 keyword miss: Schach-WM: Sindarov kontert in Genf und greift nach dem Tite
+2026-12-09 06:01:39,670 INFO S3 keyword miss: Champions League: Barcelona führt, Goretzka trifft
+2026-12-09 06:01:39,670 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:39,949 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:40,401 INFO S2 blacklist: 15. Spieltag: Arminia Bielefeld - 1.FC Kaiserslautern - 1. F
+2026-12-09 06:01:40,402 INFO S2 kein BL-Klub im Titel: 3:1 gegen Leverkusen: Erstes Heim-Gegentor für den BVB ein T
+2026-12-09 06:01:40,405 INFO S3 keyword miss: Pia Lucassen: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-12-09 06:01:40,407 INFO S3 keyword miss: Paula Reimann: Alle Spiele 2026/27 – Einsätze, Tore & Vorlag
+2026-12-09 06:01:40,408 INFO S3 keyword miss: Paula Reimann: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-12-09 06:01:40,410 INFO S3 keyword miss: Andreas Hirtlreiter: Statistiken zu Toren, Vorlagen und Eins
+2026-12-09 06:01:40,410 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:40,802 INFO S2 blacklist: Dynamo Dresden: Sportchef Sören Gonther spricht über Abgänge
+2026-12-09 06:01:40,803 INFO S2 blacklist: Buch über Fußball: Basti Red und seine Idee von Fußball ohne
+2026-12-09 06:01:40,803 INFO S2 kein BL-Klub im Titel: Revierderby: Ungewöhnliche Einigkeit - Ultras von Schalke un
+2026-12-09 06:01:40,805 INFO S3 keyword miss: Lausitzer Füchse feiern Sondertrikots – und 1500 Plüschtiere
+2026-12-09 06:01:40,808 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:41,113 INFO S3 keyword miss: BTSV-Trainer Kornetka: "Fällt schwer, was zum Spiel zu sagen
+2026-12-09 06:01:41,114 INFO S3 keyword miss: NFV bildet 19 neue B-Lizenz-Trainer aus - Christian Hitzschk
+2026-12-09 06:01:41,116 INFO S3 keyword miss: Leihe vorzeitig beendet: Ben Farhat im Winter nach Freiburg
+2026-12-09 06:01:41,117 INFO S3 keyword miss: Nach Hakenkreuz-Skandal in England: Sind Bundeswehr-Soldaten
+2026-12-09 06:01:41,118 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:41,422 INFO S2 blacklist: Transfergerüchte in Berlin: Delay Sports baggert an Profis v
+2026-12-09 06:01:41,422 INFO S2 blacklist: Dominik Pelivan FC 27 Bewertung: 67 GES, Werte & Spielstile 
+2026-12-09 06:01:41,422 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:41,757 INFO S2 blacklist: U17-Trainer Charles Tayki über auslaufenden Vertrag, Schalke
+2026-12-09 06:01:41,759 INFO S3 keyword miss: Vicky-Hammer: Bernhardt muss sofort gehen – „Entschieden, di
+2026-12-09 06:01:41,759 INFO S2 blacklist: Kaio Pantaleão FC 27 Bewertung: 72 GES, Werte & Spielstile |
+2026-12-09 06:01:41,759 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:42,177 INFO S2 blacklist: NFV stärkt Frauen für Führungsaufgaben im Fußball
+2026-12-09 06:01:42,177 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:42,526 INFO S2 blacklist: Greifswalder FC - Hertha BSC II: Schwerer Prüfstein für Berl
+2026-12-09 06:01:42,530 INFO S3 keyword miss: Kennet Eichhorn: Stoffwechsel-Erkrankung erfordert „Behandlu
+2026-12-09 06:01:42,530 INFO S2 kein BL-Klub im Titel: Vor Champions League: Der BVB darf die eigenen Fehler nicht 
+2026-12-09 06:01:42,533 INFO S2 blacklist: Spielereignisse | 1. FC Köln II - SGS Essen 1:6 | 13. Spielt
+2026-12-09 06:01:42,535 INFO S2 kein BL-Klub im Titel: Amazon Prime, DAZN oder auch Free-TV für FC Bayern München v
+2026-12-09 06:01:42,536 INFO S2 blacklist: Fußball heute live: Wo läuft welches Spiel in der Champions 
+2026-12-09 06:01:42,537 INFO S3 keyword miss: Überraschender TV-Triumph: Wayne Rooney wird Dschungelkönig 
+2026-12-09 06:01:42,538 INFO S2 kein BL-Klub im Titel: FC Bayern gegen Slavia Prag: Ulreich nach 813 Tagen zurück i
+2026-12-09 06:01:42,539 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:42,835 INFO S3 keyword miss: Mike Krüger: Ehefrau Birgit hält ihn auf dem Boden
+2026-12-09 06:01:42,836 INFO S3 keyword miss: A1 bei Barsbüttel nach Unfall teils wieder frei
+2026-12-09 06:01:42,836 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:43,221 INFO S2 kein BL-Klub im Titel: Zahn-OP sorgt für vorzeitiges Leihende: SC Freiburg holt Lou
+2026-12-09 06:01:43,230 INFO S3 keyword miss: Sky Germany: Kwon Hyeok-kyu denkt über Rückkehr nach Südkore
+2026-12-09 06:01:43,230 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:43,709 INFO S3 keyword miss: Kein Elfmeter?! Meyer am Rande des Legalen gegen Pohlmann
+2026-12-09 06:01:43,711 INFO S3 keyword miss: HM-Hallenmasters & Cup: Club und Fulham holen die Turniersie
+2026-12-09 06:01:43,712 INFO S3 keyword miss: Leon Robinson: Statistiken zu Toren, Vorlagen und Einsätzen 
+2026-12-09 06:01:43,712 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:44,065 INFO S3 keyword miss: Völler über Fülle, Kloppo, Tresoldi, Musiala und die Zukunft
+2026-12-09 06:01:44,066 INFO S3 keyword miss: Schoko-Nikoläuse für beleuchtete Fahrräder
+2026-12-09 06:01:44,068 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:44,590 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:44,917 INFO S3 keyword miss: 75.000 Euro Spendeneinnahmen jährlich, rund 200 Vorstellunge
+2026-12-09 06:01:44,919 INFO S3 keyword miss: Neuendorf: Diallo-Kandidatur bringt Verbände zum Nachdenken
+2026-12-09 06:01:44,921 INFO S3 keyword miss: Vor DFB-Verhandlung: Kimmich hofft auf kürzere Rotsperre
+2026-12-09 06:01:44,922 INFO S3 keyword miss: Es gibt erste Transferpläne: Das ist der Kader von Fortuna f
+2026-12-09 06:01:44,923 INFO S2 kein BL-Klub im Titel: Ex-Schalker Matriciani: „S04 bleibt drin, BVB wird kein Meis
+2026-12-09 06:01:44,923 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-09 06:01:45,223 INFO S3 keyword miss: BILDERGALERIE: Die teuersten Wintertransfers der Bundesliga-
+2026-12-09 06:01:45,225 INFO S3 keyword miss: Baku aus spitzem Winkel: Leipzig punktet im Old Trafford | H
+2026-12-09 06:01:45,226 INFO S2 blacklist: Robert Glatzel FC 27 Bewertung: 72 GES, Werte & Spielstile |
+2026-12-09 06:01:45,226 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-09 06:01:45,420 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-09 06:01:45,767 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-09 06:01:45,960 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-09 06:01:46,314 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-09 06:01:46,680 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-09 06:01:46,875 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-09 06:01:47,075 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-09 06:01:47,276 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-09 06:01:47,555 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-09 06:01:47,752 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-09 06:01:47,972 INFO Eingelesen: 66 Schlagzeilen nach den Gratis-Filtern
+2026-12-09 06:01:48,027 INFO S5 Randthema: Neue Podcast-Folge: Wie gespalten sind die Arminia-Fans?
+2026-12-09 06:01:48,027 INFO S5 Sammelartikel: Bielefeld kompakt: Bielefelder Polizei sucht Zeugen, Verkehrschaos und
+2026-12-09 06:01:48,028 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Primeras conclusiones: el Dynamo sigue cuestionando la actuación de la
+2026-12-09 06:01:48,028 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Einst gefeierte Helden, jetzt außen vor: Was plant Dynamo mit Schreibe
+2026-12-09 06:01:48,028 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Dynamo zweimal live gesehen und infiziert: Neuzugang Covic schwärmt vo
+2026-12-09 06:01:48,029 INFO S5 Fan-Wahl/Nachwuchs: FC St. Pauli: So funktioniert die Fanszene – Sonderzug, Ultras, Jugend
+2026-12-09 06:01:48,030 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Mittwochsfrage: Wer soll für den gesperrten Milan Smit stürmen?
+2026-12-09 06:01:48,031 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Nach Mega-Razzia: Europaweite Solidarität mit Ultras Dynamo hält an, F
+2026-12-09 06:01:48,031 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Verkehrslage aktuell in Kiel: Stau-Warnungen für A7, A20, A21, A210 un
+2026-12-09 06:01:48,032 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Weibliche Genitalverstümmelung: Wie die Fachstelle TABU Betroffenen hi
+2026-12-09 06:01:48,032 INFO S5 Randthema: KSC-Legenden auf dem Weihnachtsmarkt Karlsruhe -„Ich leide aktuell all
+2026-12-09 06:01:48,032 INFO S5 Sammelartikel: KSC-Wintertransfers 2026/2027: Alle Wechsel und Gerüchte im Überblick
+2026-12-09 06:01:48,033 INFO S5 Randthema: Gänsehaut garantiert: Alle Infos zum weihnachtlichen KSC-Stadionsingen
+2026-12-09 06:01:48,033 INFO S5 Randthema: Rapper Mädness und Döll: Zehn Jahre Hip-Hop-Weihnachtskonzert in Darms
+2026-12-09 06:01:48,033 INFO S5 Randthema: VfL-Profis besuchen fünf Einrichtungen in der Vorweihnachtszeit
+2026-12-09 06:01:48,034 INFO S5: 50 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 8 warten
+2026-12-09 06:03:20,914 INFO S6 aussortiert (prio_0): Warum diese drei Champions-League-Spiele besonders wichtig werden
+2026-12-09 06:03:20,915 INFO S6 aussortiert (prio_0): Dynamo Dresden - Energie Cottbus Wett Tipp & Quoten 12.12.2026
+2026-12-09 06:03:20,915 INFO S6 aussortiert (prio_0): 1. FC Magdeburg - 1. FC Nürnberg Wett Tipp & Quoten 11.12.2026
+2026-12-09 06:03:20,915 INFO S6 aussortiert (prio_0): Hertha BSC - SV Darmstadt 98 Wett Tipp & Quoten 12.12.2026
+2026-12-09 06:03:20,915 INFO S6 aussortiert (prio_0): Sammer wird bei Bayern-Star emotional: „Ein fantastischer Mensch“
+2026-12-09 06:03:20,915 INFO S6 aussortiert (doppelt): „Haben uns durch den Dreck gekämpft”: Grizzlys Wolfsburg beenden Pleit
+2026-12-09 06:03:20,915 INFO S6 aussortiert (prio_0): Aufstellung FC St. Pauli - VfL Wolfsburg 1:0 | 5. Spieltag, 2. Bundesl
+2026-12-09 06:03:20,916 INFO S6 aussortiert (prio_1): VfL Bochum stellt sich gegen Rechtsextreme – Spieltagsplakat nun im do
+2026-12-09 06:03:20,916 INFO S6 aussortiert (prio_0): Bayern unter Druck: Olise trifft, doch Kim patzt gegen Slavia
+2026-12-09 06:03:20,916 INFO S6 aussortiert (doppelt): Bayern in der Champions League unter Druck: Slavia dreht Spiel furios
+2026-12-09 06:03:20,916 INFO S6 aussortiert (prio_1): Nordrhein-Westfalen: Kleine Geste, große Freude: Arminias Fußballer in
+2026-12-09 06:03:20,916 INFO S6 aussortiert (doppelt): Profis des DSC Arminia besuchen Kinderzentrum in Bethel
+2026-12-09 06:03:20,916 INFO S6 aussortiert (prio_0): Eintracht Braunschweig - Karlsruher SC Wett Tipp & Quoten 12.12.2026
+2026-12-09 06:03:20,916 INFO S6 aussortiert (prio_1): Zuschauer stirbt bei Eintracht Braunschweig gegen Dynamo Dresden
+2026-12-09 06:03:20,917 INFO S6 aussortiert (prio_1): Nach umstrittenem Polizeieinsatz: FC-BayernSüdkurve mit deutlicher Bot
+2026-12-09 06:03:20,917 INFO S6 aussortiert (doppelt): Todesfall eines Eintracht-Fans überschattet Braunschweiger Remis
+2026-12-09 06:03:20,917 INFO S6 aussortiert (doppelt): Drama in Braunschweig - Fan-Tod sorgt für blankes Entsetzen im Stadion
+2026-12-09 06:03:20,917 INFO S6 aussortiert (prio_0): Tabea Kemme übernimmt Aufsichtsratsposten bei Eintracht Braunschweig
+2026-12-09 06:03:20,917 INFO S6 aussortiert (prio_1): "Hatte schon seine Berechtigung" - Cigerci über Aufstieg mit Cottbus
+2026-12-09 06:03:20,917 INFO S6 aussortiert (prio_1): Datenanalyse: Darum ist der VfL Wolfsburg in der Entwicklung weiter al
+2026-12-09 06:03:20,917 INFO S6 aussortiert (prio_1): Bundesliga Talent Series – so läuft es für den FC St. Pauli
+2026-12-09 06:03:20,917 INFO S6 aussortiert (prio_0): „Erfolg, der für immer bleibt!“ Ex-St. Pauli-Stürmer ist stolzer Meist
+2026-12-09 06:03:20,918 INFO S6 aussortiert (prio_0): Gebrauchter Tag: Primus Flensburg unterliegt St. Pauli II deutlich
+2026-12-09 06:03:20,918 INFO S6 aussortiert (prio_1): Einblick in St. Paulis Fanszene – so sind Fanladen und Co. organisiert
+2026-12-09 06:03:20,918 INFO S6 aussortiert (prio_1): ‚Ete‘ Beer feiert 80. Geburtstag!
+2026-12-09 06:03:20,918 INFO S6 aussortiert (prio_0): Ohne sie läuft die Bayern-Maschinerie nicht: Das unterschätzte Duo des
+2026-12-09 06:03:20,918 INFO S6 aussortiert (prio_0): Ulreich steht gegen Slavia im Tor: Bayern geht bei Urbig kein Risiko e
+2026-12-09 06:03:20,918 INFO S6 aussortiert (prio_1): Unfassbare Aktion am Spielfeldrand: Wie KSC-Teamarzt Schweizer plötzli
+2026-12-09 06:03:20,918 INFO S6 aussortiert (prio_0): Protest in Hamburg gegen Wahl von AfD-Politiker Siegmund
+2026-12-09 06:03:20,919 INFO S6 aussortiert (prio_1): KSC sichert sich „Rote Laterne“ zum Nikolaus: Auf dem Rasen gab es nur
+2026-12-09 06:03:20,919 INFO S6 aussortiert (doppelt): Ehemalige KSC-Helden im Clinch? Maik Franz rechnet mit Eggimann ab
+2026-12-09 06:03:20,919 INFO S6 aussortiert (prio_0): Darmstadt: Polizei fahndet nach Sexualdelikt
+2026-12-09 06:03:20,919 INFO S6 aussortiert (prio_0): Letzte Instanz Landesarbeitsgericht am Mittwoch: Marco Antwerpen gegen
+2026-12-09 06:03:20,919 INFO S6 aussortiert (prio_0): Sanierung der Bremer Brücke sofort stoppen? Rat der Stadt Osnabrück le
+2026-12-09 06:03:20,919 INFO S6 aussortiert (prio_0): Umberto Giordanos Oper über den Dichter André Chénier, seine Liebe zu 
+2026-12-09 06:03:20,920 INFO S6 aussortiert (prio_1): Auto- statt Millionenstadt: Hauke Wahl hat in Wolfsburg "seine Ruhe"
+2026-12-09 06:03:23,486 INFO S6.5 schon berichtet (St. Pauli dreht Spiel gegen Heidenheim: Nemet): Nach dem Spiel – 1. FC Heidenheim (H) – Spieltag 14 – Saison
+2026-12-09 06:03:24,950 INFO S7 kein Volltext (too_short_39_words): Dynamo Dresden - Energie Cottbus: SGD droht im Derby der Aus
+2026-12-09 06:03:25,165 INFO S7 Ersatzquellen für "Dynamo Dresden - Energie Cottbus: SGD droht im Der": 0 passende Treffer
+2026-12-09 06:03:25,165 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Dynamo Dresden - Energie Cottbus: SGD droht im Derby der Aus
+2026-12-09 06:03:25,774 ERROR lxml parsing failed: Document is empty
+2026-12-09 06:03:25,774 ERROR lxml parser bytestring Document is empty
+2026-12-09 06:03:25,774 ERROR lxml parsing failed: Document is empty
+2026-12-09 06:03:25,774 ERROR lxml parser bytestring Document is empty
+2026-12-09 06:03:25,774 ERROR empty HTML tree: None
+2026-12-09 06:03:25,775 WARNING discarding data: None
+2026-12-09 06:03:25,775 INFO S7 kein Volltext (trafilatura_returned_empty): Wolfsburg muss auf Offensiv-Duo Glatzel & Hornby verzichten 
+2026-12-09 06:03:25,975 INFO S7 Ersatzquellen für "Wolfsburg muss auf Offensiv-Duo Glatzel & Hornby v": 0 passende Treffer
+2026-12-09 06:03:25,975 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Wolfsburg muss auf Offensiv-Duo Glatzel & Hornby verzichten 
+2026-12-09 06:03:26,546 INFO S7 kein Volltext (too_short_8_words): Dynamo Dresden: Wieder ein Kopftreffer -Abwehrchef Thomas Ke
+2026-12-09 06:03:26,727 INFO S7 Ersatzquellen für "Dynamo Dresden: Wieder ein Kopftreffer -Abwehrchef": 0 passende Treffer
+2026-12-09 06:03:26,727 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Dynamo Dresden: Wieder ein Kopftreffer -Abwehrchef Thomas Ke
+2026-12-09 06:03:27,145 INFO S7 kein Volltext (too_short_15_words): Wolfsburg verliert Torjäger Glatzel: Doppel-Ausfall im Aufst
+2026-12-09 06:03:27,333 INFO S7 Ersatzquellen für "Wolfsburg verliert Torjäger Glatzel: Doppel-Ausfal": 0 passende Treffer
+2026-12-09 06:03:27,333 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Wolfsburg verliert Torjäger Glatzel: Doppel-Ausfall im Aufst
+2026-12-09 06:03:29,781 INFO S7 kein Volltext (too_short_42_words): Der KSC in der Krise: Warum es für den Cheftrainer Senft jet
+2026-12-09 06:03:30,199 INFO S7 Ersatzquellen für "Der KSC in der Krise: Warum es für den Cheftrainer": 0 passende Treffer
+2026-12-09 06:03:30,199 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Der KSC in der Krise: Warum es für den Cheftrainer Senft jet
+2026-12-09 06:03:30,408 INFO S7 Ersatzquellen für "Tolkin wird Kiel in den restlichen Spielen des Jah": 0 passende Treffer
+2026-12-09 06:03:30,408 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Tolkin wird Kiel in den restlichen Spielen des Jahres fehlen
+2026-12-09 06:03:32,736 INFO S7 schreiben (Prio 3, 1 Quellen): Wolfsburg muss vorerst auf Hornby und Glatzel verzichten
+2026-12-09 06:03:44,259 INFO   Kandidat: Wolfsburg ohne Glatzel und Hornby: Beide Stürmer fehlen bis 
+2026-12-09 06:03:48,799 INFO S6.5 schon berichtet (Wolfsburg ohne Glatzel und Hornby: Beide Stür): VfL Wolfsburg bestätigt: Alle drei Mittelstürmer verletzt
+2026-12-09 06:03:50,496 INFO S7 kein Volltext (too_short_79_words): 2. Bundesliga: Torwart-Tor killt 100-Punkte-Traum! Magdeburg
+2026-12-09 06:03:50,695 INFO S7 Ersatzquellen für "2. Bundesliga: Torwart-Tor killt 100-Punkte-Traum!": 0 passende Treffer
+2026-12-09 06:03:50,696 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 2. Bundesliga: Torwart-Tor killt 100-Punkte-Traum! Magdeburg
+2026-12-09 06:03:53,104 INFO S7 kein Volltext (seite_zu_alt): Torhüter-Tor beendet Herthas 100-Punkte-Traum in Hannover
+2026-12-09 06:03:53,331 INFO S7 Ersatzquellen für "Torhüter-Tor beendet Herthas 100-Punkte-Traum in H": 0 passende Treffer
+2026-12-09 06:03:53,331 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Torhüter-Tor beendet Herthas 100-Punkte-Traum in Hannover
+2026-12-09 06:03:55,624 INFO S6.5 schon berichtet (Nürnberg: Drei Youngster hoffen gegen Magdebu): Felipe Chávez: „Nürnberg keine Chance lassen“ – FCM im Aufst
+2026-12-09 06:04:00,043 INFO S7 schreiben (Prio 2, 1 Quellen): Kraftakt ohne Belohnung: So verzweifelt läuft KSC-Talent Ped
+2026-12-09 06:04:11,633 INFO   Kandidat: KSC-Talent Pedrosa bleibt bei 0:1 gegen Kiel ohne Belohnung
+2026-12-09 06:04:15,115 INFO S6.5 schon berichtet (KSC-Talent Pedrosa bleibt bei 0:1 gegen Kiel ): Mangelhaft! KSC gegen Kiel mit Umschaltspiel, Kreativität un
+2026-12-09 06:04:19,072 INFO S7 schreiben (Prio 2, 1 Quellen): Wildpark im Krisenmodus: Top-Talent Maximilian Herwerth als 
+2026-12-09 06:04:30,866 INFO   Kandidat: KSC hat Stuttgarts Abwehrtalent Maximilian Herwerth im Visie
+2026-12-09 06:04:33,652 INFO S7 schreiben (Prio 2, 1 Quellen): Arminia empfängt den 1. FC Kaiserslautern: Warum es schon wi
+2026-12-09 06:04:36,623 INFO S7 verworfen (nicht_relevant): Arminia empfängt den 1. FC Kaiserslautern: Warum es schon wi
+2026-12-09 06:04:37,971 INFO S7 kein Volltext (too_short_44_words): Dynamo Dresden - Energie Cottbus: Simon Straudi warnt vor de
+2026-12-09 06:04:38,172 INFO S7 Ersatzquellen für "Dynamo Dresden - Energie Cottbus: Simon Straudi wa": 0 passende Treffer
+2026-12-09 06:04:38,172 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Dynamo Dresden - Energie Cottbus: Simon Straudi warnt vor de
+2026-12-09 06:04:41,519 INFO S6.5 schon berichtet (Torwart-Tor in letzter Sekunde: Weinkauf rett): Hannover-Torwart schießt Tor in letzter Sekunde – das schaff
+2026-12-09 06:04:42,531 INFO S7 kein Volltext (too_short_33_words): Klettert Hannover 96 weiter? Kapitän Thordarson macht halbe 
+2026-12-09 06:04:42,703 INFO S7 Ersatzquellen für "Klettert Hannover 96 weiter? Kapitän Thordarson ma": 0 passende Treffer
+2026-12-09 06:04:42,703 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Klettert Hannover 96 weiter? Kapitän Thordarson macht halbe 
+2026-12-09 06:04:44,044 INFO S7 kein Volltext (too_short_72_words): St. Pauli hofft auf die Smith-Rückkehr – so sieht es aus
+2026-12-09 06:04:44,277 INFO S7 Ersatzquellen für "St. Pauli hofft auf die Smith-Rückkehr – so sieht ": 0 passende Treffer
+2026-12-09 06:04:44,277 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): St. Pauli hofft auf die Smith-Rückkehr – so sieht es aus
+2026-12-09 06:04:44,882 INFO S7 kein Volltext (too_short_8_words): Ex-Kapitän Josuha Guilavogui schwört den VfL Wolfsburg ein –
+2026-12-09 06:04:45,055 INFO S7 Ersatzquellen für "Ex-Kapitän Josuha Guilavogui schwört den VfL Wolfs": 0 passende Treffer
+2026-12-09 06:04:45,056 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Ex-Kapitän Josuha Guilavogui schwört den VfL Wolfsburg ein –
+2026-12-09 06:04:45,711 INFO S7 kein Volltext (too_short_8_words): Hier spricht der 96-Kapitän: Stefan Thordarson verrät Wagner
+2026-12-09 06:04:45,926 INFO S7 Ersatzquellen für "Hier spricht der 96-Kapitän: Stefan Thordarson ver": 0 passende Treffer
+2026-12-09 06:04:45,927 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hier spricht der 96-Kapitän: Stefan Thordarson verrät Wagner
+2026-12-09 06:04:45,929 INFO FinalCheck SKIP: wolfsburg/{'fraser hornby', 'robert glatzel'} stage=ausfall bereits in Archiv
+2026-12-09 06:04:45,931 INFO S9.5 FinalCheck: 2/3 durch
+2026-12-09 06:04:46,777 INFO Veröffentlicht: KSC-Talent Pedrosa bleibt bei 0:1 gegen Kiel ohne Belohnung
+2026-12-09 06:04:46,839 INFO Veröffentlicht: KSC hat Stuttgarts Abwehrtalent Maximilian Herwerth im Visie
+2026-12-09 06:04:46,846 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-09 06:04:46,850 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.049 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 12× 0.000 $, schreiben (abo) 4× 0.000 $
+2026-12-09 06:04:46,850 INFO 🎫 Abo-Verbrauch: 47,013 Tokens rein (davon Cache gelesen 4,182), 17,826 raus, API-Gegenwert 0.28 $ | konferenz 1×: 4,914/11,995, dublette 12×: 15,259/528, schreiben 4×: 26,840/5,303
+2026-12-09 06:04:46,864 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-09 06:04:46,864 INFO URL-Cache gespeichert: 19291 URLs
+2026-12-09 06:04:46,864 INFO === Fertig. 2 neue Artikel. feed.json: 348 ===
+2026-12-09 06:04:46,864 INFO Stats: {"ts": "20261209_0601", "ingested": 128, "s2_pre_filter": 26, "s3_relevance": 33, "s4_dedup_early": 0, "gesammelt": 66, "geschichten_neu": 50, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 36, "s7_geschrieben": 4, "s7_verworfen": 6, "s5_fulltext_fail": 13, "s8_qa_rejected": 1, "published": 2, "s5_randthema": 8, "s5_ohne_bezug": 7, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0485, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 12, "usd": 0.0}, "schreiben (abo)": {"anzahl": 4, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 4904, "cache_lesen": 0, "aus": 11995, "api_wert_usd": 0.0698}, "dublette": {"aufrufe": 12, "ein": 24, "cache_schreiben": 15235, "cache_lesen": 0, "aus": 528, "api_wert_usd": 0.0662}, "schreiben": {"aufrufe": 4, "ein": 8, "cache_schreiben": 22650, "cache_lesen": 4182, "aus": 5303, "api_wert_usd": 0.144}}}}
