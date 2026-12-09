@@ -26,7 +26,7 @@
   "status": "n",
   "erstmals": "2026-12-09T05:30",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a39292cf1f",
@@ -78,7 +78,7 @@
     "summary": "Hansa Rostock liegt als Zwölfter 13 Punkte hinter den direkten Aufstiegsplätzen. Trainer André Breitenreiter verweist nach dem 0:2 in Duisburg auf fehlende Key Moments, am Sonnabend kommt Schlusslicht Havelse."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "167f82cedd",
@@ -108,10 +108,434 @@
   "status": "n",
   "erstmals": "2026-12-09T05:30",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "328e9c977e",
+  "schluessel": "viktoria koln|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Viktoria Köln",
+  "klubs": [
+   "Viktoria Köln",
+   "Düsseldorf"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Angst ist der falsche Berater\": Langenekes Plan gegen Viktorias Rekordoffensive",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/angst-ist-der-falsche-berater-langenekes-plan-gegen-viktorias-rekordoffensive-1279518/artikel#omrss",
+    "aid": "7d74b4a058",
+    "titel": "\"Angst ist der falsche Berater\": Langenekes Plan gegen Viktorias Rekordoffensive",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "50 Tore nach 16 Spieltagen - Viktoria Köln stellt die Drittliga-Konkurrenz vor große Herausforderungen. Fortuna Düsseldorfs Trainer Jens Langeneke will dem Tabellenführer auch mit eigenem Ballbesitz begegnen.",
+    "zeit": "2026-12-09T15:15"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
   "versuche": 1
  },
  {
-  "id": "b10aeab8b3",
+  "id": "656a9cdacd",
+  "schluessel": "verl|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Verl",
+  "klubs": [
+   "Verl",
+   "Ingolstadt"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Rote Karte in Verl: DFB sperrt Ingolstadts Fröde für drei Spiele",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/rote-karte-in-verl-dfb-sperrt-ingolstadts-froede-fuer-drei-spiele-1279441/artikel#omrss",
+    "aid": "5b6466d50b",
+    "titel": "Rote Karte in Verl: DFB sperrt Ingolstadts Fröde für drei Spiele",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "Lukas Fröde steht dem FC Ingolstadt in diesem Jahr nicht mehr zur Verfügung. Der Mittelfeldspieler wurde nach seinem späten Platzverweis in Verl für drei Spiele gesperrt.",
+    "zeit": "2026-12-09T10:25"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "2d04d062fa",
+  "schluessel": "saarbrucken|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Saarbrücken",
+  "klubs": [
+   "Saarbrücken",
+   "Würzburg"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Aufstellung | 1. FC Saarbrücken - Würzburger Kickers : | 17. Spieltag | 3. Liga 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVTNGcm5wNWtNNHFFWENOUzRnV1VXbWVHQjh2Vk9uc2prRTdQanpBU1FZY09iRVhoOHVQR0xSVVdEc2hlb1JwcElPNmIxNWQ4WVZNeEJ0SDgzZnJ2WUtXVXlwZU50MjBET1FPazlGaGt4OEZjMnEyMktDU1VvOE9Gc3hwRHZEZUU?oc=5",
+    "aid": "0e52b8793a",
+    "titel": "Aufstellung | 1. FC Saarbrücken - Würzburger Kickers : | 17. Spieltag | 3. Liga 2026/27",
+    "quelle": "Kicker",
+    "beschr": " Aufstellung | 1. FC Saarbrücken - Würzburger Kickers : | 17. Spieltag | 3. Liga 2026/27 &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-09T20:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "20caaa1e14",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Rundumschlag gegen Moustier und Lehren aus Posse - Pfeifer mit klarer Kante",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTlVb1R3SEhGWGN2cVJKaGpKZDZqdlRKWEVoN0FGV0dRQVN5MEUydHJ5bVlQdzBETXRSNzJvbUJvcms1T0pDbnZVY1JVOWdWZXRBUkRvTmw1TjN5SXpialQzQmZDRzRZM3JiNXZDcm01RzNOSi1qWTZsT2RXcDBhc3lXUnpkR25wNktXdFBIT3lVVlVqMlN1M0VQT3Y4UURzenVKVGhMeC1RV2kyRkF5dGRSdTZWYUZJWE1mVG9DSHJhUC1yS3Q1akFaTnJram1uakQySQ?oc=5",
+    "aid": "e69b2a9f82",
+    "titel": "Rot-Weiss Essen: Rundumschlag gegen Moustier und Lehren aus Posse - Pfeifer mit klarer Kante",
+    "quelle": "RevierSport online",
+    "beschr": " Rot-Weiss Essen: Rundumschlag gegen Moustier und Lehren aus Posse - Pfeifer mit klarer Kante &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-09T15:26"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "e9d53f4b04",
+  "schluessel": "rostock|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Rostock",
+  "klubs": [
+   "Rostock",
+   "Verl"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Aufstellung | Hansa Rostock - SC Verl : | 17. Spieltag | 3. Liga 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tUHFHOEJYRUNkdjZuczh0TTBhZWdMQk54Yy1BbEl5TVZfNTNzNEMtTHBpSi1FLVo0RDQ2V0FmMWdad1k2dDRDVE55a29HUmwySzV5U1pDVE1HY2hadWRGUWpsZDVlcFl2TzJIck8zZXh4aE1HWl9kckx3?oc=5",
+    "aid": "88992b75c3",
+    "titel": "Aufstellung | Hansa Rostock - SC Verl : | 17. Spieltag | 3. Liga 2026/27",
+    "quelle": "Kicker",
+    "beschr": " Aufstellung | Hansa Rostock - SC Verl : | 17. Spieltag | 3. Liga 2026/27 &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-09T20:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "ade243c76e",
+  "schluessel": "ingolstadt|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Ingolstadt",
+  "klubs": [
+   "Ingolstadt",
+   "Fortuna Köln"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Aufstellung | FC Ingolstadt 04 - Fortuna Köln : | 17. Spieltag | 3. Liga 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOanZFZFMzaGtMRlVwcThyTGJNU3diZTVHQklsQjZaaHlGbkZpanI5YjQ5bHllcmV2SkUzMWRHZ1k3Z1dNdFA4bWpGaEl6cGM5X2Y3cThqdmRfeVM1aGRheWJzY3VSTXktbHBwOUR1X1JQLW0xWC1KRW1oVF8wQ2RjcVRn?oc=5",
+    "aid": "5cba40980e",
+    "titel": "Aufstellung | FC Ingolstadt 04 - Fortuna Köln : | 17. Spieltag | 3. Liga 2026/27",
+    "quelle": "Kicker",
+    "beschr": " Aufstellung | FC Ingolstadt 04 - Fortuna Köln : | 17. Spieltag | 3. Liga 2026/27 &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-09T20:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "86b34b7e23",
+  "schluessel": "grossaspach|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Großaspach",
+  "klubs": [
+   "Großaspach",
+   "Aachen"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Aufstellung | SG Sonnenhof Großaspach - Alemannia Aachen : | 17. Spieltag | 3. Liga 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTURWcl9keWpQZ0ZGSzV5dkZqb2ZpN18wMHc2cGl5dG96WExPTHhTd01XS0s3X1dVaVlkd2NVOTA1YW03Q0FHU0hEMmlNam9JTDJUWVBfODdtdy1qZkVwbVp0bjI0UTI3d0d2aE1PQXh0VXJLcHE5WnFoeXRJeXJwdWRB?oc=5",
+    "aid": "212e1e58bf",
+    "titel": "Aufstellung | SG Sonnenhof Großaspach - Alemannia Aachen : | 17. Spieltag | 3. Liga 2026/27",
+    "quelle": "Kicker",
+    "beschr": " Aufstellung | SG Sonnenhof Großaspach - Alemannia Aachen : | 17. Spieltag | 3. Liga 2026/27 &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-09T20:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "20e1018d0a",
+  "schluessel": "munster|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster",
+   "Meppen"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Aufstellung | Preußen Münster - SV Meppen : | 17. Spieltag | 3. Liga 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YTXQ2d2ZPb3NiaG5jczBJUVZSOTVpN2tDU0otcjRiamxsY0QxUy0yN3c2TExQTW9TcXRWUU5FdE9XamozRnVWSXh6S0hsaHQyYTdqQkItbjlwWXRxeTNPUksxcXZwaGJRb1pNVWQ2bkg0S1lBY1pyS00wZjlZZw?oc=5",
+    "aid": "791c2724d3",
+    "titel": "Aufstellung | Preußen Münster - SV Meppen : | 17. Spieltag | 3. Liga 2026/27",
+    "quelle": "Kicker",
+    "beschr": " Aufstellung | Preußen Münster - SV Meppen : | 17. Spieltag | 3. Liga 2026/27 &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-09T20:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "587c0f08cf",
+  "schluessel": "duisburg|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "MSV Duisburg: Fragezeichen hinter Startelf-Kandidat – warum in der Derby-Woche viel gesungen wird",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa2NwTU9CUHM5UWt5UzRlQktQb2ZSN0NJVmtNTm1CY3VOeEhIc25LamdpeXNnZEt2VjlUX3F2M0lHQVEyMGpFMTFiTGtKdHhfSVJLaDhQRy1ncTYyZEtlcnh1dldKdTNFdXF6Um5ZOUNNSlRONkJqY182SHlYdWw4RmI1OXZkeWxtUGQxdmU5anV0UnFyRTA3dGtUcHBGQjNmSF85ZUNKc2dTOW5qV3pJUnJVWC1DNmozaUtrbmhQOGNMaVZTSloxdjJYZ2piZGE4SUdHWVNnV1dYaHh0?oc=5",
+    "aid": "d0313827ea",
+    "titel": "MSV Duisburg: Fragezeichen hinter Startelf-Kandidat – warum in der Derby-Woche viel gesungen wird",
+    "quelle": "RevierSport online",
+    "beschr": " MSV Duisburg: Fragezeichen hinter Startelf-Kandidat – warum in der Derby-Woche viel gesungen wird &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-09T14:21"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [
+   {
+    "id": "6ad6f7cf40",
+    "titel": "Zweitligisten beobachten Essens Innenverteidiger Ben Hüning",
+    "datum": "08.12.",
+    "stufe": "geruecht",
+    "summary": "Mehrere Zweitligisten beobachten laut Sky Essens Innenverteidiger Ben Hüning, der alle 16 Ligaspiele über die volle Distanz bestritt. Sein Vertrag läuft bis 2028, am Samstag wartet das Derby gegen Duisburg."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "6c718ee7e4",
+  "schluessel": "dusseldorf|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Düsseldorf",
+  "klubs": [
+   "Düsseldorf",
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Fortuna Düsseldorf: Erst Viktoria, dann RWE: Fortuna muss liefern, sonst wächst der Frust",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX25mZHNqbFdOYjlsN2JPR05RcTZVd1NIcG8xYnM2REt4Y3prZFhWaVNVNXNSbkRmNUI0Y2F1UXctMTFiZjJzeFN5M01FLUxLRUwxWVdFQ2NyS1FleXZWUDNScnNJM2c3WS0ycDM1cFRDckt3SmtYTmRoTE55VHNEb05tVFJxYllvZUZOanVmYzd1czNmUEN5U01OUW14dFVyclEyUTRzZGdYelRmeUZFVmtKazJlNjZlbF9Hbzg3eGFobFVEQmRTYUJrbkJINk1HV2pzWHl0OA?oc=5",
+    "aid": "276ab1a8aa",
+    "titel": "Fortuna Düsseldorf: Erst Viktoria, dann RWE: Fortuna muss liefern, sonst wächst der Frust",
+    "quelle": "RevierSport online",
+    "beschr": " Fortuna Düsseldorf: Erst Viktoria, dann RWE: Fortuna muss liefern, sonst wächst der Frust &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-09T17:28"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "47426c9740",
+  "schluessel": "viktoria koln|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Viktoria Köln",
+  "klubs": [
+   "Viktoria Köln",
+   "Düsseldorf"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Aufstellung | FC Viktoria Köln - Fortuna Düsseldorf : | 17. Spieltag | 3. Liga 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmRYcjhnUjJhaUxDLWdNOEo1WFluUzVEVUE1UTRLYVpvbi1fOFpQaFdZb0VZc0xQX1ZNSHo3LTJFU04wVzFOU0s5aEZIN2xYWUJSQ2dyTkEtdlRiVEdzZnNmS2hjWUJfYWtCWUF3aWZuOXJOZzBBVUlJNmQtSTJpeDViOGZKOFk?oc=5",
+    "aid": "30b7006576",
+    "titel": "Aufstellung | FC Viktoria Köln - Fortuna Düsseldorf : | 17. Spieltag | 3. Liga 2026/27",
+    "quelle": "Kicker",
+    "beschr": " Aufstellung | FC Viktoria Köln - Fortuna Düsseldorf : | 17. Spieltag | 3. Liga 2026/27 &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-09T20:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "c21e033c58",
+  "schluessel": "rostock|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Rostock",
+  "klubs": [
+   "Rostock"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Hansa Rostock feiert „ekligen“ Sieg – Kapitän Pfanne sieht darin den nächsten Schritt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSENuYjg3RDdmSjZnVTNiM3BGYmI4d0VncTlTa3J4bGFNbGFBenJEeS10V1EyQlJESnVrYVlXRHJaN2txRkFiM0x0ZF9BV1ZYdGEtWWk4YklDdW1zOTFxTXpMOEJCTW5LWks2NzUzSEhWUm9KNVBaRzRva3h2LXRfYUZyazhfRXJsOXFuZWNuU3FkV1BkTmU2OWx6TElHRldZYkNleHR3Ny12X1pSc3dsMXl4cWZ1ZlFJYVpuNUZObHFCaGZPekh3YWxDZ0EyM0hMeEp6TU9CZHpoaEJHM1ZVaU9OMS1KQjNEbDQ2cGpMMTZHd9IBjgJBVV95cUxQX0pFN3RBTmMzODF6NnVQYXFWbGJFS2NmbW1xeG5lbDVPNWNwaVZRdzJ2VTZlWTl3dnQ4ZjQtSDRyY09Wc09pWGRhdkE5U3AxRU92LUFFNlZ0YmtQUVJwaE94U3lBVzFTQjUyZ281ZVhJYldSWDJaSHFqblZqblhidUFaVXhQckFhbEdFdENadGVieWNQNktpbEZYQTJIWl9HeHlCNXIyNzF4bTlwYmJwbmFJRUxYWWhOYnNaUUtkN1VwT2xkVzBLaFUwbFBFalFBM3pNbnNHZ3ZFSzhLbjNyTkVOM3dmTWxDX08wVG9rMkxwMm1WY1o0Y1FDTV9YZC1kSXQ3cFk3Z08xS0VvMFE?oc=5",
+    "aid": "4fdaf4cbaa",
+    "titel": "Hansa Rostock feiert „ekligen“ Sieg – Kapitän Pfanne sieht darin den nächsten Schritt",
+    "quelle": "Ostsee Zeitung",
+    "beschr": " Hansa Rostock feiert „ekligen“ Sieg – Kapitän Pfanne sieht darin den nächsten Schritt &nbsp;&nbsp; Ostsee Zeitung ",
+    "zeit": "2026-12-09T19:05"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNHQ1ck9MSWFVZWNRN19wQ2ZGdnJPal93T1pXQkxIWDBTQV9GM2VaXy03OFk5SC1zeUZOcTlFZWgweVd3ZkI3cE9zRkFsZDV3Uzc2MkpUOHR1VUo5RkY5bzVXRnpmV01TOXNQOG1QN3JuVGZKOTVEc2h0VjMzbGg2VHFoZ0ljUjFndHgyUE4xSFJBeFFDbzRlR1ZvbnYwR1c1WklCclBuMjhMdnM?oc=5",
+    "aid": "579fbdce83",
+    "titel": "Hansa Rostock verliert nach strittigen Elfmetern gegen RB Leipzig",
+    "quelle": "Nordkurier",
+    "beschr": " Hansa Rostock verliert nach strittigen Elfmetern gegen RB Leipzig &nbsp;&nbsp; Nordkurier ",
+    "zeit": "2026-12-09T13:12"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [
+   {
+    "id": "49567264ab",
+    "titel": "Hansa-Keeper Klewin: „Zu viel im Hinterkopf“ trotz 2:1 in Köln",
+    "datum": "08.12.",
+    "stufe": "spielbericht",
+    "summary": "Hansa-Torwart Philipp Klewin kritisiert trotz des 2:1 bei Fortuna Köln die zweite Halbzeit als „absolute Grütze“. Am Sonntag empfängt Rostock den SC Verl."
+   },
+   {
+    "id": "8af2d95b24",
+    "titel": "Rostock beendet Auswärtsflaute: 2:1 bei Fortuna Köln",
+    "datum": "05.12.",
+    "stufe": "spielbericht",
+    "summary": "Hansa Rostock gewinnt am 16. Spieltag 2:1 bei Fortuna Köln und beendet eine Serie von drei Auswärtsniederlagen. Dirkner und Pfanne treffen vor der Pause, Torwart Klewin hält den Sieg fest."
+   },
+   {
+    "id": "5a5ac823eb",
+    "titel": "Voglsammer köpft Hansa zum 2:0 gegen Havelse trotz Knieschlag",
+    "datum": "29.11.",
+    "stufe": "spielbericht",
+    "summary": "Andreas Voglsammer köpfte Hansa Rostock beim 2:0 gegen Havelse zum sechsten Saisontor, obwohl sein Knie nach einem Schlag am Donnerstag wackelte. Er mahnte trotz des Sieges mehr Kontrolle an."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "ed52d1466c",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Für mich die beste Mannschaft der Liga\" - Wolze tippt auf Derbysieg gegen RWE",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTlgzaGEzSkhTSjZPVnJjZ2F5ZjJyUVRmRXh5eldLQVROaUdxd3F0UThQcHVTTEE4b2Uxcm05am9jbUs5aFBnN0VzQ2FDdldHNzFxY3RGZDBseXVfRjBaQjlOc3F6U1VROC0tUERsc0U5cnBjMGQtakxfQk9CSU5paGV1RlZ3c1h6Z3VaMFFTOHhHTE5EN2xIT0F4eVhUNEJUUmVwZXVzbFR2R2o2czhMSmpmajVHdzktNTZrT0NYTnhaUFItUGpJcFZDVzVzdw?oc=5",
+    "aid": "17591f0e62",
+    "titel": "\"Für mich die beste Mannschaft der Liga\" - Wolze tippt auf Derbysieg gegen RWE",
+    "quelle": "RevierSport online",
+    "beschr": " \"Für mich die beste Mannschaft der Liga\" - Wolze tippt auf Derbysieg gegen RWE &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-09T10:59"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "dcf526004c",
   "schluessel": "rw essen|sonstiges",
   "person": "",
   "spieler": [],
@@ -122,21 +546,222 @@
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Rot-Weiss Essen gegen MSV Duisburg in der Analyse: Beide steigen auf, Ramien Safi kann Pfiffe erwarten",
+  "titel": "Rot-Weiss Essen gegen MSV Duisburg: Auch auf Führungsebene ist das Verhältnis stark unterkühlt",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVExkRnZJRkJTaTVTR1JOSDJ1ZGVJdnY5UDFsRWtLT3dlQS1ZSkoydDlOTjQxOC1WVWdiMXkxTHVvRVcwYTQ0M19lNDBucnJncWhhTzlnYTZTMUpESF9vUEx2aFRHckV3cWNnbkJfNUhBTnlVb0R6dlJjWUlid3NtUXAtNEwwUW5ld0pSQ3JyQmhGak1jUVFvdzlGX2t3RDVYSnB2T25HMHBjc0ljTzM2bUZET2sxV0EzbXRGaml2MS1oclRaWHZuQVY5TWhKTmhYczJtaVFOYVdadw?oc=5",
-    "aid": "ae19fd3029",
-    "titel": "Rot-Weiss Essen gegen MSV Duisburg in der Analyse: Beide steigen auf, Ramien Safi kann Pfiffe erwarten",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOamQzUm1jWWN1c1Fzd3NjR0tQTHdqWXltaF9uYm5qNmFrWjBDVnFvTlpIc05uNk9qOEJQXzhIbVQ4QXBIY2tKN19jMTh6bHRrWHUzZjNRZWstUW5kbkV4SmRBeng4Sk9mUWV2R2ViX2phcC1venh1djZMN1dJOGlRbXozZVJiSWpDTmNMeXd4c2s4NHZiMU1hMXB2N29QQnRUVmlLT0FRbnlUTFJUWGFDbURYVDQ5WlZUdUpOZGJTMm1OOW9YTmNGYVZaWlFpUUdNMFVGYVBGUXA?oc=5",
+    "aid": "7ead1686d7",
+    "titel": "Rot-Weiss Essen gegen MSV Duisburg: Auch auf Führungsebene ist das Verhältnis stark unterkühlt",
     "quelle": "WAZ",
-    "beschr": " Rot-Weiss Essen gegen MSV Duisburg in der Analyse: Beide steigen auf, Ramien Safi kann Pfiffe erwarten &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-08T09:11"
+    "beschr": " Rot-Weiss Essen gegen MSV Duisburg: Auch auf Führungsebene ist das Verhältnis stark unterkühlt &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-09T20:00"
    }
   ],
   "archiv_status": "neu",
   "prio": 2,
   "status": "n",
-  "erstmals": "2026-12-09T05:30",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "890f2c5c4c",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg",
+   "Mannheim",
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV Duisburg nimmt Hürde Mannheim mit Bravour - und jetzt Derbysieg bei RWE?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkl2dzI5dUVJV2Z2UjBINXhwc0dWY0hzcFZfdjBodjZObFc2QTExVDEwWUtVenhDV3ZlX0xHMXVmaERodEdZUDBmdG9NTVhiWjRIREZOR2VtVC1LLW5tZVJLYnVLUFpKTXNNaXNCeTZFY0dRcl9rZFdRWFdDbGVhVGZiTHR4ZFNYOUhsMGVsb1JyMlcyTHpsb3dOSzlaUHlXLUNvVERaRnNrWXdDT21aTHBoWTRkU3BwWU9tdkVn?oc=5",
+    "aid": "d917c6f8d9",
+    "titel": "MSV Duisburg nimmt Hürde Mannheim mit Bravour - und jetzt Derbysieg bei RWE?",
+    "quelle": "WAZ",
+    "beschr": " MSV Duisburg nimmt Hürde Mannheim mit Bravour - und jetzt Derbysieg bei RWE? &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-09T20:38"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [
+   {
+    "id": "dc21d2d3bb",
+    "titel": "MSV Duisburg vor dem Derby: „Wir werden unsere Tore machen“",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
+   },
+   {
+    "id": "514bfe18fd",
+    "titel": "Mannheim gastiert beim heimstarken Tabellenzweiten Duisburg",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Waldhof Mannheim gastiert um 19 Uhr beim Tabellenzweiten MSV Duisburg, der seit Januar 2025 zu Hause ligaungeschlagen ist. Mannheim ist seit zwei Spielen sieglos und will wieder punkten."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "af00ee793c",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg",
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV-Kapitän Rasim Bulic vor dem Derby: „In Essen werden sich alle provozieren“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HNms5M3JUMEFoZGp5YUVhMnVZTjMtVXp1ZFRtaVlCZlhXejliMzd2Q2NTNS03cWhNSzFoWjUtRExCdmtxWlVMXzF3eVlsd0ZPNlBrdV9UU3VJaGxZc2t4M3ViakdmbnhsSkxTWg?oc=5",
+    "aid": "2a8c2118e7",
+    "titel": "MSV-Kapitän Rasim Bulic vor dem Derby: „In Essen werden sich alle provozieren“",
+    "quelle": "NRZ",
+    "beschr": " MSV-Kapitän Rasim Bulic vor dem Derby: „In Essen werden sich alle provozieren“ &nbsp;&nbsp; NRZ ",
+    "zeit": "2026-12-09T17:45"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [
+   {
+    "id": "dc21d2d3bb",
+    "titel": "MSV Duisburg vor dem Derby: „Wir werden unsere Tore machen“",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "5e8303ceac",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV: Torwart feiert Geburtstag, Leistungsträger kämpft um Derby-Einsatz",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUd5WWJRbjJIRUdEenZueHM0YWlTOEVwN1phOXR0bUVxZUE5Tm1BQkIxRFlSbDU1RTI2dXBRemI3d2RTLVR2aDBBczBRdkkybEZXOUFBb0U3UkNPWWlNMndkRnNFSy1fZkdybE5pcjI4d2piVndYUmVtTjVScDl4TlJHX3hNb3hJLUJYaUJEMkFSTTFPVFRwNTlST3RGdFdYa1VMY3J2RUFQSEowbHF5ZmVoaWVXdm1PQ19PRzJreWVxV1pkRWJFQWVNOA?oc=5",
+    "aid": "6c712283bd",
+    "titel": "MSV: Torwart feiert Geburtstag, Leistungsträger kämpft um Derby-Einsatz",
+    "quelle": "NRZ",
+    "beschr": " MSV: Torwart feiert Geburtstag, Leistungsträger kämpft um Derby-Einsatz &nbsp;&nbsp; NRZ ",
+    "zeit": "2026-12-09T15:51"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "ac287b8606",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen",
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Marvin Obuz selbstkritisch vor MSV-Derby – was er verbessert hat, was er sich vorwirft",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxyZzBkQnB4eXItNm1Fa0ZrUlFTSUphZVVtWHF6SEtTZmpVQmotZFdkRHpNeTE0eWNWZmFQR0VYLUxOb0ZFd2hNWmljSGg0aGRuWTlMeldmS2wxWVFWWFRMQ0M4MWl5cmMwUl9IclQ0WHVweTZLUElVSXg2LXg4bFNJczlZWmNEMS1rY19EYnl3MnJLLWVqV3p0Y0ZTSmVGVWljR2Y1bVRuVVM2UzVwYUJSckJ6WGtwd1NDZ19DY2xiSUVIRnc1ZmluaUhXU1BMaDg3OHJickEzMS1hVnc?oc=5",
+    "aid": "fa4b3fbea1",
+    "titel": "Rot-Weiss Essen: Marvin Obuz selbstkritisch vor MSV-Derby – was er verbessert hat, was er sich vorwirft",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: Marvin Obuz selbstkritisch vor MSV-Derby – was er verbessert hat, was er sich vorwirft &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-09T08:39"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "5fa7a8e084",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Boss rechnet mit Fanliebling ab – Klartext von Pfeifer zu Moustier und Amadora",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSXVJRUx2OW5oZ3BJTTJOTF8zWkxwQVFVcklZQV9RQ1JoYVFsX2lXZk0xbkhzSzJvMk9WeUxKZF9rMkEwdGc1M2R2Qm5vWldlSHZuV0tOYzNsNFdYdkE3YXRKUnlnZ1dadnFHMkpGUkc1LXRHby1lTTJVODdoclVNRXhlSkpWVU8xX2w2WlBoRTVFa2VQY3VSRU5VLVh0M3NzNjZsakg3NDVSbnRpcG1kNTd2NWZCYmhORV90enNSOFJDbHotclZmQjF1cXktaDhJTG52YXdzWFdtWnc?oc=5",
+    "aid": "06e605edaf",
+    "titel": "Rot-Weiss Essen: Boss rechnet mit Fanliebling ab – Klartext von Pfeifer zu Moustier und Amadora",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: Boss rechnet mit Fanliebling ab – Klartext von Pfeifer zu Moustier und Amadora &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-09T10:41"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "7ad3d8e8ca",
+  "schluessel": "munster|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "#19 Preußen-Plausch: Schulze-Marmelings Hebel – und mögliche Transfers",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN2dkc3pCRVpxUXUzSERyY0tfZjlSbnJ3WkFIcjNpYWRRVC04aXg2UmNxSlpwMVhVNWFQYzhWRUhZdHNVWXctNHFGV2lNSEF2QkhNdThxVUlvMXc0WWNMUjBLU1J0RjFJMjdZdjVVM3BXZUpSbV90cl9hb29Ud0JuX3c2MEVqMVhBRU9Gc1Q4bEk5TGQtUXA3Zk5kSDUzanBNMlA5ZnY4cjNLMWN0U1FERUIyaDlBcDlzcXRzdmhOSjYtSGhtWkpzdDBxeGc?oc=5",
+    "aid": "5e1d3b2a14",
+    "titel": "#19 Preußen-Plausch: Schulze-Marmelings Hebel – und mögliche Transfers",
+    "quelle": "Münstersche Zeitung",
+    "beschr": " #19 Preußen-Plausch: Schulze-Marmelings Hebel – und mögliche Transfers &nbsp;&nbsp; Münstersche Zeitung ",
+    "zeit": "2026-12-09T17:15"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-09T23:59",
   "archiv": [],
   "versuche": 1
  }
