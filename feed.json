@@ -1,5 +1,62 @@
 [
   {
+    "id": "8137cdd825",
+    "titel": "Bericht: Nürnberg einigt sich mit Ferro Carril Oeste über Obradovich",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "10.12.2026 12:04",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Nürnberg wird Felipe Obradovich wohl doch verpflichten. Laut „Bild“ hat sich der Club mit dem argentinischen Zweitligisten Ferro Carril Oeste auf eine Ablöse von rund 920.000 Euro geeinigt. Die Zeitung bestätigt damit Berichte aus Argentinien. Zudem erhält Ferro Carril Oeste eine Weiterverkaufsbeteiligung",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-einigt-sich-mit-ferro-carril-oeste-ueber-obradovich-8137cdd825.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Obradovich ein guter Deal für Nürnberg?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "17d7a3594c",
+    "titel": "Osnabrück gegen St. Pauli ohne gesperrten Abwehrchef Fabinski",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "10.12.2026 12:03",
+    "wappen_url": "logos/osnabrueck.png",
+    "vereine": [
+      "Osnabrück",
+      "St. Pauli"
+    ],
+    "anriss": "Osnabrücks Abwehrchef Robin Fabinski fehlt am Sonntag (13.30 Uhr) im Heimspiel gegen den FC St. Pauli gesperrt. Der 23-Jährige hatte beim letzten Spiel in Cottbus seine fünfte Gelbe Karte gesehen. Für Trainer Timo Schultz, der es mit seinem Ex-Klub zu tun bekommt, ist das ein",
+    "spielerstatus": [
+      {
+        "spieler": "Fabinski",
+        "klub": "Osnabrück",
+        "status": "faellt_aus",
+        "grund": "Gelbsperre nach fünfter Gelber Karte"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Osnabrück",
+    "pfad": "artikel/osnabrueck-gegen-st-pauli-ohne-gesperrten-abwehrchef-fabinski-17d7a3594c.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "1f1a3b9f74",
     "titel": "Bakatukanda wartet in Osnabrück weiter auf seinen ersten Einsatz",
     "kategorie": "news",
@@ -11,7 +68,7 @@
     "vereine": [
       "Osnabrück"
     ],
-    "anriss": "Elias Bakatukanda wartet beim VfL Osnabrück weiterhin auf seinen ersten Pflichtspieleinsatz. Der 22 Jahre alte Innenverteidiger ist vom 1. FC Köln ausgeliehen, die Leihe verläuft bislang nicht wie geplant. Laut come-on-fc.com vom 10. Dezember 2026 könnte eine vorzeitige Beendigung im Winter zum Thema werden. Bakatukanda",
+    "anriss": "Elias Bakatukanda wartet beim VfL Osnabrück weiterhin auf seinen ersten Pflichtspieleinsatz. Der 22 Jahre alte Innenverteidiger ist vom 1. FC Köln ausgeliehen, die Leihe verläuft bislang nicht wie geplant. Weil Köln in der Abwehr Personalprobleme hat, könnte laut come-on-fc.com vom 10. Dezember 2026 eine vorzeitige",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Osnabrück",
@@ -32,7 +89,7 @@
     "vereine": [
       "Kiel"
     ],
-    "anriss": "Holstein Kiel hat den Vertrag mit Linksverteidiger Leon Parduzi vorzeitig verlängert. Der 19-Jährige unterschrieb ein neues Arbeitspapier bis 2029, das zudem die Option auf eine einjährige Verlängerung enthält. Parduzi war im Sommer 2025 vom Karlsruher SC an die Kieler Förde gewechselt. In dieser Saison bestritt",
+    "anriss": "Holstein Kiel hat den Vertrag mit Linksverteidiger Leon Parduzi verlängert. Der 19-Jährige unterschrieb ein neues Arbeitspapier bis 2029, das zudem die Option auf eine einjährige Verlängerung enthält. Parduzi war im Sommer 2025 vom Karlsruher SC an die Kieler Förde gewechselt. In dieser Saison bestritt der",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Kiel",
@@ -60,7 +117,7 @@
     "vereine": [
       "Kiel"
     ],
-    "anriss": "Andreas Breitner ist neuer Präsident von Holstein Kiel. Die Mitglieder wählten ihn bei der ordentlichen Mitgliederversammlung am Mittwoch, 9. Dezember, in der Kieler Merkur Ostseehalle an die Spitze der KSV. Breitner erhielt bei der Wahl neun Gegenstimmen und sieben Enthaltungen der anwesenden Mitglieder. Bislang war",
+    "anriss": "Andreas Breitner wird neuer Präsident von Holstein Kiel. Die Mitglieder wählten ihn bei der ordentlichen Mitgliederversammlung am Mittwoch, 9. Dezember, in der Kieler Merkur Ostseehalle. Das Amt übernimmt er am 1. Juli 2027. Breitner erhielt bei der Wahl neun Gegenstimmen und sieben Enthaltungen der anwesenden",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Kiel",
@@ -71,7 +128,7 @@
   },
   {
     "id": "e8521ef309",
-    "titel": "Wollitz bietet Cottbus Rückzug an: „Wäre der Erste, der geht“",
+    "titel": "Wollitz würde Amt in Cottbus für den Klassenhalt zur Verfügung stellen",
     "kategorie": "interview",
     "badge": "Interview",
     "badge_bg": "#1976d2",
@@ -81,7 +138,7 @@
     "vereine": [
       "Cottbus"
     ],
-    "anriss": "Cottbus-Trainer Claus-Dieter Wollitz hat nicht ausgeschlossen, seinen Posten bei Energie Cottbus freiwillig zu räumen. Der 61-Jährige sagte in der Sendung „Dein Zweitligatalk - HvK&Tusche“ von RTL/Sky Sport, er würde das Amt sofort zur Verfügung stellen, wenn es dem Klassenhalt helfe. „Ich glaube, wenn wir wirklich",
+    "anriss": "Trainer Claus-Dieter Wollitz hat nicht ausgeschlossen, seinen Posten beim Zweitligisten Energie Cottbus freiwillig zu räumen. Der 61-Jährige sagte in der Sendung „Dein Zweitligatalk - HvK&Tusche“ von RTL/Sky Sport, er wäre der Erste, der sofort sein Amt zur Verfügung stellt. „Ich glaube, wenn wir wirklich weiter",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Cottbus",
