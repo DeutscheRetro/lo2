@@ -1,256 +1,5 @@
 [
  {
-  "id": "8ddd000842",
-  "schluessel": "hertha|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha",
-   "Darmstadt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hertha: Ohne Nilsson gegen Darmstadt",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/hertha-ohne-nilsson-gegen-darmstadt-1279857/artikel#omrss",
-    "aid": "20fdba1008",
-    "titel": "Hertha: Ohne Nilsson gegen Darmstadt",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Ohne Neuzugang Gustaf Nilsson geht Tabellenführer Hertha BSC ins letzte Heimspiel des Jahres. Dafür kehrt die Stamm-Innenverteidigung zurück.",
-    "zeit": "2026-12-10T14:55"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-10T15:01",
-  "archiv": [
-   {
-    "id": "6da2ed3fc4",
-    "titel": "Hertha: 15 Eigengewächse, aber nur drei tragen die Last",
-    "datum": "28.11.",
-    "stufe": "sonstiges",
-    "summary": "Hertha BSC stellt mit 15 Eigengewächsen den Ligabestwert, doch Gersbeck, Gechter und Eitschberger sammeln über 83 Prozent der Einsatzminuten. Dortmund soll Interesse an Gechter haben, Trainer Leitl will ihn halten."
-   },
-   {
-    "id": "c086a6c95d",
-    "titel": "Hertha: Nilsson trifft nach langer Wartezeit erstmals",
-    "datum": "26.11.",
-    "stufe": "sonstiges",
-    "summary": "Herthas Stürmer Gustaf Nilsson erzielte in Cottbus beim 4:0 sein erstes Tor für die Berliner. Trainer Stefan Leitl muss im Heimspiel gegen Karlsruhe zwischen ihm und Sebastian Grönning entscheiden."
-   },
-   {
-    "id": "0cafd35445",
-    "titel": "Hertha: Leitl fehlen drei Siege zum Babbel-Rekord",
-    "datum": "26.11.",
-    "stufe": "sonstiges",
-    "summary": "Herthas Trainer Stefan Leitl hat seit Februar 2025 einen Punkteschnitt von 1,79 und liegt hinter Markus Babbel (1,84) auf Rang zwei. Mit drei Siegen gegen Karlsruhe, Hannover und Darmstadt würde er den Rekord übertreffen."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "aa002f93d6",
-  "schluessel": "karlsruhe|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Nach kuriosem Platzverweis: KSC-Mannschaftsarzt Schweizer für zwei Spiele gesperrt",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/nach-kuriosem-platzverweis-ksc-mannschaftsarzt-schweizer-fuer-zwei-spiele-gesperrt-1279849/artikel#omrss",
-    "aid": "753831d6df",
-    "titel": "Nach kuriosem Platzverweis: KSC-Mannschaftsarzt Schweizer für zwei Spiele gesperrt",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Nach seinem kuriosen Platzverweis gegen Holstein Kiel ist Dr. Marcus Schweizer, Mannschaftsarzt des Karlsruher SC, für zwei Spiele gesperrt worden.",
-    "zeit": "2026-12-10T14:10"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-10T15:01",
-  "archiv": [
-   {
-    "id": "fe3af5a5b9",
-    "titel": "Braunschweig ohne Junior Zé und Uphoff gegen Karlsruhe",
-    "datum": "09.12.",
-    "stufe": "ausfall",
-    "summary": "Braunschweig muss bis Jahresende auf den operierten Junior Zé und Ersatzkeeper Benjamin Uphoff verzichten. Auch hinter Sidi Sané steht vor dem Spiel gegen Karlsruhe ein Fragezeichen."
-   },
-   {
-    "id": "fe03872c23",
-    "titel": "Kiel muss bis Jahresende auf John Tolkin verzichten",
-    "datum": "08.12.",
-    "stufe": "ausfall",
-    "summary": "Kiels Verteidiger John Tolkin fällt wegen einer Jochbeinfraktur bis zum Jahresende aus. Er verletzte sich beim 1:0 in Karlsruhe."
-   },
-   {
-    "id": "c4183e6cf8",
-    "titel": "KSC vor Kiel: Senft zeigt Verständnis für Wanitzek, Trémoulet fällt lange aus",
-    "datum": "04.12.",
-    "stufe": "ausfall",
-    "summary": "KSC-Trainer Maximilian Senft zeigt vor dem Heimspiel gegen Kiel Verständnis für die Kritik von Kapitän Marvin Wanitzek. Der operierte Sandro Trémoulet fällt lange aus, ein Comeback im Frühjahr ist unrealistisch."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "88e41fa7d8",
-  "schluessel": "nurnberg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Nürnberg",
-  "klubs": [
-   "Nürnberg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "FCM-Coach Sander lässt sich von Nürnberg-Krise nicht blenden: \"Die wissen, wo der Hase lang läuft\"",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtVZVV3OHFPZjMySlF1czBRZkY5RjlLMy1PLWp5VHQ3X2taUkk1dk56cHZBcEtrT01uanpWdXlvWWtkVVBoWVpFZU5JSnJ4c0R4TFk4X29velRSTmpfR1BIV2hpdEVvTVlRejdOSFhzVUFXTEJCRHR1S21OcUxDTTAzTTBIVlRsd2JsQnBIdmR1aTM0bFlnMFM2d2hFaktBX1NodU9MQUcwZ3hEWkM0aHJBMm5qWURjaUllRno0Yk9tSmRlaXlmbjJlZUJqWE9sOFo4TTNTUWotamZ2?oc=5",
-    "aid": "ef6d52009b",
-    "titel": "FCM-Coach Sander lässt sich von Nürnberg-Krise nicht blenden: \"Die wissen, wo der Hase lang läuft\"",
-    "quelle": "Volksstimme",
-    "beschr": " FCM-Coach Sander lässt sich von Nürnberg-Krise nicht blenden: \"Die wissen, wo der Hase lang läuft\" &nbsp;&nbsp; Volksstimme ",
-    "zeit": "2026-12-10T14:01"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-10T15:01",
-  "archiv": [
-   {
-    "id": "e89b9fb72d",
-    "titel": "Nürnberg hadert mit Effizienz: Klose spricht von „brotloser Kunst“",
-    "datum": "05.12.",
-    "stufe": "sonstiges",
-    "summary": "Nürnberg trifft ohne den verletzten Mohamed Ali Zoma im Schnitt nur noch 1,4 statt 2,65 Tore pro Spiel. Trainer Miroslav Klose spricht von „brotloser Kunst“ und hat das Training vor dem Spiel gegen Bochum angepasst."
-   },
-   {
-    "id": "f343be17a6",
-    "titel": "Nürnbergs Porstner: „In dieser Liga hilft nicht immer Tiki-Taka“",
-    "datum": "25.11.",
-    "stufe": "sonstiges",
-    "summary": "Nürnbergs Eric Porstner fordert nach dem 1:2 gegen Braunschweig mehr Robustheit und Einsatz. Der Club holte in den letzten sechs Spielen nur acht Punkte und spielt am Freitag in Heidenheim."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "31ebe48c67",
-  "schluessel": "dresden|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Dresden",
-  "klubs": [
-   "Dresden",
-   "Cottbus"
-  ],
-  "stufe": "rueckkehr",
-  "klasse": "verletzung",
-  "titel": "Dynamo Dresden - Energie Cottbus: Extraschicht vor dem Derby - Bogdanov fiebert Rückkehr entgegen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1ZKbVk0Wno4ZVlGUHd3LVE4OVdVakFEWHYtRktRUEQxZTg1N3FYT3V2SUYzX0c3M2RXV21raVE0S3FlTDlYU0lfRk5CWGE3NExMWVpsbXdOVlp5TTRLREhLd1RzVHdoOE9Fa1lYWFJpa0dXWWEtRXBUQjBfSzNvMmFWVWFhX3JUcjM3S2lLQWZSaWtyLS1nVExVa05jZGtuLVM4QkNwd3pJRTlYa1hYNkJvbjhCT01aamZCWGU4eE42U3JES18tOTAwNS1JeEstd21hSDNiNklGbnhrdkI1bDdn?oc=5",
-    "aid": "a447def683",
-    "titel": "Dynamo Dresden - Energie Cottbus: Extraschicht vor dem Derby - Bogdanov fiebert Rückkehr entgegen",
-    "quelle": "Lausitzer Rundschau",
-    "beschr": " Dynamo Dresden - Energie Cottbus: Extraschicht vor dem Derby - Bogdanov fiebert Rückkehr entgegen &nbsp;&nbsp; Lausitzer Rundschau ",
-    "zeit": "2026-12-10T15:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-10T15:01",
-  "archiv": [
-   {
-    "id": "a1ec58d20a",
-    "titel": "Bielefeld bangt gegen Dresden um Torjäger Grodowski",
-    "datum": "02.12.",
-    "stufe": "fraglich",
-    "summary": "Bielefelds Torjäger Joel Grodowski fehlte am Dienstag im Training, sein Einsatz gegen Dynamo Dresden ist offen. Der Stürmer hat sieben Ligatore erzielt und wirkte zuletzt in Fürth wenig spritzig."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "d742bb45e0",
-  "schluessel": "cottbus|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Cottbus",
-  "klubs": [
-   "Cottbus"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Energie Cottbus: Überraschung um Luca Erlein - Bayer Leverkusen fordert ihn an",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOG1FeWRjU01YZ0VjUUVWUGVzeUZyal9jYzJFUkdjb1dzOEdsUVFMUFM2YlRaM2FGZmR6ZFFPSjhqc2tBT1V0b2ZQWUJ0bHU4d05FOFFfaGZ0ZlFjQ2xZMnR4V2VBamNjd1hxaXpQSGVfcWE4UzZIMGlkNnpHT3VJbUVVWk92a0VmU2RURTJUaGwyNEhXMVBOZlNlSE0yeUVCQ0VvYnhGdjFvdjhHTEJYMzZpQWdmTUQ2UVVjUDZrc2FnNHdGcjQyMWg4QQ?oc=5",
-    "aid": "cbbaceef6c",
-    "titel": "Energie Cottbus: Überraschung um Luca Erlein - Bayer Leverkusen fordert ihn an",
-    "quelle": "Lausitzer Rundschau",
-    "beschr": " Energie Cottbus: Überraschung um Luca Erlein - Bayer Leverkusen fordert ihn an &nbsp;&nbsp; Lausitzer Rundschau ",
-    "zeit": "2026-12-10T13:34"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-10T15:01",
-  "archiv": [
-   {
-    "id": "6e7e6542b1",
-    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "69a2e0594e",
-  "schluessel": "hamburger|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hamburger",
-  "klubs": [
-   "Hamburger"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Ich gebe zu, dass …“: Timo Schultz spricht erstmals über hartes St.-Pauli-Aus",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0FNOXhHTTZ5ZjAzakg1OEVUQXRGQ0gzdzJEZzFaNjZlOVJfeS1NcEY4M01yNWZKbktxSG5qUkpMbVh1b0xWSkFWeU12ZTlxMUlNSU8xY2oxanJyUXBMYXhMLWJZQWhNdVZ6VWNpdkw4ZEM3MF80ejFYa0dzSFFDOFliYnlYTVZQY1cyd09KYnBidGJ2WnhVdFRZQVVMWjFDUTJFTDMtYjZ5MXlIOHRUZA?oc=5",
-    "aid": "eea20550bc",
-    "titel": "„Ich gebe zu, dass …“: Timo Schultz spricht erstmals über hartes St.-Pauli-Aus",
-    "quelle": "Hamburger Abendblatt",
-    "beschr": " „Ich gebe zu, dass …“: Timo Schultz spricht erstmals über hartes St.-Pauli-Aus &nbsp;&nbsp; Hamburger Abendblatt ",
-    "zeit": "2026-12-10T12:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-10T15:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "01e94463bc",
   "schluessel": "hannover|sonstiges",
   "person": "",
@@ -279,7 +28,7 @@
   "status": "n",
   "erstmals": "2026-12-10T18:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "118beb2249",
@@ -308,7 +57,7 @@
   "status": "n",
   "erstmals": "2026-12-10T18:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "f39a607d61",
@@ -345,7 +94,7 @@
     "summary": "FCK-Trainer Torsten Lieberknecht sieht trotz Gerüchten um Kunze, Ritter und Prtajin keine Unruhe im Kader. Vor dem Spiel in Bielefeld fehlt Alex Murphy gesperrt, Semih Sahin ist angeschlagen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "38b31a9dce",
@@ -389,7 +138,7 @@
     "summary": "Fürths Kapitän Felix Klaus steht nach einer Sehnenreizung im Fuß vor dem Comeback und ist laut Trainer Heiko Vogel eine „sehr wahrscheinliche Option“ gegen Bielefeld. Klaus hat die Hälfte aller Fürther Saisontore erzielt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "8fd9587af4",
@@ -433,7 +182,7 @@
     "summary": "Fürths Kapitän Felix Klaus steht nach einer Sehnenreizung im Fuß vor dem Comeback und ist laut Trainer Heiko Vogel eine „sehr wahrscheinliche Option“ gegen Bielefeld. Klaus hat die Hälfte aller Fürther Saisontore erzielt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "64163537a7",
@@ -478,7 +227,7 @@
     "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "8de6b97c74",
@@ -515,7 +264,7 @@
     "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "764859cab5",
@@ -553,7 +302,7 @@
     "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "d9e0ea706c",
@@ -606,46 +355,7 @@
     "summary": "Holstein Kiel reist nach dem 3:0 gegen Kaiserslautern und dem 5:2 im DFB-Pokal gegen Köln zum Karlsruher SC. Bei den Badenern ist Kapitän Marvin Wanitzek mit drei Toren und sechs Vorlagen der wichtigste Akteur."
    }
   ],
-  "versuche": 1
- },
- {
-  "id": "dccc953350",
-  "schluessel": "braunschweig|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig",
-   "Frankfurt",
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Wird Eintracht Braunschweig zum Trainer-Killer? Aussagen von KSC-Kapitän lassen Alarmglocken schrillen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU0ZUbU1HVlhscDRUZ2NvX3pibnZMeWZ0a2lPbGhWY3RNSGR0bUZNY0Y0Mk5JR0FjOXg1SFgxYkRUMDN6eUtULS0xYTdJY1BLNzZZcTJaQklQUUJiMTQxZkpIN29TYTVpTDl3a0lsOG5nM2Z4ajVZa2hXX3NqTWVwUGFneTlkdVNZd29lNXRKMUpBNktnTkFESmVhSzdDQk9QMXFYMzRTX0xoV1BlMGFkZ2VXR0E1OXIzREd0aGtuYWo2MDM1?oc=5",
-    "aid": "9655fb614a",
-    "titel": "Wird Eintracht Braunschweig zum Trainer-Killer? Aussagen von KSC-Kapitän lassen Alarmglocken schrillen",
-    "quelle": "News38",
-    "beschr": " Wird Eintracht Braunschweig zum Trainer-Killer? Aussagen von KSC-Kapitän lassen Alarmglocken schrillen &nbsp;&nbsp; News38 ",
-    "zeit": "2026-12-10T15:15"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-10T18:02",
-  "archiv": [
-   {
-    "id": "706ecb0698",
-    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
-   }
-  ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "0c37989f13",
@@ -690,7 +400,7 @@
     "summary": "Hannover 96 hat Gabor Ruhr als neuen Sportdirektor vorgestellt, den früheren Chefscout von Norwich City und des 1. FC Köln. Er folgt auf eine Reihe von Abgängen in der Sportführung, ein Sport-Geschäftsführer wird nicht mehr besetzt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "187bb3cb5f",
@@ -734,7 +444,7 @@
     "summary": "Hannover 96 Innenverteidiger Ime Okon soll mit seiner Nebenrolle unzufrieden sein, ein Winterabgang ist möglich. Eine Millionenablöse könnte Sportchef Gabor Ruhr Spielraum für einen Stürmer und einen Sechser verschaffen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "b9cbc07380",
@@ -785,7 +495,7 @@
     "summary": "Herthas Trainer Stefan Leitl hat seit Februar 2025 einen Punkteschnitt von 1,79 und liegt hinter Markus Babbel (1,84) auf Rang zwei. Mit drei Siegen gegen Karlsruhe, Hannover und Darmstadt würde er den Rekord übertreffen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "33fc1e6ca1",
@@ -830,7 +540,7 @@
     "summary": "Darmstadts Trainer Florian Kohfeldt will den Schwung aus dem 2:1 in Gladbach gegen Braunschweig nutzen und warnt vor dessen Umschaltspiel. Stürmer Fynn Lakenmacher nahm er trotz einer vergebenen Chance in Schutz."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "7661c427c1",
@@ -882,7 +592,7 @@
     "summary": "Herthas Trainer Stefan Leitl hat seit Februar 2025 einen Punkteschnitt von 1,79 und liegt hinter Markus Babbel (1,84) auf Rang zwei. Mit drei Siegen gegen Karlsruhe, Hannover und Darmstadt würde er den Rekord übertreffen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "77c71d9daf",
@@ -926,7 +636,7 @@
     "summary": "Darmstadts Trainer Florian Kohfeldt will den Schwung aus dem 2:1 in Gladbach gegen Braunschweig nutzen und warnt vor dessen Umschaltspiel. Stürmer Fynn Lakenmacher nahm er trotz einer vergebenen Chance in Schutz."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "632faf7348",
@@ -963,7 +673,7 @@
     "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "50a43c941c",
@@ -1014,7 +724,7 @@
     "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "4a7cac14cf",
@@ -1051,7 +761,7 @@
     "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "8e451f1353",
@@ -1100,6 +810,74 @@
     "datum": "30.11.",
     "stufe": "geruecht",
     "summary": "Der VfL Wolfsburg will den 18 Jahre alten Offensivspieler Gabriel Wesseh im Januar von Fredrikstad FK holen. Es gab bereits konkrete Gespräche mit der Spielerseite, Fredrikstads Haltung ist offen."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "708d7e9ab0",
+  "schluessel": "furth|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Fürth",
+  "klubs": [
+   "Fürth"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Warum Meyer \"gerade keine Trainerdiskussion\" führen möchte",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/warum-meyer-gerade-keine-trainerdiskussion-fuehren-moechte-1279897/artikel#omrss",
+    "aid": "cd99fa2bc7",
+    "titel": "Warum Meyer \"gerade keine Trainerdiskussion\" führen möchte",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Bei der SpVgg Greuther Fürth hofften sie im Sommer auf ruhigere Zeiten und eine sorgenfreie Saison. Zwei Spieltage vor Weihnachten sieht der Blick auf die Tabelle ungemütlich aus. Sport-Geschäftsführer Daniel Meyer sprach in einem Interview über die aktuelle Situation seines Kleeblatts - und über Trainer Heiko Vogel.",
+    "zeit": "2026-12-10T19:41"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-10T21:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "88a374434c",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe",
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Überlebenskünstler ohne Knipser: So tickt KSC-Gegner Eintracht Braunschweig",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzROcXVyZHllWFVpckF2bHNsOVdWbGRJT2xVRTlBMDFkbmNpVm53Nm5WYzJvWHdVWWVhVWNxeFF6X0ZVbjhfbkR1c0d6OGJHWXhBYm5POXJDN3Nsb04zdHVCMVhkVDR1R0NGZXJLSDZFNW9IZWxQVElnWVBLdkJZeUhYSVhZMS1wRzlJSWREQU9zRF9wRl91VnA5NTdPRFZSWlE?oc=5",
+    "aid": "c2b314de9e",
+    "titel": "Überlebenskünstler ohne Knipser: So tickt KSC-Gegner Eintracht Braunschweig",
+    "quelle": "Badische Neueste Nachrichten",
+    "beschr": " Überlebenskünstler ohne Knipser: So tickt KSC-Gegner Eintracht Braunschweig &nbsp;&nbsp; Badische Neueste Nachrichten ",
+    "zeit": "2026-12-10T18:11"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-10T21:01",
+  "archiv": [
+   {
+    "id": "706ecb0698",
+    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
    }
   ],
   "versuche": 1
