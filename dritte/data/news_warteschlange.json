@@ -1,50 +1,5 @@
 [
  {
-  "id": "6a4801d35e",
-  "schluessel": "aachen|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Aachen",
-  "klubs": [
-   "Aachen",
-   "Havelse"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "Dreierpack Schroers: Alemannia Aachen besiegt den TSV Havelse",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NTS04TWtzSFRNWjR2U1djeGVJLTAwRElNQjhDdWRXZXBNcUF5WTNSM2EyWWp6YThaRGVLZ0pBbXdVYUJHck1QVXZfUFdjTEJKR3NLS012Zk9SeVQtR2VGVUJQX0hTckp0NFNsck5QNks5SUMzT0E?oc=5",
-    "aid": "f3e427174b",
-    "titel": "Dreierpack Schroers: Alemannia Aachen besiegt den TSV Havelse",
-    "quelle": "kicker.ch",
-    "beschr": " Dreierpack Schroers: Alemannia Aachen besiegt den TSV Havelse &nbsp;&nbsp; kicker.ch ",
-    "zeit": "2026-12-09T21:23"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-10T05:52",
-  "archiv": [
-   {
-    "id": "707b95990c",
-    "titel": "Aachen überrollt Havelse: Schroers trifft dreifach beim 5:1",
-    "datum": "07.12.",
-    "stufe": "spielbericht",
-    "summary": "Alemannia Aachen gewinnt das letzte Heimspiel des Jahres gegen Schlusslicht Havelse mit 5:1. Mika Schroers trifft dreimal und steht bei 24 Ligatoren im Kalenderjahr 2026."
-   },
-   {
-    "id": "cc5ef7615a",
-    "titel": "Schroers entscheidet Verfolgerduell: Aachen siegt 1:0 in Saarbrücken",
-    "datum": "29.11.",
-    "stufe": "spielbericht",
-    "summary": "Aachen gewinnt das Verfolgerduell in Saarbrücken dank eines Tores von Mika Schroers mit 1:0. Die Alemannia steht nun bei 26 Punkten, der FCS bei 23."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "ffc7dbdd62",
   "schluessel": "viktoria koln|sonstiges",
   "person": "",
@@ -86,7 +41,7 @@
     "summary": "Viktoria Kölns Trainer Marian Wilhelm warnt vor dem Derby gegen Fortuna Köln trotz Platz 1 und zehn Spielen ohne Niederlage. Den Aufstieg nennt er als Ziel noch zu früh."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "ea5f442c08",
@@ -116,7 +71,7 @@
   "status": "n",
   "erstmals": "2026-12-10T09:41",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "e036503d33",
@@ -153,7 +108,7 @@
     "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "56fc47426a",
@@ -183,7 +138,7 @@
   "status": "n",
   "erstmals": "2026-12-10T09:41",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "6db11f461a",
@@ -211,6 +166,404 @@
   "prio": 2,
   "status": "n",
   "erstmals": "2026-12-10T09:41",
+  "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "17691fa5ab",
+  "schluessel": "wurzburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Würzburg",
+  "klubs": [
+   "Würzburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Fußball: 3. Liga: Die Würzburger Kickers wollen sich unter den Top-50 des deutschen Fußballs etablieren",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSjBTWEZoMngxZWlXcU41LWJJNGZ4TnFMbG1WTW9MTURmdmY0c1V4dl81TXo3a3RaNHo4SWZfM2pVOTI4UWFScjVSQktTVDJQcEdpSUZkMGNqSFhjNVNsMElJSmxMYUs0ZXB2TTdBeEQtbmNuYUtUX1B0VkFVUW1NSENwdVJicG9nLS0zbDlHcGw5WlZ5UlFHc3AzVjNSTGV4TUtfa2EzclZwc3dtRXdkVDViOW5oOW01TG84VDhxeVlYUUM5NHRLTzlmWVhMNnppQ29xRDE3eENkXzhBVGdvT1VQVVhheUpC?oc=5",
+    "aid": "e72639548b",
+    "titel": "Fußball: 3. Liga: Die Würzburger Kickers wollen sich unter den Top-50 des deutschen Fußballs etablieren",
+    "quelle": "Main-Post",
+    "beschr": " Fußball: 3. Liga: Die Würzburger Kickers wollen sich unter den Top-50 des deutschen Fußballs etablieren &nbsp;&nbsp; Main-Post ",
+    "zeit": "2026-12-10T15:40"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "1e79dcd9e5",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen",
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen – MSV Duisburg: Das Derby um den Aufstieg?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWVVQjNWVV9wcDliRTdmaGU3cEI4eGVacnZKMmRyc2E2eWRyV01pdWEwSU05c1hTb0NyMkt0QU5ZcGIyVS1DYl9kUHd1NXZNVWhmNmZPaF85YThsU2dLT2ZOc01pM1dOZmVRNVExYUk4NGZzcWNnakdYOE8wb2JvMFMxZHM?oc=5",
+    "aid": "f0f487ccc5",
+    "titel": "Rot-Weiss Essen – MSV Duisburg: Das Derby um den Aufstieg?",
+    "quelle": "fussballdaten.de",
+    "beschr": " Rot-Weiss Essen – MSV Duisburg: Das Derby um den Aufstieg? &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-10T16:32"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "ae8b51b105",
+  "schluessel": "wurzburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Würzburg",
+  "klubs": [
+   "Würzburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Würzburger Kickers – Unbedingt Fehler abstellen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUNHcFdxWUVSRjlTQkFwQVFPM3ljYTJyVHAzYUNkMEtSQ25PZzJraDFEcjkzbXJESllITFFjdTFyZG80bGZMWUFGSFVkY25sS1BidkQyMHhGUjVMUkdDS24zcFRCZXoxbTBabE9aSE01SEJ5VUFCYUxONGx3elhXdHlral9mT3h2SkVROU5HSDF1MHd3eVVn?oc=5",
+    "aid": "dcf8c79ede",
+    "titel": "Würzburger Kickers – Unbedingt Fehler abstellen",
+    "quelle": "TV Mainfranken",
+    "beschr": " Würzburger Kickers – Unbedingt Fehler abstellen &nbsp;&nbsp; TV Mainfranken ",
+    "zeit": "2026-12-10T15:41"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [
+   {
+    "id": "b96ef2d0e7",
+    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
+   },
+   {
+    "id": "018ee25ec4",
+    "titel": "Würzburg fordert Tabellenführer Viktoria Köln heraus",
+    "datum": "02.12.",
+    "stufe": "sonstiges",
+    "summary": "Würzburg empfängt am Samstag Tabellenführer Viktoria Köln, der fünf Siege in Serie vorweist. Die Kickers stehen mit 17 Punkten auf Rang 15 und gewannen zuletzt 3:2 gegen Düsseldorf."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "e915e7d4a7",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV Duisburg: Lehren aus Derby-Tätlichkeiten! Drei Spieler stehen besonders in der Pflicht",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOEdwZnZ3Wko2SGFpUmJRWXgxYUdmRmRDMWp1VHFueEY0MlMxcTFsRjlVQnVnQmlIUUtkLU9rZFRtS2RqQ3dpSFNPZDRrbTEzWWJmYkE0LWpMQjdOYTJoV1NpZTl1bWUwQ0xQc1JMTlZubUpQd0dpM3ZGd1piUkNMS2RxQVNCOXUybEIzRFhYRFd3QlZNZEJUMHhfOWFVZkk5VzZWSjU1VGx5U2VZREhRV2Z0MkZ4Ny1QaE4xTE1iYUhmcWYzVlNsM181SE5KbWhoY2wzSzZ3?oc=5",
+    "aid": "9b3f6f922c",
+    "titel": "MSV Duisburg: Lehren aus Derby-Tätlichkeiten! Drei Spieler stehen besonders in der Pflicht",
+    "quelle": "RevierSport online",
+    "beschr": " MSV Duisburg: Lehren aus Derby-Tätlichkeiten! Drei Spieler stehen besonders in der Pflicht &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-10T17:41"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [
+   {
+    "id": "dc21d2d3bb",
+    "titel": "MSV Duisburg vor dem Derby: „Wir werden unsere Tore machen“",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "80ad68ad04",
+  "schluessel": "rostock|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Rostock",
+  "klubs": [
+   "Rostock"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Warum Philipp Klewin für Hansa Rostock so wertvoll ist – Quote, Charakter, Ansagen, Erfahrung",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNb08xQzBibURUSzRBWE9sTUU0THBrUlZibzBMc2NYWFFOV1F0Z0NxVXJmZkdiN1c3amowazlYOGEycnROUkVkNjB0Q0tfVVRXRC1KdkFZNUhrVnBXa0J4M1paVS1OOHEtZXV1Z1RuaG1sbmEwRkM1aHZKT3BNSnRwQjBVRXlmZGwtMTJSTERiMkJ1NFd4MlRwbENsVmYweUduVGpMUWg4ek10blFSMVg1dkFCM3Jvcmw5ZF9pLTFRWG85YmpnQ05MVnkxLUxyOGRmOThxNTBnLTlZSmloeGJYYWVkN1BlbFNONEMyU21sYUdCc3p2dUstZVNn0gGWAkFVX3lxTE1DTFJWUFVFcVluSmtfVGJkQ2djcWNZRExjeHpKTnV3QXFwbGY4T0dKaGVjdE9zandKNnhQdm9IbUVHM19kMk9HR2xiOEtydGVvT0ZES05oR293RTlWUzNRaEgxbnoxSEZvNmJGLW55bjVHejRXNHMwSk1pbF9OaGswdUNJaUg4SGRFUzlDY3p5eWVkRHBURk1ta1FoNlJIdkxMWmlCbHZYYUpSd1BrdUQ1dXpmREw3Y3QzbDUwcTJ4MzhucXhNbWdXbGRvR0NWdlFEdTdrd3JPQ284SHFZTFV2YUlXZk1YSkFySF93b2JnZ3pnLUp5RW13M0VtT1FVdmYwekxjYWp0MWFPYlh5NmRiektDSVR3?oc=5",
+    "aid": "7a56cf28a8",
+    "titel": "Warum Philipp Klewin für Hansa Rostock so wertvoll ist – Quote, Charakter, Ansagen, Erfahrung",
+    "quelle": "Ostsee Zeitung",
+    "beschr": " Warum Philipp Klewin für Hansa Rostock so wertvoll ist – Quote, Charakter, Ansagen, Erfahrung &nbsp;&nbsp; Ostsee Zeitung ",
+    "zeit": "2026-12-10T16:32"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "496c010c5f",
+  "schluessel": "regensburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Regensburg",
+  "klubs": [
+   "Regensburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Bei der Aufholjagd des SSV Jahn stehen Goalgetter Hermes und Ballklauer Hingerl im Fokus",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQnpTM0EwbzQ4RUIyRGhUZzVFdldabmhfclFmQkkzTGdtQjFTZW9ZZE1zRnFLTU0tLWNoWTVaYlNPODRqNnRtS3lVWU1pN0lSVkp5WFdvdmUtS0JkTXhxcVdLYmJnZWJMbXBzSkFVUHNtVFdUVFp4eEtER05kbkcydEd6WlRzSTc0b0ZSWlYzYjV4Tk9VS0kydTFwNHgzZVJHVjZ2cG5Hamo0UGFyMWZkOTdUQ3U2V1o4RHdRYmd0SlBxbDNlRVpJWHBFX2hLTkxPNS1QdlVjckk2RURfeGJKRmJaOWU3YXlZc2c?oc=5",
+    "aid": "8c7ff2d815",
+    "titel": "Bei der Aufholjagd des SSV Jahn stehen Goalgetter Hermes und Ballklauer Hingerl im Fokus",
+    "quelle": "Mittelbayerische Zeitung",
+    "beschr": " Bei der Aufholjagd des SSV Jahn stehen Goalgetter Hermes und Ballklauer Hingerl im Fokus &nbsp;&nbsp; Mittelbayerische Zeitung ",
+    "zeit": "2026-12-10T08:34"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "00919c7eec",
+  "schluessel": "duisburg|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "rueckkehr",
+  "klasse": "verletzung",
+  "titel": "MSV Duisburg: Offensivmann wackelt weiter - klare Ansage zu Rückkehrer Safi",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVGFWQnctRVJYOTBvcUN2RVh1b1RPZVB5aHFsQWNJQ3hEMzJSbVBNYUZLVDRTNE1uUTRIMVgyc2x3alNKeHNBdUt0eHdJNDNZNFJNdFEzZGdpeS03cWZ6QS1GUVNjaFh6c21RXzhKMkhZVTlWVU1hVmZtYW1WSUJxY3JRWE5JSmhpcmkySVUwWmcwWW9hSGhQcWlVOVJVXzlZejVzX0NTeElWbFNhZFVHd3JrUUdoZ1RYT0I2cW5oSFZncjUzMXc?oc=5",
+    "aid": "e7e3f77e4e",
+    "titel": "MSV Duisburg: Offensivmann wackelt weiter - klare Ansage zu Rückkehrer Safi",
+    "quelle": "RevierSport online",
+    "beschr": " MSV Duisburg: Offensivmann wackelt weiter - klare Ansage zu Rückkehrer Safi &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-10T14:10"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "58ada4d74c",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen",
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen gegen MSV Duisburg: Auch zwischen den Verantwortlichen knirscht es – das war der Auslöser",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeWllcUpUNVlIMjl4QXdEeFFzQUc1eEJ4Q093MUVwLWlaUEUzR3ZfWHpNcEp6eDdUQmo5TVJjRXdHY3AzNWxqcHQ2ZTU3N1h0WVUzV3dwVVBRV1hDS2Vkd2ZsUE9vcjgtSmNTSkhxR29SYllpVkt5WlkwZzZhbkRQNFZXT1pURzMwQmhXT0JrdFNhelFWZnY0RzRKVmQtdGgxZmVoWkxrZU5fMWlZWDZSdUtJaG1RQXJoTHl3dnVqdDV4Sm9ZNE9Qd0MtQWhxT2IxMHUxaElfSVBWd2NhRlplS3Z2eUtWU1RMdm1obFRrcThpZjVXdEtLSzR3?oc=5",
+    "aid": "1b5ed74c4e",
+    "titel": "Rot-Weiss Essen gegen MSV Duisburg: Auch zwischen den Verantwortlichen knirscht es – das war der Auslöser",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen gegen MSV Duisburg: Auch zwischen den Verantwortlichen knirscht es – das war der Auslöser &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-10T17:28"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "ef32182533",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "#RWEMSV | Die Medienrunde mit Dietmar Hirsch im ZebraTV",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeExwaDd5NUZQM25QaWtMUkpKMlhfVVFSa0ZlbFNxdkg5RVBOVkhrcWN3RjNrdXZsdXdkT0NuUXZST2hMQUwxX2dPT3NvckZpOUgyNl8yRDhFMUdrNFNxa0NtWUhkb2xNMjdHQVBvVHIxRFBhRGVlTC15MkZRVnBvcVg3Ul9fdnNTNjFLZEJIbWZZd1lXV2FWSDdKRGN4ZHRn?oc=5",
+    "aid": "b7d5b619e9",
+    "titel": "#RWEMSV | Die Medienrunde mit Dietmar Hirsch im ZebraTV",
+    "quelle": "MSV Duisburg",
+    "beschr": " #RWEMSV | Die Medienrunde mit Dietmar Hirsch im ZebraTV &nbsp;&nbsp; MSV Duisburg ",
+    "zeit": "2026-12-10T14:39"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "fde925300d",
+  "schluessel": "rw essen|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen",
+   "Duisburg"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Rot-Weiss Essen: „Das wichtigste Spiel der Saison“ – Derby-Held ist heiß auf den MSV Duisburg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORkExUF8zUlc4QVFKWkQ2MmZ2b0dkSzJzZUJETmhFYnFMeUJuMVdxQ1ltZzNDeEVtelZXU2hMUGxHZXJjMlZMS1Bad1laTVBMOUh6X2E4dmdQbC1vcnZCblJabWFUWkVqc2J3U2VxUmRXR3NZdlF2T0FhZ0VVLVdFUUZQV3RrbEppY19ETS1LWHhOOVVUT01XRloyb0Nld001TFR3UFJBc0hEQ0hLaXRGVmN1VmNSNXMxa2pLeXFwMG5FSUtzcDlXdlBVeEQ3MmR1OFJIaUljWQ?oc=5",
+    "aid": "ba067c5654",
+    "titel": "Rot-Weiss Essen: „Das wichtigste Spiel der Saison“ – Derby-Held ist heiß auf den MSV Duisburg",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: „Das wichtigste Spiel der Saison“ – Derby-Held ist heiß auf den MSV Duisburg &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-10T23:01"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [
+   {
+    "id": "6ad6f7cf40",
+    "titel": "Zweitligisten beobachten Essens Innenverteidiger Ben Hüning",
+    "datum": "08.12.",
+    "stufe": "geruecht",
+    "summary": "Mehrere Zweitligisten beobachten laut Sky Essens Innenverteidiger Ben Hüning, der alle 16 Ligaspiele über die volle Distanz bestritt. Sein Vertrag läuft bis 2028, am Samstag wartet das Derby gegen Duisburg."
+   },
+   {
+    "id": "bafebe4db6",
+    "titel": "RWE sucht Mittelstürmer: Otto und vier weitere Kandidaten im Blick",
+    "datum": "27.11.",
+    "stufe": "geruecht",
+    "summary": "Rot-Weiss Essen sucht für das neue Jahr einen kopfballstarken, torgefährlichen Mittelstürmer. Laut WAZ kommen unter anderem Kai Brünker und Viktoria Kölns David Otto in Frage."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "5e19053888",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg",
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV-Coach Hirsch vor Derby in Essen: „Kein normales Spiel, das wissen wir auch“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUREOHlDYVMtVkhWMUhpanllclVzNk9kWWhuZkFzeEpORy01SjVwV0N3SXlmOXVBa0V3UUczRFo1WG9yb1A3dTRveGtjcEVQZ0UtZXp0VHQ2MkNlQVg1aXlKM3pFbHZ4a0ZBV0N6M2I3cVQxQW1xY3VzNWZPR1FBTktHbHpFWS0tN1JTOVRGZFJlaEZMbXpfZ2pEZDRNMXhPWVpwbG8zcXZjR2Q2c2VyUGo2cmxuRDBkd3NIQVZrWkpvMU4tWlY0cW12THkya0tT?oc=5",
+    "aid": "2a48a0941e",
+    "titel": "MSV-Coach Hirsch vor Derby in Essen: „Kein normales Spiel, das wissen wir auch“",
+    "quelle": "NRZ",
+    "beschr": " MSV-Coach Hirsch vor Derby in Essen: „Kein normales Spiel, das wissen wir auch“ &nbsp;&nbsp; NRZ ",
+    "zeit": "2026-12-10T17:20"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
+  "archiv": [
+   {
+    "id": "dc21d2d3bb",
+    "titel": "MSV Duisburg vor dem Derby: „Wir werden unsere Tore machen“",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "b6f7be4e08",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen und Tom Moustier: Pfeifer erklärt, wie es zum Bruch mit dem Fanliebling kam",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOGw3bUZBQjZJbzladkhDd0hvbmFMTDBNaDlzRHdrenl4ZzdtZGYzX3hpUUVDVWREMkYzUkh1anZyb1VTSDZIN2ZodE1fc3pVU0hxR0o4ZWxlM3A2OHRsQW54Mng3Ums3ekpSdFdGaWlPV0NnS3Jnc1g0MUstbk54X0ZPeVpwVnZ2Ni16VjB2SmM1MWxMaDFVcEFGNDZYams2STNYeEwwLWNOZXhva05aamdpWW5uWlhyZWV0NzRGRnVZa2kwRTNva25Ia2hZZWZoM3R0WkNhRjI?oc=5",
+    "aid": "ee3540635d",
+    "titel": "Rot-Weiss Essen und Tom Moustier: Pfeifer erklärt, wie es zum Bruch mit dem Fanliebling kam",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen und Tom Moustier: Pfeifer erklärt, wie es zum Bruch mit dem Fanliebling kam &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-10T11:08"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-11T01:57",
   "archiv": [],
   "versuche": 1
  }
