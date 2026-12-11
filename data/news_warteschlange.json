@@ -1,73 +1,5 @@
 [
  {
-  "id": "708d7e9ab0",
-  "schluessel": "furth|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Warum Meyer \"gerade keine Trainerdiskussion\" führen möchte",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/warum-meyer-gerade-keine-trainerdiskussion-fuehren-moechte-1279897/artikel#omrss",
-    "aid": "cd99fa2bc7",
-    "titel": "Warum Meyer \"gerade keine Trainerdiskussion\" führen möchte",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Bei der SpVgg Greuther Fürth hofften sie im Sommer auf ruhigere Zeiten und eine sorgenfreie Saison. Zwei Spieltage vor Weihnachten sieht der Blick auf die Tabelle ungemütlich aus. Sport-Geschäftsführer Daniel Meyer sprach in einem Interview über die aktuelle Situation seines Kleeblatts - und über Trainer Heiko Vogel.",
-    "zeit": "2026-12-10T19:41"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-10T21:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "88a374434c",
-  "schluessel": "karlsruhe|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe",
-   "Braunschweig",
-   "Frankfurt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Überlebenskünstler ohne Knipser: So tickt KSC-Gegner Eintracht Braunschweig",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzROcXVyZHllWFVpckF2bHNsOVdWbGRJT2xVRTlBMDFkbmNpVm53Nm5WYzJvWHdVWWVhVWNxeFF6X0ZVbjhfbkR1c0d6OGJHWXhBYm5POXJDN3Nsb04zdHVCMVhkVDR1R0NGZXJLSDZFNW9IZWxQVElnWVBLdkJZeUhYSVhZMS1wRzlJSWREQU9zRF9wRl91VnA5NTdPRFZSWlE?oc=5",
-    "aid": "c2b314de9e",
-    "titel": "Überlebenskünstler ohne Knipser: So tickt KSC-Gegner Eintracht Braunschweig",
-    "quelle": "Badische Neueste Nachrichten",
-    "beschr": " Überlebenskünstler ohne Knipser: So tickt KSC-Gegner Eintracht Braunschweig &nbsp;&nbsp; Badische Neueste Nachrichten ",
-    "zeit": "2026-12-10T18:11"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-10T21:01",
-  "archiv": [
-   {
-    "id": "706ecb0698",
-    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "88999d7e0f",
   "schluessel": "nurnberg|transfer",
   "person": "",
@@ -116,7 +48,7 @@
     "summary": "Nürnbergs Innenverteidiger Khalid Abu El Haija weckt Interesse von Al Ahly und Philadelphia Union. Sein Vertrag läuft bis 30. Juni 2027, Gespräche über eine Verlängerung gab es noch nicht."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "6c44b0f302",
@@ -153,7 +85,7 @@
     "summary": "Cottbus wollte im Sommer Magdeburgs Emmanuel Iyoha verpflichten, laut Trainer Pele Wollitz verhandelte der Angreifer aber nicht. Iyoha erzielte für Magdeburg bislang sieben Tore in 13 Spielen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "7003d4bc30",
@@ -183,7 +115,7 @@
   "status": "n",
   "erstmals": "2026-12-11T06:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "d1f786d8f2",
@@ -220,7 +152,7 @@
     "summary": "Hertha BSC reist als ungeschlagener Tabellenführer mit fünf Siegen in Folge zu Hannover 96. Die Gastgeber stehen mit 18 Punkten im Mittelfeld und gehen als Außenseiter in die Partie."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "7b8070991d",
@@ -257,6 +189,1086 @@
     "summary": "Holstein Kiel meldet für 2025/26 einen Gewinn von rund 6,4 Millionen Euro, vor allem dank Transfers. Der Umsatz sank nach dem Bundesliga-Abstieg auf 65,1 Millionen Euro."
    }
   ],
-  "versuche": 1
+  "versuche": 2
+ },
+ {
+  "id": "ccf3722d49",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Franz im Interview: \"Magdeburgs Aufstieg wäre ein Booster für den Fußball-Osten\"",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/franz-im-interview-magdeburgs-aufstieg-waere-ein-booster-fuer-den-fussball-osten-1279921/artikel#omrss",
+    "aid": "9426ac2e40",
+    "titel": "Franz im Interview: \"Magdeburgs Aufstieg wäre ein Booster für den Fußball-Osten\"",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Ein Team mit einer klaren Spielidee, ein ungewöhnliches Trainer-Modell, ein Klub im Höhenflug: Maik Franz spricht über die neue Stärke des Zweitliga-Zweiten 1. FC Magdeburg.",
+    "zeit": "2026-12-11T06:50"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "37ccae49fe",
+    "titel": "Ex-Wolfsburg-Trainer Bauer traut dem FCM den Aufstieg zu",
+    "datum": "03.12.",
+    "stufe": "sonstiges",
+    "summary": "Daniel Bauer, Ex-Kapitän des FCM und freigestellter Wolfsburg-Trainer, sieht vor dem Duell am Sonntag den Druck beim VfL. Er traut Magdeburg den Aufstieg zu."
+   }
+  ]
+ },
+ {
+  "id": "11628dd512",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FCM gegen 1. FC Nürnberg am Freitagabend in Livestream und TV",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYk0xZzZQUzNzeVRBc0RWZFBPV0R2bjVOWlYtenhXaHBrTEFIVVJCNVU2em1KOUV1LUs1OGNuRlRZWUViS2tCYlR5eENIck5ybHBFYVZsVGNkV3NuRnA5Qlg4NkFNanQ2NWV1NnR2em1ZQ2pmRnFBbDJYOWlGQy1fX1NDV2h4WnpzZURMYUMyWERlOWFreTBaWTNBNnZvbk9mN0xXSEludWxxSHhH?oc=5",
+    "aid": "1ed4955657",
+    "titel": "FCM gegen 1. FC Nürnberg am Freitagabend in Livestream und TV",
+    "quelle": "Magdeburg Blau-Weiß",
+    "beschr": " FCM gegen 1. FC Nürnberg am Freitagabend in Livestream und TV &nbsp;&nbsp; Magdeburg Blau-Weiß ",
+    "zeit": "2026-12-11T08:21"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "dffc0767ed",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum",
+   "Heidenheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Bochum - Heidenheim Tipps: 2. Bundesliga-Prognose & Quoten am 13.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZlgxU1hFel9MWjh2dW83YjdmUTRtcUQ4SkdnWWQzaHpYYmxDUTN2TGNKeU0teldoSHhaaEIxQWpjbE90Y3lwVE96RHVqQmZHZFRZSFMzVUZjWjVieDFFOTBLd3o0WTc2X2RpblpZUnF3S0t2ZWY3aFVzaw?oc=5",
+    "aid": "c6d2a90e20",
+    "titel": "Bochum - Heidenheim Tipps: 2. Bundesliga-Prognose & Quoten am 13.12.2026",
+    "quelle": "RTL.de",
+    "beschr": " Bochum - Heidenheim Tipps: 2. Bundesliga-Prognose & Quoten am 13.12.2026 &nbsp;&nbsp; RTL.de ",
+    "zeit": "2026-12-11T03:37"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "39f3d9252f",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück",
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Osnabrück - St. Pauli Tipps: 2. Bundesliga-Prognose & Quoten am 13.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvWmVuZU53MVRhTmFqWXhjcUdFeW1wZXd6Mktqa0paemxVR2l0QVpTa1FDakpibzRoX2F2dDNaakc3MlZDVmZ4SURyUFg3RVc4N2p6SHpnZ204bi1GYm40Y1EyTFdxVUs3V3dsQVVTdG5RZ0g3N05Mb0k1SHBNZw?oc=5",
+    "aid": "c4908293ac",
+    "titel": "Osnabrück - St. Pauli Tipps: 2. Bundesliga-Prognose & Quoten am 13.12.2026",
+    "quelle": "RTL.de",
+    "beschr": " Osnabrück - St. Pauli Tipps: 2. Bundesliga-Prognose & Quoten am 13.12.2026 &nbsp;&nbsp; RTL.de ",
+    "zeit": "2026-12-11T04:39"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "2a96d212b8",
+  "schluessel": "bielefeld|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Bielefeld gegen FCK heute live: Übertragung im TV und Stream",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1RCWW5rb1dUcTNzYllsa2RfQXdXcU5qOVlDNGtqdlRScWdjWWxoSXdSVGpXXzNsV2hBSVhzQUoyMVh2eWROSDZvQUk3R0JNb2dXSDRlNTVpbnUzdHpta2FVOU9nazdvNWZSRVNvcy1OUnpGRUNLSWFzSlVreG5wcUlCbHpSRTd6ZmlxcTZ5M0pKOGIxdnFMYkwtTng5T2pONnJ0azVBS195UmxOaHc?oc=5",
+    "aid": "1aa84bb342",
+    "titel": "Bielefeld gegen FCK heute live: Übertragung im TV und Stream",
+    "quelle": "swp.de",
+    "beschr": " Bielefeld gegen FCK heute live: Übertragung im TV und Stream &nbsp;&nbsp; swp.de ",
+    "zeit": "2026-12-11T08:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "ba1c81ee88",
+    "titel": "Lieberknecht sieht keine Unruhe beim FCK vor dem Spiel in Bielefeld",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "FCK-Trainer Torsten Lieberknecht sieht trotz Gerüchten um Kunze, Ritter und Prtajin keine Unruhe im Kader. Vor dem Spiel in Bielefeld fehlt Alex Murphy gesperrt, Semih Sahin ist angeschlagen."
+   }
+  ]
+ },
+ {
+  "id": "9338d7a35f",
+  "schluessel": "braunschweig|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Braunschweig",
+  "klubs": [
+   "Bochum",
+   "Heidenheim",
+   "Fürth",
+   "Wolfsburg",
+   "Braunschweig",
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Braunschweig gegen Karlsruhe – Tipp, Prognose & Quoten am 12.12.2026 | KI-Analyse",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDdhODhVOC1heV82d2EyaDNlVTRyUGV6VTJZUHNXTnRWNXlBeGNlaWp2clVGMHVKYjBTcWFLNGZRSEpDX2lLcjJhNVF4Y19RMEZYMUZFUHNqNlExdzJqZDJlZVNqWTJ6ZUY3bnhLeXp3eTdlY25nYXNURzQtdkc2amRYZ3c4SXdvZVhkRG5KUUxfNEJkT1E?oc=5",
+    "aid": "800a96cdbf",
+    "titel": "Braunschweig gegen Karlsruhe – Tipp, Prognose & Quoten am 12.12.2026 | KI-Analyse",
+    "quelle": "Bild Sportwetten",
+    "beschr": " Braunschweig gegen Karlsruhe – Tipp, Prognose & Quoten am 12.12.2026 | KI-Analyse &nbsp;&nbsp; Bild Sportwetten ",
+    "zeit": "2026-12-11T07:54"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT043alRmME41ZF8zT3BSMjk2dlVZSEhUekRnNWE5X1Radlg5cElCazIyNF9yd05hanNaYjZzTEVIQ2F3aEdFSHBQb09Zdnd2RlhTT2hoYUxSN2ZHT3B4WjFFcDNrVEc3VEl0VVVvSnRPeTJ6aW9Qa3RUTFVOaXdTMXZxRUM4MDZKUkZKTE1nOA?oc=5",
+    "aid": "3efa9bc6c3",
+    "titel": "Bochum gegen Heidenheim – Tipp, Prognose & Quoten am 13.12.2026 | KI-Analyse",
+    "quelle": "Bild Sportwetten",
+    "beschr": " Bochum gegen Heidenheim – Tipp, Prognose & Quoten am 13.12.2026 | KI-Analyse &nbsp;&nbsp; Bild Sportwetten ",
+    "zeit": "2026-12-11T07:33"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3g3U0lyNXJTZ3RRR0QzYzNxTjRBN2tRN3o2RE9tWmxLSDFHMlZ6MlJHSDVKaHJsRS1IQjY5T1dTei1JZXpIbnFzQTZiYjR1TjVGRER6MXNTMUc3eXBEVnBkOE44VklzeG1kTUxRVElLX1hGNUlVT0huWkZCZ1FyNmlZN1NMalg4UG5pelpSblVpM2s?oc=5",
+    "aid": "5282f85108",
+    "titel": "Fürth gegen Wolfsburg – Tipp, Prognose & Quoten am 13.12.2026 | KI-Analyse",
+    "quelle": "Bild Sportwetten",
+    "beschr": " Fürth gegen Wolfsburg – Tipp, Prognose & Quoten am 13.12.2026 | KI-Analyse &nbsp;&nbsp; Bild Sportwetten ",
+    "zeit": "2026-12-11T07:18"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUktQ1BwU20tTjMtWUpyeWRsVFBST3NKNXl2dXoyLXI4bXgtbHFHamZDMG94NTNvcTlBaHFYZVJGWVc2U1JiVlEzRWUwMktPRHhjTGQ3THNEVEg4WVU5Q0pCVDNFT0JKX2xXSnlQamppZndXY3FrdnlaRS03QUdNZ3N0emZsQ2tuaTRXNWxBdlpUVGY3eFRhSnpZbGkxRk5TWXc1Rk9IYw?oc=5",
+    "aid": "a1c6277deb",
+    "titel": "Braunschweig vs. Karlsruhe Tipp, KI Prognose & Quoten 12.12.2026 – 2. Bundesliga",
+    "quelle": "Wettbasis",
+    "beschr": " Braunschweig vs. Karlsruhe Tipp, KI Prognose & Quoten 12.12.2026 – 2. Bundesliga &nbsp;&nbsp; Wettbasis ",
+    "zeit": "2026-12-11T06:50"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "706ecb0698",
+    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
+   },
+   {
+    "id": "2a90e6449b",
+    "titel": "Braunschweig vor Wolfsburg: Kornetka tüftelt, sieben Spieler fehlen",
+    "datum": "27.11.",
+    "stufe": "sonstiges",
+    "summary": "Braunschweig empfängt am Sonntag Wolfsburg zum Niedersachsenderby und muss auf sieben Verletzte verzichten. Trainer Lars Kornetka setzt wieder auf psychologische Tricks, vor dem Spiel wurden 22 Wolfsburger Busse besprüht."
+   }
+  ]
+ },
+ {
+  "id": "4ce7182084",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Spitzenspiel der 2. Liga: Was hinter dem Höhenflug des 1. FC Magdeburg steckt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0FDRzlnNDk2c0ZIbkdPUHBtRHp1M2pCUF9LOXVKN29sc1lQdzdhQ2tydlJqelZINHV1aWxhTjNwWldnSlliUGxCblZLM0tNcVpYTHVWT05rbHM4SzJMUEllaEFxN1FTWFBoSHduWVctSk15RlV1cWVSendyRE5DMVJnMi1EaW9iNFhwZ2lfcnJldklrYzJRSVJYWQ?oc=5",
+    "aid": "5814649ee5",
+    "titel": "Spitzenspiel der 2. Liga: Was hinter dem Höhenflug des 1. FC Magdeburg steckt",
+    "quelle": "ZDFheute",
+    "beschr": " Spitzenspiel der 2. Liga: Was hinter dem Höhenflug des 1. FC Magdeburg steckt &nbsp;&nbsp; ZDFheute ",
+    "zeit": "2026-12-11T06:17"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "bcb7ccc8e8",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück",
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "2. Fußball-Bundesliga: Osnabrück-Trainer Schultz trifft alte Liebe FC St. Pauli",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbVVnX2pzS3hoeVB6cGZoa0VFMFlvYklRa0F2SXNhMnpZM05ZOTdQWjVSSnFSRVE1dnJSWlF5S1dvdTBCOXRCVXMwdUMxemFUVHJzeWVCZjRxazZJWXZ4Q3dDNEZKdENGSXU1SVYtSkFYRzEzRkhzN1AwUk5Ea2lRZU9yUWJuUEZrU3otYVNXbW1VbzljU3pkZkpJejdNdUZQa1hVOTZkOE9yLUJHUjk2WGpUOVVsTV9obWpFd1dyWjRHa3FXekhOYVloMG1WaGo1enEwZUNySTdPMkl0bUpmMm5yd0EyT2ZrUGl6M2JYY1VlWkNXRkZjTg?oc=5",
+    "aid": "a2c0b1b0bc",
+    "titel": "2. Fußball-Bundesliga: Osnabrück-Trainer Schultz trifft alte Liebe FC St. Pauli",
+    "quelle": "STERN.de",
+    "beschr": " 2. Fußball-Bundesliga: Osnabrück-Trainer Schultz trifft alte Liebe FC St. Pauli &nbsp;&nbsp; STERN.de ",
+    "zeit": "2026-12-11T05:30"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "1f1a3b9f74",
+    "titel": "Bakatukanda wartet in Osnabrück weiter auf seinen ersten Einsatz",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Der vom 1. FC Köln ausgeliehene Elias Bakatukanda wartet beim VfL Osnabrück weiter auf seinen ersten Pflichtspieleinsatz. Im Winter könnte die Leihe vorzeitig enden, Köln hat Personalsorgen in der Innenverteidigung."
+   }
+  ]
+ },
+ {
+  "id": "a1f62928da",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "KSC-Fans können planen: Das sind die nächsten Spieltage bis Januar 2027",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQW5qQWx4TTRKUVdWVDhKa2lucmFqd1BZc0hyWU5HNnlBMlljdy1NVWxROUc5RWhmWG9od20zU1ZsTllEcmhjeGZRMk9TbWJieDJVcXVvc2VSenRYejJ4T0M2NVNIemk2OFV1TUstTDE4V1lXbVMtaHFuTGV5VXJNZEJmYmFUaldNUHRreDFYWERIRmZJNTdzZ1NybzR0UGxJSENLN01VS0dpU3EwTEd3?oc=5",
+    "aid": "5e14403827",
+    "titel": "KSC-Fans können planen: Das sind die nächsten Spieltage bis Januar 2027",
+    "quelle": "ka-news",
+    "beschr": " KSC-Fans können planen: Das sind die nächsten Spieltage bis Januar 2027 &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-11T06:03"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "ceaa706e87",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg",
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "1. FC Magdeburg gegen 1. FC Nürnberg heute live: Übertragung im TV und Stream",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMVJoNXRDZkg2dWJJNHk1WHl4ZFJiLUdCX1FldVVEYjRiZW1KU0hjLXh2dldJWHJmVVRTaGg4dVFUbVNEekM5ZDJMVkltYUNZOEd6SFhodnBLa1E5OUczY254VG5uRkh6MXVyTFhTSW9aSmxxd2hFS3JiVUxWNHM0RDV3ZU9kVkQzb0ttV1JJOW1fUW9kNEsxZlVOT2NoZFNPZGhBZ0ZBcm9JdEJkbE43RjQ0dkhMUGJYa3poOHBXN2JoSzg?oc=5",
+    "aid": "122aa1a959",
+    "titel": "1. FC Magdeburg gegen 1. FC Nürnberg heute live: Übertragung im TV und Stream",
+    "quelle": "swp.de",
+    "beschr": " 1. FC Magdeburg gegen 1. FC Nürnberg heute live: Übertragung im TV und Stream &nbsp;&nbsp; swp.de ",
+    "zeit": "2026-12-11T07:43"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "33c1d4cf50",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha",
+   "Darmstadt",
+   "Dresden",
+   "Cottbus",
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hertha vs. Darmstadt Tipp, KI Prognose & Quoten 12.12.2026 - 2. Bundesliga",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkJGZ0ViVWcyWEc1OFZkb3E5NXFaVUVyZV9ERHd2cU5aWDNIQ0lPSE43d2dkVDdWNlRNSVppRFlVcFVkOEtyTEVVNW9feHRsTDZ0NFVfXzBveHRPaTBrVzdSVDJFb1ExTkw0bHhQZ3ZtSFBOVmZjbnJvSndFcS1rTFU3LU9yd2UzbUdnemVCd1oyZG9sYnRpdjRJRkEyLVk?oc=5",
+    "aid": "140e14a9ac",
+    "titel": "Hertha vs. Darmstadt Tipp, KI Prognose & Quoten 12.12.2026 - 2. Bundesliga",
+    "quelle": "Wettbasis",
+    "beschr": " Hertha vs. Darmstadt Tipp, KI Prognose & Quoten 12.12.2026 - 2. Bundesliga &nbsp;&nbsp; Wettbasis ",
+    "zeit": "2026-12-11T06:50"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDFlNUlSa2lpTzBCSWpPeThCaEgtUG93WUNCVTRKd0l1MFNYZjJLckFka0NtUDRTYWVrT2VIeUdpUkVnU05rXzhMcE50S0lEWTdXUVhCbnppbjdzeFgxMjlZUXpWTjkwR2ItVEtISkhXVS00dWV6aVRLUjNuaGkxdGloQW15UGNuOE9PcjlSNTVNdXA1eDdyYndGb3RGZw?oc=5",
+    "aid": "8d05bf3809",
+    "titel": "Dresden vs. Cottbus Tipp, KI Prognose & Quoten 12.12.2026 - 2. Bundesliga",
+    "quelle": "Wettbasis",
+    "beschr": " Dresden vs. Cottbus Tipp, KI Prognose & Quoten 12.12.2026 - 2. Bundesliga &nbsp;&nbsp; Wettbasis ",
+    "zeit": "2026-12-11T06:50"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWUQ0WG5xeVpzU2RUMnZVaEVmWmlWNU1wM3h6V1ZqX1k1WTVlOHc4VjBEVnIwYU82ZXVWTXUxOC1wT3pmY2twczFiWUFaSkttUlBfSmZGTTN4S2wxVHpJUlkydTJvYmZCU3E2TGZrbjlSZ0JOQVptbzFfam5vRmdKUTh3MVotQUhxX29UTU1mdnZSbzR0Z2hpYUJDQQ?oc=5",
+    "aid": "97e093bf10",
+    "titel": "Kiel vs. Hannover Tipp, KI Prognose & Quoten 12.12.2026 – 2. Bundesliga",
+    "quelle": "Wettbasis",
+    "beschr": " Kiel vs. Hannover Tipp, KI Prognose & Quoten 12.12.2026 – 2. Bundesliga &nbsp;&nbsp; Wettbasis ",
+    "zeit": "2026-12-11T06:50"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "155381713f",
+  "schluessel": "dresden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "2. Fußball-Bundesliga: Stimmungsboykott beim Ost-Kracher in Dresden",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa2pDOHVWTnZBYUU0SEZYNjdXNVhrU3Q2OXpzbDROU3ZObFJocGVGR3lWeS1WdHh4MVVlNjZvZy1WempraHVhaF9pdkFQQmVURGY0RU5Lb1hCM2hST3VzbjVHXzlMdmwtU2UtNkl6cXhSNmZNVFVJb0xjbEtJMndwUXdjQU1tVVU?oc=5",
+    "aid": "8ef7044675",
+    "titel": "2. Fußball-Bundesliga: Stimmungsboykott beim Ost-Kracher in Dresden",
+    "quelle": "DIE ZEIT",
+    "beschr": " 2. Fußball-Bundesliga: Stimmungsboykott beim Ost-Kracher in Dresden &nbsp;&nbsp; DIE ZEIT ",
+    "zeit": "2026-12-10T14:41"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "32d93e1293",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim",
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Die Hymnen der FCH-Gegner: Herbert Grönemeyer zwischen Kult und Kitsch beim VfL Bochum",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT2dDRWFnWG9hM00wOElJUFZadmlFbTdIbDhBbHpNcGRwMmJrT3hiem96VlMzMlNIV3ZZT3Y2cms0eFRuektGc3QteTk3UHFhWlo1S0JlSUF0eEFjdXRqc1JKbnBkcHFwNWE1bnJsQlZHdm5LdEctSklPcUdxWlAzSDIxY1ltc2FsUTJKT0MyVHBHdkhicnRzbG9ST0pZWjc5ZS1ZbmhNd00wQm9ZV09sSC1MbGtTcVVRN1dpNkcxMXlOakhQ?oc=5",
+    "aid": "8952fe84c1",
+    "titel": "Die Hymnen der FCH-Gegner: Herbert Grönemeyer zwischen Kult und Kitsch beim VfL Bochum",
+    "quelle": "Heidenheimer Zeitung",
+    "beschr": " Die Hymnen der FCH-Gegner: Herbert Grönemeyer zwischen Kult und Kitsch beim VfL Bochum &nbsp;&nbsp; Heidenheimer Zeitung ",
+    "zeit": "2026-12-11T06:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "f7d1363aea",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FCH-Boss Holger Sanwald spricht über Suche nach Frank-Schmidt-Nachfolger",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjc4UERDQTNNVG9ETm1WTUFjdGlCdUlQN1doRl9KM2Y4QTlzZnNYU2xBTUl5RHJzZTFwMjdaM1FJUWdhYjJydGl1cEI2LWN6ZktYWDlxVjdJNjR4Y1hJRjJ3dEt1dXl4Wnd4aHhzeTRYdEppUzlQNnJuZ3NIUElWbmE3S21iaUxaSXdjOVlDNF9LNF90cGpqNS1IdXdsN09rcEhJNVAyUktjQTVRTmo3MHBTNA?oc=5",
+    "aid": "b826259213",
+    "titel": "FCH-Boss Holger Sanwald spricht über Suche nach Frank-Schmidt-Nachfolger",
+    "quelle": "SWR",
+    "beschr": " FCH-Boss Holger Sanwald spricht über Suche nach Frank-Schmidt-Nachfolger &nbsp;&nbsp; SWR ",
+    "zeit": "2026-12-10T14:08"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "0fc397ae80",
+  "schluessel": "bielefeld|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld",
+   "Kaiserslautern"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Fußball heute 2. Liga: Bielefeld gegen Kaiserslautern, Aufstellungen und TV",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlBTLXo4MkN6Y3hvNTYwMUg2YzV3WkNsRHB1RWc2amNyZjRSTWJFUzdQSllOclllTlMtWXlxZjItVWk4SWUzV1hCLWN2enJzaXhnbjRsYUtYTFpNM3NLT2diaW91X21tdUhkV0VyZUQ2YmI0dUNJUjZQaTN3MElENnIxOWtBTGhURnRXOG14SFlEZ1JsTFVjMllJWWxVNGE5R1prLXRKWWhTRWU2Tjg5UnRNS2xDWmlLUEVv?oc=5",
+    "aid": "a74db511c7",
+    "titel": "Fußball heute 2. Liga: Bielefeld gegen Kaiserslautern, Aufstellungen und TV",
+    "quelle": "News zur deutschen Nationalmannschaft",
+    "beschr": " Fußball heute 2. Liga: Bielefeld gegen Kaiserslautern, Aufstellungen und TV &nbsp;&nbsp; News zur deutschen Nationalmannschaft ",
+    "zeit": "2026-12-11T08:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "9ed69db692",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "1. FC Nürnberg gastiert beim Tabellenzweiten – hier läuft das Spiel heute live",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaFRBY3BweFBCX3QxOUtkbjlDdmozVEN5TWRqU0Q2Rmp1TkJmZXRLWUwtYjNZYVNJd2JoQmpUbnVKYjV4NUlyZlVYWk0xNW9pb04tQTFMZExXS0dwR29jYkotVjhPRElLamtTNE1zVzlEX2J1Tk14SERrRFZzYUNGMGQtUnotRGdmQTdoeF9JcjJJLUlFYnFpTGRVRExMNEk0UkplNldCb1lTVHNhNGN5NWFRUFhGSXIxM21icDd3NldHV1pKSWJWMVFvY3pxd2tY?oc=5",
+    "aid": "e8cbcf4778",
+    "titel": "1. FC Nürnberg gastiert beim Tabellenzweiten – hier läuft das Spiel heute live",
+    "quelle": "t-online – Nürnberg",
+    "beschr": " 1. FC Nürnberg gastiert beim Tabellenzweiten – hier läuft das Spiel heute live &nbsp;&nbsp; t-online – Nürnberg ",
+    "zeit": "2026-12-10T17:17"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "7eb284fae5",
+    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
+   },
+   {
+    "id": "487950c114",
+    "titel": "Nürnberg erwägt öffentlichere Rolle für Technischen Direktor Bischof",
+    "datum": "27.11.",
+    "stufe": "sonstiges",
+    "summary": "Nürnberg erwägt, Technischen Direktor Michael Bischof nach dem Wechsel an der Sportspitze öffentlich stärker einzubinden. Trotz Frankfurter Interesses ist ein Wechsel laut „Bild“ noch nicht konkret."
+   }
+  ]
+ },
+ {
+  "id": "20d2fc2441",
+  "schluessel": "magdeburg|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg",
+   "Nürnberg"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Fußball heute 2. Liga: Magdeburg gegen Nürnberg, Aufstellungen und TV bei Sky",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDBBb2V3NHBlOS02VkVCMVRFOV9zQWJ3NmVkY1lERkNDUDBzUzNOdm1MX3RQcFJHV3daaG5aN0Q1a1FSam5lWDg2RDJUM0lTcGZoRFJXdGtRNmp3Z2FQWDJRaTBhYTNJd0c3S29ZdUlGQXVFMXU3SFJUSWNQakhpeFJEZDF3azd1dlUxTmgtOGNtTjRESEFpaFBNZFhSYkRNUExYemlCekNERWpGREt0QUdOM0g?oc=5",
+    "aid": "6359f1db4f",
+    "titel": "Fußball heute 2. Liga: Magdeburg gegen Nürnberg, Aufstellungen und TV bei Sky",
+    "quelle": "News zur deutschen Nationalmannschaft",
+    "beschr": " Fußball heute 2. Liga: Magdeburg gegen Nürnberg, Aufstellungen und TV bei Sky &nbsp;&nbsp; News zur deutschen Nationalmannschaft ",
+    "zeit": "2026-12-11T07:05"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "f27ee415d2",
+    "titel": "Nürnberg: Drei Youngster hoffen gegen Magdeburg auf die Startelf",
+    "datum": "08.12.",
+    "stufe": "kader",
+    "summary": "Nürnberg muss gegen Magdeburg auf die gesperrten Javier Fernandez und Alexios Kalogeropoulos verzichten. Die Youngster Marc Kornwachs Barjuan, Marko Soldic und Kristian Mandic können auf einen Startelfeinsatz hoffen."
+   }
+  ]
+ },
+ {
+  "id": "0108671e89",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "DFB meldet Durchbruch: So sollen die Regionalligen reformiert werden",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODl0SlJQVjRVanlBbFZjN0FrREJXb2U4U2p5ZW9LR3lwU1N1YThEZ0RaUVpfbmxSM0U4WGk2NVFqSlV2eFZiWnA1bE4wMjU2RHV5NGFHYUtvaTVTODNyTEs0WndDaEc2MlZqLV9GSXZQRmJZdUlydkFMbVRITlNfLXVHeDM1OFZJcktQNzZsQmY3NncxRV83Ql9jamFqblEzWFE?oc=5",
+    "aid": "2a977e145a",
+    "titel": "DFB meldet Durchbruch: So sollen die Regionalligen reformiert werden",
+    "quelle": "Magdeburg Blau-Weiß",
+    "beschr": " DFB meldet Durchbruch: So sollen die Regionalligen reformiert werden &nbsp;&nbsp; Magdeburg Blau-Weiß ",
+    "zeit": "2026-12-11T08:43"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "49ed0f3d86",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg",
+   "Nürnberg",
+   "Hertha",
+   "Darmstadt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "2. Liga 15. Spieltag: Magdeburg gegen Nürnberg, Hertha gegen Darmstadt und das Ostderby",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0RQR2syR2tiUmIwUzM5eWQ4MlBfVjdqcllZTmRjOVlRb2ZIbWRDcHZCdUFzYi0xYmtabDN0dndHZm9Celc3WVc3cUREb1BRUTN3ZmZJM3FvSzRlVTkwVkNhN0RsREQ5LWZtNkFZNDAzZERWeFlhZVdWTXB4QVdaVGNQUXJ4R3ZMZzVJMHJWU1ZVWlAzZFRnWmFQaWhIZw?oc=5",
+    "aid": "0c9d86ea57",
+    "titel": "2. Liga 15. Spieltag: Magdeburg gegen Nürnberg, Hertha gegen Darmstadt und das Ostderby",
+    "quelle": "News zur deutschen Nationalmannschaft",
+    "beschr": " 2. Liga 15. Spieltag: Magdeburg gegen Nürnberg, Hertha gegen Darmstadt und das Ostderby &nbsp;&nbsp; News zur deutschen Nationalmannschaft ",
+    "zeit": "2026-12-11T07:35"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "83e15e8e5b",
+  "schluessel": "dresden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Nach Razzia bei Dynamo Dresden: Capo-Turm im Ultra-Block ist weg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFYzZTg1YUpVYzY0aWswdTVUa3QyNjg3Q3RRRjVSTWI4eHhvLU1PV2ZxOUZxWnZzaUZfUXk5cmhEUlBGUl92UHZBU0VyYVAxeVlITF9xc3JZbmhtWGlmTnotOEVmV1ViMXoxTVRXY2tpbTYtemJiVFlaR1lvMXBQOFU1OUpxZ2RWWkNLMlREMU5CdWFfcUZpNGdWcVg3T3JaTU9ud1dtSjVDMGhDd2xXRWxNSVQ0Z2gtOUpRN3pCVUtSU2FZ?oc=5",
+    "aid": "5eef0e39a6",
+    "titel": "Nach Razzia bei Dynamo Dresden: Capo-Turm im Ultra-Block ist weg",
+    "quelle": "Freie Presse",
+    "beschr": " Nach Razzia bei Dynamo Dresden: Capo-Turm im Ultra-Block ist weg &nbsp;&nbsp; Freie Presse ",
+    "zeit": "2026-12-11T07:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "3e2a52381d",
+    "titel": "Dynamo Dresden rechnet im Derby gegen Cottbus mit Stille im K-Block",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
+   },
+   {
+    "id": "77b4f4fb6d",
+    "titel": "Dynamo Dresden reagiert mit „großer Verwunderung“ auf Polizeieinsatz",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden zeigt sich überrascht vom großen Polizeieinsatz nach dem 2:1 gegen St. Pauli, über den der Klub vorab nicht informiert wurde. Geschäftsführer Stephan Zimmermann zweifelt die Verhältnismäßigkeit an, andere Fanlager solidarisieren sich."
+   },
+   {
+    "id": "f8a7fe5a3d",
+    "titel": "Rapp in der Kritik: Hat St. Paulis Trainer Dresden angestachelt?",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "St. Paulis Trainer Marcel Rapp steht nach dem 1:2 bei Dynamo Dresden in der Kritik, weil sein Zitat über fehlende individuelle Qualität Dresden motiviert haben soll. Sky-Experte Torsten Mattuschka rügte ihn, Dresdens Thomas Keller bestätigte einen gewissen Ansporn."
+   }
+  ]
+ },
+ {
+  "id": "fcb743bff7",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Solidarität mit Ultras Dynamo: Fanszene von Energie Cottbus kündigt Stimmungsboykott an",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc3BsUDRCTEZGZGxCX2NsVjdrRlA1VkZhMnhERkdGeE1aSW45aGJYdFlNNTBoU2lHYW9lc3Jkc05CLWROX1R3TXRDOTJxdVFaWW1kaFF4U3QtRWJLU3JCN25aREM0azhQU2tNMldUcVgzZFB5R1lfVF9wTmhuNTRlbTlkX25GMDNENTNLeGpzb0FwemlzMk1scWRuNFpMeU8tLXIxSDFpbTUwWWRHVExJejNleFhBd1lBVHNmcktCVUx4amlaMmFlbDlRVUE0aUxIX0dyemlXMU51dTZ3dzVv?oc=5",
+    "aid": "bba74a35c5",
+    "titel": "Solidarität mit Ultras Dynamo: Fanszene von Energie Cottbus kündigt Stimmungsboykott an",
+    "quelle": "TAG24",
+    "beschr": " Solidarität mit Ultras Dynamo: Fanszene von Energie Cottbus kündigt Stimmungsboykott an &nbsp;&nbsp; TAG24 ",
+    "zeit": "2026-12-11T08:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "97f7ccde8e",
+  "schluessel": "hertha|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Von Personal bis Schiri – die Facts vor dem Hertha-Spiel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pLTlcxYWRseDRTZ3dnQ3E3blU2T1lPbVcyQ3FjQjc5aW4zdnBOZHR4M2hrNkgxS25hM1JwZzktWFdreldxNzA2YmZuREswLUZOY1VNaDdHLTRPYmR4UVhmY2J3cGl6a3VIbEVWSllVdzkySllGWGFVS2NsVi02di1GTmpvZXB4d0haN2V5eHVpaFgyTlgwYU1abkJPa29mOVVmRkVSTE9iM0Q2ZnZ5Skc3c9IBuAFBVV95cUxPdldEWFk3aFVjbllaM1lubmlUdkpGckVjaXRFckZ3cXhQRTN5YWFVT3habEhDMGJzLXN3ZDhHd0FOZlpybW9oQWl1S0RKeVZWSUU3ZXcwNEJfdkRLeDlpNzVIbDA4T2JUSHROTjVCbW5HZ25UamlVaFJfRHNQR2FSWDJVUjhPZ3VoOFFjUm0wVHJmeUVSVExqWUd3TG9KTnE3WFV0Q3cwdEYzT0RlalRRQ3diR3JUQVNx?oc=5",
+    "aid": "c5d8703ff4",
+    "titel": "Von Personal bis Schiri – die Facts vor dem Hertha-Spiel",
+    "quelle": "Lilienblog",
+    "beschr": " Von Personal bis Schiri – die Facts vor dem Hertha-Spiel &nbsp;&nbsp; Lilienblog ",
+    "zeit": "2026-12-11T07:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "d615a88ed3",
+    "titel": "Hertha schont Grönning und Nilsson für das Spiel gegen Hannover",
+    "datum": "05.12.",
+    "stufe": "kader",
+    "summary": "Hertha-Trainer Stefan Leitl schonte Sebastian Grönning und Gustaf Nilsson beim 1:6 in München, um sie für das Ligaspiel in Hannover frisch zu haben. Wer dort beginnt, ließ er offen, Luca Schuler fällt mit einer Knieverletzung länger aus."
+   }
+  ]
+ },
+ {
+  "id": "710927f6ee",
+  "schluessel": "hertha|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Milan Smit fehlt bei Hertha: Gelbsperre für den Topscorer",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHdGMEVWdlBEQVlPbzlNbG5HUXUyVzVzQmE2VURGa0dYODV6dks5ZFo3TXBHcGNEYzB5S1lzQlhHVVdQdS1LX0UzaWpla1Jva05kZm9QTWJDNFl3VmpFbEdlSG5UV08tNHNIeGxkcXczcW93TE5WeTJjT0czUWpzOFBBU2c3dTZzb0dMYi1hUjFza3VxekVsemU2U2dGdE9iNDZjcGRHRElRdw?oc=5",
+    "aid": "5958fe0f81",
+    "titel": "Milan Smit fehlt bei Hertha: Gelbsperre für den Topscorer",
+    "quelle": "Tu Futbolero",
+    "beschr": " Milan Smit fehlt bei Hertha: Gelbsperre für den Topscorer &nbsp;&nbsp; Tu Futbolero ",
+    "zeit": "2026-12-11T07:10"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "41eff5f460",
+    "titel": "Darmstadt muss bei Spitzenreiter Hertha ohne Milan Smit auskommen",
+    "datum": "08.12.",
+    "stufe": "ausfall",
+    "summary": "Darmstadts Stürmer Milan Smit fehlt wegen seiner fünften Gelben Karte am Samstag bei Hertha BSC. Der Niederländer ist mit vier Liga- und drei Pokaltoren der beste Torschütze des Teams."
+   },
+   {
+    "id": "8cebdd7bf3",
+    "titel": "St. Pauli: Smith fehlt in Osnabrück, Comeback gegen Hertha offen",
+    "datum": "08.12.",
+    "stufe": "ausfall",
+    "summary": "St. Paulis Eric Smith fehlt wegen einer Hüftbeuger-Verletzung mit ziemlicher Sicherheit in Osnabrück. Ob er zum Jahresfinale gegen Hertha BSC zurückkehrt, ist offen."
+   },
+   {
+    "id": "fce12c8d27",
+    "titel": "Hertha nach Pokal-Aus und 3:3: Verletzungen und Müdigkeit bremsen Spitzenreiter",
+    "datum": "07.12.",
+    "stufe": "verletzung",
+    "summary": "Hertha BSC hat nach dem 1:6 bei Bayern im Pokal und dem 3:3 in Hannover erste Rückschläge erlebt. Mit Nilsson, Schuler und Kolbe fehlen oder wackeln mehrere Stammkräfte vor dem Heimspiel gegen Darmstadt."
+   }
+  ]
+ },
+ {
+  "id": "bbf8e2ceca",
+  "schluessel": "furth|vertrag",
+  "person": "",
+  "spieler": [],
+  "klub": "Fürth",
+  "klubs": [
+   "Fürth"
+  ],
+  "stufe": "vertrag",
+  "klasse": "vertrag",
+  "titel": "Vertragsverlängerung? Was Fürths Sportchef Meyer zur Zukunft von Trainer Vogel sagt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVjdFd2JOdktXb2wyX2N2bmJpR1pMcXBwb2JmZHVseDJGUU1Gc3o0bXBRS0FsT19rSGlPeG1FSzBqWUZGbWdhSEJ2ODdBLXVDVmZEczc4WFNqUnhQRTBfbEQzU185Q1dkaXJRd3FpcTdyRDZMRm9oVDEtaUxpVjg1eFozSm9qU21UWE16VDgxVm93QlNLdEQ2VDFXblhacnAwRVBNdk1BYjZEbjdzcElJRzItbzdmQUc3dHdKRXJIc21aUWNhVXVwaGxvNnBFRFZpZlBBN0tn?oc=5",
+    "aid": "2fec75fbf0",
+    "titel": "Vertragsverlängerung? Was Fürths Sportchef Meyer zur Zukunft von Trainer Vogel sagt",
+    "quelle": "NN.de",
+    "beschr": " Vertragsverlängerung? Was Fürths Sportchef Meyer zur Zukunft von Trainer Vogel sagt &nbsp;&nbsp; NN.de ",
+    "zeit": "2026-12-11T08:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "326d136476",
+  "schluessel": "furth|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Fürth",
+  "klubs": [
+   "Fürth"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "LIVE um 14 Uhr: PK vor Fürth",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODlVbWdYb1lsbk9JbHAxX3gtR2stMVZqVlhUX3dSS1lEakJVem5VNmNnNU9FOTl1WWF3U2J4TjRMRHUxZWVVcnM2eDU2Y0dhYVRvSkoxeTByQnBGb1NNQnJ0Mk1UQk9aVWhwNWdHNmZaUW95eWFzMkR3MDJSbnhmQlNNX0tfOFJSYlNIbEMxMDgtdGxvQUlVdQ?oc=5",
+    "aid": "83eff1d0d6",
+    "titel": "LIVE um 14 Uhr: PK vor Fürth",
+    "quelle": "VfL Wolfsburg",
+    "beschr": " LIVE um 14 Uhr: PK vor Fürth &nbsp;&nbsp; VfL Wolfsburg ",
+    "zeit": "2026-12-11T07:24"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "57cd3e4df3",
+  "schluessel": "furth|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Fürth",
+  "klubs": [
+   "Fürth"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SpVgg Fürth: Sorgen ja, Trainerdiskussion nein",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiZ1Q4bHJETmdieFhNNnAwM1g1TGszLVh4SDNYc0NpOXYyYWRnc0JaaUlNYzR0T3NSOFlaclBqeEU4OUhmdTlpVmhCUGFVWXR5cEZndjVNeVZYYVdxWXFSeHFBcDExNGlQdVdDRFVFOHRTYkJTSW1od3ZTdw?oc=5",
+    "aid": "4b8f8dc103",
+    "titel": "SpVgg Fürth: Sorgen ja, Trainerdiskussion nein",
+    "quelle": "Liga-Zwei.de",
+    "beschr": " SpVgg Fürth: Sorgen ja, Trainerdiskussion nein &nbsp;&nbsp; Liga-Zwei.de ",
+    "zeit": "2026-12-11T06:58"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "1e7c480a67",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Wolfsburg: Ein letztes Mal zu den „Greuthern“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0RDaHJteU0zR1o3Y3AtQ1pMZUdRcEpydWc1d0VzS3JhNG11S2p1Q0JsdVh1dGRfVjlzZGpvUy1CNUtqalV4ZzREdmRyQ2xrWHgxeUhxTHJJdURpaHM2MFdmVXBhT0JRcmtQQ2toY0xGeFdiT0lBUm9MeUpsZUNUeHo4a2ttamVSbU9NMmk0cUd3a282QlRjdGIwSGh1TWdpeVJwUGNTM0tsVkJPWWxFZktTeXBJblRqNk5N0gHXAUFVX3lxTFAxQjhlTTBlU3BWVDl6VDFvejhyTGVwY0tCaGlKSVZGMmRTRnZNMWx0M2ZSeUNWa3prWnAxQVdHSzNUUEVWUEhjNGVOZHJtcFRDaVl5ektkbFZPSjVZcGRfYmlRaEEzTTBGM0VPZFdvWVkwOEtxNjI4bExpenU3NFhFQXg0Y1Nud05MYy1MNlF6NU5rTDhRc0R2YVBWSUdFYmNPNjNQSUg2R0hibzBESEdvTDQ1aEo5d2R1c1BweDVXXzRxRUp5WU1XdzhoTE1hT3JGR1QyWVdF?oc=5",
+    "aid": "9a97cd7a31",
+    "titel": "VfL Wolfsburg: Ein letztes Mal zu den „Greuthern“",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " VfL Wolfsburg: Ein letztes Mal zu den „Greuthern“ &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-11T06:37"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "693663a28b",
+    "titel": "MacNulty vor Wolfsburg: „In unserem Kopf ist kein Aufstieg“",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Magdeburgs Abwehrchef Anselmo García MacNulty hat in vier Spielen dreimal getroffen und will vor dem Spiel in Wolfsburg nichts vom Aufstieg wissen. Für den ehemaligen VfL-Jugendspieler ist die Partie am Sonntag etwas Besonderes."
+   }
+  ]
+ },
+ {
+  "id": "759ac323ea",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Bierpreise im Stadion: Nur ein Zweitligist ist teurer als der KSC im Wildpark!",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTVVa3FLMnA4bVI4eml2ZWJpcWEwY0RtYUpMRmJTbU5JanJhUGU0VDBGTXMyeGpoSzByc1NDaGRHU21aVjBZLTJQWWVmaVBvRjB2LTEzV3Yzd1VvUEM3MU5yUFJHLUx6V3NWd0pMQkt3VGQ2SlUzb25NWk9FVnB3QmZzWW9SUGJtbThxeTlVUmpvdXlxWG0xaGpfVVgwQ1dsRTZ0Sldxdw?oc=5",
+    "aid": "7844821a85",
+    "titel": "Bierpreise im Stadion: Nur ein Zweitligist ist teurer als der KSC im Wildpark!",
+    "quelle": "ka-news",
+    "beschr": " Bierpreise im Stadion: Nur ein Zweitligist ist teurer als der KSC im Wildpark! &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-11T06:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
+ },
+ {
+  "id": "dfcfbdc400",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel",
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hier läuft Holstein Kiel gegen Hannover 96 live",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVpWLU5yOGpGQzNVc2hrTm85T185TWJiQVk2dXU4RzZTeEt1TG5QNzJlUUU5dUQ3aGNkWmprc1ZobWlvVW9vTjJCTTN0WFBFcG9EU050TWJfZkJQNjc3bVgzU1BsenJ6Um1sRm4wemZKWFRpNkNIaU9qU0NRYUFaWFRhdUlXRGVGdGVBQjZLV2sxdTJCN1hkV2hUMUprUjI0dl90ZUk5TmFFYzFyLTlraW9JRlc?oc=5",
+    "aid": "52da138af2",
+    "titel": "Hier läuft Holstein Kiel gegen Hannover 96 live",
+    "quelle": "T-Online",
+    "beschr": " Hier läuft Holstein Kiel gegen Hannover 96 live &nbsp;&nbsp; T-Online ",
+    "zeit": "2026-12-11T07:43"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "f3bcab8a66",
+    "titel": "Andreas Breitner wird neuer Präsident von Holstein Kiel",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Andreas Breitner wurde bei der Mitgliederversammlung zum neuen Präsidenten von Holstein Kiel gewählt und tritt am 1. Juli 2027 die Nachfolge von Steffen Schneekloth an. Außerdem wurden JAKO als neuer Ausrüster und die Vertragsverlängerung von Leon Parduzi bekanntgegeben."
+   }
+  ]
+ },
+ {
+  "id": "dc5af778de",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Feinstaub: Wie ist die Luftqualität aktuell in Wolfsburg? Daten vom 11.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb0Z1U2NlZzJuMVI0WXBfak1tUVdWdzhvbU14TnRKSXFXY1VIb2dQWElQbjlPQ2hkZjBvUzBKalptUGF0akZQTl8yY05JQTVQZGNmTTRvWXplT280NTRObjU4aVdHZXY3NXJvMXRJNjQ5RmVVOVc2cXlCSnR6LWNWU2o2YnlBR1BlUFNRSkRxUnBsN05qRmFZb2JsSU83Yk5IN0NUbVB5RzNweWFNYU5jSkc1V3hlakd0Szlvcm1aZkpXQmg4SExLRWFEZk1ZOGYzWTYwZG9sUjVUb0HSAfcBQVVfeXFMTWZLeXBVZGNWUXpBUUdVOFIxTkJXbVBNdG44ZzRCaFBhcUdTOUs1VUpzQVZ1SlgwdDQxY2h2dVBwQW44T296bU9FaVE2ODU1TkJveDJXVHgwSnVqU1JFZ3d1Vm1PVXVFYk1ob1IzX2dGR04waFFIVE5fdVU2YmYyUlZFTHk4NkhxMDdRT09tWXJ1SGJTVF9lMXAwbEpIUmFNY1RGMVlxTWxJODlSY3VreFVlWkhiLWhaeG9Gc3kzbVZFUDk3cVJPS19NcnRQTEVFa1dHcmZiSXJwMlhCZWtIOU5yYmM1WXBSODBBWWhXUU45NXVkcEI4UQ?oc=5",
+    "aid": "993d4ebd02",
+    "titel": "Feinstaub: Wie ist die Luftqualität aktuell in Wolfsburg? Daten vom 11.12.2026",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " Feinstaub: Wie ist die Luftqualität aktuell in Wolfsburg? Daten vom 11.12.2026 &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-11T04:38"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": [
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   },
+   {
+    "id": "2bdf1abde0",
+    "titel": "Magdeburg in Topform: FCM reist als Tabellenzweiter nach Wolfsburg",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
+   },
+   {
+    "id": "2a90e6449b",
+    "titel": "Braunschweig vor Wolfsburg: Kornetka tüftelt, sieben Spieler fehlen",
+    "datum": "27.11.",
+    "stufe": "sonstiges",
+    "summary": "Braunschweig empfängt am Sonntag Wolfsburg zum Niedersachsenderby und muss auf sieben Verletzte verzichten. Trainer Lars Kornetka setzt wieder auf psychologische Tricks, vor dem Spiel wurden 22 Wolfsburger Busse besprüht."
+   }
+  ]
+ },
+ {
+  "id": "d67a669d35",
+  "schluessel": "union|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Union",
+  "klubs": [
+   "Union"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "U-15-Junioren kicken in Stralsund für krebskranke Kinder – Hansa, Union und Aue sind dabei",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaEZkWUEyZFlya01FM0ZNRzVJTUpWY2d5bDBrd1NhcE1oQk95MVBoa2syVVZ5emtacmlITFFNV3BQVE9aeGJEYWh3eTQwQnU5ZXJXSjgzNFhIekNpRDlCVnEzRHZnbGsyWkpOUXQtVko1Q0ZEZ1JVMGdZUzN1Mjc2Q3Q2WXlzS3R0SVJTdWZtbmtwcThvWHNnYnotcTdPMFZCcWx6b0V6eVd0dElMdlZ3eTgwbTNRTXF0bDdvVFlUc1Btd0VaNWtrSTF3NnROZEcyMjMxVlZSbUJPWFZtM2N3dWN3ZE9ZeWU5YmdwRUVNWDg5TkVTZ0M1cy1vSWppNmpWLVhZQndBXzRkaTlzWS1uZW52QnnSAbACQVVfeXFMUGJ6OHl1WmVLZVRIX3dMQkY3bnRrYU9NeWxWMk0xWl8wcGxKTE5YRjEydm43S1VMenNub00zN1ItY2xSR3dacEhhN3AwYUNMZGdYUm40cjhiZlFLOE1lQkdlajFtc2t3WTVHTFBVYTFhaWMzLUExWDZONFpXcmp5MTViZXp1bnlOcFB0UllLZGJTR3hlbWlSMDRhWFllY1poQmJlLVV3QkdXQ0VhTnFmNEtRQkhyc2RiRGtyT3ZGMjV2UmM5WUxnc1BfNzAwdEZqbzRHc3FDVlVyY0pEOXlTZG1yN0M3SE00TUt0UmRXTnFnSlNQUVY0QmlBNEEzNkdUWVNDOHQxcWF0SVUxLWM1dWc2VFA0SWxSVDlkamRwUkVPRjBsX3Frai1Ec2hGSHp0Xw?oc=5",
+    "aid": "70f14273e0",
+    "titel": "U-15-Junioren kicken in Stralsund für krebskranke Kinder – Hansa, Union und Aue sind dabei",
+    "quelle": "Ostsee Zeitung",
+    "beschr": " U-15-Junioren kicken in Stralsund für krebskranke Kinder – Hansa, Union und Aue sind dabei &nbsp;&nbsp; Ostsee Zeitung ",
+    "zeit": "2026-12-10T20:34"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-11T09:01",
+  "archiv": []
  }
 ]
