@@ -1,5 +1,133 @@
 [
   {
+    "id": "4b8f8dc103",
+    "titel": "Fürth: Meyer sieht Sorgen, aber keinen Anlass für Debatte um Vogel",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "11.12.2026 12:05",
+    "wappen_url": "logos/fuerth.png",
+    "vereine": [
+      "Fürth"
+    ],
+    "anriss": "Geschäftsführer Daniel Meyer von der SpVgg Greuther Fürth hat trotz der sportlichen Talfahrt eine Trainerdiskussion zurückgewiesen. Das Kleeblatt holte aus den vergangenen vier Spielen nur einen Punkt und ist in der 2. Liga auf Rang 16 abgerutscht. Gegenüber den Nürnberger Nachrichten sagte Meyer: „Wenn man",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Fürth",
+    "pfad": "artikel/fuerth-meyer-sieht-sorgen-aber-keinen-anlass-fuer-debatte-um-vogel-4b8f8dc103.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Meyer recht mit seinem Nein zur Trainerdebatte um Vogel?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "9d79324786",
+    "titel": "Nürnberg ohne Zoma: Offensive stockt, Lubach ersetzt ihn nicht",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "11.12.2026 12:05",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Nürnberg steckt in der Krise. Nach der vierten Saisonniederlage gegen den VfL Bochum ist der Club in der 2. Bundesliga von den Aufstiegsrängen gerutscht. Der Einbruch fällt mit der Verletzung von Linksaußen Mohamed Ali Zoma zusammen. Zoma hatte sich in der 5.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-ohne-zoma-offensive-stockt-lubach-ersetzt-ihn-nicht-9d79324786.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "2e104c17de",
+    "titel": "Maik Franz traut Magdeburg den Aufstieg in die Bundesliga zu",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "11.12.2026 12:04",
+    "wappen_url": "logos/magdeburg.png",
+    "vereine": [
+      "Magdeburg",
+      "Wolfsburg"
+    ],
+    "anriss": "Maik Franz hält einen Aufstieg des 1. FC Magdeburg in die Bundesliga für realistisch. Der frühere FCM-Verteidiger und Funktionär sagte dem „kicker“: „Warum soll der FCM nicht aufsteigen können?“ Der Zweitligist steht nach 15 Spielen auf Platz zwei der Tabelle. Der Sport1-Experte zeigt sich begeistert",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Magdeburg",
+    "pfad": "artikel/franz-traut-magdeburg-den-aufstieg-zu-warum-soll-der-fcm-nicht-2e104c17de.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "recht",
+      "frage": "Hat Franz recht: Kann der FCM in die Bundesliga aufsteigen?",
+      "antworten": [
+        "Ja",
+        "Nein"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "571c9db050",
+    "titel": "Kiel mit Rückenwind unter Kniat gegen formstarke Hannoveraner",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "11.12.2026 12:04",
+    "wappen_url": "logos/kiel.png",
+    "vereine": [
+      "Hannover",
+      "Kiel"
+    ],
+    "anriss": "Holstein Kiel empfängt am Sonnabend um 13 Uhr Hannover 96. Die Störche gehen mit drei Pflichtspielsiegen in Folge in die Partie der 2. Bundesliga und sind unter Trainer Mitch Kniat auf Tabellenplatz 14 geklettert. Kiel besiegte zuletzt den 1. FC Kaiserslautern mit 3:0, gewann im",
+    "spielerstatus": [
+      {
+        "spieler": "Pichler",
+        "klub": "Hannover",
+        "status": "faellt_aus",
+        "grund": "Wadenverletzung seit Mitte Oktober"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Kiel",
+    "pfad": "artikel/kiel-mit-rueckenwind-unter-kniat-gegen-formstarke-hannoveraner-571c9db050.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "a425caa1c7",
+    "titel": "Woltemade schwärmt von Weinkaufs Last-Minute-Tor für Hannover 96",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "11.12.2026 12:03",
+    "wappen_url": "logos/hannover.png",
+    "vereine": [
+      "Hannover"
+    ],
+    "anriss": "Nationalspieler Nick Woltemade (24) von Juventus Turin hat das 3:3 von Hannover 96 gegen Hertha BSC verfolgt. Im Podcast „Copa TS“ von Tommi Schmitt zeigte sich der Stürmer vom späten Treffer des 96-Torhüters Leo Weinkauf (30) begeistert. „Sowas würde ich auch gerne mal erleben, wenn",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hannover",
+    "pfad": "artikel/woltemade-schwaermt-von-weinkaufs-last-minute-tor-fuer-hannover-96-a425caa1c7.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "622c57a272",
     "titel": "Hertha: Leitl stärkt Gersbeck nach Patzer in Hannover den Rücken",
     "kategorie": "interview",
@@ -12,7 +140,7 @@
       "Hannover",
       "Hertha"
     ],
-    "anriss": "Herthas Trainer Stefan Leitl hat die selbstkritische Haltung von Torwart Marius Gersbeck nach dem 3:3 bei Hannover 96 gelobt. Der Coach des Tabellenführers der 2. Bundesliga stellte sich vor seinen Keeper, der in dem Spiel mehrfach unglücklich agiert hatte. „Das ist doch genau das, was",
+    "anriss": "Hertha BSCs Trainer Stefan Leitl hat die selbstkritische Haltung von Torwart Marius Gersbeck nach dem 3:3 bei Hannover 96 gelobt. Der Coach des Tabellenführers der 2. Bundesliga stellte sich vor seinen Keeper, der in dem Spiel mehrfach unglücklich agiert hatte. „Das ist doch genau das,",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Hertha",
@@ -34,7 +162,7 @@
       "Bochum",
       "Heidenheim"
     ],
-    "anriss": "Der VfL Bochum empfängt am Sonntag, 13. Dezember, um 13:30 Uhr den 1. FC Heidenheim im Vonovia Ruhrstadion. Die Gastgeber von Trainer Uwe Rösler wollen ihre Erfolgsserie in der 2. Bundesliga fortsetzen, die Gäste brauchen Punkte im Tabellenmittelfeld. Nach 14 Spieltagen steht Bochum mit 20",
+    "anriss": "Der VfL Bochum empfängt am Sonntag, 13. Dezember, um 13:30 Uhr den 1. FC Heidenheim im Vonovia Ruhrstadion. Die Gastgeber von Trainer Uwe Rösler wollen ihre Erfolgsserie in der 2. Bundesliga fortsetzen. Die Gäste brauchen Punkte im Tabellenmittelfeld. Nach 14 Spieltagen steht Bochum mit 20",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Bochum",
@@ -55,7 +183,7 @@
     "vereine": [
       "Kiel"
     ],
-    "anriss": "Holstein Kiels Innenverteidiger David Zec peilt einen Wechsel im Winter an. Wie das Nachrichtenportal „Sport Klub“ berichtet, hat der 26-Jährige bereits Gespräche mit Roter Stern Belgrad geführt. Bei den Serben ist Albert Riera Trainer. Der Spanier soll großes Interesse an Zec zeigen. Auch NK Celje",
+    "anriss": "Holstein Kiels Innenverteidiger David Zec peilt einen Wechsel im Winter an. Laut dem Nachrichtenportal „Sport Klub“ ist der 26-Jährige beim Zweitligisten nicht mehr glücklich. Mit Roter Stern Belgrad hat er bereits Gespräche geführt. Kiel hatte Zec vor zwei Jahren für 1,5 Millionen Euro verpflichtet. Nach",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Kiel",
