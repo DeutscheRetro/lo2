@@ -1,35 +1,5 @@
 [
  {
-  "id": "763e84d1c8",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Duisburg",
-   "RW Essen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Historisch gut: Wie Viktoria Köln, Duisburg und Essen die 3. Liga dominieren",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/historisch-gut-wie-viktoria-koeln-duisburg-und-essen-die-3-liga-dominieren-1279425/artikel#omrss",
-    "aid": "03e3acbcf1",
-    "titel": "Historisch gut: Wie Viktoria Köln, Duisburg und Essen die 3. Liga dominieren",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Nur zwei Drittliga-Klubs hatten nach 16 Spieltagen mehr Zähler auf dem Konto als Viktoria Köln und Duisburg. Trotzdem würde der MSV mit einer Niederlage im Topspiel in Essen auf Platz 3 abrutschen. Denn auch RWE weist die Bilanz eines Spitzenreiters auf.",
-    "zeit": "2026-12-11T22:41"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
   "id": "595e45bafa",
   "schluessel": "dusseldorf|sonstiges",
   "person": "",
@@ -53,102 +23,11 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "d7caa4c4b5",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Havelse schlägt Alarm: Sechsstellige Finanzlücke bedroht die Saison",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/havelse-schlaegt-alarm-sechsstellige-finanzluecke-bedroht-die-saison-1280174/artikel#omrss",
-    "aid": "25643c520d",
-    "titel": "Havelse schlägt Alarm: Sechsstellige Finanzlücke bedroht die Saison",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Sportlich schlingert der TSV Havelse dem Abstieg entgegen und auch wirtschaftlich steckt der Klub in argen Problemen. Der Drittligist machte eine Finanzierungslücke im sechsstelligen Bereich öffentlich und benannte dafür klare Gründe.",
-    "zeit": "2026-12-11T17:04"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "31199b9c1a",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Finanzielle Probleme: TSV Havelse kämpft um Spielbetrieb – Späte Zulassung als Problem",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUJuWndEZlE0SkszYjdWcDF0UU9fbE9XSjJ0TS1waFl5d1hBOXNZMV92V01NbDllV3B2OU5mNlR0Wmo5NHZJUnI4QmNzaUl4dGl5SEUtVGl0b2prdVUzMG1XdTRKdFpyT213T3dqQTBrbVFtMUJ5Yk5FWFgtT1BkOTNJODh0bERub0NhU2VYM3QtVWU3ZnFVS0p3MWJaZGVVUlYwa3E3OWZ1Tk5ZYzFpQUQ2YkJqSFJGMk51aUh1ZGVSRmxZSDJLRA?oc=5",
-    "aid": "db7d36864e",
-    "titel": "Finanzielle Probleme: TSV Havelse kämpft um Spielbetrieb – Späte Zulassung als Problem",
-    "quelle": "Transfermarkt",
-    "beschr": " Finanzielle Probleme: TSV Havelse kämpft um Spielbetrieb – Späte Zulassung als Problem &nbsp;&nbsp; Transfermarkt ",
-    "zeit": "2026-12-11T17:05"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "c3f2c258f0",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hilferruf aus Havelse: Dem TSV droht das finanzielle Aus - und noch viel mehr",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNnRQbFdYYU1qYzR6aWdUUy0xd0JXNVkzYnlpaEh5WXZvalZ3Mm5nV0NtYW5QRlV5SlpoYmhmNE1OaEZmeHFYOVZNVktOOVA1Z0s4cXo2V0MwYVBKNFdrVFk1OTRvbFdEZ0xRclJTTi1XeFNwOENTNk5sdDRaaXVBaFZSN05nblA3Z1l0ZmRMSjRBbDlFYzFfQmtYQm0xWlhBa3VuQ3oyb3dGWk1EaWdncGd3NnVtRXNDY3J5YVpyUEFxTDJ4MDJDVlBENXFBdU1JcUl4dW9DdmFyVzJKdlVPZkVxeUZ5UDBMRWVnVXRtNFh0Q0lEenJIWUlDS2lrajRtMjZn?oc=5",
-    "aid": "84554daa4f",
-    "titel": "Hilferruf aus Havelse: Dem TSV droht das finanzielle Aus - und noch viel mehr",
-    "quelle": "Neue Presse",
-    "beschr": " Hilferruf aus Havelse: Dem TSV droht das finanzielle Aus - und noch viel mehr &nbsp;&nbsp; Neue Presse ",
-    "zeit": "2026-12-11T15:42"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "aec2249db6",
-    "titel": "Aachen gegen Havelse: Sonntagabendspiel nur bei MagentaSport live",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Aachen empfängt am Sonntag um 19:30 Uhr Schlusslicht Havelse und zeigt sich nach zwei Siegen in Serie in guter Form. Das Spiel läuft nur bei MagentaSport."
-   }
-  ]
+  "archiv": [],
+  "versuche": 1
  },
  {
   "id": "ceb2d67b1e",
@@ -174,8 +53,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [
    {
@@ -185,7 +64,8 @@
     "stufe": "sonstiges",
     "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
    }
-  ]
+  ],
+  "versuche": 1
  },
  {
   "id": "f0d66dd955",
@@ -210,47 +90,11 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "d8734abdda",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "RW Essen gegen MSV Duisburg live: TV-Sender und Livestream in der 3. Liga",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOVhPZGMwTDhoVWNaUGNodC12Y3A2Z2RVQmY3ekc4SVdwNmdENWlZc3pZTGpDb2JjbU1JMHpiMldZVmxsR1YyQkJDVllIZXRhNmgzY2NROWNmOU1aV3hhMUplOHpTbEk5dVlHcHJ0Mlc4LTdJYlZ4RThrbU5CajhZVHVDUzRNWnBKZmlxYWprdnNBWkQ4MUxOZWQwaU1qNGFoSzNaUC1DeVFqUERiVVQ2T2VwUWpyWU9BaG93NzMzTGNyZXZQUU5fTTZGSTBqVUJsem9SQzBxRE9JWk9jSWVjM2p0bTZ0cnBS?oc=5",
-    "aid": "4113f70d91",
-    "titel": "RW Essen gegen MSV Duisburg live: TV-Sender und Livestream in der 3. Liga",
-    "quelle": "SPOX",
-    "beschr": " RW Essen gegen MSV Duisburg live: TV-Sender und Livestream in der 3. Liga &nbsp;&nbsp; SPOX ",
-    "zeit": "2026-12-11T14:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "9da3f4c3f3",
-    "titel": "Safi vor Derby: Duisburger Flügelspieler kehrt nach Essen zurück",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Duisburgs Ramien Safi trifft am Samstag im Derby auf seinen Ex-Klub Rot-Weiss Essen. Der Offensivspieler hat sich zuletzt unter Trainer Dietmar Hirsch festgespielt, der MSV ist Zweiter vor dem drittplatzierten RWE."
-   }
-  ]
+  "archiv": [],
+  "versuche": 1
  },
  {
   "id": "7f2eccac62",
@@ -275,657 +119,11 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "7387b7c99c",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "TSV Havelse geht das Geld aus - \"Arbeit des ganzen Vereins gefährdet\"",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3ZfVlFIRmMxbjE5QTlvaWVObXpNRjdyNmk1Y2RMeFJFWFJwc0c4djRBVE95cG5QSzE0RXBfSlRhS2UzYmpvWk9SLVhzdkpGZ2pyNXNKUzNRM2x6dk9JVVR4OW1ORzZNZFludHhRMUs1QmZFSVA5VU1aQk1IVnZuNGpKcE16V1U4aER5VGRNNnJ0WWpQdlJV?oc=5",
-    "aid": "a5ade1ea93",
-    "titel": "TSV Havelse geht das Geld aus - \"Arbeit des ganzen Vereins gefährdet\"",
-    "quelle": "NDR.de",
-    "beschr": " TSV Havelse geht das Geld aus - \"Arbeit des ganzen Vereins gefährdet\" &nbsp;&nbsp; NDR.de ",
-    "zeit": "2026-12-11T16:14"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "93595a8bf7",
-  "schluessel": "viktoria koln|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Düsseldorf"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "0:1 im Auswärtsspiel: Fortuna verliert knapp beim Spitzenreiter Viktoria Köln - die Highlights im Video",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1MyZEk1TktUem52bkQzbUY5Sm5SX0JaQXl5VncxRlF0cWZQdGtGZlpxSHkyWkpxNFBTWWUtV3g2dEdEZlBKMjZDWnRjRHdDV092MmdNY2JmQ2pNdmJBSGNaQjdFWTZVbUMyN1d1dWlaTElHbndqM2VZUXlfWW9RbFFFZl9lTjJoVHJVUG5LRXU4UmdDd1Fod2ZmX3BBbGhnNjBVMjR3eGFrMndSVzN4VDJ5YVJSS0dWZkRYSnVKMkc1aXlVc2FsYlByRUc3SFZXWnow?oc=5",
-    "aid": "4285ad3973",
-    "titel": "0:1 im Auswärtsspiel: Fortuna verliert knapp beim Spitzenreiter Viktoria Köln - die Highlights im Video",
-    "quelle": "RP Online",
-    "beschr": " 0:1 im Auswärtsspiel: Fortuna verliert knapp beim Spitzenreiter Viktoria Köln - die Highlights im Video &nbsp;&nbsp; RP Online ",
-    "zeit": "2026-12-11T22:53"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd2lQUkJ3ZkxjalVkQVllcmMtaEZVQzlvLTB2RjhNLXh3MzNFS2dPUU9KRUZlMjlKcU1IbURFem15cWFlWjBBSWFoWW9iSks2cC1fRnZPVjgzWDBwYXRMTTlidWxEd21JMVpOMWRMc1FpQ0lfRWpoMnJfMkJZNk5PaUZDbWFRREx2MUV0R2lSZDFUSU1VRzNHZ0pPSGFHYkIzY0JaVXF1RFBsZG9rOWZTbDhiQ0FDOUdLYXpXT2J2bTRRRVUzeWhSTGtJbl9ONWs?oc=5",
-    "aid": "2e5ee269cf",
-    "titel": "Abwärtstrend ungebremst: Fortuna Düsseldorf verliert bei Spitzenreiter Viktoria Köln mit 0:1",
-    "quelle": "Ddorf-Aktuell",
-    "beschr": " Abwärtstrend ungebremst: Fortuna Düsseldorf verliert bei Spitzenreiter Viktoria Köln mit 0:1 &nbsp;&nbsp; Ddorf-Aktuell ",
-    "zeit": "2026-12-11T21:37"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDdOdzNKY2MzZ0FXVUl6MXF0aU5WTU1BdVFPeDRteEhqVnI2M3FhWnVVRURqS2xVZjNqMzNNUEJWUXNsRWVCcmxCUnFhc3htUzM0aWYySTdiSjQ0V1luYS1Zb3N3R0NKb25HWFJ0eGpzMVlDSXo4SVpDeUZDYW8yOFp2b1VPSnRwWTZZSTBEdWNraHdqVC1JMFlBWHE4ekF2ZUxfVGRway1SNDZ2Y1dUOHpxNWdfYnVTNFp3N2tDam9UQ0p5dnc?oc=5",
-    "aid": "8ea8e5054c",
-    "titel": "1:0 gegen Fortuna Düsseldorf: David Otto köpft Viktoria Köln zum nächsten Sieg",
-    "quelle": "Kölnische Rundschau",
-    "beschr": " 1:0 gegen Fortuna Düsseldorf: David Otto köpft Viktoria Köln zum nächsten Sieg &nbsp;&nbsp; Kölnische Rundschau ",
-    "zeit": "2026-12-11T20:52"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMXB3dW91UkRfT3pEa3RuV1RJT1ZMNTdCZVhoSERsUlV6MVhPYU9hbjZvWDNZZHRISkc3TFVaMXM4dDVROEdDTW41ZnUzTXJWUVVXanpsSGlzbjlyZmtldEl5SEFtS2hDQUtYQXFqbTQ5dHo3c0xVMUFzMGdhbXVyLWFDdDktMlM0d2N6SUVCUmFxMDhGZnhTRWRJcHpCWHFDS1NPMHZ3Xzh0cE51NkgxQXpocW0wdXk2clhDWWZDTUQ2NWJGeGVvV0JTaUNnMndWeVlIbnB2YVRWSnVjTW9XN0xMX0h0aHAtVFZXSUJPMjBQYm1KZm1aVmRkdktqTnhKcTQ0V2ljVVdKUQ?oc=5",
-    "aid": "27d69be807",
-    "titel": "Viktoria Köln vs. Fortuna Düsseldorf: Otto macht den Unterschied! Fortuna verliert in Köln",
-    "quelle": "News.de",
-    "beschr": " Viktoria Köln vs. Fortuna Düsseldorf: Otto macht den Unterschied! Fortuna verliert in Köln &nbsp;&nbsp; News.de ",
-    "zeit": "2026-12-11T21:01"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMXRGZXBiMGxMczVyd2tPYklnRHZXUUFXcklQaW52WTE1OVhjaE9DRXFJQW5iQzZDTVdxOXlqZy1Oa19qck82TkZzdHloU2ZiRlBpYXRrZi1UMGp2bUtzV3JSYlAxcUFxQ0pLM3UyQ2N1NzdMTGxxRDZpd1VtR2JWN1FWMTBVNDZJd0xBVThXN2JqNGJDbzFheHlWZGRwSnp1RmJDc3VlMEJSSGtWdVQ3c2JNOU1ZM1lzWUQyZ3dTSDdpMlUzT21SYU5PZ0lxdGk0QWZPYWpwNEYxdw?oc=5",
-    "aid": "9f6acd3636",
-    "titel": "3. Liga: Achter Sieg in Folge - Viktoria Köln bleibt weiterhin ungeschlagen",
-    "quelle": "sportschau.de",
-    "beschr": " 3. Liga: Achter Sieg in Folge - Viktoria Köln bleibt weiterhin ungeschlagen &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-11T21:36"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVC12S1gzazZIamV5TEpVVjQ5MkFRNUJ5dmFpQW1UMU82cVp6cEFsb0FZbHdJLXZkcW42WDY0MndPaHY4Q1AzNGpKS0pwbkdoS1V3aFFkaXBZNjU5MlMwdHJrUTYzWTF6SU91d0NiUm5tZHJQczdPUkRtWHN1bVdjWXlBMTdseU9pd0R1a3JVZWxDd0lJbGNIbzRJbGVGSFpuaVlJT1FFOEZ1UEhCc0lkazRhMnNpVmwyNlE1OVROQW5mTGF4MkVmTHZaQ1NENkZ3M08tYlE1S2pGdlJlU1prdzN3?oc=5",
-    "aid": "685986f15e",
-    "titel": "3. Liga: Fortuna Düsseldorf verliert unglücklich bei Spitzenreiter Viktoria Köln",
-    "quelle": "NRZ",
-    "beschr": " 3. Liga: Fortuna Düsseldorf verliert unglücklich bei Spitzenreiter Viktoria Köln &nbsp;&nbsp; NRZ ",
-    "zeit": "2026-12-11T21:18"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRWdTVDVwY0hCNkFMRzR0Z0V1SDZrX1REM3V0U1JwLWhPWm5vTGZlVkRDT0tvcTFoMzdXQkhGcXdVRE05VXItZFhqaFBWNnZRSjFjWjBvZ3dvNTd1VnhaS3FfWm9PYzFTbGN1OS1NeG44d0paUHN5RzY2ckducWIyUllBekdQWDc3UXpTWWp6R2hLMTZUTlRIVlhzR1VtOFA5dTdqcVNBZlhmbldaelc1bThacXBYQkVzVVhkWTJB?oc=5",
-    "aid": "0ed0043c8b",
-    "titel": "Viktoria Köln besiegt Fortuna Düsseldorf am 17. Spieltag der 3. Liga",
-    "quelle": "Sky.de",
-    "beschr": " Viktoria Köln besiegt Fortuna Düsseldorf am 17. Spieltag der 3. Liga &nbsp;&nbsp; Sky.de ",
-    "zeit": "2026-12-11T21:08"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnpyaEdneDhZQ1pHSjd6QkNtRS1PcURGSWIxbWRVM0ZpLWNSb3ZNc3cwU1ZvOEZCN1ZVeTZFczRuVDVCVndralZkaDZnS0c4N0VIUnVkVDlKQklSWDkwRzJlQmZxUEN1RXZEZDlaLVpUbFNWbC0yWTlBUmNMMnFrOGZieV9pWlZERzF1U3J6enJhN0ltd0Iwal9R?oc=5",
-    "aid": "2732ceee41",
-    "titel": "Viktoria Köln 1904 – Fortuna Düsseldorf 1895 0:0",
-    "quelle": "Faszination Fankurve",
-    "beschr": " Viktoria Köln 1904 – Fortuna Düsseldorf 1895 0:0 &nbsp;&nbsp; Faszination Fankurve ",
-    "zeit": "2026-12-11T20:57"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnIzajBSM0QzMUFkRldYcVVwczE4MVBvb1NpR25wMEt6cEl1UGlPWW1lbkRqNGtwZ1FlbGJ2ZjEtdkt4RnpOUDVoQnY0MnVzNDIwdWR0bmpNZEFxbnh3ZE42T3A3bVJfRU5maWVNTGlvc3B4cWItdnlRYTNQbndiN0o3dEQ5N255SU1yOXlJaUFhTUNiMFc1azl1Qmx0aXNyVWpCS2NCZ01yaVpESEdwNGU2eXNNQQ?oc=5",
-    "aid": "ce429607bd",
-    "titel": "Viktoria Köln gewinnt gegen Fortuna Düsseldorf in der 3. Liga",
-    "quelle": "Sky.de",
-    "beschr": " Viktoria Köln gewinnt gegen Fortuna Düsseldorf in der 3. Liga &nbsp;&nbsp; Sky.de ",
-    "zeit": "2026-12-11T22:35"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdzNTRnZ2bUVpcnZPdDEtR0s2RlRBaG9SVU0tWU9MSWIzbkhKWU50dU5lVzNtRkJwODlSXzRfZWVfNkl2Q2NvQjdyeGplYm52eGZMQk5zZzJIMS1TZ05uR25mR2FkXzZTWm9pUXlqaWVQVmxhNG5mN0tYSlRYcFpmS2tianBzNWpqYm40aHpyUThZNlZHaTBJN0c0OTJJcVBlcDhOcFFXOW5ORVVxZ01oSTVtUFJZMTd3MWE4ci1SX2RDYWY0UVVyajJqb1poZlMxMnNOUjdfMlpudw?oc=5",
-    "aid": "8a833398fb",
-    "titel": "Siebter Sieg in Folge: Viktoria Köln schlägt auch Düsseldorf",
-    "quelle": "Express",
-    "beschr": " Siebter Sieg in Folge: Viktoria Köln schlägt auch Düsseldorf &nbsp;&nbsp; Express ",
-    "zeit": "2026-12-11T20:52"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "892b471929",
-    "titel": "Würzburg geht gegen Viktoria Köln mit 1:4 unter",
-    "datum": "05.12.",
-    "stufe": "spielbericht",
-    "summary": "Würzburg verliert in der 3. Liga 1:4 gegen Viktoria Köln und liegt zur Pause schon 0:4 zurück. Köln bleibt punktgleich mit Duisburg Tabellenführer."
-   },
-   {
-    "id": "81d76117b3",
-    "titel": "Viktoria Köln dreht Derby gegen Fortuna und bleibt Spitzenreiter",
-    "datum": "02.12.",
-    "stufe": "spielbericht",
-    "summary": "Viktoria Köln gewinnt das Stadtderby gegen Fortuna Köln nach 0:1-Rückstand mit 4:1 und bleibt mit 35 Punkten Tabellenführer. Fortuna steht nach Gelb-Rot für Tom Geerkens mit 13 Punkten auf einem Abstiegsplatz."
-   }
-  ]
- },
- {
-  "id": "07d9b33821",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg",
-   "Viktoria Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "3. Liga: RWE und MSV im Derby unter Druck! Viktoria Köln legt dank Otto vor",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlg0X25SQkRoU1dkZWpoSm5ibFczRFhxOW9zWmk0RTdpWXhFN3Q5ZW5LSmdNbFZvSkpNWGwzUGFQUEZrRDY2d2ZnOXE3cVVTa0xmTUJ3ZmdJS29KV3VmZTNuTzc5ZEZGcndSNk1GQzBsZ1dNMHB3dFduUmRISTIyd0lVanRFLTItdFdTR2YweUVUVGoydm00WnJKeU5ZdTJpY3A5MWg4RDUyMlBGU2w3QVF4TFRHSWkyZ3N2MUZ2d0Q?oc=5",
-    "aid": "8462642a37",
-    "titel": "3. Liga: RWE und MSV im Derby unter Druck! Viktoria Köln legt dank Otto vor",
-    "quelle": "RevierSport online",
-    "beschr": " 3. Liga: RWE und MSV im Derby unter Druck! Viktoria Köln legt dank Otto vor &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-12-11T22:00"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "0304487d65",
-  "schluessel": "dusseldorf|kader",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf",
-   "Viktoria Köln"
-  ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "Fußball 3. Liga: Vikt. Köln gegen Düsseldorf - Aufstellung - 17. Spieltag - 2026/2027",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHV3UzB3TFlIOWxqMTVNNXZWeFNuRDhVYm1XMlp5bmN4Wl9IODREMV9MaU5Jd2s0bFBfMmZRYTZfUGprVmhZM0FLNUViZW84V2Zxc3BZYUN6SHE0SzVYR0tKUlU0enR5Z1dyV0NQbEVoTkhnT1duck4zZU1WdWJMOFQ0X0dXSGM4WUgwWVNlU1h4SEg4eE9fRFVTa29hOUxLWWYzbW5hdDBVeFBXcXJSRkU3Y1dVYVpzeXlBbzZXLTNlOUpHMzVNa3JtZHVJTjhJR1JoazI1MXE?oc=5",
-    "aid": "e0ec68b878",
-    "titel": "Fußball 3. Liga: Vikt. Köln gegen Düsseldorf - Aufstellung - 17. Spieltag - 2026/2027",
-    "quelle": "sportschau.de",
-    "beschr": " Fußball 3. Liga: Vikt. Köln gegen Düsseldorf - Aufstellung - 17. Spieltag - 2026/2027 &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-11T18:39"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODZtRXJtUE5KN2hFMWVjYlY5M29yVEY4UjhJT01NbE44UjNtaHZsMjROMUdkYlhLdGl2ZnY4eXI0OERjOHNfOXFYTVhmT2lPbHAtUmhza1FLMEFtUllCbV9ZZHVzZFRGWFRXWlVHcDd5SFE2UENfNEE4X2ZKYS1vQ3lVYXhRZ0hCaDNhTXZmcGEtWUM4SUF2QUthRmU?oc=5",
-    "aid": "6dace2e8ac",
-    "titel": "Viktoria Köln gegen Fortuna Düsseldorf Aufstellung - 3. Liga 17. Spieltag 2026/2027",
-    "quelle": "BILD",
-    "beschr": " Viktoria Köln gegen Fortuna Düsseldorf Aufstellung - 3. Liga 17. Spieltag 2026/2027 &nbsp;&nbsp; BILD ",
-    "zeit": "2026-12-11T22:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "0ce206a104",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "3. Liga: Nach Mota-Trennung: Waldhof-Trendwende unter Asif Saric?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVJiVWRteHlibFJ3TUk2QkxsNWdsb3R3aGljTGtnWWlTZ1hFel9XSWN1YVF2THhTRUVIOEJuRkNyRWc4TGhlek4xYnRCTVBfUGdaTlBuLXlfV3lVS29uSGVuNmtWMW1vZzdzMnRJM3pIaXdST0lIeFROR1lGemVmNnBJZ2RIMURiMFFHRlhZVVpFY2VLWHpjVXY0bU5sZU56azFaOWpPbkswQQ?oc=5",
-    "aid": "ca5c4acb15",
-    "titel": "3. Liga: Nach Mota-Trennung: Waldhof-Trendwende unter Asif Saric?",
-    "quelle": "sportschau.de",
-    "beschr": " 3. Liga: Nach Mota-Trennung: Waldhof-Trendwende unter Asif Saric? &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-11T13:23"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "4117390aba",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf",
-   "RW Essen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fortuna Düsseldorf: Rekord gegen RWE? So viele Karten wurden bisher verkauft",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd1NhZjJISHpIcl90YTM4VzZUUV91a0dZdDR4SE0wbndudkU0SGNWekNncG5RcDZVNVhUSE9Fck42ZGRCQ1hLam16enA5RzlkUEMyTUVvaWc1LW51YVFhVTMyQ0xYaGxmZ0xURmxITW1MZWtHeFdySVBaMzhyY1RCOWVybXlBbEJRTkd1SGczZXBHb2Y3RXYyQ203Vm5KZ2xQMUJYV1lNZzNYN3ZfOHdlZ3J0SVRyYi1PZWVseGlJdDlNaU0?oc=5",
-    "aid": "a30feea401",
-    "titel": "Fortuna Düsseldorf: Rekord gegen RWE? So viele Karten wurden bisher verkauft",
-    "quelle": "RevierSport online",
-    "beschr": " Fortuna Düsseldorf: Rekord gegen RWE? So viele Karten wurden bisher verkauft &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-12-11T11:09"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "7ebcd6b1c9",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Arbeitssieg gegen Düsseldorf: Köln festigt Tabellenführung",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGNoM1Y3LUlFemVQM2sxME1vSDNjTGI3eUQxUWpfcGwzbWI0dmtsanlSZkFnbWRTanY5SVFJNjJaRHQ2Y0ZLRnN6UjVBdC1QY3JCM1g0VUVRSk1oYV80OW9fbnoxUkpnSWI1OTlVZDRUVkgwSTJKc2MxUG50dlYzZnR0ZmlKMGp3RUszUkJ6R2k4U0lMSWlxYW1LT0dRcmtnb1NjVGRVMGpGLUVjSGNtaw?oc=5",
-    "aid": "d476628c60",
-    "titel": "Arbeitssieg gegen Düsseldorf: Köln festigt Tabellenführung",
-    "quelle": "SPORT1",
-    "beschr": " Arbeitssieg gegen Düsseldorf: Köln festigt Tabellenführung &nbsp;&nbsp; SPORT1 ",
-    "zeit": "2026-12-11T20:50"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "a687cf5b17",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebten Ligasieg in Serie",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaEk4bGJPOGVIUy11dUFONzh4U3c5STRvSW8xWkFIUG5RWWhuSHNrX204M1dMakFKSkRzWmh1R2RMQzljQWJsZEVIVnhWZEVGOGZwQjVMcFNQSWthbFdka19DNGQzOGhRMmF6VFh4dkgtRndvRk1WR2tyZlRsWXBzeQ?oc=5",
-    "aid": "77434b4b6e",
-    "titel": "Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebten Ligasieg in Serie",
-    "quelle": "Kicker",
-    "beschr": " Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebten Ligasieg in Serie &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-11T18:21"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "4f5bfa5807",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster",
-   "Meppen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Preußen Münster gegen Meppen live: TV-Sender und Livestream in der 3. Liga",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVjMza1dmaEZJVlFaRUhRNXRNcWRGUVhGV2wxU2dJZ0JKQTVZNkFsV1hlQmY2X0NvVTNCU1M5cjN0RGhlRVNnREh1dFZaMTRvbkNoVVJldVZKaVF3eG9ZdEx6UkdKSkRqZVhaTFFYZ2ZXbXRrQTJBOHowT3JZeEpobnNNbUMwMHlzT3NlUmttdEFnMVVBeWFEQjJjZjdxTVctTWl4UEVwU0Qxa3BsUEh6ZjN6TGRyWWk2MGtLNUh0ZlUzdDJhU3VDZU5TNldKVC14YURjQ3JKQXZiZEY5UmktNzI2dXNjZTVCLWFpZGlKQUNJQVM5?oc=5",
-    "aid": "21c1d902f9",
-    "titel": "Preußen Münster gegen Meppen live: TV-Sender und Livestream in der 3. Liga",
-    "quelle": "SPOX",
-    "beschr": " Preußen Münster gegen Meppen live: TV-Sender und Livestream in der 3. Liga &nbsp;&nbsp; SPOX ",
-    "zeit": "2026-12-11T20:01"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "2cd4ad07f8",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Finanznot in der 3. Liga: Havelse fehlen 250.000 Euro",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDRubnhya1FhODNvaFpFV0picWp3MF9vYzh0YkxNUGVpZF9FSXhpRG9XeV9KR0ZuX2phZjZKNDh0d2FVTTlaa0ZzS1BYcHJUaFN4M3JCZU1tbVk4cVMyWm1BZmY3REIzMzhmWU41UVhlUG13bVJMSm5EZHBYV0tqcXJQdHl0Mkc5WXRwM09wR3NPQ1BjRkUwVWZxRTVpVUhadHNsQzFCM1VoWkpXTzRCRUZWRDJYWVVwZGVEVC1lRXNaeFRDNDA1WUYyLVhjZVNtUWJrcE94Vldpb0Ra?oc=5",
-    "aid": "530b2a9d42",
-    "titel": "Finanznot in der 3. Liga: Havelse fehlen 250.000 Euro",
-    "quelle": "n-tv.de",
-    "beschr": " Finanznot in der 3. Liga: Havelse fehlen 250.000 Euro &nbsp;&nbsp; n-tv.de ",
-    "zeit": "2026-12-11T15:49"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "f68d29fe9f",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Viktoria Köln legt vor: Druck auf RWE und MSV steigt vor dem Derby",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLVdSQjFxMks2bHM1a1ZFVFpYM2tDV25XV1lSQnhzaVVyaWY1YXBfZXdYa2V6a21oNmxNTkllU0lpcUJhTzNxUGZKUHFBcmVTT0kyTEJaT3RHVm1wUGFXcXYzUjVkLU5oUXpWTk9FektncnVXVVJiMTh2Y2s4UmJUeWRjRUl0T0d2MF94bFBhTFBXT3FDWXA4TFN2SElZY1lDTnRWOHNWbVFlZTA5MVBMY19MTnY0M3JLdVBWaFVBbkduYlNrZl9obw?oc=5",
-    "aid": "15f4e3be73",
-    "titel": "Viktoria Köln legt vor: Druck auf RWE und MSV steigt vor dem Derby",
-    "quelle": "WAZ",
-    "beschr": " Viktoria Köln legt vor: Druck auf RWE und MSV steigt vor dem Derby &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-11T21:32"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   },
-   {
-    "id": "018ee25ec4",
-    "titel": "Würzburg fordert Tabellenführer Viktoria Köln heraus",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg empfängt am Samstag Tabellenführer Viktoria Köln, der fünf Siege in Serie vorweist. Die Kickers stehen mit 17 Punkten auf Rang 15 und gewannen zuletzt 3:2 gegen Düsseldorf."
-   },
-   {
-    "id": "3440d28ba0",
-    "titel": "Mittelrheinpokal: Viktoria Köln trifft im Viertelfinale auf Dynamo Erkelenz",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Viktoria Köln trifft im Viertelfinale des Mittelrheinpokals auf den Bezirksliga-Aufsteiger Dynamo Erkelenz. Gespielt wird vom 16. bis 18. Februar, möglicherweise in Beeck."
-   }
-  ]
- },
- {
-  "id": "9bd1f7dbc2",
-  "schluessel": "saarbrucken|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken",
-   "Würzburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Saarbrücken gegen Würzburger Kickers live: TV-Sender, Live-Stream und Anstoßzeit",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPM1IyMkR1ZDlVNzRvZGVmY3JNSFZDVDJwZGJ2S1lORW5tSC1qWTFRc01WSDN5OWl1Qml2NzlOMlhDVjZIQmhQdDRfU1BQM0lYY1pRM3d2UkdjYi1XVDBSS1NvRUVJa3VZWlRzc3JkaFBPSmVjNjd0OHlMUUthWU9GSGZEYW44WnFER3VlMmVUWjh4SnlubkZxWFMzcnVjUzdQcmNUYVlxeng5WUVoaTJaWVAzc21QRlE4ZWphbkUwdHRQTlVsTXNWUFB5X0htVm1NRDhWV0ZZZENhdFEwV0hNeDNITFhrZ29CYnQ4YlpvRFc5a2FQTFNYV2E3aGVocnM?oc=5",
-    "aid": "6faa267fc8",
-    "titel": "Saarbrücken gegen Würzburger Kickers live: TV-Sender, Live-Stream und Anstoßzeit",
-    "quelle": "SPOX",
-    "beschr": " Saarbrücken gegen Würzburger Kickers live: TV-Sender, Live-Stream und Anstoßzeit &nbsp;&nbsp; SPOX ",
-    "zeit": "2026-12-11T20:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "b96ef2d0e7",
-    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
-   },
-   {
-    "id": "b55bbd6917",
-    "titel": "Saarlandpokal: Jägersburg gegen Saarbrücken erneut abgesagt",
-    "datum": "01.12.",
-    "stufe": "sonstiges",
-    "summary": "Das Saarlandpokalspiel des 1. FC Saarbrücken beim FSV Jägersburg am 2. Dezember wurde wegen eines unbespielbaren Platzes erneut abgesetzt. Ein neuer Termin steht nicht fest."
-   }
-  ]
- },
- {
-  "id": "1182e98534",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "3. Liga: Finanznot beim TSV Havelse - Gesamter Verein in Gefahr",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZXlybnVaUWw1bjg3ZnlhRC1PcnJ3X011NzZmdVRibGljSjlZRDRDckVyN1JqQjBMWUJRQ29ma2ZtcUpILVhqZjRhem9OY3JZSDljNU04blN1LUFpTWR4akZmYnFxTXhhNThTT3hqWGJDSkl0TGdQS1IzRW5QR0JWSVVETUFYMTUzMEdyeUswMVlOUlRSMi12LQ?oc=5",
-    "aid": "c6ebe864c3",
-    "titel": "3. Liga: Finanznot beim TSV Havelse - Gesamter Verein in Gefahr",
-    "quelle": "FuPa ⚽️",
-    "beschr": " 3. Liga: Finanznot beim TSV Havelse - Gesamter Verein in Gefahr &nbsp;&nbsp; FuPa ⚽️ ",
-    "zeit": "2026-12-09T16:20"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "0393626638",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim",
-   "Regensburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Waldhof Mannheim gegen Jahn Regensburg: TV-Sender, Livestream und Anstoßzeit",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNXzAzeEVoN2RGXzFTRzd2b0xOckx0MW50RDJNS0RjNFZ3SnZER2VuRTNSc2YxdC1wSW1CSGlOS2Rsa0c0cUg2M2NQN2VJazNEalB2THptaW1uaWFGX1VyaVdjd0UzWWlWZ3hSTFBOUk1WVXlfT3NwdTdIZFZHWXFya3dlV0d3VTF4OHlwTHNJSGh3S21IVDZZSnZYM3dLSmd6WThrX0sxdFlMVktTdFZBQnJTZDg0NXFLbk9QRUdvSEI3WFNVM3FBZm14SUF1S001bFVtb3pCdUcwREQ2bUs3SUlHbnNUSnpCUnJVcUdlSzU5UHNyazJB?oc=5",
-    "aid": "04b38feb6c",
-    "titel": "Waldhof Mannheim gegen Jahn Regensburg: TV-Sender, Livestream und Anstoßzeit",
-    "quelle": "SPOX",
-    "beschr": " Waldhof Mannheim gegen Jahn Regensburg: TV-Sender, Livestream und Anstoßzeit &nbsp;&nbsp; SPOX ",
-    "zeit": "2026-12-11T14:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "5f15533f09",
-    "titel": "Mannheim will gegen Regensburg den Abwärtstrend stoppen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Der SV Waldhof Mannheim will gegen den SSV Jahn Regensburg nach drei Spielen ohne Sieg die Wende schaffen. Beide Teams liegen in der Tabelle nur zwei Punkte auseinander."
-   }
-  ]
- },
- {
-  "id": "cca6855ba1",
-  "schluessel": "wiesbaden|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wiesbaden",
-  "klubs": [
-   "Wiesbaden",
-   "Stuttgart II"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Wehen Wiesbaden vs. VfB Stuttgart II heute live sehen: Wer zeigt / überträgt im TV und Livestream?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQlczbXpEMTczMEk0WEFkQ2JubFZFUGwzZDhtZEVTRWZ1VUpuMjBEbl9PS2xSQ0ZpaHN0ajZ5SjNtTldxNzlXSFVLb3ZEOVNwMGgxbnkwcXRabUZkZU9OOEVpdW1YVDB6dktJREVIMWY0Zmg0RTJKQVByZG1KUnBkWmRfVEUtSVJhTkpOWTJILTlWQVRwM0k3N01IbmVZbUhaUlpQWG9fYUhPUy12cGUxMUFWYThDa2xzakZESkFSSGZHNDh2eXdnQUFDZGxkQ3pQX1UxWEJOOGFqM1VNNUtxT2ZzWXdJV2c3cnNoeVFydzFYOFpNVGY5MUtn?oc=5",
-    "aid": "dbae454043",
-    "titel": "Wehen Wiesbaden vs. VfB Stuttgart II heute live sehen: Wer zeigt / überträgt im TV und Livestream?",
-    "quelle": "SPOX",
-    "beschr": " Wehen Wiesbaden vs. VfB Stuttgart II heute live sehen: Wer zeigt / überträgt im TV und Livestream? &nbsp;&nbsp; SPOX ",
-    "zeit": "2026-12-11T14:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "04eb2f6c21",
-    "titel": "Wehen Wiesbaden will gegen Stuttgart II den Abwärtstrend stoppen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Wehen Wiesbaden empfängt Stuttgart II und will nach drei Spielen ohne Sieg den Abwärtstrend stoppen. Beide Teams liegen in der Tabelle nur einen Punkt auseinander und haben je sechs Siege."
-   }
-  ]
- },
- {
-  "id": "05ddb677c2",
-  "schluessel": "ingolstadt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Ingolstadt",
-  "klubs": [
-   "Ingolstadt",
-   "Fortuna Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Ingolstadt gegen Fortuna Köln live: TV-Sender und Livestream in der 3. Liga",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdy1aeW4tQ3ZWUzVWZEVSMmxZbGI3MmdReWxuS2dSb3NZUHNPeFRqNHg0bW81RlgzRlFiV1d0YTZEUmxJOHlMeXk5RWxMWE5MY0tvb1FjMndCU05RMzlPNkhycFdnaDB4NFhETzRhZWJqdHFRQnZreW1XUGwwZjVjejdCZjljWnFhTExFdE9fSUdpVTFUaUM3VTl1TTZnbVpOandjNnpkdkRUTFA4cUlza3MxWHpmOEY1aHpYTGxSbzlmRlJTNVZkR2JadF96cEhkU1BWRHUyeUxReXZ6ZDg4Q29rRHlOMmhPZ1JwYTI5cw?oc=5",
-    "aid": "b528bbad70",
-    "titel": "Ingolstadt gegen Fortuna Köln live: TV-Sender und Livestream in der 3. Liga",
-    "quelle": "SPOX",
-    "beschr": " Ingolstadt gegen Fortuna Köln live: TV-Sender und Livestream in der 3. Liga &nbsp;&nbsp; SPOX ",
-    "zeit": "2026-12-11T11:39"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "4a1596c701",
-    "titel": "Fortuna Köln will bei Ingolstadt die Wende schaffen",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Fortuna Köln tritt als Tabellen-19. mit dem schwächsten Angriff der Liga beim FC Ingolstadt an. Beide Teams holten aus den letzten fünf Spielen nur einen Sieg."
-   },
-   {
-    "id": "3f86d46525",
-    "titel": "Verl will gegen Ingolstadt die Sieglosserie beenden",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Der SC Verl, Tabellen-18. mit 13 Punkten, trifft auf den zehntplatzierten FC Ingolstadt 04 und ist seit acht Spielen ohne Sieg. Ingolstadt geht als Favorit in die Partie."
-   }
-  ]
+  "archiv": [],
+  "versuche": 1
  },
  {
   "id": "60ae406974",
@@ -951,8 +149,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [
    {
@@ -962,143 +160,8 @@
     "stufe": "sonstiges",
     "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
    }
-  ]
- },
- {
-  "id": "b546112f9e",
-  "schluessel": "wurzburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Würzburg",
-  "klubs": [
-   "Würzburg",
-   "Saarbrücken"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fußball: Würzburger Kickers in Saarbrücken unter Druck",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2VQNEktZG5IZ2ZjLV9ZUVNYRUZfU3h3LVowWUx0Nm9FTmVKVXVOZDRVUWxyNG1FLWhkV3JUVV9tTnR1dnlGYVhkWWpyUnBMeFpvNU42M1o3bDNMdnM0LU5idTJ6LXI1cl81WVpiX2hkbm5RRXBJbS11X0J2b0d1WGhhbTdwTzdZQWlYeFFLdXl0NVM4?oc=5",
-    "aid": "dbd6b8f20c",
-    "titel": "Fußball: Würzburger Kickers in Saarbrücken unter Druck",
-    "quelle": "Radio Gong Würzburg",
-    "beschr": " Fußball: Würzburger Kickers in Saarbrücken unter Druck &nbsp;&nbsp; Radio Gong Würzburg ",
-    "zeit": "2026-12-11T16:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "b96ef2d0e7",
-    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
-   }
-  ]
- },
- {
-  "id": "310048880b",
-  "schluessel": "saarbrucken|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Echtes Saarlandgefühl“: Monopoly Saarbrücken: Diese Straßen haben es auf das Spielbrett geschafft",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdzZTQklYaUxha2xrQVIwQ29mcEpmeFVtTHg4M3pqSzFMakt6Uk5IYWFmN3lycjUwdm1lU0xSaWR6SWg1bGstVmhzZDhPZHRiZ3hxZnVZZXpoNFM3S2F5aUh3RW5JTWlmTXFwSmVfWGJvc3FmZVhLZE1hdF8tdUl3VnZpZHVpRlBLZXVBRTBGVzI5aDBmTW45Z19BUzdkMDJTSEpJMW1zT0V3eHQzZ01ucTBNTFlOSEJsSWR2X19aeUYxcWFXU25RSnNwZw?oc=5",
-    "aid": "d40f4711e5",
-    "titel": "„Echtes Saarlandgefühl“: Monopoly Saarbrücken: Diese Straßen haben es auf das Spielbrett geschafft",
-    "quelle": "Saarbrücker Zeitung",
-    "beschr": " „Echtes Saarlandgefühl“: Monopoly Saarbrücken: Diese Straßen haben es auf das Spielbrett geschafft &nbsp;&nbsp; Saarbrücker Zeitung ",
-    "zeit": "2026-12-11T17:13"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "763c305431",
-  "schluessel": "saarbrucken|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Zollamt Saarbrücken geschlossen: Post- und Kfz-Service fällt aus",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa3paOUs4Q1lPRzFtSEFjajltZ01XZ3FPUWhQWjJRSXJmN3EzUTZJamU0QnRNa0lJVzVOd1RsSkhrZWlkeTU1VFZ2Sl83ekozcnZ1ME5TaEdTSUY2RXVrX1RwdTh5TWRkZGRLcVVybVZITFp1TGViaHVUNWk3Tk05UkQwUEZiVHRsOFY4V3M2V05Wbnl4QnFkOG00dlEwYnNIUUJIY2dTUEsxWnRBWDhBUy1XYThWRzFTaWo5RGlua2xqRWpKdHM4VQ?oc=5",
-    "aid": "da53967604",
-    "titel": "Zollamt Saarbrücken geschlossen: Post- und Kfz-Service fällt aus",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " Zollamt Saarbrücken geschlossen: Post- und Kfz-Service fällt aus &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-12-11T10:21"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "ff7a5c39f4",
-    "titel": "Saarbrücken: Sontheimer in Hoffenheim aus disziplinarischen Gründen draußen",
-    "datum": "05.12.",
-    "stufe": "ausfall",
-    "summary": "Saarbrücken fehlt bei Hoffenheim II Mittelfeldspieler Patrick Sontheimer wegen einer Suspendierung aus disziplinarischen Gründen. Daniel Gleiber soll ihn ersetzen, Neuzugang Noël Atom ist noch nicht spielberechtigt."
-   },
-   {
-    "id": "bd533b8226",
-    "titel": "Saarbrücken gegen Aachen ohne Rizzuto: Wer spielt hinten rechts?",
-    "datum": "28.11.",
-    "stufe": "ausfall",
-    "summary": "Saarbrücken muss gegen Aachen auf Calogero Rizzuto verzichten, der mit einem Muskelfaserriss ausfällt. Trainer Argirios Giannikis hat mehrere Optionen für die Position hinten rechts."
-   }
-  ]
- },
- {
-  "id": "2bf51bbb29",
-  "schluessel": "verl|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Verl",
-  "klubs": [
-   "Verl"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "SC Verl: Sieben Stunden Fahrt für 90 Minuten Fußball",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkNpZ3hUZ0phd21aLWJFMmtTcHZEX09qOVhXSVZKbVAyVlNzdEE1TEpMVi1vdGZWeDNtdWxMNFJaNHp6Rkw2T0ktcTVPN3JfcGxuVW80OEVCZmZYeGRGdkNFcU5NMjl0cXkteGV0cVI5M3JoUG94ZG9EVmI4ZlRZbVVReExpa0x5U1RjZUVQbUtzcXYyalBiNFFibkU4UFlzOGh4bUd0Q0o5OXN4LVFKa21GbEtEazk2MHB0bjBPQjk1Z1g0?oc=5",
-    "aid": "2ff262c7a5",
-    "titel": "SC Verl: Sieben Stunden Fahrt für 90 Minuten Fußball",
-    "quelle": "Die Glocke",
-    "beschr": " SC Verl: Sieben Stunden Fahrt für 90 Minuten Fußball &nbsp;&nbsp; Die Glocke ",
-    "zeit": "2026-12-11T19:00"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
+  "versuche": 1
  },
  {
   "id": "6a415e2bdb",
@@ -1123,8 +186,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [
    {
@@ -1134,507 +197,8 @@
     "stufe": "sonstiges",
     "summary": "Alemannia Aachen reist mit drei Siegen in Serie und 29 Punkten zur SG Sonnenhof Großaspach. Die Gastgeber stehen mit 15 Punkten auf Rang 18."
    }
-  ]
- },
- {
-  "id": "3752e8b98d",
-  "schluessel": "ingolstadt|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Ingolstadt",
-  "klubs": [
-   "Ingolstadt"
   ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Drei Spiele Sperre: Lukas Fröde fehlt Ingolstadt bis ins neue Jahr",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbE91b1ZPdHYzVGhvUlktaHNnMmRvNERjbE4xS2RhLVNuTG05SEdZTURhNGsydDRxT01QRzR5cG8tWThlV1c2YkdCRXlseVBfWHcwUGxseWRMNW1pc0ROVmZ1dkltUU83SXNSc3VnRENhaXV4cjRSUjVIV2d4MlM1YVBrWG5pZ9IBiwFBVV95cUxOdjJoZkE3SkJfZ3pwSmI3SHRpNWFFaVZzN2hpU0p1eGJra29EN21Eb3ZvWUxtS19sLVNQcUFIb21OazRKTnJXakM3TnZCVEM4UVJJX0lNelo0LUY3TUlVbF92NFhEU2g3cVJEUVdRQTBJejZwX0RKdUNpUFRHenlEaV9MbWhoNUdxelRz?oc=5",
-    "aid": "8ff0c04fc4",
-    "titel": "Drei Spiele Sperre: Lukas Fröde fehlt Ingolstadt bis ins neue Jahr",
-    "quelle": "Liga 3 News",
-    "beschr": " Drei Spiele Sperre: Lukas Fröde fehlt Ingolstadt bis ins neue Jahr &nbsp;&nbsp; Liga 3 News ",
-    "zeit": "2026-12-11T11:03"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "4d9b7dab3e",
-    "titel": "FC Ingolstadt: Carlsen fällt vor Derby gegen Regensburg monatelang aus",
-    "datum": "27.11.",
-    "stufe": "ausfall",
-    "summary": "Ingolstadts Fredrik Carlsen fällt mit einer Knieverletzung sehr wahrscheinlich bis ins neue Jahr aus. Das Kreuzband ist laut Trainer Achim Beierlorzer nicht strukturell beschädigt."
-   }
-  ]
- },
- {
-  "id": "4cb4f8075d",
-  "schluessel": "grossaspach|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Großaspach",
-  "klubs": [
-   "Großaspach",
-   "Aachen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "SG Sonnenhof Großaspach - Alemannia Aachen im Live-Stream und TV: Kellerkind Aspach am 17. Spieltag gegen die Alemannia",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTlBDVG9JTW8xNGt5TTJSdGFWWTB1VzQxazdlamg0RV9IR2VWcmNRWEF5eUxsRnpuQWVBYlAyWUtocXROQS1FTFppUUdMblVFYVFITVJpZnZtSDlTcXJxM1hrOTBfQ0N1UWU5ampqYTNpNjVhZ3djZU5mdmttT1BiM0EzUGZiTk9FX3dOSUwzbTVocDhpTTd6NVg2UmJPdHh5eThCUlJCZkF5WFZLbWFpTmRxMU9XblBPQ2IwbU42UEVodWxVMjM2Z1Fka1BWdU1LRnpFQ0hHX1Q0WFYyM3FUT1drTkFPYjA5MVJDeFBIclNGdERhenBVd3MxOUU?oc=5",
-    "aid": "03e5bcd735",
-    "titel": "SG Sonnenhof Großaspach - Alemannia Aachen im Live-Stream und TV: Kellerkind Aspach am 17. Spieltag gegen die Alemannia",
-    "quelle": "News.de",
-    "beschr": " SG Sonnenhof Großaspach - Alemannia Aachen im Live-Stream und TV: Kellerkind Aspach am 17. Spieltag gegen die Alemannia &nbsp;&nbsp; News.de ",
-    "zeit": "2026-12-12T00:26"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "53e624267b",
-    "titel": "Aachen will bei Großaspach die Serie von drei Siegen ausbauen",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Alemannia Aachen reist mit drei Siegen in Serie und 29 Punkten zur SG Sonnenhof Großaspach. Die Gastgeber stehen mit 15 Punkten auf Rang 18."
-   }
-  ]
- },
- {
-  "id": "fb166058c3",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf",
-   "Viktoria Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fortuna Düsseldorf sorgt für größte Gästekulisse bei Viktoria Köln",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRJUHFRQjNvRXlfV293d3VpdXd6Um9FQ1ZjUE5WNmhkMXZuMmpOeW5oRnU3VlltOEE5LTNzcDcwLVlkYndCRXZqcWc1cy1GQlRKbnVsaWYwZDRNMWVIUU9vYmFUeWVEV3FKMHhTNEoxZVhzZWI5RDYtN2hYemNQX1VyNjMtTzJYOEd3c3RqeDRTYmdaaUxJei15RUU1TkJNekE?oc=5",
-    "aid": "1eb490aecc",
-    "titel": "Fortuna Düsseldorf sorgt für größte Gästekulisse bei Viktoria Köln",
-    "quelle": "Die falsche 9",
-    "beschr": " Fortuna Düsseldorf sorgt für größte Gästekulisse bei Viktoria Köln &nbsp;&nbsp; Die falsche 9 ",
-    "zeit": "2026-12-11T12:26"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "39e5f51d19",
-  "schluessel": "ingolstadt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Ingolstadt",
-  "klubs": [
-   "Ingolstadt",
-   "Fortuna Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "FC Ingolstadt 04 - SC Fortuna Köln im Live-Stream und TV: Köln steht am 17. Spieltag gegen die Ingolstädter ein schwerer Brocken bevor",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV1FiUF9yZVdSUXYwSGlyYi1oTGxVb21ud0RvcC13NXhIa2VHREowdHBxMTF6WVNPU2pGdDdzWmdUUVk1RDY0U0g2TFVPMW4ycXVGYW5MNVg0Yk9MWEtiTUxpb0xCU3R6NjVsZG9JMWQ5dDZxa0hQSVd6X1Nuc0ZDVi1ZWktNdEhkalVRUi1KenhwZkxWMndjY081X3VSdndiR1NQNGFnRUNHMVdjdjdicFAzc2tmZTFBbjlFM0M3M2MtQlg2Nm96U2U4SmtiZEkyQ05fcGJudlNZbGRXZDFpSi03dldjWF85NmtCbUpmcDJsZw?oc=5",
-    "aid": "2f2aafca39",
-    "titel": "FC Ingolstadt 04 - SC Fortuna Köln im Live-Stream und TV: Köln steht am 17. Spieltag gegen die Ingolstädter ein schwerer Brocken bevor",
-    "quelle": "News.de",
-    "beschr": " FC Ingolstadt 04 - SC Fortuna Köln im Live-Stream und TV: Köln steht am 17. Spieltag gegen die Ingolstädter ein schwerer Brocken bevor &nbsp;&nbsp; News.de ",
-    "zeit": "2026-12-11T21:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "7cc497718c",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock",
-   "Verl"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "F.C. Hansa Rostock - SC Verl im Live-Stream und TV: Verl am 13.12.2026 mit schwerer Aufgabe gegen Hansa",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdmF0Ung4VEM1MFlBUjVPc2NxdEt0ZjFJdFZyNHpQaE5Zak1sUDhlTk13NWVlcXVDbDNpcDVBMWRZc0tfUjJMdUZYUEVJci05U2w3Y2JKYWtlTnRCU3ItLWhJMEtMTmFCcWlpdmkyNVNFTzFtLURta3JhZlJsVlBHczJwYXdiN1l0Y19oWUJLOVY4Nm5KNXpvZWoyMjhpaTJ4S0hMVjNKY0cyN281bzNVWGo4ZHB2R2ZLNy03SkRNdVBta2xVbXpRSUZPWXBWa2E4cmpvTUtjOTZiRVNyQmtJelJtaE5PT2c?oc=5",
-    "aid": "6a86069a33",
-    "titel": "F.C. Hansa Rostock - SC Verl im Live-Stream und TV: Verl am 13.12.2026 mit schwerer Aufgabe gegen Hansa",
-    "quelle": "News.de",
-    "beschr": " F.C. Hansa Rostock - SC Verl im Live-Stream und TV: Verl am 13.12.2026 mit schwerer Aufgabe gegen Hansa &nbsp;&nbsp; News.de ",
-    "zeit": "2026-12-12T00:31"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "5c09f4ba0c",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Düsseldorf immer tiefer im Keller: Harmlos-Fortuna bleibt auch in Köln ohne Tor",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMFV3RzRkQTI1LUFwNHdOcWhTMTBNSGMyWkhidFhSNWlHZGUxT3JuT081QjllV191TzlJXzRuM1ZES0ZnNmNBMDN5bzFUMmFvc3FHX1d6cnRuRS1DcUlmY3F0RGJ4SV8wSkh5T0dwUlI5R0xKWGs1SUJMeV91TzlJVGtZb0RoTWxzZ25IdTdUOHZ4bDVnMVIwX3R2RExNdHVoRV9pYlphR1duNFhMMnphcUZ3dldNemRNYXlXeEVWUWlDdHVyR1B6aUhR?oc=5",
-    "aid": "a9b81daf05",
-    "titel": "Düsseldorf immer tiefer im Keller: Harmlos-Fortuna bleibt auch in Köln ohne Tor",
-    "quelle": "Express",
-    "beschr": " Düsseldorf immer tiefer im Keller: Harmlos-Fortuna bleibt auch in Köln ohne Tor &nbsp;&nbsp; Express ",
-    "zeit": "2026-12-11T20:53"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   },
-   {
-    "id": "e7ce24980b",
-    "titel": "Fortuna: Neuer Aufsichtsrat muss über Winter-Budget entscheiden",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Der neue Fortuna-Aufsichtsrat um Frank Tschan muss entscheiden, ob im Winter investiert oder gespart wird. Das Transfer-Budget ist noch nicht konkretisiert, Manager Samir Arabi will den Kader verkleinern."
-   }
-  ]
- },
- {
-  "id": "795bb60166",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Torjäger Otto entscheidet die Partie: Nächster Rückschlag für Langeneke – Fortuna unterliegt bei Viktoria Köln",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcXRyUk13Wi1zNEU3Q2JDclo5OUFPcGtBcHlqNEtHMWJIbDY4T3dORTUxQ2RBU290WlV1YTRfVHdpZWxlQm9jeVh2U1FYUFphZC1Ib2JyTi14RUMtQWl3Y0xJUmJDbjlibXVTRHd4cFgwYlFZTFZwVlo3REtDN1hmLVozdHlRbks4dzZhUzlqU1doUHFxTmdmYWtoVmtJSzltVVI5al9lMV9qcHJSaUthd1Bobk1OMFcwSVExbWZXS0k2bkFLNENZOEdCOUhqVEZjQlhN?oc=5",
-    "aid": "9d4b795a82",
-    "titel": "Torjäger Otto entscheidet die Partie: Nächster Rückschlag für Langeneke – Fortuna unterliegt bei Viktoria Köln",
-    "quelle": "RP Online",
-    "beschr": " Torjäger Otto entscheidet die Partie: Nächster Rückschlag für Langeneke – Fortuna unterliegt bei Viktoria Köln &nbsp;&nbsp; RP Online ",
-    "zeit": "2026-12-11T20:48"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "e90dd8da5f",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Krisenmodus bei Fortuna Düsseldorf",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Sm1iSUpOT3FOaWJNNFNaS0pNaWNIMHJKOVQtNnZZZzU2bTUyYV8tMVlBRjIzTEZ6aHVaZmktRlQ3U2ZKVVhseGh3TE45cmsxdkxQSm9EeWx3cXZ1M2NlZzB2eFVxLUJCR2I5NWtxQWx3OWZCQW5nRi1n?oc=5",
-    "aid": "8e684a0708",
-    "titel": "Krisenmodus bei Fortuna Düsseldorf",
-    "quelle": "WDR",
-    "beschr": " Krisenmodus bei Fortuna Düsseldorf &nbsp;&nbsp; WDR ",
-    "zeit": "2026-12-11T11:24"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "ad7e0c82d9",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Otto erzielt Tor des Tages: Auch Düsseldorf kann Viktoria nicht stoppen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVBxdm14NGxIY1UxQVdEaXRHVTZiRzBGaFZHeHMtTV9Va2k2a1NBNEs0MEIyVjZ5WHZ3cWJkdkhRaGh0UXhGWEk3YWlMTXhRRFI1bjFTUXZYTUlwMVhzRWtnQVctbW9HNWFuOGRSNTRmWmJpelJIWkU1WnFXSVc4SXpNWjlCWnV0N2RBNF9ZRm9KVXdfaGg3QUZtVkw?oc=5",
-    "aid": "2fe61f9a46",
-    "titel": "Otto erzielt Tor des Tages: Auch Düsseldorf kann Viktoria nicht stoppen",
-    "quelle": "sportschau.de",
-    "beschr": " Otto erzielt Tor des Tages: Auch Düsseldorf kann Viktoria nicht stoppen &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-11T21:33"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "b7a7310a66",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fortuna Düsseldorf II zu abgezockt und Pfosten: ETB steckt unten drin",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBudjlNamcyb3ltX3dzNXdKR3lNU0xBSFpqLVF1Z2JsZHF3cUZORTNGZ1VycHJ3WmxVSGh5VUNReWUtekpBX1I2OW1fMnVRNEdBZTJMRi0tc3dCbU51aktiZEFQZXkzWDhXVW5oWE8xUTNGdDdiRVZGcEZwdnFFX1VybV9USjg3ck5ySE9zODJaLVVTR2Z4ZmlETkp0dk9nU0U3U25NSHdDY1lmNUV1Qll5UUJ5OVA4Nmg1R0JsamN4LTd6clBB?oc=5",
-    "aid": "5bea8c0d44",
-    "titel": "Fortuna Düsseldorf II zu abgezockt und Pfosten: ETB steckt unten drin",
-    "quelle": "WAZ",
-    "beschr": " Fortuna Düsseldorf II zu abgezockt und Pfosten: ETB steckt unten drin &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-11T22:45"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "4452b440e3",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fortuna Düsseldorf: Einsatz gegen 500 Fans vor Derby beim 1. FC Köln: So entschied das Gericht",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdWhiX1NZbXJBNzFIYzNxSXFnNlp3RFZkOFFIMWJocTZhNDUtdUN0X0VndEpTNFhxdGRPNDV6THJVOVRvU0lJMUFuWHNmbGFlZllqb0tMdW1SX3Eyam9YRnVHWk93UTRBM1dyLVo5bTFtY09VOHFVWC1ueS01MHJlTFVZR1NtTWNXTVZYVUFGY25Wem11amdaSTFYM1Uydzd2WnR0WkM4Qi1aSlBGM2RYdWQ0U1JaeDc4ZEE5NEpWRllaemdDMzlKbmNRUzA4bExTQUNjdXZ3a3VEa2JzYnU5bElR?oc=5",
-    "aid": "4b034a038e",
-    "titel": "Fortuna Düsseldorf: Einsatz gegen 500 Fans vor Derby beim 1. FC Köln: So entschied das Gericht",
-    "quelle": "NRZ",
-    "beschr": " Fortuna Düsseldorf: Einsatz gegen 500 Fans vor Derby beim 1. FC Köln: So entschied das Gericht &nbsp;&nbsp; NRZ ",
-    "zeit": "2026-12-11T15:30"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "3330c2cbd9",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fortuna beim Primus: Auf Düsseldorf wartet in Köln ein hartes Stück Arbeit",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZE00ZkpGUXI0aFgzN0xGOWFRSWVIQ0lwVGxJVGxBWDBhcGo0Sm9vWlZFbzRpT0o0RGdycElWZEZ4VnI4NjV0U2lzMlZ3aHl0ZnlySG9IT1VfLUpzc05QUnA5LS1ObnZmTXV4VExadzVtNVZEX3NUUXBPT21FVmx2MXBoZ2xXd0VTRlJoMl9oRXl6X2ZnOHNNM2JCQ19XSmd4T05RVGdsMWJkM3Ft?oc=5",
-    "aid": "f0e1462e3c",
-    "titel": "Fortuna beim Primus: Auf Düsseldorf wartet in Köln ein hartes Stück Arbeit",
-    "quelle": "sportschau.de",
-    "beschr": " Fortuna beim Primus: Auf Düsseldorf wartet in Köln ein hartes Stück Arbeit &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-11T11:24"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   },
-   {
-    "id": "e7ce24980b",
-    "titel": "Fortuna: Neuer Aufsichtsrat muss über Winter-Budget entscheiden",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Der neue Fortuna-Aufsichtsrat um Frank Tschan muss entscheiden, ob im Winter investiert oder gespart wird. Das Transfer-Budget ist noch nicht konkretisiert, Manager Samir Arabi will den Kader verkleinern."
-   }
-  ]
- },
- {
-  "id": "3ffc450e11",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "FC Viktoria Köln vs. Fortuna Düsseldorf - Game Highlights",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGxGbzk3NW5EZnhjR2x2ZS1sX1piaFk3WkdpQ2VQcDNHTENzd1ZBbHlBZmRVVjlXdk1zSXNRQi1oTTVIT0MydXpMRmpZS1gtaE5JSmh6MURuT1FtZ20xOWg0ZHJrSk41OWN5UzRyRmtOUWFmOXNNcndlZzZpQ3hzM0ttOEh0OHFZRUVfTWk2Vy1VVF80WmRuNkZnMnVXWm8?oc=5",
-    "aid": "fe8b725bfb",
-    "titel": "FC Viktoria Köln vs. Fortuna Düsseldorf - Game Highlights",
-    "quelle": "OneFootball",
-    "beschr": " FC Viktoria Köln vs. Fortuna Düsseldorf - Game Highlights &nbsp;&nbsp; OneFootball ",
-    "zeit": "2026-12-11T21:27"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "589dd7df9d",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Viktoria Köln vs Fortuna Düsseldorf live – Übertragung im TV & Livestream kostenlos in HD (3. Liga) | All Football",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SSlMwT0p1ZXNVN1o2Mk9sQVh6eE5nQ1BwZGUwUUdwaTBIZHFsTmcxeHlvTXV4NllmRGxneXd4elBENDRwMFlJMW9lWGhFSVZk?oc=5",
-    "aid": "81c7a72c0d",
-    "titel": "Viktoria Köln vs Fortuna Düsseldorf live – Übertragung im TV & Livestream kostenlos in HD (3. Liga) | All Football",
-    "quelle": "懂球帝",
-    "beschr": " Viktoria Köln vs Fortuna Düsseldorf live – Übertragung im TV & Livestream kostenlos in HD (3. Liga) | All Football &nbsp;&nbsp; 懂球帝 ",
-    "zeit": "2026-12-11T19:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
+  "versuche": 1
  },
  {
   "id": "5e27029d55",
@@ -1659,336 +223,11 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "71c25c6a28",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rot-Weiss Essen: Es gibt noch Karten für den RWE-Kracher in Düsseldorf – so viele sind schon weg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNC1DcU5SdXRNSHM3ckVLTWd3V1Z0WVVlZVYwbHR3a09NX2p1aWlHY25xcnNoTGFfbE51NjJrR0k0VG1XX2RrcXRHaWw5djcxWWdSa1ZQa0k2SjI4WERiRmxyeUZLRnlBQ0VDMFA2NmJhMzBKNzNnZUxZYW1mc25qdU1BVkhCMDlKRGJPclpxZmZaNWJzVEpyaGVzN2ZlRkN4TEozYmVFOUxuenp0akJBYjV3cVRvT1RCR2h1Z1hCcTlldTdYdXFwem9XRTlIWkc5WDgxNXZuWkR5Zw?oc=5",
-    "aid": "6aa1df099b",
-    "titel": "Rot-Weiss Essen: Es gibt noch Karten für den RWE-Kracher in Düsseldorf – so viele sind schon weg",
-    "quelle": "WAZ",
-    "beschr": " Rot-Weiss Essen: Es gibt noch Karten für den RWE-Kracher in Düsseldorf – so viele sind schon weg &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-11T11:44"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "f9a35190af",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rot-Weiss Essen vor heißen Duellen gegen MSV Duisburg und Fortuna: AR-Boss richtet Appell an RWE-Ultras",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUmJTWjBHUHNuWS1ZdXVRR3J0UzdlOHp3bHBaYTI2VTRiZl9qbW5HdkVhTmpibUFwUGZaZXQtMXdyZVNJQUM2d3RGQ19Oa2R4Xzl5bU81OElVMEN1aVZPeWpyaUZBaE1XTEpNQXlrUU1iSFk0MVhTSUtjVFZzR0xfLU43cG9nel9TSTc3V2dCY0lUVjBTeHdxd1VtUzliY3ZzM01GNlJlMFljcnlORzV3SW8tU2Z4T21CbWU3RHVKc0cxYks1OG9TcTJmSWF1bVFNUmNzVnJHUDU?oc=5",
-    "aid": "215f3cdd61",
-    "titel": "Rot-Weiss Essen vor heißen Duellen gegen MSV Duisburg und Fortuna: AR-Boss richtet Appell an RWE-Ultras",
-    "quelle": "WAZ",
-    "beschr": " Rot-Weiss Essen vor heißen Duellen gegen MSV Duisburg und Fortuna: AR-Boss richtet Appell an RWE-Ultras &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-11T16:24"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "90d0911ea5",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Viktoria Köln - Fortuna Düsseldorf im Live-Stream und TV: Fortuna steht heute, 11.12.2026 gegen die Kölner von Viktoria eine Bewährungsprobe bevor",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdnI4N0NKWXgySzJPNzVIT2hodktCMWNzeXFDT1ByVWFXS0x0akJhU1g2a0g5TGlQRUxrRlhfOEVPai13dkVrM2JWSVl6SEpHekZ3UHYybWlzdV96MGZQNGlaWnhEUk9wcGVXcWVMNDZSTjhuUUNnUEtPZEdCNWV6SXJLQXJMeER0YlpZVGVJUm5ObGY3MmJJcTFyVHhmdUdKaENDbWxENnhIdlVobHpSaVg2eWh5bElleFJSM3NBZGllTXpDenZIZXFLT0FtNEtqS3NIVFA2T0ZmN0p3N1hNUV9KcG9jVU5kWndkQXFVUlJqdk9DcmlUd1pQWQ?oc=5",
-    "aid": "2fb2274a50",
-    "titel": "Viktoria Köln - Fortuna Düsseldorf im Live-Stream und TV: Fortuna steht heute, 11.12.2026 gegen die Kölner von Viktoria eine Bewährungsprobe bevor",
-    "quelle": "News.de",
-    "beschr": " Viktoria Köln - Fortuna Düsseldorf im Live-Stream und TV: Fortuna steht heute, 11.12.2026 gegen die Kölner von Viktoria eine Bewährungsprobe bevor &nbsp;&nbsp; News.de ",
-    "zeit": "2026-12-11T13:59"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   }
-  ]
- },
- {
-  "id": "ed3147ed96",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Viktoria Köln setzt Serie gegen Fortuna Düsseldorf fort",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMUxHYl9UT2pNWjhQZDNaQmhtVW9oeV83alg4blBSMlJHNEU3eVNJczVhNzl4UUdHWWtXeVpaeGJBNVNWSXRJcFNQcHoydlVZS205VVZsYjgzOHhMdF80Z2Q5YjIzSUx2dHF2djlYOTFCZ0NNM1ZmQVNhMlNSTnU0aThHdDl4YV9kVjY1NQ?oc=5",
-    "aid": "d9e60d8292",
-    "titel": "Viktoria Köln setzt Serie gegen Fortuna Düsseldorf fort",
-    "quelle": "www.lindweiler.de",
-    "beschr": " Viktoria Köln setzt Serie gegen Fortuna Düsseldorf fort &nbsp;&nbsp; www.lindweiler.de ",
-    "zeit": "2026-12-11T22:04"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   },
-   {
-    "id": "018ee25ec4",
-    "titel": "Würzburg fordert Tabellenführer Viktoria Köln heraus",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg empfängt am Samstag Tabellenführer Viktoria Köln, der fünf Siege in Serie vorweist. Die Kickers stehen mit 17 Punkten auf Rang 15 und gewannen zuletzt 3:2 gegen Düsseldorf."
-   },
-   {
-    "id": "3440d28ba0",
-    "titel": "Mittelrheinpokal: Viktoria Köln trifft im Viertelfinale auf Dynamo Erkelenz",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Viktoria Köln trifft im Viertelfinale des Mittelrheinpokals auf den Bezirksliga-Aufsteiger Dynamo Erkelenz. Gespielt wird vom 16. bis 18. Februar, möglicherweise in Beeck."
-   }
-  ]
- },
- {
-  "id": "44fba6ad2e",
-  "schluessel": "viktoria koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Viktoria Köln empfängt Fortuna Düsseldorf zum Spitzenspiel",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEXy1jYm1NTVFLMGVjN29maG01eEg3Njd5U3MyaUhKNk9scFdzUmFNSDYtX2xxUWVvWmlSX21vMXY2SDAxUkdCdUs5bG5zRFpCWjd0MVhZSTlINTQ5Q2tnU3hVNmV2dDdxWkpMOFNXbTdCR3N1RVVmRkhHelk?oc=5",
-    "aid": "c3fb4ce073",
-    "titel": "Viktoria Köln empfängt Fortuna Düsseldorf zum Spitzenspiel",
-    "quelle": "SuaraGarut.ID",
-    "beschr": " Viktoria Köln empfängt Fortuna Düsseldorf zum Spitzenspiel &nbsp;&nbsp; SuaraGarut.ID ",
-    "zeit": "2026-12-11T18:38"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
-   },
-   {
-    "id": "018ee25ec4",
-    "titel": "Würzburg fordert Tabellenführer Viktoria Köln heraus",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg empfängt am Samstag Tabellenführer Viktoria Köln, der fünf Siege in Serie vorweist. Die Kickers stehen mit 17 Punkten auf Rang 15 und gewannen zuletzt 3:2 gegen Düsseldorf."
-   },
-   {
-    "id": "3440d28ba0",
-    "titel": "Mittelrheinpokal: Viktoria Köln trifft im Viertelfinale auf Dynamo Erkelenz",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Viktoria Köln trifft im Viertelfinale des Mittelrheinpokals auf den Bezirksliga-Aufsteiger Dynamo Erkelenz. Gespielt wird vom 16. bis 18. Februar, möglicherweise in Beeck."
-   }
-  ]
- },
- {
-  "id": "2695899f6e",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "U23 VOR WICHTIGEM DUELL IN NEUSTRELITZ!",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lbHhvUGo5Z01RVkFIS1J1bU0tLWxhRGtGVXdSTVN4S2Q0RnJaZzRoa0d2b25Ma3pvS21IQVBiNWY2RHZiaXdkVWZJelRPeGk0WExLZm9rbXpMOWVOa21NckJac0wzTDM0VWpISkNlR2JWWmtXc1E?oc=5",
-    "aid": "9ad9929ef8",
-    "titel": "U23 VOR WICHTIGEM DUELL IN NEUSTRELITZ!",
-    "quelle": "F.C. Hansa Rostock",
-    "beschr": " U23 VOR WICHTIGEM DUELL IN NEUSTRELITZ! &nbsp;&nbsp; F.C. Hansa Rostock ",
-    "zeit": "2026-12-11T15:01"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "5aae00f52d",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse",
-   "Hoffenheim II"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "TSV Havelse gegen Hoffenheim II: TV-Sender, Live-Stream und Anstoßzeit",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWWI5NDR4TVQ0TS1iTDhRWEt3QU1lbF9pN0VJM0lfb2FxcDVlRGdoNWFnZ1cya1VBa3ZGenl0ZmRJQUFkNFRyWHNyMHRWUEdjeFptNWY4WTVDMVE4N1VPbUcxU3ZjQXJDWDZ6Vk5va2oxY1hOVWNhUEZKSDM4OG9MdkJaT1pQZk5VblpsUEhSZ2RVRWJqWVVjR2ItRmRRMHVQYWRwZEJLaFZBVTBPY2c3ZnNQQng1N19NV2NaaWstcllGbFNCNkFkM2JJMHNHOC13MWZNRkhaeEtCcmdyczhJODZCYjAtVTdxX1dJaWJ3?oc=5",
-    "aid": "d1018a1ae5",
-    "titel": "TSV Havelse gegen Hoffenheim II: TV-Sender, Live-Stream und Anstoßzeit",
-    "quelle": "SPOX",
-    "beschr": " TSV Havelse gegen Hoffenheim II: TV-Sender, Live-Stream und Anstoßzeit &nbsp;&nbsp; SPOX ",
-    "zeit": "2026-12-11T14:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "4bfeb3010e",
-    "titel": "Havelse gegen Hoffenheim II: Schlusslicht sucht Erfolgserlebnis",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Havelse trifft am Samstag als Tabellenletzter mit zehn Punkten auf Hoffenheim II. Der TSV verlor die letzten vier Spiele, die TSG hat 25 Punkte."
-   },
-   {
-    "id": "aec2249db6",
-    "titel": "Aachen gegen Havelse: Sonntagabendspiel nur bei MagentaSport live",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Aachen empfängt am Sonntag um 19:30 Uhr Schlusslicht Havelse und zeigt sich nach zwei Siegen in Serie in guter Form. Das Spiel läuft nur bei MagentaSport."
-   }
-  ]
- },
- {
-  "id": "7f0ad54c2b",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Verkehrsunfall in Kösterbeck bei Rostock – Autoinsassin ins Krankenhaus",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWExxWHhBRVdmTGVjb1J4cTFCbkI3UExwNzV0TVZHYkcxdnJVbXg0aGZoNG5TZXNNZEtocEs5NkJUYTZkUDctWE9hM0wzdzRwRzBEd2ViLW1xRFBCTmhIcVBKcTJUZmwzZTVYVURsV2VaSHR3blhhX2o3VjR1alo3c1JIOFBnd1RvQ0RkMjBIMV9Nd0VWMmJ2V2xJTlNrdmRpN0JRci1Jc1E4V2NTM0xBVDJxUFlzV2g3QnN5TlVhdnoxd21Ic3hLaEF3NmVFdEFIbW1iNGdPLVB4aUtSdE45TmtR0gH-AUFVX3lxTFBveUdsSjV2T1NxVXAzdWo2MmJVOGgzV0k3YjJEVEFQYlpyNGp5TFJSS04zUWhQczRCd0d6aFFLQTJ3SFF1dDJEckkwVEpfS2oxdHBMcWN1OFF4MWdUbVlXbEVRb3FEYzBfbWNyNFdqM0IycUZFc295X1BqaDBPMmtBTWRnanRYdGV6bjMyYjNDYmwtSnZsdEFiRVBNWDQwNEF0SllQU1hBSVRGNV9hYUFzUFFMQkhTaG5haW8xT1hyXzVmd2FrX25rUVRVSndKR1MxNFRYM2pvREJvTEU4QVpyc0xzQjQyYmw0UllwNkFVemtRMndTandHbjhyUld3?oc=5",
-    "aid": "7c50d3f809",
-    "titel": "Verkehrsunfall in Kösterbeck bei Rostock – Autoinsassin ins Krankenhaus",
-    "quelle": "Ostsee Zeitung",
-    "beschr": " Verkehrsunfall in Kösterbeck bei Rostock – Autoinsassin ins Krankenhaus &nbsp;&nbsp; Ostsee Zeitung ",
-    "zeit": "2026-12-11T17:52"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "9e117209ab",
-  "schluessel": "regensburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Regensburg",
-  "klubs": [
-   "Regensburg",
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Der SSV Jahn vor Waldhof noch etwas unter Schock",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSngzV3NCWm90bGJaX1hFakhVZm0xQllqSE9iek1BeHh0YXZGSFB3X2ZfbmhyZFlSRGNXY0c3dC1WaDJpRElqYjhBSGN0OGtrQ0lwZ1BObERiUmpEUEdjWVJ1andQenNpUDVqWTctZWd6bVQ2Wkh6c0ZLNWxCWW5hYV9oZWpMSllqankzWFliWDA?oc=5",
-    "aid": "e8685ad20b",
-    "titel": "Der SSV Jahn vor Waldhof noch etwas unter Schock",
-    "quelle": "Onetz",
-    "beschr": " Der SSV Jahn vor Waldhof noch etwas unter Schock &nbsp;&nbsp; Onetz ",
-    "zeit": "2026-12-11T12:34"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
+  "archiv": [],
+  "versuche": 1
  },
  {
   "id": "3344cf84c1",
@@ -2014,38 +253,11 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "bc0d2ef870",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "SV Waldhof Mannheim vor letztem Heimspiel des Jahres",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTdJcTNIVEJjZzJtOXVVWHJoYU9YUFV3S043QldDVnZ1VEk3Z1hmWVFWQWtKMTVQU3ppQ2Fqa01Wc1p6aWhzTGRUV3YzdE55ajFpcmhCMFEyQjdULVdrYnpiSHQ0akRCZVROV2tIRVQySUNyb083dlp5SkZCN2xsejVoVk5SUm42bFVzUk40eHI0blBHTWsycFh1dDVqX1NCdHRzOXA2ZzUybl91d0cxRFNfYw?oc=5",
-    "aid": "6ec9064660",
-    "titel": "SV Waldhof Mannheim vor letztem Heimspiel des Jahres",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " SV Waldhof Mannheim vor letztem Heimspiel des Jahres &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-12-11T16:14"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
+  "archiv": [],
+  "versuche": 1
  },
  {
   "id": "06bae5f90a",
@@ -2070,8 +282,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [
    {
@@ -2081,167 +293,8 @@
     "stufe": "sonstiges",
     "summary": "Der SV Waldhof Mannheim gastiert um 19 Uhr beim Tabellenzweiten MSV Duisburg, der seit Januar 2025 zu Hause ligaungeschlagen ist. Mannheim ist seit zwei Spielen sieglos und will wieder punkten."
    }
-  ]
- },
- {
-  "id": "fcadff77f8",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster",
-   "Meppen"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Vorschau: Preußen Münster gegen SV Meppen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWNwVk03N0l1b1F5dGY3TmFILWNCb2c5VlFybjUtamc1eUhSNG5xWnNWelhPWVluOUVkSURLbUFNVmxDSjRBY2t3Ykp5eUMzWEo4VVdqdTVqNDBKQlZqdzdBSWpVRlpkMkgyRkxVTTNFMkRsRjlGQnRPanFEZFBEVlRLdi1NQnNOeGNIenl3SThHcUVqamdYSjFpdW5zZmpXVjhLTW04ajY3M2Mtb0lLZlBSNGFheFAyUWVKag?oc=5",
-    "aid": "dedda25700",
-    "titel": "Vorschau: Preußen Münster gegen SV Meppen",
-    "quelle": "NullSechs",
-    "beschr": " Vorschau: Preußen Münster gegen SV Meppen &nbsp;&nbsp; NullSechs ",
-    "zeit": "2026-12-11T14:14"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "e8788c9134",
-    "titel": "Deters vor Wiedersehen mit Münster: „Geht um drei Punkte“",
-    "datum": "09.12.",
-    "stufe": "sonstiges",
-    "summary": "Meppens Kapitän Thorben Deters trifft am Samstag erstmals auf seinen Ex-Klub Münster. Er erwartet ein Duell auf Augenhöhe und lobt den neuen Preußen-Trainer Kieran Schulze-Marmeling."
-   }
-  ]
- },
- {
-  "id": "bd2a36d639",
-  "schluessel": "duisburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Duisburg",
-  "klubs": [
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Zebra, Sach Ma!“: MSV-Amateur Nico trifft Profi Tobi",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGRTaDZ6d2tMYVhxa096S3JiZUR3RzlSUmNPbnZMLXZZaUFKY0dCZXZoRjh6SU9qakN5RFhoVTRkNnVUb3NqM3NSVHAwaEJCbXZuUXdKOTExT1F0eXFra1I4M2VlVDdKMmdRaEYwTERRaVI2WVhTSmxUOGJaUURBOGxHbHp6SDh4Q2Z1QjVoazhreXdIdTlsU01qZ3psdmxvenQzYQ?oc=5",
-    "aid": "0a210fe9f1",
-    "titel": "„Zebra, Sach Ma!“: MSV-Amateur Nico trifft Profi Tobi",
-    "quelle": "MSV Duisburg",
-    "beschr": " „Zebra, Sach Ma!“: MSV-Amateur Nico trifft Profi Tobi &nbsp;&nbsp; MSV Duisburg ",
-    "zeit": "2026-12-11T14:45"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "16fb2af6b1",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Nordrhein-Westfalen: RWE empfängt den MSV Duisburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnNfc193aVNFNUJmd2ltTzdrcVJKZ2NnN3VVd1ZQUGN5YW4zeFljZE1kZngtNUxPcXNoNGR3VWgxbm1UVS1oOFp3OWRxYWtIblAyYUZ5SzBYeXM4ZEtvYVEwWnRzb2RWYzJYZDgySFE5SDNZQlhjSk84WFdLVGxCYnhxMFR1V2tBYzJDYnBQdTcwZ0FSeXlKWUsxQUtzakpBa1J4RGpGaWhKSDNjN0FIOUJsS1BLZnJzRG1CLUl5V1oyQQ?oc=5",
-    "aid": "eed38724f0",
-    "titel": "Nordrhein-Westfalen: RWE empfängt den MSV Duisburg",
-    "quelle": "tagesschau.de",
-    "beschr": " Nordrhein-Westfalen: RWE empfängt den MSV Duisburg &nbsp;&nbsp; tagesschau.de ",
-    "zeit": "2026-12-11T16:17"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
- },
- {
-  "id": "1d291df965",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Vor dem Derby zwischen Rot-Weiss Essen und dem MSV Duisburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTl9qbjhBcThTdXdqU0tCZlctamNEWi16MUJrc1FTOE0xM2NPNWYtSllDV2FrZEpiSTNWaE5PQm1XWHczLW14cU1WcUlDWVhrRmRQZGhLeGpRYnhYVmhzcm5yOWRrRFFMdzRkNHZrMEhkNTl0bDl1RllVWWZSWkZBSExuTXVxVHlUajdxNHhWLXF0dVJaVVRVaDlIdUFqVUVJTWZJQnBZSm84QVNWTFdhcTY4WjZUYXBqdjZzaDM0NXhvLTRXcnlYeVNhOGRkdw?oc=5",
-    "aid": "ea7aadbc5a",
-    "titel": "Vor dem Derby zwischen Rot-Weiss Essen und dem MSV Duisburg",
-    "quelle": "tagesschau.de",
-    "beschr": " Vor dem Derby zwischen Rot-Weiss Essen und dem MSV Duisburg &nbsp;&nbsp; tagesschau.de ",
-    "zeit": "2026-12-11T16:17"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [
-   {
-    "id": "9da3f4c3f3",
-    "titel": "Safi vor Derby: Duisburger Flügelspieler kehrt nach Essen zurück",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Duisburgs Ramien Safi trifft am Samstag im Derby auf seinen Ex-Klub Rot-Weiss Essen. Der Offensivspieler hat sich zuletzt unter Trainer Dietmar Hirsch festgespielt, der MSV ist Zweiter vor dem drittplatzierten RWE."
-   }
-  ]
- },
- {
-  "id": "c6b4a75219",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "RWE – MSV: Keine Plätze für Essener Bosse im VIP-Bereich – so kam es zum Bruch",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS0ZuSGM1Q3VTZGxmTmd0NGJacW51eFJMVC1lcGtOc054VE1qd0Q1TkM4cm83RHlZd2F6YzZzWklXM1p1TjR1ZUZKNEFhNjVydE9vSEZLcUY3LUFrZmdDV3lVVUw5a1A3R1dNX3BrdUplVlU4ZmFDTnRKNDJuSTM0VzJCSFFfM3hjRTItSjJVdXFTNmJVVGlOOVpidW0zdnY5Nm5RMDltM2RqaUpCN0pnYW96YzVEeTFqSGZBeDZWa2dHZXBzclhyZnJ5UnhWUm5YOWVEYw?oc=5",
-    "aid": "39e3006eb2",
-    "titel": "RWE – MSV: Keine Plätze für Essener Bosse im VIP-Bereich – so kam es zum Bruch",
-    "quelle": "WAZ",
-    "beschr": " RWE – MSV: Keine Plätze für Essener Bosse im VIP-Bereich – so kam es zum Bruch &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-11T16:00"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": []
+  "versuche": 1
  },
  {
   "id": "9f14919772",
@@ -2279,7 +332,7 @@
     "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "4963c256b2",
@@ -2317,7 +370,7 @@
     "summary": "Martin Ens bereitete beim 2:1 des MSV Duisburg in Großaspach das 2:0 durch Dominik Kother vor. Defensiv leistete sich der Innenverteidiger aber Fehler und kam in der Schlussphase glimpflich davon."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "2533655c50",
@@ -2347,7 +400,7 @@
   "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a8e6092791",
@@ -2377,7 +430,7 @@
   "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "3c80660a3e",
@@ -2414,7 +467,7 @@
     "summary": "Duisburgs Ramien Safi trifft am Samstag im Derby auf seinen Ex-Klub Rot-Weiss Essen. Der Offensivspieler hat sich zuletzt unter Trainer Dietmar Hirsch festgespielt, der MSV ist Zweiter vor dem drittplatzierten RWE."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "664aa89192",
@@ -2444,7 +497,7 @@
   "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "fe1d9af27d",
@@ -2481,35 +534,6 @@
     "summary": "Rot-Weiss Essen blieb mit dem 2:0 gegen Hoffenheim II zum fünften Mal in Folge ohne Gegentor. Die beste Defensive der Liga steht seit 493 Minuten."
    }
   ],
-  "versuche": 1
- },
- {
-  "id": "aafa6bff54",
-  "schluessel": "grossaspach|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Großaspach",
-  "klubs": [
-   "Großaspach"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Dorfklub-Trainer Pascal Reinhardt über Aspacher Lehrstunden",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUnlPd196RmdmeWpQSkpSOWJRcWVhZ0V5YTJQVWI3Z0ViQmR6TEZFTDZINl9IU0ZaYjJ2Y0FRS3RtYkdob0dQX1BvTXU1UTNXeER3aXBwMWpVUVJiX1B6TlNzdmY2Rmhqb29NdHpiYnc1YUZPYlA1VDg1T09COTdEaDRyUVQyQ3Q1dmZvemdXdDd2ekoyQ2xSYl9CRV9RcVdWZS12NjBOODdFTGY0Z3NUcGRBdHVQc3JDNVhUYUl0UXZnZEk?oc=5",
-    "aid": "2ae163859e",
-    "titel": "Dorfklub-Trainer Pascal Reinhardt über Aspacher Lehrstunden",
-    "quelle": "Ludwigsburger Kreiszeitung",
-    "beschr": " Dorfklub-Trainer Pascal Reinhardt über Aspacher Lehrstunden &nbsp;&nbsp; Ludwigsburger Kreiszeitung ",
-    "zeit": "2026-12-11T18:01"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-12T02:02",
-  "archiv": [],
   "versuche": 2
  },
  {
@@ -2539,391 +563,7 @@
   "status": "n",
   "erstmals": "2026-12-12T02:02",
   "archiv": [],
-  "versuche": 1
- },
- {
-  "id": "158548c4ed",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Vorschau: Sport im Westen live: Fußball 3. Liga, Rot-Weiss Essen - MSV Duisburg • 17. Spieltag",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jVVFINTY2NldVVV95Uk10THJYX091NFdDM0k4ZHR4OW5fMkNCZnNWNDdtNk05SmlpTVZCYS1lRXp0WkctRk1aRWpiNExkYlZuRExOVFZ0YUlHMTRiTG9qT3NUVTFXOUNyVzhtSU0zZlZvQQ?oc=5",
-    "aid": "dfd6067f53",
-    "titel": "Vorschau: Sport im Westen live: Fußball 3. Liga, Rot-Weiss Essen - MSV Duisburg • 17. Spieltag",
-    "quelle": "ARD Mediathek",
-    "beschr": " Vorschau: Sport im Westen live: Fußball 3. Liga, Rot-Weiss Essen - MSV Duisburg • 17. Spieltag &nbsp;&nbsp; ARD Mediathek ",
-    "zeit": "2026-12-12T06:04"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": []
- },
- {
-  "id": "eced43c9cd",
-  "schluessel": "saarbrucken|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken",
-   "Würzburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Vorschau: Blickpunkt Sport live • Fußball 3. Liga: 1. FC Saarbrücken - Würzburger Kickers",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wY2ttb0xhRThhNEZtVzEtMEpvUmIzYUUyZk9uQXZGOWJjT243MWFvV2Jxb0NvbXkzaS13TDJQeWZISnEzSXhfT1RQV283ald3ZkpXeVVYN2d2Z0o0RldKRFNJbzFQVk5rRFhVQ3pkbzMtUQ?oc=5",
-    "aid": "dad0a4df0a",
-    "titel": "Vorschau: Blickpunkt Sport live • Fußball 3. Liga: 1. FC Saarbrücken - Würzburger Kickers",
-    "quelle": "ARD Mediathek",
-    "beschr": " Vorschau: Blickpunkt Sport live • Fußball 3. Liga: 1. FC Saarbrücken - Würzburger Kickers &nbsp;&nbsp; ARD Mediathek ",
-    "zeit": "2026-12-12T05:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": [
-   {
-    "id": "b96ef2d0e7",
-    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
-   },
-   {
-    "id": "1fa67c4ef9",
-    "titel": "DFB bestätigt Saarbrücken die wirtschaftliche Leistungsfähigkeit",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Der DFB hat dem 1. FC Saarbrücken die wirtschaftliche Leistungsfähigkeit für die Saison 2026/2027 in vollem Umfang bestätigt. Vorstandssprecher Tobias Abel sieht den Verein auf einem positiven Weg."
-   }
-  ]
- },
- {
-  "id": "a19d5e5636",
-  "schluessel": "saarbrucken|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Sechs Turniere und ein großes Ziel: Mettlach will zum Masters-Finale nach Saarbrücken",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQWZTZEE2Y2VuVnBZcnhwbHJsc1pBdTFYaHNnSWN2WVNMNk9QTFNVZ0FoTnAyVmVHeU9paktiUUVGNEloMlQzamF4X3ZPY1pfQUxEZHB1Q1VEOUFBQXBGaEhRdTFkdGxLQTJWLUhITjRvLW5oQnZRMnU3dXZNTTNVVmttRXFqTFRteVdvTFpXdmFBcjU1UVFIZnNUOGdTaU5zbGRRTVZIVnpKQ3dCOVdScmlkXzNVUzNXYW9tb2JwWW13bm9UMzY2TFM2RnJmeTVUM3VBbVJENzhLanVUYmdXRXU2RHBIS1E2Q2c?oc=5",
-    "aid": "a624803cb0",
-    "titel": "Sechs Turniere und ein großes Ziel: Mettlach will zum Masters-Finale nach Saarbrücken",
-    "quelle": "Saarbrücker Zeitung",
-    "beschr": " Sechs Turniere und ein großes Ziel: Mettlach will zum Masters-Finale nach Saarbrücken &nbsp;&nbsp; Saarbrücker Zeitung ",
-    "zeit": "2026-12-11T16:40"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": [
-   {
-    "id": "b96ef2d0e7",
-    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
-   }
-  ]
- },
- {
-  "id": "114db4dcf4",
-  "schluessel": "havelse|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Havelse",
-  "klubs": [
-   "Havelse"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fehlbetrag bei Drittligist: Finanzielle Probleme: TSV Havelse kämpft um Spielbetrieb",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMXpPd0kyWlZCUndzd0FPRXBLd25oYks4aVdDb0wyWEdCUXlVSXc1RFh3blFBa1FzejFRNG9BUVZpNzg0R0prSnlEVkJMdUhwVHlNR20zSWxvQ0hVaUNvdXVjamdlUkozdjFEbGVmTlRfNGpubmhubnJiWXFQLVVlLTB6OVZJenJNWW45ci1EeXFrLUU3cE1zU3lEMHNZaWgzR2U2RFdndmJFUFVCT3hDQ0s0QzlJVGIxUHFBV0pB?oc=5",
-    "aid": "e935aaa917",
-    "titel": "Fehlbetrag bei Drittligist: Finanzielle Probleme: TSV Havelse kämpft um Spielbetrieb",
-    "quelle": "Saarbrücker Zeitung",
-    "beschr": " Fehlbetrag bei Drittligist: Finanzielle Probleme: TSV Havelse kämpft um Spielbetrieb &nbsp;&nbsp; Saarbrücker Zeitung ",
-    "zeit": "2026-12-11T16:33"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": []
- },
- {
-  "id": "b8991cab45",
-  "schluessel": "viktoria koln|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Viktoria Köln",
-  "klubs": [
-   "Viktoria Köln",
-   "Düsseldorf"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "Viktoria Köln vs. Fortuna Düsseldorf: Otto macht den Unterschied! Fortuna verliert in Köln",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0FKWU1kVXNNaHBEbFBnSkVSSnllcTRqdHNFQzJuSVR4R19rWnE3MVczczVPU0NnN3VPVXpFMXc3TUxnM3BoZkcwTHZta0FIdlBnaVNEV01NUkhYalh2ZmJ5MHRZbU9JSm5BcHdBMmRESWNCX1ZGVFB1T0MyaWVEV1ZSMnlFdjNCT0xJR3puNTlHY2M?oc=5",
-    "aid": "aecfe20cf4",
-    "titel": "Viktoria Köln vs. Fortuna Düsseldorf: Otto macht den Unterschied! Fortuna verliert in Köln",
-    "quelle": "AOL.com",
-    "beschr": " Viktoria Köln vs. Fortuna Düsseldorf: Otto macht den Unterschied! Fortuna verliert in Köln &nbsp;&nbsp; AOL.com ",
-    "zeit": "2026-12-11T21:04"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWhsaGlQTFNyZVd2cVZtX19iSU1KUEFxdzE1NGlRWkM2YUEzbUNVRG0tUGxnYmxwNzh4NmZoY2JrWW55M2Q2NFlLWnl5ZnIzdm5nTzNqQnJZMXZfZkFYSk9RVVQ5Sjk1TjRRZDNfdUk3aFlrMTFLQ1B4WV9BcFRTS0M4YjdsMnA0VEl2TEF5VjE1dlpMVTJFQU5oeS14c3V6WDQtR2hfQjVYdw?oc=5",
-    "aid": "a44f42827f",
-    "titel": "Übersicht Viktoria Köln - Fortuna Düsseldorf 1:0 | 17. Spieltag, 3. Liga 2026/2027",
-    "quelle": "sport.de",
-    "beschr": " Übersicht Viktoria Köln - Fortuna Düsseldorf 1:0 | 17. Spieltag, 3. Liga 2026/2027 &nbsp;&nbsp; sport.de ",
-    "zeit": "2026-12-11T19:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": [
-   {
-    "id": "892b471929",
-    "titel": "Würzburg geht gegen Viktoria Köln mit 1:4 unter",
-    "datum": "05.12.",
-    "stufe": "spielbericht",
-    "summary": "Würzburg verliert in der 3. Liga 1:4 gegen Viktoria Köln und liegt zur Pause schon 0:4 zurück. Köln bleibt punktgleich mit Duisburg Tabellenführer."
-   },
-   {
-    "id": "81d76117b3",
-    "titel": "Viktoria Köln dreht Derby gegen Fortuna und bleibt Spitzenreiter",
-    "datum": "02.12.",
-    "stufe": "spielbericht",
-    "summary": "Viktoria Köln gewinnt das Stadtderby gegen Fortuna Köln nach 0:1-Rückstand mit 4:1 und bleibt mit 35 Punkten Tabellenführer. Fortuna steht nach Gelb-Rot für Tom Geerkens mit 13 Punkten auf einem Abstiegsplatz."
-   }
-  ]
- },
- {
-  "id": "1d8e7805b9",
-  "schluessel": "fortuna koln|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Fortuna Köln",
-  "klubs": [
-   "Fortuna Köln",
-   "Rostock"
-  ],
-  "stufe": "verletzung",
-  "klasse": "verletzung",
-  "titel": "SC Fortuna Köln vs Hansa Rostock: Anstoßzeit, TV-Sender, Form, Vergleich und Verletzungen | 3. Liga | All Football",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4enRmcDZlZDJSQVhLUGl5MlBCTUlSU2FpRFY5NmRDdjI1N2ZsU0YxblM3cXRteUxIV2NBLVhhUjRWNjRsNG9md200WVljcWlyLU53OVdzVQ?oc=5",
-    "aid": "b04fe866ee",
-    "titel": "SC Fortuna Köln vs Hansa Rostock: Anstoßzeit, TV-Sender, Form, Vergleich und Verletzungen | 3. Liga | All Football",
-    "quelle": "懂球帝",
-    "beschr": " SC Fortuna Köln vs Hansa Rostock: Anstoßzeit, TV-Sender, Form, Vergleich und Verletzungen | 3. Liga | All Football &nbsp;&nbsp; 懂球帝 ",
-    "zeit": "2026-12-11T15:11"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": [
-   {
-    "id": "60e0a329dc",
-    "titel": "Fortuna Köln legt Einspruch gegen Geerkens-Sperre ein",
-    "datum": "03.12.",
-    "stufe": "ausfall",
-    "summary": "Fortuna Köln hat Einspruch gegen die automatische Sperre nach Tom Geerkens' Gelb-Rot im Derby bei Viktoria Köln eingelegt. Der Klub beruft sich auf die Einschätzung des DFB-Schiedsrichterwesens und will Geerkens gegen Rostock einsetzen."
-   }
-  ]
- },
- {
-  "id": "75787d684f",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rostock: Von Lotta Hanneliese bis Mats Oskar - Kinder mit besonderen Namen geboren",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOWZVVjNIM21LV3U4ckpXZHZ1QVFUbHY2S21RbG9zb3M4aHktZHB0TjRkbDRtSFBLWTg1bFozVlhxQzFFNENLcG9lWjlsUkFTci1ZVUU4aGdaM2xFdWYtNVEtRGxqd29JT3lsRDN6enRfdC15QjlqZ29RenFCY25KWnV5cm51S3Z3MnRLZHl6blE0U290Uk1HR05wUm5wUXBobGd0SHJMcDg0N3B2d2tySW52Z2Y3TWhfSFJuUFpiQW1wUGpFOUFGSmZ1MHlRTFE5YWtCNFh3MWRXX3FXeHlteDczVWU2X1ZPZ3fSAYYCQVVfeXFMTlRPY2dGVjE1VGpjZlVReHEzRE9OYWEtYVhub3RWRXVMRWtrcUJ0T3I0STE0alo0dmQ4VElKSTE3NThBMndiTXNNTTYySFVINnJOTEI5YzE2bDJhbm1CVVBRVkIxT3RscldQek1oTkxEUlVDTjBGc0pzUk55bmVkUUlSV0U0YW93VnlSZVBhVW1fQXZXVTVKX2JsMG1LbDRtcGF2MXg5VnVrZlM1WEZDSDFRRnJ2QWtvbVZEZGFVRnhZcWZVM2VGd0dKWWY5S3dWQ3FvNmVQc2htRzdTbGtMQmFYMjRIOFp6Y3psZGp2TFdNaGRPVTFpNDJUcDAtMTVrOUpVZmZGQQ?oc=5",
-    "aid": "d3b1126fdb",
-    "titel": "Rostock: Von Lotta Hanneliese bis Mats Oskar - Kinder mit besonderen Namen geboren",
-    "quelle": "Ostsee Zeitung",
-    "beschr": " Rostock: Von Lotta Hanneliese bis Mats Oskar - Kinder mit besonderen Namen geboren &nbsp;&nbsp; Ostsee Zeitung ",
-    "zeit": "2026-12-11T13:07"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": []
- },
- {
-  "id": "03839252ad",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Baustellen in Rostock am 12.12.2026: Hier gibt es Sperrungen und Bauarbeiten",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMWtqT1F3VXlBdUwySmFsYm5HR2tsUXBwR2gxWXBwbjN1cVhneVZfUUVUNkRjS055dE9KMXpkMl90THpRS0NpblZiaHBRRnNsakFMWTVDWW54Sm56VG5fb1F0ekkwT1JJdURGWnpXNlY5U1Q3Q0RhVDMtMFVXQUpqdjYxUUJlZTNvOWN3OEVNeUVyZDBvWjNUejNWSE5RUFY1dk5XRGFyWGF4d0RQV3U3NUZHRmREUDFhd29Lak9XcVlWbG9oRG5kRUVoYlNXeDVtaUQ0bWRVNlpJQ01XRkhYN3IycTcyQW5M0gGEAkFVX3lxTE5zU3k5N1JCWFZDWjVyMms4Tm9MUjV3eXJlcFRaMkhlLWl2dXBYcVp4dnd6dzlXWUZDSUJCaDhMWXA0OW85N1NfZFVRS1g3encwN0hyRDVxVERjaVVOVFJldGdFeWp6dlE0aWRJSjFzLXhJTkxwQUhTNEItTmVoeHNPTGpjVjVGRHduRmhfTnJESlNIRzhha0tIS1pfTVEycEcyRENmOHhVb005T1BTN09RTFBuTUhlYmd2WE16bUNURGJBal9PNlJrSDZia3AtQjVVMmZJbEtnWFRQQms1TTZhTUt3dEJzbDR5UjF5X213V25lZFBIcmJPOWNITkdVc21CcEFL?oc=5",
-    "aid": "66966405f7",
-    "titel": "Baustellen in Rostock am 12.12.2026: Hier gibt es Sperrungen und Bauarbeiten",
-    "quelle": "Ostsee Zeitung",
-    "beschr": " Baustellen in Rostock am 12.12.2026: Hier gibt es Sperrungen und Bauarbeiten &nbsp;&nbsp; Ostsee Zeitung ",
-    "zeit": "2026-12-12T04:02"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": []
- },
- {
-  "id": "21f5e8a201",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Rostock, Bad Doberan & Güstrow: Stau-Meldungen für A19, A20, B103, B105 (12.12.2026)",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQkU1bnpURlVvZHBjQm1pNk9vTFFFbnNNTU8yQmlQbkw1QXhxRkd2bDJBa3Y3NE9GMkdOdHd0djE0ZWFDSmUxM0R6bGp0YjZub3NJazhHb3Q2VFFoWm1KZTVsdEU1cm85bVVkMmI2Y3lhZkN1ZW1COGRmUXl4WFZiellyZUVjUUdkODZUR3E1ejl0M3Z4MzMyY0Y2N2liTGxIQk96UmpCRTV4bkM5cF9BQWpjTWFWc1RZbmlOdVNKbFQ2VThyWGU1eE4wRFZ0ekxyTXU5YmpWWkdrQTBZM2o0ZTl2dFF2bjVXZkN1cWl3ajPSAYwCQVVfeXFMTlNubWpIUEJJTzZxdVdwYzFPbjBQTDJycnpkWmQ4VlBlRkV1c3RWSTVNUVdnTzdXUDUzSUh6TXVFU1FPNzBzS0NvaGhlQWFSS1pSNVl1VU1ndkdMeFRlOW04WEJWN0dDOTA4dTFKa21tcnZDRHM3STVCTG1RdjBGTnBoR0NSVS11Nk1lYnF5TG43ZGFiRVBTc1prSGNRbzltQmRfVzZfdEZ2cEw2ZG9yZ0N6SW5sRllqUnAyY1Z1Ujg5dDgyajFEUXRsLUxXUHZ4S2pkWEJYVkpIR0VvVmp2bFdtSDZuSjhZNDZ5SWplUlltSkduQ2R5VVM2VEt1Q0lUX1dmbTF0bHpxM0FsbA?oc=5",
-    "aid": "d185f9b665",
-    "titel": "Rostock, Bad Doberan & Güstrow: Stau-Meldungen für A19, A20, B103, B105 (12.12.2026)",
-    "quelle": "Ostsee Zeitung",
-    "beschr": " Rostock, Bad Doberan & Güstrow: Stau-Meldungen für A19, A20, B103, B105 (12.12.2026) &nbsp;&nbsp; Ostsee Zeitung ",
-    "zeit": "2026-12-12T04:02"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": []
- },
- {
-  "id": "fd5d4a6f6d",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim",
-   "Regensburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Waldhof Mannheim vs Jahn Regensburg live – Übertragung im TV & Livestream kostenlos in HD (3. Liga) | All Football",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRdWxEdmF6Mm9kSlppWDRoYWQ3eEtsUDRmeG9reV9vYVdSQ0J2LUktdUFDbVFuTGh0Zkc4Vk9GXzFZQ2VhU1pQai1IbjJTblU4?oc=5",
-    "aid": "1268f70038",
-    "titel": "Waldhof Mannheim vs Jahn Regensburg live – Übertragung im TV & Livestream kostenlos in HD (3. Liga) | All Football",
-    "quelle": "懂球帝",
-    "beschr": " Waldhof Mannheim vs Jahn Regensburg live – Übertragung im TV & Livestream kostenlos in HD (3. Liga) | All Football &nbsp;&nbsp; 懂球帝 ",
-    "zeit": "2026-12-11T16:55"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": [
-   {
-    "id": "5f15533f09",
-    "titel": "Mannheim will gegen Regensburg den Abwärtstrend stoppen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Der SV Waldhof Mannheim will gegen den SSV Jahn Regensburg nach drei Spielen ohne Sieg die Wende schaffen. Beide Teams liegen in der Tabelle nur zwei Punkte auseinander."
-   }
-  ]
- },
- {
-  "id": "76ef6f9abc",
-  "schluessel": "rw essen|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen",
-   "Duisburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Vor dem Derby zwischen Rot-Weiss Essen und dem MSV Duisburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSjZQakxoaVlTdXRMcHlERDc1NjZHRUFVYmplUG9PenUxN1FubDg4VkpvUFVDMTlzV2g5LTJIeGttaGVkM2diXzFkLTB4cFp5UTI4ZnJjNGtpZ0Joa0tWNE9fLW0yV0FyYXNFbFF0aC1nSXdhMm4zc2JQY2I5TnBLenFLdjdHbF9PU3hBaVVpMGplazRmbnZSUnEwaUtkS3FkaTR2bExXMjR1VmczZGJLV0FzQlNDSXA3WFFxWUo3X3RvOE9YMThaVERUazRHeUk3aXM1UGs1akdZX29jdWtxV3NtVS0tdXhHdkwzdTd1dXI?oc=5",
-    "aid": "c9946f0d0b",
-    "titel": "Vor dem Derby zwischen Rot-Weiss Essen und dem MSV Duisburg",
-    "quelle": "tagesschau.de",
-    "beschr": " Vor dem Derby zwischen Rot-Weiss Essen und dem MSV Duisburg &nbsp;&nbsp; tagesschau.de ",
-    "zeit": "2026-12-11T16:17"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": [
-   {
-    "id": "9da3f4c3f3",
-    "titel": "Safi vor Derby: Duisburger Flügelspieler kehrt nach Essen zurück",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Duisburgs Ramien Safi trifft am Samstag im Derby auf seinen Ex-Klub Rot-Weiss Essen. Der Offensivspieler hat sich zuletzt unter Trainer Dietmar Hirsch festgespielt, der MSV ist Zweiter vor dem drittplatzierten RWE."
-   }
-  ]
+  "versuche": 2
  },
  {
   "id": "f8f5a4f9f6",
@@ -2949,102 +589,211 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-12T07:55",
-  "archiv": []
+  "archiv": [],
+  "versuche": 1
  },
  {
-  "id": "f349f2b312",
-  "schluessel": "munster|sonstiges",
+  "id": "fbca326a2a",
+  "schluessel": "grossaspach|sonstiges",
   "person": "",
   "spieler": [],
-  "klub": "Münster",
+  "klub": "Großaspach",
   "klubs": [
-   "Münster",
-   "Meppen"
+   "Großaspach"
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Preußen Münster - SV Meppen Wett Tipp & Quoten 12.12.2026",
+  "titel": "Viele Schüsse, wenig Erfolg: Womit Aufsteiger Großaspach noch kämpft",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkFtREF0OVRaQzBpRXpmN2dGZWFpNk1WUzhTcFFXbTctVjM0SGZQNWRwT3ZDOTdSbUJFdWoyYk5zTWRGWkNFWVdmRm5peEFJc01IVHNuR2dpVjgtY2dxNVIzZXl0Vm9oZnhJdWpfWGpZTEpDdmNvcFBEOWNtd0c3VThhSXo3ZTlkNjNOVmtvMTVCWWJHemVwVTlzZE1MbTJa?oc=5",
-    "aid": "13fed8c689",
-    "titel": "Preußen Münster - SV Meppen Wett Tipp & Quoten 12.12.2026",
-    "quelle": "Transfermarkt",
-    "beschr": " Preußen Münster - SV Meppen Wett Tipp & Quoten 12.12.2026 &nbsp;&nbsp; Transfermarkt ",
-    "zeit": "2026-12-12T04:42"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
-  "archiv": []
- },
- {
-  "id": "04aaca1650",
-  "schluessel": "munster|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Münster",
-  "klubs": [
-   "Münster"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "FCE bei Preußen Münster 2 zu Gast",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWkU3UXhfR2xQdXFvMFppazlxY2pQRjhrdHpKdUtBcGk5MGEyNGNYQjAzU2FuT2p5TXhQajdSUi1ZWkVmX2Y3ZUZTaGtSME0ydkUtWGdXdml1QVREb0RGWDE2VUlPRTZ4UUZMZFlCN2hhUHRHQ3pkellaU1FRZFRmS0w5YUZfR2F4QVJGSE5OdU1qRkctMDVCYmpoTXN0QjdpZEFnR2QydXBpQVZnR2xLY0h3dklUYVlZRm9KT3VnN3BfcXJXb1pNd1BYY0g3LTRERVpDWHJNRkJQTjdDN0w2YU9tc2tGTXhUZGl4M0FMaW01Zl9EYU5PblR5djRBMnE5QUdPUkdoeldzR0tIbjg0Z3o1cVVLX1M3WEpxQw?oc=5",
-    "aid": "f1020e811b",
-    "titel": "FCE bei Preußen Münster 2 zu Gast",
-    "quelle": "MV Online",
-    "beschr": " FCE bei Preußen Münster 2 zu Gast &nbsp;&nbsp; MV Online ",
-    "zeit": "2026-12-12T01:54"
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSG8zUzgxZFJVRVN6WVFPcHJsNi1ZSDlMYU1tdXc5ZVRabThkZ3NxM1ZNNjB6YmlwbnJhUjBRT1ZuZldPYjZiQVJfaV9fWFZXOGxvNnhCRWp1ZFpYQk5fOXdaTnBVdjhJdGUyX3JrdFRzV3dUdU1MRXBBeFhUMWxlMDdPSnBwRXV3ZVNSLVZ4bEVSeVdEQ0hSMl9UajZLRGIyTF9KcXhGaDY1RzM3ZmdKejRycDJ3RW1nM2UxZ0toVWFTQjY1anctSWRlbGFhVkxCV3ZqRGVKcHpCWkhMSVE?oc=5",
+    "aid": "26e24a39fa",
+    "titel": "Viele Schüsse, wenig Erfolg: Womit Aufsteiger Großaspach noch kämpft",
+    "quelle": "Aachener Zeitung",
+    "beschr": " Viele Schüsse, wenig Erfolg: Womit Aufsteiger Großaspach noch kämpft &nbsp;&nbsp; Aachener Zeitung ",
+    "zeit": "2026-12-12T09:09"
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
   "archiv": [
    {
-    "id": "e8788c9134",
-    "titel": "Deters vor Wiedersehen mit Münster: „Geht um drei Punkte“",
-    "datum": "09.12.",
+    "id": "53e624267b",
+    "titel": "Aachen will bei Großaspach die Serie von drei Siegen ausbauen",
+    "datum": "11.12.",
     "stufe": "sonstiges",
-    "summary": "Meppens Kapitän Thorben Deters trifft am Samstag erstmals auf seinen Ex-Klub Münster. Er erwartet ein Duell auf Augenhöhe und lobt den neuen Preußen-Trainer Kieran Schulze-Marmeling."
+    "summary": "Alemannia Aachen reist mit drei Siegen in Serie und 29 Punkten zur SG Sonnenhof Großaspach. Die Gastgeber stehen mit 15 Punkten auf Rang 18."
    }
-  ]
+  ],
+  "versuche": 1
  },
  {
-  "id": "b31adcc2f6",
-  "schluessel": "mannheim|sonstiges",
+  "id": "f427fd6a3c",
+  "schluessel": "rw essen|spiel",
   "person": "",
   "spieler": [],
-  "klub": "Mannheim",
+  "klub": "RW Essen",
   "klubs": [
+   "RW Essen",
+   "Viktoria Köln"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "RWE-Konkurrent Viktoria Köln siegt weiter: Matchwinner David Otto spricht über brisante Klausel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMXpsVFJ0WUVmaU5mTGtTV0NqbDFZaHc1cmpQQWtJM2RDVnU0T3d0YjJfVFNZM2x4V2NqVktrak1xSnFnblkwZG1kZ2tFVlEtNHA3bVRySVJud25hTlZERzQtQmx4dEVHNkxhNm96MjNnbFhYa2pZTkU0RDdEcTVNbTByVFlNVEQtNkQ1WVlva1hYcEhaVXdmNUlZZk5ubC1BbmQ3bVRpeXBRVzNROUhFTUN6VVFKS2lETzFhQTEtRFpxYXBrTEFGRk5oejc0Qkk0M0JRUnJfei1RM0FlR21Qd1dBY1c?oc=5",
+    "aid": "d713c4674c",
+    "titel": "RWE-Konkurrent Viktoria Köln siegt weiter: Matchwinner David Otto spricht über brisante Klausel",
+    "quelle": "WAZ",
+    "beschr": " RWE-Konkurrent Viktoria Köln siegt weiter: Matchwinner David Otto spricht über brisante Klausel &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-12T09:10"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "3fda7806c6",
+    "titel": "Janssen trifft: RWE gewinnt in Meppen zum sechsten Mal in Serie",
+    "datum": "05.12.",
+    "stufe": "spielbericht",
+    "summary": "Rot-Weiss Essen gewinnt beim SV Meppen mit 1:0 und feiert den sechsten Sieg in Folge. Marek Janssen erzielt in der 27. Minute das Tor des Tages."
+   },
+   {
+    "id": "8fa6205b09",
+    "titel": "Meppen empfängt formstarke Essener: RWE will sechsten Sieg in Serie",
+    "datum": "02.12.",
+    "stufe": "spielbericht",
+    "summary": "Meppen empfängt am Samstag den Tabellendritten Rot-Weiss Essen, der fünf Spiele in Serie gewonnen hat. Meppen liegt mit 19 Punkten auf Rang zwölf."
+   },
+   {
+    "id": "79a5936032",
+    "titel": "Rot-Weiss Essen schlägt Hoffenheim II mit 2:0",
+    "datum": "28.11.",
+    "stufe": "spielbericht",
+    "summary": "Rot-Weiss Essen gewinnt in der 3. Liga mit 2:0 gegen die TSG Hoffenheim II. Tony Menzel feiert nach einer Syndesmoseband-Verletzung sein Comeback."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "7195a3357a",
+  "schluessel": "wurzburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Würzburg",
+  "klubs": [
+   "Würzburg",
+   "Saarbrücken"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FC Würzburger Kickers: Was Fans vor dem Duell mit 1. FC Saarbrücken wissen sollten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXlJVktrOFlId3NFVHBMVWJWb2tmNUF6cWdXbGxiQnZseU1WV2kyZmpZWFNpeXNmY2w1ZDY2QXVkTm85UGpHMF9BQWZ5cVBlUnJwb0RJMThid0dFRFRGblAzcFpscEV6RGpxbUszT1JKX1MxNENjRnlzM0sySlJ2VHdVbG1Nek1lR0JxWmJrelIzV1ZkU0Q2eHR0NzdaRjFwZ0o0RUtlMHNlUmkwSEM1bjN2bkNFam1zUXJPVWUtOEF4NTdHelpLSGdn?oc=5",
+    "aid": "2e546015c7",
+    "titel": "FC Würzburger Kickers: Was Fans vor dem Duell mit 1. FC Saarbrücken wissen sollten",
+    "quelle": "News.de",
+    "beschr": " FC Würzburger Kickers: Was Fans vor dem Duell mit 1. FC Saarbrücken wissen sollten &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "b96ef2d0e7",
+    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
+   },
+   {
+    "id": "018ee25ec4",
+    "titel": "Würzburg fordert Tabellenführer Viktoria Köln heraus",
+    "datum": "02.12.",
+    "stufe": "sonstiges",
+    "summary": "Würzburg empfängt am Samstag Tabellenführer Viktoria Köln, der fünf Siege in Serie vorweist. Die Kickers stehen mit 17 Punkten auf Rang 15 und gewannen zuletzt 3:2 gegen Düsseldorf."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "a224a140f0",
+  "schluessel": "saarbrucken|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Saarbrücken",
+  "klubs": [
+   "Saarbrücken",
+   "Würzburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "1.FC Saarbrücken: Ausgangslage und News vor FC Würzburger Kickers am 12.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEVJb1BpcW9BS0tMS2ZGQzMwSnFwQ3B5WlVxRVVSNDhEd2k3eHoxZTh3WTFXWXkzNEdRRlZoVk9sXzhDbklSRXkwNXNXdFZlWGZsejFlQnViZnNWT2lpWDA4VXRUbzk5RlFKS1lkRVdXNEtYUnNCZHpmd0ItRnJWSkhjMHVydEZzT0dzRWdiOEMxSHY4VmJaeUtWdEpoU2NvTG5kaHJxVjdCXzV6NXRtMWZYa2U4ZG1rcE5kY3NnWXppVHVuZ1RObkhR?oc=5",
+    "aid": "4a78e9b7c3",
+    "titel": "1.FC Saarbrücken: Ausgangslage und News vor FC Würzburger Kickers am 12.12.2026",
+    "quelle": "News.de",
+    "beschr": " 1.FC Saarbrücken: Ausgangslage und News vor FC Würzburger Kickers am 12.12.2026 &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "b96ef2d0e7",
+    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "1cc8dc7308",
+  "schluessel": "regensburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Regensburg",
+  "klubs": [
+   "Regensburg",
    "Mannheim"
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Wildtiere in der Stadt: Mannheim fragt nach Erfahrungen",
+  "titel": "SSV Jahn Regensburg: Zahlen und Fakten vor dem Spiel gegen die Mannheimer",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnhzeEkxSW1QZUFNQ1o4Zl93NTA2d00wU0xWZXV5T2JraDhFV2dnUDZHYjB2ZmpwbjZaWWdJNGxkdllkSzlhUGJDb2R0VGlIdm1JSDRvWWdvLXRPcXJHREduX2JrdzV5SUVHSTNYaGZ3RmZwS1hjUHdQdlNuMjUwdmx1UnhaV3p6VnRicExiQkZRZjJTcW81S3g4c1hpQ2J0V29BM0JUT2hrQ1lMWS1XWGJtRGk4NVJJ?oc=5",
-    "aid": "0c8fc82300",
-    "titel": "Wildtiere in der Stadt: Mannheim fragt nach Erfahrungen",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " Wildtiere in der Stadt: Mannheim fragt nach Erfahrungen &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-12-12T06:11"
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQczhmSnJ4bjJsTGpmQlBEbXU3UjJQMDZVR2xNTU1xWGxXZkJUcW5hZlVwc0Nuc2VVUTVOQ0JINGYxdW9lZlpadGtINEhGM3FKaUZraW1aa01JRXdVamZ2Y3UxUHlHempBaVhBRktFR2g3SERwNjk1YXF3ZHh4SUJsV0VtTWVyOEhfM01NMEh2R1dva3pPNXBCb0hkNXZ1QW5aU01Zamw3dk50c2MyMXAxWDFVRTVOdkRoUkJmaWR5Ui1WTXFsbWhxeg?oc=5",
+    "aid": "fb8b63f70e",
+    "titel": "SSV Jahn Regensburg: Zahlen und Fakten vor dem Spiel gegen die Mannheimer",
+    "quelle": "News.de",
+    "beschr": " SSV Jahn Regensburg: Zahlen und Fakten vor dem Spiel gegen die Mannheimer &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
   "archiv": [
    {
     "id": "5f15533f09",
@@ -3052,18 +801,103 @@
     "datum": "10.12.",
     "stufe": "sonstiges",
     "summary": "Der SV Waldhof Mannheim will gegen den SSV Jahn Regensburg nach drei Spielen ohne Sieg die Wende schaffen. Beide Teams liegen in der Tabelle nur zwei Punkte auseinander."
-   },
-   {
-    "id": "514bfe18fd",
-    "titel": "Mannheim gastiert beim heimstarken Tabellenzweiten Duisburg",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Der SV Waldhof Mannheim gastiert um 19 Uhr beim Tabellenzweiten MSV Duisburg, der seit Januar 2025 zu Hause ligaungeschlagen ist. Mannheim ist seit zwei Spielen sieglos und will wieder punkten."
    }
-  ]
+  ],
+  "versuche": 1
  },
  {
-  "id": "c1aebf6493",
+  "id": "377e6a45b0",
+  "schluessel": "stuttgart ii|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Stuttgart II",
+  "klubs": [
+   "Stuttgart II",
+   "Wiesbaden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfB Stuttgart II: Ausgangslage und News vor SV Wehen Wiesbaden am 12.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXRuRDJmLWxPQ3IyOThuMnZMWlFuZk0wLWd5RVBydEZwUzRPWG5ZVFpzeHc2eDg5MXFOUWMyaVFQWHdYMGY2LUJ6M1hkUDA5aHdRVHZFWjFlM21NdzdGVDk5VTNLNGR0eWdJcld5M3BxYVJEaHJ0ZVk1MWI0UzAySVBQNU9aSWJrYTlfWlZRay1kNXNLQ1pvWE1GR1RhT29aTDJOY0JXTFFMaWw3T1ktZDhkRUNieGw3clJ0bHZTbDJOZzg?oc=5",
+    "aid": "2908c315e7",
+    "titel": "VfB Stuttgart II: Ausgangslage und News vor SV Wehen Wiesbaden am 12.12.2026",
+    "quelle": "News.de",
+    "beschr": " VfB Stuttgart II: Ausgangslage und News vor SV Wehen Wiesbaden am 12.12.2026 &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "04eb2f6c21",
+    "titel": "Wehen Wiesbaden will gegen Stuttgart II den Abwärtstrend stoppen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Wehen Wiesbaden empfängt Stuttgart II und will nach drei Spielen ohne Sieg den Abwärtstrend stoppen. Beide Teams liegen in der Tabelle nur einen Punkt auseinander und haben je sechs Siege."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "cc30c7caf7",
+  "schluessel": "viktoria koln|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Viktoria Köln",
+  "klubs": [
+   "Viktoria Köln",
+   "Düsseldorf"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Nach Niederlage gegen Viktoria Köln: Langeneke sucht das Gespräch mit Fortuna-Düsseldorf-Fans",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2xKeEVTcHAtSGRrei1VdlJXbHFUdnJZcnBtVTBYOG5ENHFncFdsQkFMN3pCQnJNMWxvejVzalVVSmNRRDV0YXBYVFhFbTBqd3dOWURKeHhlMGlOLVVzbnVXSDVXLWNVd0pEdmpYMGF5dG9qaERzX2hQMzFwa3NCZzFtY24tVkJwV0pROXZwV1BoZEp6T3UtUlFodjYxOFVzR1V5TUU0bzlVRVlFYS16T2YyaEhiQjZsZkprYV9UWQ?oc=5",
+    "aid": "0b698ca3d4",
+    "titel": "Nach Niederlage gegen Viktoria Köln: Langeneke sucht das Gespräch mit Fortuna-Düsseldorf-Fans",
+    "quelle": "WEB.DE",
+    "beschr": " Nach Niederlage gegen Viktoria Köln: Langeneke sucht das Gespräch mit Fortuna-Düsseldorf-Fans &nbsp;&nbsp; WEB.DE ",
+    "zeit": "2026-12-12T08:51"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTW9OMTRjeUZWZS1lZnJlRlFHNmxRWG1jLWRKRmIwUUE5d2lvLWpRNFZUb25QODBzZ1RfNXFfRXFCd0tSbFpoa3VGaXpTMElPbkNKcUlYcTZ4ODZtRjJxR2pGNkRaRmExRmZTY1FLNGRnMklOQkxxcUhuZWR6WHQ1VC1YSzBrM3RZWk5PV185ZXVYcTZJb1Fya3lCaUw5OS1QeURSYWJiS1owd2p1aHozQ2o1dmk1Tm1VYktXNmh3NA?oc=5",
+    "aid": "665dda770d",
+    "titel": "Viktoria Köln: So steht Viktoria nach dem 1:0 gegen Fortuna Düsseldorf da",
+    "quelle": "News.de",
+    "beschr": " Viktoria Köln: So steht Viktoria nach dem 1:0 gegen Fortuna Düsseldorf da &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "892b471929",
+    "titel": "Würzburg geht gegen Viktoria Köln mit 1:4 unter",
+    "datum": "05.12.",
+    "stufe": "spielbericht",
+    "summary": "Würzburg verliert in der 3. Liga 1:4 gegen Viktoria Köln und liegt zur Pause schon 0:4 zurück. Köln bleibt punktgleich mit Duisburg Tabellenführer."
+   },
+   {
+    "id": "81d76117b3",
+    "titel": "Viktoria Köln dreht Derby gegen Fortuna und bleibt Spitzenreiter",
+    "datum": "02.12.",
+    "stufe": "spielbericht",
+    "summary": "Viktoria Köln gewinnt das Stadtderby gegen Fortuna Köln nach 0:1-Rückstand mit 4:1 und bleibt mit 35 Punkten Tabellenführer. Fortuna steht nach Gelb-Rot für Tom Geerkens mit 13 Punkten auf einem Abstiegsplatz."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "f05e735de1",
   "schluessel": "wiesbaden|sonstiges",
   "person": "",
   "spieler": [],
@@ -3074,21 +908,21 @@
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "SV Wehen Wiesbaden vs Stuttgart II Prognosemarkt-Chancen – Fairer Ja/Nein-Kontraktpreis & Strategie | All Football",
+  "titel": "SV Wehen Wiesbaden: Was Fans vor dem Duell mit VfB Stuttgart II wissen sollten",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XdFVxUzU5cXE2MVRHNzBkNU13Q3VObnUzMkNjYlVWZVdab1k0RE1yRi1FR0N5NXlDakRvOFdjODdfT2lEbTZrUGRNczlKZ3BONC1KNVMyUkxJVEtib1g4OF9BN0s4ZXBuUUZ4Qw?oc=5",
-    "aid": "0b8e92e89e",
-    "titel": "SV Wehen Wiesbaden vs Stuttgart II Prognosemarkt-Chancen – Fairer Ja/Nein-Kontraktpreis & Strategie | All Football",
-    "quelle": "懂球帝",
-    "beschr": " SV Wehen Wiesbaden vs Stuttgart II Prognosemarkt-Chancen – Fairer Ja/Nein-Kontraktpreis & Strategie | All Football &nbsp;&nbsp; 懂球帝 ",
-    "zeit": "2026-12-11T23:45"
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlpha182ZFpsam5RNW1wb09MRkluWF9nVHkyemFHZnFXX1RndmZDUUFqRlJ2M3dQMUl5QmtzRFd4alJFNjFJSGdUQ2t5T2NQSXdmZlBGQWNCTm85eVoxNmtMVkRiRzJSMVNvOTRRVGFyVHJuWWxsVlhCaUpnYU5hOGd3MjJCcUIwR05rejl2NVFDOGpfc01pcTU1QjNXZl9fZjZfbXpCTXhZVDF4VGNiSW5kUFFSd0JNYnctTl9ZNHVfajA?oc=5",
+    "aid": "75afc32bb0",
+    "titel": "SV Wehen Wiesbaden: Was Fans vor dem Duell mit VfB Stuttgart II wissen sollten",
+    "quelle": "News.de",
+    "beschr": " SV Wehen Wiesbaden: Was Fans vor dem Duell mit VfB Stuttgart II wissen sollten &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-12T07:55",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
   "archiv": [
    {
     "id": "04eb2f6c21",
@@ -3097,6 +931,366 @@
     "stufe": "sonstiges",
     "summary": "Wehen Wiesbaden empfängt Stuttgart II und will nach drei Spielen ohne Sieg den Abwärtstrend stoppen. Beide Teams liegen in der Tabelle nur einen Punkt auseinander und haben je sechs Siege."
    }
-  ]
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "cac9125631",
+  "schluessel": "hoffenheim ii|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hoffenheim II",
+  "klubs": [
+   "Hoffenheim II",
+   "Havelse"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "TSG 1899 Hoffenheim II: Ausgangslage und News vor TSV Havelse am 12.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkpTR2JoU3dRTjhqSXlTbXFOczdSaGtrRWdvQlZtN1VHX3BKd2VNdk9Dei1vQ080eEJobnc3RjI3MkZ0WGlzUXFrRS1OUUpyTEs5QW1YSnBOOUZWNDVwXzNWZWd3NFEwUmFteTYxUWl5ZXFVclpnMllSNWVjdTRoNHRGZFp3YXN4SEVmRzhMeENDdmFVYkxoNmQyXzFGdGZqaHFDUnRBcVRHWEkwQnNmaVhfbVVIOExuSUx1bmMyZlZqUQ?oc=5",
+    "aid": "2cb5551eff",
+    "titel": "TSG 1899 Hoffenheim II: Ausgangslage und News vor TSV Havelse am 12.12.2026",
+    "quelle": "News.de",
+    "beschr": " TSG 1899 Hoffenheim II: Ausgangslage und News vor TSV Havelse am 12.12.2026 &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "4bfeb3010e",
+    "titel": "Havelse gegen Hoffenheim II: Schlusslicht sucht Erfolgserlebnis",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Havelse trifft am Samstag als Tabellenletzter mit zehn Punkten auf Hoffenheim II. Der TSV verlor die letzten vier Spiele, die TSG hat 25 Punkte."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "04f997b193",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg",
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV Duisburg: Vor dem Duell gegen Rot-Weiss Essen - Die Lage für die Duisburger",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNTd5dzdfOG1sMEdlaFJwNnU2ZDJsUTREaVlZdnZvX0dkV3R0SWJXMUFOSEdQM3h5TVlWVDhMSXBSdE5icWtVQS1WX25DRmx2bV9ncWctbV9mWWVodFZ5Q2ViX3JlMVI5aWx2cDZadTVyemEzR043Rlk5V2RjUjVnVXZHYkUwTERBM0I2cVNfTUJuS2NsOVd2R2lncHJ0YVdxWmdzQWNtaloyUHRGMWNLd3hKZGxwVHEyR2c?oc=5",
+    "aid": "ddaf876e0e",
+    "titel": "MSV Duisburg: Vor dem Duell gegen Rot-Weiss Essen - Die Lage für die Duisburger",
+    "quelle": "News.de",
+    "beschr": " MSV Duisburg: Vor dem Duell gegen Rot-Weiss Essen - Die Lage für die Duisburger &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "9da3f4c3f3",
+    "titel": "Safi vor Derby: Duisburger Flügelspieler kehrt nach Essen zurück",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Duisburgs Ramien Safi trifft am Samstag im Derby auf seinen Ex-Klub Rot-Weiss Essen. Der Offensivspieler hat sich zuletzt unter Trainer Dietmar Hirsch festgespielt, der MSV ist Zweiter vor dem drittplatzierten RWE."
+   },
+   {
+    "id": "dc21d2d3bb",
+    "titel": "MSV Duisburg vor dem Derby: „Wir werden unsere Tore machen“",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "737b20db10",
+  "schluessel": "munster|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster",
+   "Meppen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SC Preußen Münster: Was Fans vor dem Duell mit SV Meppen wissen sollten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0tnVTB1T2tWeDhTeVJ0OHRiT2hpV0U3X2FTUFdaQTVFaEFNemR2ZlJIeDBfcUx3X1o5MDVpc0Zrc1JsZENaX1JuNWpnVEI5NmdFYkRCbkVJRHViOVNIOVRqVEdmR1dyTFZQUjlCYk9kbEx2NDFodHhYcFVUYmNSYnJ6NXJZelpmM0ljN1M3TWxTdWg3T01ianVzSnRtUHZlTGY0ZnJNUXBZamdxVXhUSjhmZ2VUUTgwTUN4bg?oc=5",
+    "aid": "653cb9da8d",
+    "titel": "SC Preußen Münster: Was Fans vor dem Duell mit SV Meppen wissen sollten",
+    "quelle": "News.de",
+    "beschr": " SC Preußen Münster: Was Fans vor dem Duell mit SV Meppen wissen sollten &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "e8788c9134",
+    "titel": "Deters vor Wiedersehen mit Münster: „Geht um drei Punkte“",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Meppens Kapitän Thorben Deters trifft am Samstag erstmals auf seinen Ex-Klub Münster. Er erwartet ein Duell auf Augenhöhe und lobt den neuen Preußen-Trainer Kieran Schulze-Marmeling."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "cf4d920b39",
+  "schluessel": "viktoria koln|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Viktoria Köln",
+  "klubs": [
+   "Viktoria Köln"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Viktoria Köln legt vor: \"Einer der emotionalsten Siege dieser Saison\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUx5RGoxeGpnS0lDZ2JtTHNQRkdLNFdhQ2N3QkhRN0xrbDRFaGhtX1o5RWV3cnhkZFc4U1lWZHVkcDN4ZGFnNXRHVnktb2dtMmZfSDRSTGJLeU1NWGZRUUNRd0c0a0ZFQWlxSjVaRnJ0eENibnVSQmJOdVJVT09VM2hMZjlfQVJBZnMwMDVpc05ORkpTUjU3UG5yNXlDN3VuMlkzc01TUGNQZFUwTWFDWG5EdmFtLU8tbDhpZw?oc=5",
+    "aid": "3dda2e80db",
+    "titel": "Viktoria Köln legt vor: \"Einer der emotionalsten Siege dieser Saison\"",
+    "quelle": "RevierSport online",
+    "beschr": " Viktoria Köln legt vor: \"Einer der emotionalsten Siege dieser Saison\" &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-12T10:08"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "3fb2ccb162",
+    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
+   },
+   {
+    "id": "018ee25ec4",
+    "titel": "Würzburg fordert Tabellenführer Viktoria Köln heraus",
+    "datum": "02.12.",
+    "stufe": "sonstiges",
+    "summary": "Würzburg empfängt am Samstag Tabellenführer Viktoria Köln, der fünf Siege in Serie vorweist. Die Kickers stehen mit 17 Punkten auf Rang 15 und gewannen zuletzt 3:2 gegen Düsseldorf."
+   },
+   {
+    "id": "38f966d321",
+    "titel": "Wilhelm vor dem Derby: „Von der Tabelle können wir uns nichts kaufen“",
+    "datum": "27.11.",
+    "stufe": "sonstiges",
+    "summary": "Viktoria Kölns Trainer Marian Wilhelm warnt vor dem Derby gegen Fortuna Köln trotz Platz 1 und zehn Spielen ohne Niederlage. Den Aufstieg nennt er als Ziel noch zu früh."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "8a090b7e3a",
+  "schluessel": "viktoria koln|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Viktoria Köln",
+  "klubs": [
+   "Viktoria Köln"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "\"Keine Unruhe! Ich bin extrem klar\": Viktoria Kölns Top-Torjäger David Otto über Wechselgerüchte",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWNQUGNiUVR2aUppT29seGotOFpSTmRwbUZmWUpqSmJ4ZkhMMnlCZ0ZaZkN4LXlUdlI2c3IzZnl5U3Q3VjZxaDFWNzdFbjBGM2FTNVVVX3lYZG0zRHI1azh2cWMzYU5zRS0xVUlkOElQVzM4QUlqS2lESWJYQmVxSDNqbXd3RXFMODNFUXBpNl85SnV3S2txZWxySmpmVnJYTDB2UFpwVERtVnBmV19ucjFET204WHd1?oc=5",
+    "aid": "b2226c95c7",
+    "titel": "\"Keine Unruhe! Ich bin extrem klar\": Viktoria Kölns Top-Torjäger David Otto über Wechselgerüchte",
+    "quelle": "WEB.DE",
+    "beschr": " \"Keine Unruhe! Ich bin extrem klar\": Viktoria Kölns Top-Torjäger David Otto über Wechselgerüchte &nbsp;&nbsp; WEB.DE ",
+    "zeit": "2026-12-12T09:03"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "c96a883b94",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim",
+   "Regensburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SV Waldhof Mannheim: Vor dem Duell gegen SSV Jahn Regensburg - Die Lage für die Mannheimer",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaS1IYkVMQWJZeVR1MnRJWFhJT2lCbUNaSFpPVEZVZjBiSWdUNDd3WjNXbW54bjNZUmU5MkFkU0xGeGdkVXh3Y3Z2bWNIQndEYThySHZXNTNJRmpXWFBoTE9Hd01QZ2s1dTBxdkpvUDRQVG16OUQyX3ktUmZTUmpKOGs4QTVjQXlMVkI5X25uVzVrejhQcmp5cEtsY2lNYXBNbGNjSXEyVXVhU1dUYzBJVk5sUTZveEhuTHZ3MUpHLU1wamRTSHluYw?oc=5",
+    "aid": "aab3a6401b",
+    "titel": "SV Waldhof Mannheim: Vor dem Duell gegen SSV Jahn Regensburg - Die Lage für die Mannheimer",
+    "quelle": "News.de",
+    "beschr": " SV Waldhof Mannheim: Vor dem Duell gegen SSV Jahn Regensburg - Die Lage für die Mannheimer &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-12T09:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [
+   {
+    "id": "5f15533f09",
+    "titel": "Mannheim will gegen Regensburg den Abwärtstrend stoppen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Waldhof Mannheim will gegen den SSV Jahn Regensburg nach drei Spielen ohne Sieg die Wende schaffen. Beide Teams liegen in der Tabelle nur zwei Punkte auseinander."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "dc1ac9aee0",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg",
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Esseen trifft heute auf Duisburg und Ramien Safi: Wie seine RWE-Verhandlungen scheiterten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeF9uRzdfek9CM2dlYXZTZzBBUHRQR2lTN29UVnVlUkw2QW1sa1J6SUdta25Jc0NGU2dXSmc1NGY1d3JqcWE4WlpkYjJiZElIdDJRMnhCTGN0cGlFM1FGNUZYaWczNTQ5ZXBfZ2o2MXI4cFVKQUtncVBzdVB4azBNYl9Wdmp3Sndwdk9rb3FsYTEzeWtkVDVLdFMxeW11Y25SaDlRNGdqUjRHdlRXaGVCQXlKRWNSS1BJNDJNNlZPa0Z0ZGNKSjFrcHZIemhzXzRycEswQndiYkJuUQ?oc=5",
+    "aid": "47a43b097c",
+    "titel": "Rot-Weiss Esseen trifft heute auf Duisburg und Ramien Safi: Wie seine RWE-Verhandlungen scheiterten",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Esseen trifft heute auf Duisburg und Ramien Safi: Wie seine RWE-Verhandlungen scheiterten &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-12T09:44"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "f45d7c3da1",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen",
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen vor dem MSV-Derby: Bei Hirsch wird Koschinat deutlich – „Das sagt genug aus“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWmFfcUU2YXppZG5XY2ZQWlgzTnRmWEl6TmRSUjE3d254SHAweFhCOWR4WVpyRFhQWmRJcjZQLTg4MkRROGZZQkNMYTN4ZDM0b0lwLWZObU9adlVqYVc4X1dyRHl4c1hBX1VTS21GeUp4UmVPWXVVemdlcm1RR3hvVWIzODYxLWQyNFNDSGEzS3c3RnB6ejJFSWg2YXI2NnRYMUItMHJ4c0VvVV81eURaanRjZldOZWotR1F2T3RUM0Y2RXVuZHRaSnBsWVJsVGw4R2ZLWA?oc=5",
+    "aid": "480155dfe1",
+    "titel": "Rot-Weiss Essen vor dem MSV-Derby: Bei Hirsch wird Koschinat deutlich – „Das sagt genug aus“",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen vor dem MSV-Derby: Bei Hirsch wird Koschinat deutlich – „Das sagt genug aus“ &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-12T08:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "70029748bb",
+  "schluessel": "verl|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Verl",
+  "klubs": [
+   "Verl",
+   "RW Essen"
+  ],
+  "stufe": "verletzung",
+  "klasse": "verletzung",
+  "titel": "Verl vs Rot-Weiss Essen: Anstoßzeit, TV-Sender, Form, Vergleich und Verletzungen | 3. Liga | All Football",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DZUQzNmZuanpTZVp4ckpITjI4RURncTlzQnNSTlNJZmNQbzQtcE0tTDRySmgtZXFlempzTUJZSE4zMm9GSElrR3dwUHZTYnpIcVcwTkt2Zw?oc=5",
+    "aid": "ffacc1e434",
+    "titel": "Verl vs Rot-Weiss Essen: Anstoßzeit, TV-Sender, Form, Vergleich und Verletzungen | 3. Liga | All Football",
+    "quelle": "懂球帝",
+    "beschr": " Verl vs Rot-Weiss Essen: Anstoßzeit, TV-Sender, Form, Vergleich und Verletzungen | 3. Liga | All Football &nbsp;&nbsp; 懂球帝 ",
+    "zeit": "2026-12-12T04:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "eb72173326",
+  "schluessel": "regensburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Regensburg",
+  "klubs": [
+   "Regensburg",
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Der Jahn in Mannheim: Hildmann über Zusammenhalt, Punktepolster und Wurms Reservistenrolle",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yUkZNb25fT0hDalBRa3g5Q1lwMXlVdkgzT051MmRJMmxXd3c5dFVKVlhRRlRjaFRSMmQxdlhoVEdiQVQxNlk4anZWOUc1WmR0UUE?oc=5",
+    "aid": "a18f65a056",
+    "titel": "Der Jahn in Mannheim: Hildmann über Zusammenhalt, Punktepolster und Wurms Reservistenrolle",
+    "quelle": "Mittelbayerische Zeitung",
+    "beschr": " Der Jahn in Mannheim: Hildmann über Zusammenhalt, Punktepolster und Wurms Reservistenrolle &nbsp;&nbsp; Mittelbayerische Zeitung ",
+    "zeit": "2026-12-11T12:26"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-12T11:23",
+  "archiv": [],
+  "versuche": 1
  }
 ]
