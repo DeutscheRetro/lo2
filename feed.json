@@ -1,5 +1,63 @@
 [
   {
+    "id": "fbba1d042b",
+    "titel": "Dynamo Dresden: Ablösefreier Torwart Bojan Milosavljevic im Gespräch",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "12.12.2026 18:05",
+    "wappen_url": "logos/dresden.png",
+    "vereine": [
+      "Dresden"
+    ],
+    "anriss": "Dynamo Dresden soll sich laut bulgarischen Berichten von Gol für Torhüter Bojan Milosavljevic von Lokomotiv Plovdiv interessieren. Der 28-Jährige ist am Saisonende ablösefrei und könnte zur neuen Saison nach Dresden wechseln. Milosavljevic kann ab dem 1. Januar 2027 frei mit anderen Vereinen verhandeln. Der Schweizer",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Dresden",
+    "pfad": "artikel/dynamo-dresden-torwart-bojan-milosavljevic-abloesefrei-im-gespraech-fbba1d042b.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Milosavljevic ein guter Deal für Dynamo Dresden?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "39a56c970e",
+    "titel": "Braunschweig schlägt Karlsruhe 4:2: Sturm trifft doppelt im Kellerduell",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "12.12.2026 18:04",
+    "wappen_url": "logos/braunschweig.png",
+    "vereine": [
+      "Braunschweig",
+      "Karlsruhe"
+    ],
+    "anriss": "Eintracht Braunschweig hat das Kellerduell der 2. Bundesliga gegen den Karlsruher SC mit 4:2 (4:1) gewonnen. Am 15. Spieltag sorgte Yann Sturm mit zwei Treffern für die Weichenstellung vor heimischem Publikum. Sturm brachte die Gastgeber in der 17. Minute in Führung. Robin Heußer erhöhte in",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Braunschweig",
+    "pfad": "artikel/braunschweig-schlaegt-karlsruhe-4-2-sturm-trifft-doppelt-im-39a56c970e.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "1731b62aed",
     "titel": "Kiel überrollt Hannover: Harres trifft dreifach beim 4:0",
     "kategorie": "news",
@@ -13,7 +71,7 @@
       "Hertha",
       "Kiel"
     ],
-    "anriss": "Holstein Kiel hat Hannover 96 am Samstagnachmittag mit 0:4 (0:4) geschlagen. Die Entscheidung fiel schon vor der Pause: Jonas Therkelsen traf in der 15. Minute, Phil Harres erzielte per Dreierpack die weiteren Tore (32., 35., 45.). Die Gastgeber machten von Beginn an Druck. Harres köpfte",
+    "anriss": "Holstein Kiel hat Hannover 96 am Samstagnachmittag mit 4:0 (4:0) geschlagen. Die Entscheidung fiel schon vor der Pause: Jonas Therkelsen traf in der 15. Minute, Phil Harres erzielte per Dreierpack die weiteren Tore (32., 35., 45.). Die Gastgeber machten von Beginn an Druck. Harres köpfte",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Kiel",
@@ -32,7 +90,7 @@
   },
   {
     "id": "6fb7fe69d3",
-    "titel": "Braunschweig: Opoku verletzt raus, Sturm humpelt gegen Karlsruhe",
+    "titel": "Braunschweig bangt um Opoku, auch Doppel-Torschütze Sturm humpelt",
     "kategorie": "verletzung",
     "badge": "Verletzung",
     "badge_bg": "#e53935",
@@ -43,7 +101,7 @@
       "Braunschweig",
       "Karlsruhe"
     ],
-    "anriss": "Eintracht Braunschweig muss nach dem Spiel gegen den Karlsruher SC um Aaron Opoku bangen. Der Offensivspieler wurde in der ersten Halbzeit im Tempo-Gegenstoß von KSC-Verteidiger Christoph Kobald hart zu Fall gebracht und musste ausgewechselt werden. Von zwei Betreuern gestützt verließ er den Platz. Mitspieler Mehmet",
+    "anriss": "Eintracht Braunschweig muss gegen den Karlsruher SC um Aaron Opoku bangen. Der Offensivspieler wurde in der ersten Halbzeit bei einem Tempo-Gegenstoß von KSC-Verteidiger Christoph Kobald hart zu Fall gebracht und musste ausgewechselt werden. Auch Doppel-Torschütze Yann Sturm verließ den Platz später humpelnd. Teamkollege Mehmet Aydin",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Braunschweig",
@@ -60,7 +118,7 @@
   },
   {
     "id": "e512b1a5c1",
-    "titel": "Magdeburg verpasst siebten Heimsieg: 1:1 gegen Nürnberg",
+    "titel": "Magdeburg verpasst siebten Heimsieg in Folge: 1:1 gegen Nürnberg",
     "kategorie": "news",
     "badge": "News",
     "badge_bg": "#e8c000",
@@ -71,7 +129,7 @@
       "Magdeburg",
       "Nürnberg"
     ],
-    "anriss": "Der 1. FC Magdeburg hat den siebten Heimsieg in Folge verpasst. Der Tabellenzweite kam im Topspiel gegen den Viertplatzierten 1. FC Nürnberg nicht über ein 1:1 hinaus. Falko Michel brachte den FCM in der 88. Minute in Führung, Rafael Lubach glich praktisch im Gegenzug aus",
+    "anriss": "Der 1. FC Magdeburg hat den siebten Heimsieg in Folge verpasst. Der Tabellenzweite kam gegen den Viertplatzierten 1. FC Nürnberg nicht über ein 1:1 hinaus. Falko Michel brachte den FCM in der 88. Minute in Führung, Rafael Lubach glich praktisch im Gegenzug aus (90.). Die",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Magdeburg",
@@ -90,7 +148,7 @@
   },
   {
     "id": "c03fe1ad6f",
-    "titel": "Hertha verpasst gegen Darmstadt den Heimsieg: 1:1 trotz Dominanz",
+    "titel": "Hertha gibt gegen Darmstadt erstmals Heimpunkte ab: 1:1 im Olympiastadion",
     "kategorie": "news",
     "badge": "News",
     "badge_bg": "#e8c000",
@@ -101,7 +159,7 @@
       "Darmstadt",
       "Hertha"
     ],
-    "anriss": "Hertha BSC hat im Heimspiel gegen Darmstadt 98 erstmals in dieser Saison zwei Ligaspiele nacheinander nicht gewonnen. Der Spitzenreiter der Zweiten Liga kam am Samstag im Olympiastadion nur zu einem 1:1 (1:1). Zuvor hatte Hertha alle sechs Heimspiele gewonnen. Jon Dagur Thorsteinsson brachte die Berliner",
+    "anriss": "Hertha BSC hat erstmals in dieser Saison zwei Ligaspiele nacheinander nicht gewonnen. Der Spitzenreiter der Zweiten Liga kam am Samstag im Olympiastadion gegen Darmstadt 98 nur zu einem 1:1 (1:1). Zuvor hatte Hertha alle sechs Heimspiele gewonnen. Die Berliner begannen im Schneetreiben druckvoll. Sebastian Grönning",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Hertha",
@@ -130,7 +188,7 @@
     "vereine": [
       "Wolfsburg"
     ],
-    "anriss": "Der VfL Wolfsburg hat den Vertrag mit Ersatztorwart Pavao Pervan verlängert. Wie die Niedersachsen mitteilten, bleibt der 39-Jährige bis 2028 beim Bundesliga-Absteiger. Für den Österreicher beginnt im kommenden Sommer die zehnte Spielzeit beim VfL. Nach Rekordspieler Maximilian Arnold und Yannick Gerhardt ist Pervan der dienstälteste",
+    "anriss": "Der VfL Wolfsburg hat den Vertrag mit Ersatztorwart Pavao Pervan verlängert. Wie der Zweitligist mitteilte, bleibt der 39-Jährige bis 2028 bei den Niedersachsen. Nach Rekordspieler Maximilian Arnold und Yannick Gerhardt ist Pervan der dienstälteste Spieler im Kader des Bundesliga-Absteigers. Der Österreicher kam 2018 vom Linzer",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Wolfsburg",
