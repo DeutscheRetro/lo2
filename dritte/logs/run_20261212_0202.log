@@ -1,0 +1,191 @@
+2026-12-12 02:02:21,697 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-12 02:02:21,697 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-12 02:02:21,697 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-12 02:02:21,697 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-12 02:02:21,698 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-12 02:02:29,380 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-12 02:02:29,390 INFO URL-Cache geladen: 9118 bekannte URLs (letzte 30 Tage)
+2026-12-12 02:02:29,390 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-12 02:02:29,390 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-12 02:02:29,842 INFO S1 Medienseite ohne Artikeltext: Ottos Siegtor im Video - und was er zu Wechselgerüchten sagt
+2026-12-12 02:02:29,854 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-12 02:02:29,854 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-12 02:02:29,854 INFO S3 keyword miss: "Ein großer Tag für den Fußball in Deutschland"
+2026-12-12 02:02:29,854 INFO Feed: https://www.sport.de/rss/news/
+2026-12-12 02:02:30,282 INFO Feed: https://www.11freunde.de/feed
+2026-12-12 02:02:32,550 INFO S3 keyword miss: Was am Wochenende wichtig wird
+2026-12-12 02:02:32,552 INFO S3 keyword miss: Holla die Zahnfee!
+2026-12-12 02:02:32,553 INFO S3 keyword miss: Dartsspieler als Bundesligavereine: 501 vs. 50+1
+2026-12-12 02:02:32,553 INFO S2 blacklist: Julia Simic im Podcast: „Der härteste Rückschlag meiner Trai
+2026-12-12 02:02:32,554 INFO S3 keyword miss: Atalanta Bergamo: Fans feiern Auswärtssieg mit Schneeballsch
+2026-12-12 02:02:32,555 INFO S3 keyword miss: So sähen die vier Regionalliga nach der Reform mit dem Kompa
+2026-12-12 02:02:32,556 INFO S3 keyword miss: Durchbruch bei der Regionalligareform
+2026-12-12 02:02:32,557 INFO S3 keyword miss: Durchbruch bei der Regionalligareform
+2026-12-12 02:02:32,558 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:33,113 INFO S3 keyword miss: "Mittlerer sechsstelliger Betrag fehlt bis zum Saisonende" -
+2026-12-12 02:02:33,114 INFO S2 blacklist: Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebt
+2026-12-12 02:02:33,116 INFO S3 keyword miss: Fußball: 3. Liga am 12. Dezember 2026 um 13:55 Uhr auf WDR
+2026-12-12 02:02:33,117 INFO S3 keyword miss: FC Gütersloh setzt weiter auf bewährtes Vorstandstrio – 3. L
+2026-12-12 02:02:33,119 INFO S3 keyword miss: Richtungsweisende Entscheidung: Meilenstein für möglichen TS
+2026-12-12 02:02:33,119 INFO S2 blacklist: Dynamo Dresden vs. Energie Cottbus: Wo läuft das Spiel live 
+2026-12-12 02:02:33,122 INFO S3 keyword miss: Was die HSG Varel im letzten und zugleich wichtigsten Heimsp
+2026-12-12 02:02:33,126 INFO S3 keyword miss: 3. Liga: Kellerkind offenbart finanziellen Existenzkampf
+2026-12-12 02:02:33,126 INFO S2 blacklist: Viktoria Köln gegen Fortuna Düsseldorf jetzt live im TV und 
+2026-12-12 02:02:33,131 INFO S3 keyword miss: 3. Liga | 17. Spieltag - alle 3. Liga Spiele heute
+2026-12-12 02:02:33,134 INFO S3 keyword miss: Ottos Siegtor im Video - und was er zu Wechselgerüchten sagt
+2026-12-12 02:02:33,135 INFO S2 blacklist: Übertragung der 3. Liga 26/27: Welche Spiele laufen im Free-
+2026-12-12 02:02:33,137 INFO S3 keyword miss: 3. Liga komplett live bei MagentaSport: Otto "ist der Unters
+2026-12-12 02:02:33,139 INFO S3 keyword miss: Handball 3.Liga: VfL Pfullingen - HBW Balingen-Weilstetten I
+2026-12-12 02:02:33,140 INFO S2 kein BL-Klub im Titel: TSV 1860 München stellt Weichen für den Profifußball
+2026-12-12 02:02:33,142 INFO S3 keyword miss: Volleyball 3. Liga: TV Baden ist Gastgeber für Rhein-Sieg Vo
+2026-12-12 02:02:33,142 INFO S2 blacklist: Live im TV und im Stream: Fortuna Düsseldorf bei Viktoria Kö
+2026-12-12 02:02:33,145 INFO S3 keyword miss: Rückrundenstart in Aldekerk: Die PSV Recklinghausen hat in d
+2026-12-12 02:02:33,146 INFO S3 keyword miss: Gegen den Tabellenführer: TV Aldekerk zum Rückrunden-Start k
+2026-12-12 02:02:33,149 INFO S3 keyword miss: Handball, 3. Liga: Veredelt der SV 04 Oberlosa die Premiere 
+2026-12-12 02:02:33,151 INFO S2 blacklist: Rot-Weiss Essen: Revierderby live im Free-TV und Stream! Hie
+2026-12-12 02:02:33,155 INFO S3 keyword miss: Kompromiss für Regionalliga-Reform gefunden: Das ändert sich
+2026-12-12 02:02:33,155 INFO S2 Liveticker übersprungen: Viktoria Köln - Fortuna Düsseldorf Liveticker, 11.12.2026
+2026-12-12 02:02:33,157 INFO S3 keyword miss: Handball 3. Liga: OHV Aurich kann sich keine neuen Spieler l
+2026-12-12 02:02:33,158 INFO S3 keyword miss: Handball-3. Liga: SV Kornwestheim will sein Erfolgsjahr krön
+2026-12-12 02:02:33,161 INFO S3 keyword miss: Handball-3. Liga: U20-Weltmeisterin Goldammer soll SG Schoza
+2026-12-12 02:02:33,165 INFO S3 keyword miss: Von der 3. Liga in die Bundesliga: Wie die ETV Volleys Kinde
+2026-12-12 02:02:33,165 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:33,543 INFO S2 kein BL-Klub im Titel: FC Bayern News: Michael Olise verletzt, Ausfall gegen Hoffen
+2026-12-12 02:02:33,544 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:37,608 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:37,971 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:38,270 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:38,654 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:38,911 INFO S2 blacklist: Letztes Heimspiel des Jahres: Richtungsweisendes Spiel für d
+2026-12-12 02:02:38,912 INFO S2 blacklist: 17. Spieltag: 1.FC Saarbrücken - Würzburger Kickers - Würzbu
+2026-12-12 02:02:38,913 INFO S2 blacklist: 17. Spieltag: 1.FC Saarbrücken - Würzburger Kickers - Würzbu
+2026-12-12 02:02:38,914 INFO S2 blacklist: Fußball heute live im TV kostenlos: Rot-Weiss Essen gegen MS
+2026-12-12 02:02:38,917 INFO S3 keyword miss: Hauptrunden-Auftakt: 12 Tore mehr: Handballerinnen stürmen R
+2026-12-12 02:02:38,917 INFO S2 kein BL-Klub im Titel: SV Elversberg erweitert Kreis der Business-Partner
+2026-12-12 02:02:38,919 INFO S3 keyword miss: Fahrplanwechsel in Rheinland-Pfalz: Das ändert sich ab Sonnt
+2026-12-12 02:02:38,920 INFO S3 keyword miss: Polizei spendet 1.500 Euro: Drei soziale Einrichtungen profi
+2026-12-12 02:02:38,922 INFO S3 keyword miss: Drei Vereine, drei Schicksale und drei Geschichten, die unte
+2026-12-12 02:02:38,923 INFO S3 keyword miss: Sportschau zeigt zahlreiche Liveübertragungen im Wintersport
+2026-12-12 02:02:38,923 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:39,144 INFO S2 blacklist: Gutes Pflaster: DFB-Frauen bestreiten erstes Heimspiel 2027 
+2026-12-12 02:02:39,145 INFO S2 blacklist: Länderspiel auf dem Tivoli: DFB-Frauen gegen Schottland in A
+2026-12-12 02:02:39,145 INFO S2 blacklist: Viktoria gegen Fortuna Düsseldorf – das Trainerduell begann 
+2026-12-12 02:02:39,147 INFO S3 keyword miss: Leuchtrakete auf Eintracht-Fans – Wolfsburg-Boss Hecking rec
+2026-12-12 02:02:39,149 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:39,399 INFO S2 blacklist: Verletzungen und Sperren als Stolperstein – Schafft der FC I
+2026-12-12 02:02:39,402 INFO S3 keyword miss: Fußball News: Matthäus sicher: Urbig steht bei WM 2030 im de
+2026-12-12 02:02:39,406 INFO S3 keyword miss: Biathlon 2026: Trotz Sturz: Biathlet Nawrath Sprint-Zehnter 
+2026-12-12 02:02:39,406 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:39,771 INFO S3 keyword miss: „Einfach gruselig“: Langeneke-Zweifel immer größer – Fortuna
+2026-12-12 02:02:39,775 INFO S3 keyword miss: Kaum Lichtblicke in Köln: Defensivmann ragt heraus, vier Spi
+2026-12-12 02:02:39,775 INFO S2 Liveticker übersprungen: Live-Ticker zum Abendspiel: Schluss in Köln – Fortuna verlie
+2026-12-12 02:02:39,780 INFO S3 keyword miss: „Geduld einfach aufgebraucht“: Langeneke bekommt riesigen Fa
+2026-12-12 02:02:39,785 INFO S3 keyword miss: „Fortuna war für mich immer Familie“ – Taylan Duman trifft a
+2026-12-12 02:02:39,786 INFO S2 blacklist: 17. Spieltag: FC Viktoria Köln - Fortuna Düsseldorf - Fortun
+2026-12-12 02:02:39,787 INFO S2 Liveticker übersprungen: Liveticker
+2026-12-12 02:02:39,790 INFO S3 keyword miss: Ähnliche Bilderstrecken
+2026-12-12 02:02:39,792 INFO S3 keyword miss: Ergebnisse Fussball: 3 Liga
+2026-12-12 02:02:39,795 INFO S3 keyword miss: Otto: "Gibt überhaupt keinen Grund, hier wegzugehen"
+2026-12-12 02:02:39,798 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:40,089 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:40,363 INFO S3 keyword miss: SG Union Klosterfelde entfesselt ein Torfestival und stürmt 
+2026-12-12 02:02:40,363 INFO S2 blacklist: Niederlage gegen St. Pauli: Für Hansas U17 geht es in der Li
+2026-12-12 02:02:40,365 INFO S3 keyword miss: Hallenfußball der Extraklasse: Güstrow rüstet sich für den B
+2026-12-12 02:02:40,366 INFO S3 keyword miss: Die Nationalmannschaft bei der Amputierten-Fussball-WM
+2026-12-12 02:02:40,367 INFO S2 blacklist: In Ostseenähe: In Rostock-Lichtenhagen entstehen Wohnungen f
+2026-12-12 02:02:40,368 INFO S3 keyword miss: Fußballturnier Stralsund: Anpfiff für den guten Zweck
+2026-12-12 02:02:40,371 INFO S3 keyword miss: OZ-Kommentar zur Infrastruktur für E-Autos in MV: Tarifdschu
+2026-12-12 02:02:40,373 INFO S3 keyword miss: Kursleiterinnen über ihre Arbeit bei „Hobby Lobby“: „Es ist 
+2026-12-12 02:02:40,374 INFO S3 keyword miss: Pütt 2026: Feiern, Frost und Feuer
+2026-12-12 02:02:40,377 INFO S2 kein BL-Klub im Titel: TSV 1860: Eberwein ist Sechzigs Königstransfer – doch der er
+2026-12-12 02:02:40,380 INFO S3 keyword miss: Marine-Fliegerhorst in MV geplant: Keine „Hochrüstung“, sond
+2026-12-12 02:02:40,382 INFO S3 keyword miss: Wassertemperaturen der Ostsee in Warnemünde, Kühlungsborn, B
+2026-12-12 02:02:40,384 INFO S3 keyword miss: Razzia in MV: Polizei durchsucht neun Abfallunternehmen wege
+2026-12-12 02:02:40,385 INFO S2 blacklist: Eilmeldung: DFB-Frauen bei WM gegen Norwegen und Südkorea
+2026-12-12 02:02:40,385 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:40,666 INFO S3 keyword miss: Rodscha und Tom – HANDWERK ROCKT! 2027 am So., 03.10.2027
+2026-12-12 02:02:40,668 INFO S3 keyword miss: Defensiv top, offensiv verbesserungswürdig: DJK Würmtal will
+2026-12-12 02:02:40,669 INFO S3 keyword miss: Inter Kashi vs NorthEast United live im Livestream
+2026-12-12 02:02:40,671 INFO S3 keyword miss: Drittliga-Toptorjäger Otto erteilt Winterwechsel eine Absage
+2026-12-12 02:02:40,673 INFO S3 keyword miss: Bairisch für Zuagroaste und Bayern, deren Herz für die Heima
+2026-12-12 02:02:40,674 INFO S2 kein BL-Klub im Titel: SV Darmstadt 98 bereitet sich am Böllenfalltor auf den Jahre
+2026-12-12 02:02:40,674 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:40,978 INFO S2 blacklist: Derby im Free-TV! Alle Faninfos rund um MSV Duisburg gegen R
+2026-12-12 02:02:40,985 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:41,232 INFO S2 kein BL-Klub im Titel: Rückt ein Senkrechtstarter des SC Paderborn nun eine Positio
+2026-12-12 02:02:41,233 INFO S2 blacklist: Florian Kainz vor Legenden-Debüt, Auslosung im DFB-Pokal der
+2026-12-12 02:02:41,235 INFO S3 keyword miss: Auseinandersetzung: Mann schlägt mit pinkfarbenem Schirm zu
+2026-12-12 02:02:41,236 INFO S2 blacklist: Sprockhövel zieht Oberliga-Zwischenbilanz: Was war gut? Und 
+2026-12-12 02:02:41,240 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:41,549 INFO S2 blacklist: Oberliga: Last-Minute-Sieg! Wuppertaler SV jubelt dank unfas
+2026-12-12 02:02:41,551 INFO S3 keyword miss: Drittliga-Klub in Finanznot: 250.000 Euro fehlen zur Saisonf
+2026-12-12 02:02:41,552 INFO S3 keyword miss: Regionalliga-Reform: DFB verkündet Durchbruch! Dieses Modell
+2026-12-12 02:02:41,553 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:41,823 INFO S2 kein BL-Klub im Titel: Einer bei Arminia, der andere in Kaiserslautern: Für die Kun
+2026-12-12 02:02:41,824 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:42,058 INFO S3 keyword miss: Von der Jugend bis zu den Aktiven – fünf Tage Budenzauber in
+2026-12-12 02:02:42,058 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:42,363 INFO S2 blacklist: Spieltagsinfos: svm-frauen treffen auf die sg 99 andernach
+2026-12-12 02:02:42,367 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:42,652 INFO S3 keyword miss: Glätte in Baden-Württemberg: Nasses Wochenende steht Weihnac
+2026-12-12 02:02:42,655 INFO S3 keyword miss: Plätzchenbacken in Baden-Württemberg: Eier teurer, Butter bi
+2026-12-12 02:02:42,657 INFO S3 keyword miss: Kalenderblatt: Was geschah am 12. Dezember?
+2026-12-12 02:02:42,660 INFO S3 keyword miss: Al-Ettifaq vs Al-Hazem live – Übertragung im TV & Livestream
+2026-12-12 02:02:42,660 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:46,717 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:46,967 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:47,246 INFO S3 keyword miss: Kandidiert Bovenschulte für SPD-Parteivorsitz?
+2026-12-12 02:02:47,247 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:47,504 INFO S2 kein BL-Klub im Titel: VfB Stuttgart: Mündliche Einigung mit Top-Talent erzielt
+2026-12-12 02:02:47,506 INFO S3 keyword miss: Matthäus mit harter Kritik am VfB und Undav | "Es ging ihnen
+2026-12-12 02:02:47,506 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:47,864 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-12 02:02:48,153 INFO S3 keyword miss: Regionalliga-Reform: Kompassmodell rettet auch DFB-Präsident
+2026-12-12 02:02:48,156 INFO S3 keyword miss: So kam es zum Sinneswandel beim BFV: Präsident Christoph Ker
+2026-12-12 02:02:48,157 INFO S3 keyword miss: 2. Fußball-Bundesliga: Ritter vom Punkt: FCK wendet Niederla
+2026-12-12 02:02:48,159 INFO S3 keyword miss: Kontinuität auch bei der zweiten Mannschaft: Christian Reime
+2026-12-12 02:02:48,161 INFO S3 keyword miss: Ungelöster Mordfall: Nach Torso-Fund bei Glücksburg: Spur fü
+2026-12-12 02:02:48,163 INFO S3 keyword miss: Europa League: Asllani „unglaublich stolz“ nach Dreierpack i
+2026-12-12 02:02:48,163 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-12 02:02:48,355 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-12 02:02:48,576 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-12 02:02:48,772 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-12 02:02:48,974 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-12 02:02:49,166 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-12 02:02:49,363 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-12 02:02:49,558 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-12 02:02:49,752 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-12 02:02:50,091 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-12 02:02:50,302 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-12 02:02:50,649 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-12 02:02:50,842 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-12 02:02:51,052 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-12 02:02:51,426 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-12 02:02:51,721 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-12 02:02:52,006 INFO Eingelesen: 114 Schlagzeilen nach den Gratis-Filtern
+2026-12-12 02:02:52,112 INFO S5 Randthema: RWE-Stadionausbau verzögert sich erneut: Der Rohbau hat noch keinen Au
+2026-12-12 02:02:52,113 INFO S5 Sammelartikel: Fußball News: Finanzielle Probleme: TSV Havelse kämpft um Spielbetrieb
+2026-12-12 02:02:52,114 INFO S5 Fan-Wahl/Nachwuchs: Hansa Rostock: Wer ist Spieler des Monats November? Abstimmen und Fans
+2026-12-12 02:02:52,117 INFO S5: 101 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 3 warten
+2026-12-12 02:05:12,251 INFO S6 aussortiert (prio_0): TUSEM Essen verpasst Überraschung gegen Potsdam
+2026-12-12 02:05:12,252 INFO S6 aussortiert (prio_1): Wahnsinn in der Nachspielzeit: SpVgg Vreden vergoldet Hinrunde mit Sie
+2026-12-12 02:05:14,219 INFO S7 kein Volltext (likely_paywall): Dorfklub-Trainer Pascal Reinhardt über Aspacher Lehrstunden
+2026-12-12 02:05:14,423 INFO S7 Ersatzquellen für "Dorfklub-Trainer Pascal Reinhardt über Aspacher Le": 0 passende Treffer
+2026-12-12 02:05:14,423 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Dorfklub-Trainer Pascal Reinhardt über Aspacher Lehrstunden
+2026-12-12 02:05:17,370 INFO S7 kein Volltext (too_short_61_words): Jetzt live: Die Pressekonferenz vor dem Preußen-Spiel gegen 
+2026-12-12 02:05:17,583 INFO S7 Ersatzquellen für "Jetzt live: Die Pressekonferenz vor dem Preußen-Sp": 0 passende Treffer
+2026-12-12 02:05:17,583 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Jetzt live: Die Pressekonferenz vor dem Preußen-Spiel gegen 
+2026-12-12 02:05:18,046 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Anhaltende Derby-Kritik - Hirsch lässt nur ein
+2026-12-12 02:05:18,230 INFO S7 Ersatzquellen für "MSV Duisburg: Anhaltende Derby-Kritik - Hirsch läs": 0 passende Treffer
+2026-12-12 02:05:18,231 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): MSV Duisburg: Anhaltende Derby-Kritik - Hirsch lässt nur ein
+2026-12-12 02:05:19,879 INFO S7 kein Volltext (too_short_42_words): Zu langsam für die 3. Liga? Warum SV-Meppen-Kapitän Jonas Fe
+2026-12-12 02:05:20,089 INFO S7 Ersatzquellen für "Zu langsam für die 3. Liga? Warum SV-Meppen-Kapitä": 0 passende Treffer
+2026-12-12 02:05:20,089 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Zu langsam für die 3. Liga? Warum SV-Meppen-Kapitän Jonas Fe
+2026-12-12 02:05:20,093 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-12 02:05:20,097 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-12 02:05:20,100 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 2× 0.000 $
+2026-12-12 02:05:20,100 INFO 🎫 Abo-Verbrauch: 8,629 Tokens rein (davon Cache gelesen 0), 19,181 raus, API-Gegenwert 0.11 $ | konferenz 2×: 8,629/19,181
+2026-12-12 02:05:20,107 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-12 02:05:20,107 INFO URL-Cache gespeichert: 9362 URLs
+2026-12-12 02:05:20,107 INFO === Fertig. 0 neue Artikel. feed.json: 173 ===
+2026-12-12 02:05:20,107 INFO Stats: {"ts": "20261212_0202", "ingested": 243, "s2_pre_filter": 46, "s3_relevance": 73, "s4_dedup_early": 0, "gesammelt": 114, "geschichten_neu": 101, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 2, "s7_geschrieben": 0, "s7_verworfen": 0, "s5_fulltext_fail": 4, "s8_qa_rejected": 0, "published": 0, "s5_randthema": 3, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 2, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 2, "ein": 2437, "cache_schreiben": 6192, "cache_lesen": 0, "aus": 19181, "api_wert_usd": 0.1107}}}}
