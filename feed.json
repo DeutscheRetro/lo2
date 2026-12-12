@@ -1,5 +1,74 @@
 [
   {
+    "id": "3cca9ce6fb",
+    "titel": "Kyereh trifft mit Osnabrück auf St. Pauli: Comeback nach 1.301 Tagen",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "12.12.2026 12:04",
+    "wappen_url": "logos/osnabrueck.png",
+    "vereine": [
+      "Osnabrück",
+      "St. Pauli"
+    ],
+    "anriss": "Daniel-Kofi Kyereh trifft mit dem VfL Osnabrück am Sonntag (13.30 Uhr) auf seinen früheren Klub FC St. Pauli. Nach 1.301 Tagen ohne Profifußball hat der 30-Jährige zurück ins Profigeschäft gefunden. Ausgerechnet sein einstiger Trainer Timo Schultz machte das möglich. Kyereh war im Sommer 2020 von",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Osnabrück",
+    "pfad": "artikel/kyereh-vor-rueckkehr-nach-st-pauli-comeback-nach-1-301-tagen-3cca9ce6fb.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "d56bddcbf2",
+    "titel": "Hertha ohne Nilsson gegen Darmstadt: Grönning rückt in die Startelf",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "12.12.2026 12:03",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Darmstadt",
+      "Hertha"
+    ],
+    "anriss": "Hertha BSC muss am Sonnabend (13 Uhr) im Heimspiel gegen den SV Darmstadt 98 ohne Stürmer Gustaf Nilsson auskommen. Der Schwede kämpft weiter mit einer Knöchelverletzung, die Schmerzen sind laut Trainer Stefan Leitl zu groß für einen Einsatz. Sebastian Grönning beginnt im Sturm. „Tatsächlich war",
+    "spielerstatus": [
+      {
+        "spieler": "Nilsson",
+        "klub": "Hertha",
+        "status": "faellt_aus",
+        "grund": "Knöchelverletzung, Schmerzen zu stark"
+      },
+      {
+        "spieler": "Schuler",
+        "klub": "Hertha",
+        "status": "faellt_aus",
+        "grund": "Knieverletzung"
+      },
+      {
+        "spieler": "Grönning",
+        "klub": "Hertha",
+        "status": "startelf",
+        "grund": "ersetzt Nilsson im Sturm"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-ohne-nilsson-gegen-darmstadt-groenning-rueckt-in-die-startelf-d56bddcbf2.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "01d0b90ba6",
     "titel": "Wolfsburgs Strobl unter Druck: „Erste Mal in dieser Situation“",
     "kategorie": "interview",
@@ -23,7 +92,7 @@
   },
   {
     "id": "1fe017e55d",
-    "titel": "Kohfeldt vor Hertha-Spiel: „Favoritenrolle nicht klarer zu verteilen“",
+    "titel": "Kohfeldt adelt Hertha: „Gefühlt schon in der Bundesliga“",
     "kategorie": "interview",
     "badge": "Interview",
     "badge_bg": "#1976d2",
@@ -34,7 +103,7 @@
       "Darmstadt",
       "Hertha"
     ],
-    "anriss": "Darmstadts Trainer Florian Kohfeldt hat vor dem Zweitligaspiel bei Hertha BSC am Samstag (13 Uhr) die Berliner klar zum Favoriten erklärt. Die Rolle könne „nicht klarer verteilt sein“, sagte er auf der Pressekonferenz der Lilien. Der Tabellendreizehnte tritt im Olympiastadion beim Spitzenreiter an. Hertha sei",
+    "anriss": "Darmstadts Trainer Florian Kohfeldt hat Hertha BSC vor dem Zweitligaspiel am Samstag (13 Uhr) klar zum Favoriten erklärt. Die Rolle könne „nicht klarer verteilt sein“ als in dieser Partie, sagte der 44-Jährige auf der Pressekonferenz der Lilien. Darmstadt tritt als Tabellendreizehnter im Olympiastadion beim Spitzenreiter",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Darmstadt",
@@ -52,7 +121,7 @@
   },
   {
     "id": "16febc419c",
-    "titel": "Ritter rettet Lautern: 2:2 bei Arminia Bielefeld nach später Wende",
+    "titel": "Ritter rettet Lautern spät das 2:2 bei Arminia Bielefeld",
     "kategorie": "news",
     "badge": "News",
     "badge_bg": "#e8c000",
@@ -63,7 +132,7 @@
       "Bielefeld",
       "Kaiserslautern"
     ],
-    "anriss": "Der 1. FC Kaiserslautern hat bei Arminia Bielefeld ein 2:2 (1:1) erreicht. Marlon Ritter glich am Freitagabend in der 89. Minute aus und rettete den Gästen den Punkt. Paul Joly hatte Lautern in der 21. Minute in Führung gebracht, nachdem der Tscheche Mario Sauer sich",
+    "anriss": "Der 1. FC Kaiserslautern hat in der 2. Bundesliga bei Arminia Bielefeld 2:2 (1:1) gespielt. Marlon Ritter glich am Freitagabend in der 89. Minute aus und sicherte den Gästen damit einen Punkt. Paul Joly brachte Lautern in der 21. Minute in Führung. Zuvor hatte sich",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Kaiserslautern",
