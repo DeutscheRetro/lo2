@@ -363,3 +363,210 @@
 {"ts": "2026-12-13T15:03:25.562359", "id": "2fc93ff0b7", "title": "Fabian Reese trifft nach zehn Sekunden gegen Fürth", "stage": "stage6", "reason": "doppelt"}
 {"ts": "2026-12-13T15:03:33.013443", "id": "6f49a901c2", "title": "„Sollten uns alle schämen“ - Doch Senft bleibt KSC-Trainer", "stage": "stage6.5", "reason": "schon_berichtet"}
 {"ts": "2026-12-13T15:03:46.152127", "id": "92ce3a861a", "title": "Saubere Pässe, oft im Stich gelassen: KSC-Zweikampf-Maschine Kobald im Spotlight", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-12-13T18:01:41.309949", "id": "abb4da5d88", "title": "Enthüllt: Das ist der neue Bond-Bösewicht! – 11FREUNDE-Instaschau", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:41.957811", "id": "4b9e142d99", "title": "Fussball: 2 Bundesliga", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:41.959756", "id": "cde61fe894", "title": "2. Bundesliga: Nach Derby-Fiasko! Ex-Bundesliga-Star platzt der Kragen", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:41.962495", "id": "5856e1633c", "title": "Diese Spiele werden heute live im Free-TV oder Stream übertragen", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:41.968845", "id": "01cadb7af4", "title": "Fußball – 2. Bundesliga: Ergebnisse & Tabelle am Sonntag | 13.12.2026", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:41.974292", "id": "6517a2cfaf", "title": "Fussball: Bundesliga", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:41.976512", "id": "7dbec66b58", "title": "Matanovic beschert Freiburg Champions-League-Platz zu Weihnachten – Rückstand ge", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:41.992012", "id": "11fd24f063", "title": "Spielschema | VfL Osnabrück - FC St. Pauli 0:0 | 15. Spieltag | 2. Bundesliga 20", "stage": "stage2", "reason": "batch_title_dup_91pct"}
+{"ts": "2026-12-13T18:01:41.992366", "id": "4df87d2658", "title": "Spielstatistik | VfL Bochum - 1. FC Heidenheim | 15. Spieltag | 2. Bundesliga 20", "stage": "stage2", "reason": "batch_title_dup_91pct"}
+{"ts": "2026-12-13T18:01:41.992601", "id": "3c7eb1187b", "title": "\"Was macht er?\": Wie Mbom seinen Kapitän mit dem Volley-Hammer überraschte", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-12-13T18:01:41.994769", "id": "d72330718e", "title": "Folge 17 - 2. Bundesliga - 15. Spieltag 26/27", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:41.995231", "id": "32a4b43b9b", "title": "2. Fußball-Bundesliga - Gegentor nach zehn Sekunden: Nächster Fürther „Nackensch", "stage": "stage2", "reason": "batch_title_dup_89pct"}
+{"ts": "2026-12-13T18:01:41.998568", "id": "0a4deea24f", "title": "Dritter Sieg in Folge: Bochum behauptet sich gegen Heidenheim - die Audio-Highli", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:42.002245", "id": "b64cbd6336", "title": "Nach Platzverweis: St. Pauli erkämpft sich Punkt in Osnabrück - die Audio-Highli", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:42.004296", "id": "664b321f6a", "title": "2. Liga: Wichtiger Sieg für Wolfsburg in Fürth - Reese trifft nach 10 Sekunden", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:42.009304", "id": "c0c73053af", "title": "„Daran müssen sie sich klammern“: Effenberg wettet, Gladbach bietet etwas an", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-12-13T18:01:42.012278", "id": "71a030c7bd", "title": "Mainz 1:2 FREIBURG - Matanovic (35‘)", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:42.018356", "id": "0679b85fdf", "title": "2. Bundesliga: Nächste Auswärtsniederlage: Heidenheim verliert in Bochum", "stage": "stage2", "reason": "batch_title_dup_88pct"}
+{"ts": "2026-12-13T18:01:42.020159", "id": "9e7785e201", "title": "2. Bundesliga: Nächste Auswärtsniederlage: Heidenheim verliert in Bochum", "stage": "stage2", "reason": "batch_title_dup_88pct"}
+{"ts": "2026-12-13T18:01:42.027666", "id": "a4302a5646", "title": "Bundesliga: Dank Doppelpacker! SC Freiburg siegt in Mainz", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-12-13T18:01:42.030165", "id": "62a8a31f89", "title": "Spielschema | SpVgg Greuther Fürth - VfL Wolfsburg 0:2 | 15. Spieltag | 2. Bunde", "stage": "stage2", "reason": "batch_title_dup_92pct"}
+{"ts": "2026-12-13T18:01:42.031107", "id": "dc0b9294f4", "title": "2. Bundesliga: Nächste Auswärtsniederlage: Heidenheim verliert in Bochum", "stage": "stage2", "reason": "batch_title_dup_88pct"}
+{"ts": "2026-12-13T18:01:42.034259", "id": "68a0736dba", "title": "KI sagt 2. Bundesliga-Tabelle 26/27 voraus, Prognose nach dem 15. Spieltag", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:44.616299", "id": "863c7bbb6b", "title": "FCK-U19 er­reicht auf die harte Tour das Halb­fi­na­le", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:44.618880", "id": "81f0a77e67", "title": "Schiri-Ärger: Da tobt sogar Oliver Kirch", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:44.620383", "id": "7d61997d51", "title": "F*ck The Smalltalk", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:44.940598", "id": "8f5e8b1d72", "title": "Spielplan und Ergebnisse: Viertelfinal-Auslosung heute – alle Infos zum DFB-Poka", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:44.943663", "id": "308ee80677", "title": "News, Sport: 2. Bundesliga: Wolfsburg gewinnt nach Blitztor in Fürth", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-12-13T18:01:45.553542", "id": "f0fd562475", "title": "Spielereignisse | Arminia Bielefeld - MSV Duisburg 3:0 | 15. Spieltag | Frauen-R", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:45.555596", "id": "a233893d09", "title": "Armininnen zeigen ein erstaunlich gutes Spiel", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:45.556267", "id": "7100008557", "title": "2. Liga: Wichtiger Sieg für Wolfsburg in Fürth - Reese trifft nach 10 Sekunden", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:45.557741", "id": "74659450ab", "title": "Reese-Tor nach zehn Sekunden: Wolfsburg gewinnt in Fürth", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-12-13T18:01:46.013821", "id": "83a1392475", "title": "Wer steht im Halbfinale des Dresdner Sparkassenpokals 2027?", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:46.016797", "id": "561685d1b5", "title": "Volleyball: Wie der Dresdner SC sein letztes Heimspiel mit den Fans zelebriert", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:46.019590", "id": "6c38e42002", "title": "Pusterer Simon Straudi glänzt in zweiter Bundesliga", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:46.335918", "id": "77cd96dfb8", "title": "Ex-HSV-Profis glänzen und sorgen für Überraschungen", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-12-13T18:01:47.220430", "id": "b5027d0d73", "title": "2. Fußball-Bundesliga: St. Pauli holt Punkt in Osnabrück nach 60 Minuten Unterza", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-12-13T18:01:47.226903", "id": "7d777bb26d", "title": "VfL-Startelf-Debütant Janotta: Das Tor war irgendwie verbarrikadiert", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:47.232228", "id": "42a7230c04", "title": "Pyrka sieht nach heftigem Einstiegen die Rote Karte", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:47.235051", "id": "9894052ab6", "title": "Keine Spiele im Kreis Main-Taunus", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:47.236744", "id": "a72e39625f", "title": "Spiele & Ergebnisse - Erlangen/Pegnitzgrund", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:47.238195", "id": "6e5f2ab9e5", "title": "Spiele & Ergebnisse - Eifel", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:47.570632", "id": "b1dfe4ec83", "title": "Harres-Gala gegen Hannover: Holstein Kiel feiert furiosen 4:0-Heimsieg", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:47.574634", "id": "8456795d27", "title": "\"Einer der ganz großen Borussen\": Borussia Dortmund trauert um Theo Redder", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-12-13T18:01:47.581483", "id": "920c8d2acb", "title": "Havelse droht schnelles Liga-Aus: Drittliga-Trainer feiert \"geisteskranke\" Leist", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:47.987090", "id": "d1f0ec89ab", "title": "Absage mitten im Aufstiegsrennen: Frauen des VfL Bochum müssen Hertha-Duell neu ", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:48.988339", "id": "64e6c7b28c", "title": "Fußball heute Ergebnisse: Greuther Fürth gegen Wolfsburg 0:2, Reese mit Blitztor", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:48.992165", "id": "cc2a8a9dbc", "title": "BR24 Sport: Nackenschlag nach zehn Sekunden - Fürth nun Vorletzter", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2026-12-13T18:01:48.998222", "id": "b7bbf252b5", "title": "Aufstellung", "stage": "stage2", "reason": "batch_title_dup_90pct"}
+{"ts": "2026-12-13T18:01:48.999824", "id": "56830fc880", "title": "2. Fußball-Bundesliga: Reese-Tor nach zehn Sekunden: Wolfsburg gewinnt in Fürth", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-12-13T18:01:49.004003", "id": "96449044f4", "title": "Reeses Blitztor ebent Wölfe-Sieg", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:49.381629", "id": "4b4bdab818", "title": "DFB-Pokal-Auslosung: Das Viertelfinale", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:49.383637", "id": "b3e2bdd356", "title": "DFB-Pokal-Viertelfinale ausgelost - Titelverteidiger muss auswärts ran!", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:49.384412", "id": "88a0e58693", "title": "DFB-Pokal: Auslosung für das Viertelfinale heute live im TV und LIVE-STREAM", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:49.385461", "id": "a28d780bed", "title": "DFB-Pokal: Stuttgart & Leipzig ziehen die Zweitligisten – FC Bayern auswärts in ", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-12-13T18:01:49.392194", "id": "eb0f5325dd", "title": "Wann ist die Pokalauslosung heute? Viertelfinale ab 17.20 Uhr in der ARD, diese ", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:49.394910", "id": "ce989a778f", "title": "DFB-Pokal Auslosung heute im TV und Live-Stream: Auf welche packenden Viertelfin", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:49.752431", "id": "e8db392d67", "title": "VfL Bochum gegen 1. FC Heidenheim 1846 Aufstellung - 2. Bundesliga 15. Spieltag ", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-12-13T18:01:49.763447", "id": "c35a3a2c7f", "title": "DFB-Pokal-Kracher: FC Augsburg erwartet den FC Bayern München", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2026-12-13T18:01:49.763848", "id": "05eee52c2d", "title": "Hofmann schlenzt, Mbom hämmert: Offensivfreudige Bochumer schlagen Heidenheim", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2026-12-13T18:01:50.438018", "id": "f2fb38aeb3", "title": "2. Bundesliga Tabelle: Fußball Ergebnisse, Daten, Spielplan", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2026-12-13T18:01:50.822671", "id": "90f0a11757", "title": "DFB-Pokal-Auslosung: WERDERFRAUEN reisen zum VfL Wolfsburg", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:50.825142", "id": "3bf231bdae", "title": "Aufstellung | SC Freiburg - VfL Wolfsburg : | 12. Spieltag | Google Pixel Frauen", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:50.826013", "id": "6d685bf0bb", "title": "Spielschema | SC Freiburg - VfL Wolfsburg 0:2 | 12. Spieltag | Google Pixel Frau", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:50.828669", "id": "52b789a0ac", "title": "DFB-Pokal der Frauen: Bayern gegen Freiburg, Wolfsburg erwartet Bremen", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2026-12-13T18:01:53.468571", "id": "63ec27d039", "title": "2. Liga im Überblick: St. Pauli-Star rastet nach Platzverweis aus", "stage": "stage5", "reason": "sammelartikel"}
+{"ts": "2026-12-13T18:01:53.472318", "id": "d34a51e808", "title": "DSC Arminia Bielefeld – 1. FC Kaiserslautern 2:2", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-12-13T18:01:53.473939", "id": "e0ae7f541e", "title": "Dynamo-Dresden-Blog: Drei Punkte im Sack! SGD kann es bei der Weihnachtsfeier kr", "stage": "stage5", "reason": "randthema"}
+{"ts": "2026-12-13T18:01:53.474343", "id": "7131852d3c", "title": "Stummer Ostkracher gegen Energie? Dynamo hat es selbst in der Hand!", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-12-13T18:01:53.474683", "id": "ea5ee63457", "title": "Fußball News: Dresden singt wieder: 3:0-Sieg gegen Energie Cottbus", "stage": "stage5", "reason": "sammelartikel"}
+{"ts": "2026-12-13T18:01:53.477677", "id": "c9b82d74c3", "title": "Kiel auf Kurs nach Torparty - Verletzter bei Pyro-Vorfall", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-12-13T18:01:53.478749", "id": "7369573c17", "title": "Darmstadt holt 1:1 bei Hertha BSC: Mit dem Schulbus zum Punkt", "stage": "stage5", "reason": "archiv_doppelt"}
+{"ts": "2026-12-13T18:01:53.480122", "id": "6e14fd67f1", "title": "SV Darmstadt 98 - RB Leipzig: Direkter Vergleich & Bilanz", "stage": "stage5", "reason": "randthema"}
+{"ts": "2026-12-13T18:01:53.480411", "id": "8f740f3666", "title": "DFB-Pokal: Lilien empfangen Leipzig", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2026-12-13T18:06:01.883814", "id": "0e27a6853e", "title": "SpVgg Greuther Fürth - VfL Wolfsburg: Greuther Fürth seit fünf Spielen ohne Sieg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884044", "id": "7f392734d4", "title": "Aufstellung SpVgg Greuther Fürth - VfL Wolfsburg 0:2 | 15. Spieltag, 2. Bundesli", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884163", "id": "e7fb51940f", "title": "Blitztor ebnet den Weg: Der VfL Wolfsburg profitiert beim 2:0-Sieg von Fürther P", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884260", "id": "339459cb02", "title": "Wie ist Greuther Fürth gegen Wolfsburg ausgegangen? 0:2, Reese trifft nach zehn ", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884349", "id": "6882b4f23a", "title": "Trotz Schulterblattbruchs: Hornby führt den VfL Wolfsburg in Fürth zum Sieg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884437", "id": "1e41d944a1", "title": "Gegentor nach zehn Sekunden: Kleeblatt verliert auch gegen den Vfl Wolfsburg - d", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884524", "id": "e207d7c7a4", "title": "2. Bundesliga - Nächste Auswärtsniederlage: Heidenheim verliert in Bochum - Spor", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884609", "id": "4713feab04", "title": "VfL Bochum auf dem Vormarsch! Wilder Sieg gegen Heidenheim lässt Aufstiegstraum ", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884697", "id": "a268969077", "title": "Spielschema | VfL Bochum - 1. FC Heidenheim 4:2 | 15. Spieltag | 2. Bundesliga 2", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884790", "id": "3a598ac277", "title": "VfL Bochum vs. 1. FC Heidenheim: Heimstark! Bochum siegt mit Fans im Rücken gege", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884887", "id": "3e07de237b", "title": "Siebenmal die Drei: So waren die VfL-Wolfsburg-Profis beim 2:0 in Fürth in Form", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.884972", "id": "cf9aebe8e9", "title": "VfL Wolfsburg gewinnt gegen Greuther Fürth: Fabian Reese trifft nach zehn Sekund", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885094", "id": "0624083649", "title": "2. Fußball-Bundesliga: Reese-Tor nach zehn Sekunden: Wolfsburg gewinnt in Fürth", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885184", "id": "0f3b2fb104", "title": "2. Bundesliga: Wolfsburg siegt dank Blitz-Tor von Reese - auch Bochum erfolgreic", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885266", "id": "a0933bb9aa", "title": "Spektakel im Ruhrstadion: VfL Bochum sorgt für Ekstase beim 4:2 gegen Heidenheim", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885350", "id": "411d87541c", "title": "2. Bundesliga: Wolfsburg gewinnt nach Blitztor in Fürth", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885430", "id": "c6203ee220", "title": "Bochum gegen Heidenheim: Wie ist das Spiel ausgegangen? 4:2 für den VfL", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885514", "id": "8978470874", "title": "Heidenheim verliert in Bochum: Schmidt-Elf zeigt erneut zwei Gesichter", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885596", "id": "830c85d665", "title": "Fabian Reese trifft nach zehn Sekunden: Wolfsburg siegt in Fürth", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885677", "id": "c0b9bf10ae", "title": "Bochum begeistert mit Traumtoren bei 4:2-Sieg gegen Heidenheim", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885768", "id": "4e822b8bd3", "title": "Wolfsburg siegt in Fürth: Reese erzielt schnellstes Tor der Saison", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885851", "id": "6506fa67da", "title": "Bochum schlägt Heidenheim 4:2 – Traumtore von Hofmann und Mbom", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.885939", "id": "14fc426bd3", "title": "4:2-Heimsieg gegen Heidenheim: Bochum weiter in guter Form", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886021", "id": "5baf12a076", "title": "Bochum vs. Heidenheim – Stimmen: “Sieg für Bochum war verdient”", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886176", "id": "624a99badd", "title": "St. Pauli erkämpft Punkt in Unterzahl, Wolfsburg siegt in Fürth", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886264", "id": "8eca999b7b", "title": "Fabien Reese trifft für VfL Wolfsburg in Fürth nach zehn Sekunden", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886350", "id": "3196a6c1de", "title": "Zweites Tor! 0:2 bei Fürth gegen Wolfsburg | 2. Bundesliga", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886432", "id": "6104197943", "title": "2. Bundesliga: VfL Bochum gegen FC Heidenheim ab 13:30 live", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886512", "id": "38c9519846", "title": "0:2 – Wolfsburg gewinnt gegen Fürth | 2. Bundesliga", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886595", "id": "9dceb85145", "title": "VfL Bochum feiert 4:2-Heimsieg gegen Heidenheim", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886676", "id": "b8759f638c", "title": "Bochum gewinnt wildes Torspektakel gegen Heidenheim", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886756", "id": "9ac9dc3204", "title": "Der FCH verliert 2:4 beim VfL Bochum", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886838", "id": "a3c40b7636", "title": "Reese mit Blitz-Tor: Wolfsburg siegt in Fürth", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.886978", "id": "4342b266b8", "title": "Fürth 0:2 WOLFSBURG – Bernhardsson (65‘)", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.887121", "id": "fc72050b4d", "title": "BOCHUM 3:2 Heidenheim - Rasmussen (72')", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.887213", "id": "3190146a92", "title": "BOCHUM 4:2 Heidenheim - Mbom (82')", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.887292", "id": "975ce2e6f6", "title": "Bochum 2:2 HEIDENHEIM - Vogt (70')", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.887467", "id": "111c6cb15e", "title": "Fußball 2. Bundesliga: Osnabrück gegen St. Pauli - Aufstellung - 15. Spieltag - ", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.887583", "id": "1343531eb5", "title": "Fußball 2. Bundesliga: Bochum gegen Heidenheim - Aufstellung - 15. Spieltag - 20", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.887675", "id": "2316237290", "title": "Fußball 2. Bundesliga: Fürth gegen Wolfsburg - Aufstellung - 15. Spieltag - 2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.887762", "id": "891d50e157", "title": "VfL Bochum gegen 1. FC Heidenheim 1846 Aufstellung - 2. Bundesliga 15. Spieltag ", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.887850", "id": "fffe066d85", "title": "Aufstellung VfL Osnabrück - FC St. Pauli 0:0 | 15. Spieltag, 2. Bundesliga 2026/", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.887934", "id": "357ac58f32", "title": "Eine Stunde Überzahl – aber kein Tor: VfL Osnabrück spielt 0:0 gegen FC St. Paul", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.888020", "id": "d48a3b7fb9", "title": "2. Bundesliga: VfL Osnabruck gegen FC St. Pauli ab 13:30 live", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.888225", "id": "5fb70b32ff", "title": "Wölfe schlagen Fürth und klettern in der Tabelle – auch Bochum bleibt oben dran", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.888421", "id": "2e0473a35b", "title": "Wolfsburg und Bochum machen Boden gut – St. Pauli holt Punkt nach 60 Minuten Unt", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.888607", "id": "c6778a93d5", "title": "SpVgg Greuther Fürth - VfL Wolfsburg | 15. Spieltag | Spielbericht | Highlights", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.888850", "id": "ace2b60ce9", "title": "2. Fußball-Bundesliga: Gegentor nach zehn Sekunden: Nächster Fürther „Nackenschl", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.889102", "id": "3ad1a7836c", "title": "Blitzstarter Reese und Bernhardsson bestrafen Fürths Abwehrpatzer", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.889335", "id": "93edf9e241", "title": "Hofmann schlenzt, Mbom hämmert: Offensivfreudige Bochumer schlagen Heidenheim", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.889521", "id": "936db816e1", "title": "Spielstatistik | SpVgg Greuther Fürth - VfL Wolfsburg | 15. Spieltag | 2. Bundes", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.889696", "id": "36b1965e9c", "title": "Spielstatistik | VfL Osnabrück - FC St. Pauli | 15. Spieltag | 2. Bundesliga 202", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.889872", "id": "413b0296d4", "title": "Bochum kommt der Spitze näher: Tor nach 10 Sekunden und Rot nach 34 Minuten präg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.890094", "id": "008c3433a6", "title": "Fürth vs. Wolfsburg – Stimmen: “Kriegen zu viele Gegentore”", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.890270", "id": "86ee652670", "title": "Dreier bei der SpVgg Greuther Fürth: Reese bringt Wolfsburg mit Blitztor auf die", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.890445", "id": "e87336664c", "title": "2. Liga: Reese trifft nach zehn Sekunden – Wolfsburg springt auf Platz drei", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.890638", "id": "0ed8a5eced", "title": "Fabian Reese mit Blitztor: Wolfsburg entführt drei Punkte aus Fürth - die Audio-", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.890819", "id": "d5192ab0c5", "title": "Nach Auswärtssieg: Wolfsburgs Reese - \"Vorne im richtigen Moment die Tore gemach", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.890996", "id": "374bb0c5e0", "title": "VfL Bochum 1848 - 1. FC Heidenheim 1846 | 15. Spieltag | Spielbericht | Highligh", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.891199", "id": "417ace5e35", "title": "VfL Osnabrück - FC St. Pauli | 15. Spieltag | Spielbericht | Highlights", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.891377", "id": "a57c19d85c", "title": "2. Liga: FC St. Pauli erkämpft in Unterzahl Punkt beim VfL Osnabrück", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.891556", "id": "410cdf3db2", "title": "Bochum mit drittem Sieg in Folge", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.891733", "id": "e32eaedf65", "title": "Nach Auswärtssieg: Wolfsburgs Trainer Strobl - \"Die Antwort der Mannschaft war s", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.891915", "id": "3bf8a2409e", "title": "St. Pauli rettet Remis in Unterzahl", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.892118", "id": "3442237f0d", "title": "Wolfsburgs Reese lobt \"reife Leistung\" des Teams", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.892298", "id": "df4a5ff224", "title": "2. Fußball-Bundesliga: St. Pauli holt Punkt in Osnabrück nach 60 Minuten Unterza", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.892471", "id": "cd8214ed5f", "title": "Wolfsburg klettert dank Reeses Blitz-Tor", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.892656", "id": "625e8d50d8", "title": "Nackenschlag nach zehn Sekunden - Fürth nun Vorletzter", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.892843", "id": "ce0d6c73bc", "title": "St. Pauli erkämpft Punkt in Unterzahl: Osnabrück verpasst Befreiungsschlag", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.893020", "id": "db0fda69a6", "title": "„Darfst du nicht machen“: Kaiserslauterns Cowboy Joly provoziert Arminia Bielefe", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.893222", "id": "f77b218145", "title": "Alles für den FCM-Aufstieg? So opferte sich Emmanuel Iyoha gegen Nürnberg", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.893397", "id": "12109b6c0e", "title": "VfL Wolfsburg: Trainer Strobl spürt Verantwortung, aber „es geht nicht um mich“", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.893627", "id": "97bdffb2fc", "title": "Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen nimmt zu", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.893817", "id": "296f2d9513", "title": "Wolfsburg schlägt Fürth dank Reese-Tor nach zehn Sekunden", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.893991", "id": "91cb356085", "title": "Energie Cottbus 2. Liga: War der FCE im Derby bei Dynamo Dresden zu mutig?", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.894200", "id": "b5a984eca2", "title": "Walter-Fritzsch-Turnier: Eilers zurück bei Dynamo Dresden", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.894371", "id": "43b74db6e7", "title": "Dynamo Dresden vs Energie Cottbus (3-0): Ergebnis, Statistik, direkter Vergleich", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.894544", "id": "7bfd55ce49", "title": "Hier live verfolgen: Dynamo Dresden empfängt Cottbus zum Topspiel", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.894729", "id": "5b1c93be04", "title": "Konkurrenz punktet: Im Tabellenkeller wächst der Druck auf den KSC", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.894911", "id": "ad5b06655d", "title": "VfL Osnabrück - FC St. Pauli Statistiken: Fußball Ergebnisse & Infos", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.895124", "id": "43be358b3e", "title": "In Unterzahl! St. Pauli zittert sich in Osnabrück zu einem Punkt", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.895301", "id": "85c94ca4c1", "title": "Wieder kein Auswärtssieg: FC St. Pauli rettet in Unterzahl Punkt in Osnabrück", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.895472", "id": "f8d215b787", "title": "„Trotzdem scheiße“: St. Pauli kann sich über einen Punkt in Unterzahl nicht freu", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.895656", "id": "091565c955", "title": "VfL Osnabrück - FC St. Pauli Kader & Aufstellungen: 2. Bundesliga Fußball", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.895831", "id": "bc1752ea90", "title": "Einzelkritik FC St. Pauli: Ando mit Kopf aus Stahl – ein anderer mit Höchststraf", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.896014", "id": "650f59f018", "title": "VfL Osnabrück - FC St. Pauli | Weitere Spiele: Fußball Live-Updates", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.896211", "id": "835c39f820", "title": "(+) St. Pauli kämpft sich durch – doch einer fällt ab", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.896393", "id": "d0711e4dd7", "title": "2. Bundesliga - VfL Osnabrück 0-0 FC St. Pauli", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.896567", "id": "6399eef124", "title": "St. Pauli erzittert sich Remis | HL-SPORTS - Sport-News für die Region Lübeck", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.896748", "id": "a2c58aaffb", "title": "Pressekonferenz nach #OSNFCSP", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.896920", "id": "223359344f", "title": "Bochum kommt der Spitze näher: Reese schießt Wolfsburg mit 10-Sekunden-Tor aus d", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.897138", "id": "67446535ef", "title": "Reeses Blitztor, Bochum dreht die Partie und Osnabrück lässt Chancen liegen – di", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.897322", "id": "56c3373d22", "title": "15. Spieltag: VfL Osnabrück - FC St. Pauli - FC St. Pauli - Fórum | Página 1", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.897502", "id": "fac79dc529", "title": "VfL Osnabrück vs. FC St. Pauli: Kein Team konnte treffen! Osnabrück und St. Paul", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.897686", "id": "a1ec837e7e", "title": "Pyrka fliegt früh! St. Paulis Igel-Taktik hat gegen harmlose Osnabrücker Erfolg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.897877", "id": "d4bfee2929", "title": "DFB-Pokal-Gala in der Nachspielzeit: Hannover 96 steht im Halbfinale – gegen den", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.898102", "id": "1a0b7ddcc9", "title": "Aktuelle Verkehrslage in Hannover: Stau-Warnungen A2, A7, B3, B6 und mehr - Stan", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.898291", "id": "92a661defc", "title": "Hochwasser in Hannover: Die aktuellen Pegel der Leine am 13.12.2026", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.898480", "id": "bba8a6ef1e", "title": "ThSV Eisenach gegen TSV Hannover-Burgdorf: 31:30", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.898661", "id": "d5f687e703", "title": "Hertha BSC: Hertha-Star Gechter hilft Obdachlosen mit toller Aktion", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.898843", "id": "ebd2e96e9d", "title": "Herthas schwieriger Spagat – und ein trauriger Negativrekord", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.899046", "id": "9464726635", "title": "DFB-Pokal Sendetermin Sky Sport UHD 15.12.2026 14:20 Uhr: FC Bayern München – He", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.899228", "id": "901d5a3c11", "title": "Festgefroren an den eigenen Prinzipien: Die Winterpause ist beim KSC gerade der ", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.899406", "id": "d2ac7442bf", "title": "SpVgg Greuther Fürth - VfL Wolfsburg Mehr Videos: Fußball Live-Updates", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.899580", "id": "ad46a17317", "title": "2. Bundesliga - SpVgg Greuther Fürth 0-2 VfL Wolfsburg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.899764", "id": "d015aeeed4", "title": "Aktionen bei zwei Kleeblatt-Spielen: Horidos trauern um verstorbenes Mitglied De", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.899935", "id": "89550807b9", "title": "Abpfiff", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.900143", "id": "ff299132a0", "title": "Bayern: Gegentor nach zehn Sekunden: Nächster Fürther \"Nackenschlag\"", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.900321", "id": "a48f040ca9", "title": "SpVgg Greuther Fürth vs. VfL Wolfsburg: Kein Heimbonus für Fürth! Wolfsburg nimm", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.900496", "id": "ebff345670", "title": "DFB-Pokal-Auslosung: Eintracht gegen starke Freiburger, Lilien empfangen Leipzig", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.900665", "id": "7ed5bd38db", "title": "Aktuelle Tabelle & alle Ergebnisse Gruppenliga Darmstadt 2026/27", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.900839", "id": "ea97565555", "title": "DFB-Pokal: Bayern im Viertelfinale zu Gast in Augsburg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.901007", "id": "c17195ac70", "title": "DFB-Pokal-Auslosung heute live: Auf wen trifft Bayern im Viertelfinale?", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.901206", "id": "2c1cfebd87", "title": "Liveblog: Auslosung DFB-Pokal Viertelfinale mit Bayern, Stuttgart, Frankfurt, Le", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.901385", "id": "2117fa911f", "title": "Mbom macht Boom, Hofmann glänzt: VfL Bochum brilliert gegen Heidenheim – die Not", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2026-12-13T18:06:01.901561", "id": "596db81899", "title": "Im Video: 4:2, Wintertransfers, Saisonprognose – das sagen die Fans des VfL Boch", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.901748", "id": "ed23a2ef2c", "title": "VfL Bochum - 1. FC Heidenheim Mehr Videos: Fußball Live-Updates", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.901920", "id": "c816c6febd", "title": "2. Bundesliga - VfL Bochum 1848 4-2 1. FC Heidenheim 1846", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.902119", "id": "11add4a1e6", "title": "VfL Bochum vs 1. FC Heidenheim live – Übertragung im TV & Livestream kostenlos i", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.902306", "id": "47a919ba54", "title": "Spielernoten: Heimspektakel gegen Heidenheim - Benote jetzt die VfL-Elf!", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.902481", "id": "a03e94bc42", "title": "PK nach Fürth", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.902677", "id": "a16412fe79", "title": "Viertelfinale: Bayern und Wolfsburg erneut mit Heimspielen", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.902857", "id": "47a2077dab", "title": "LIVE! Rückkehr aus der Länderspielpause: Wolfsburg zu Gast in Freiburg", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.903043", "id": "ab2f3ccfb5", "title": "Zwei Pleiten! Geht es bei den Grizzlys Wolfsburg jetzt um den Job des Trainers?", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.903219", "id": "4fd17582e2", "title": "Wolfsburg meistert Aufgabe in Freiburg souverän: Flöe Nilsen trifft und legt auf", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2026-12-13T18:06:01.903402", "id": "2b1591a4df", "title": "2. Liga: Wölfe schlagen Fürth und klettern in der Tabelle", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:01.903576", "id": "7cd0b5136a", "title": "Pokal-Viertelfinale: Bayern muss zum FCA - Heimspiele für Zweitligisten", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2026-12-13T18:06:18.828931", "id": "84a957e4cc", "title": "Auch Wagners Sturmjuwel trifft! Hannover 96 gewinnt Pokalkrimi", "stage": "S7", "reason": "nicht_relevant"}
+{"ts": "2026-12-13T18:06:52.848513", "id": "7100d4236c", "title": "Wolfsburg trifft nach zehn Sekunden in Fürth - Bochum dreht Partie", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-12-13T18:06:55.449170", "id": "2eaa65a0b3", "title": "SG Dynamo Dresden: Was kommt nach dem 3:0 gegen FC Energie Cottbus?", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2026-12-13T18:06:58.316156", "id": "971ddfb8a7", "title": "Harres-Hattrick nach Pyro-Vorfall: Kiel demütigt Hannover", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-12-13T18:07:33.303014", "id": "ba9ff6850e", "title": "Trainer bleibt beim KSC: Senft bis Winterpause im Amt", "stage": "stage6.5", "reason": "schon_berichtet"}
+{"ts": "2026-12-13T18:07:48.857961", "id": "2e9475a7e6", "title": "St. Pauli holt in Unterzahl ein 0:0 in Osnabrück", "stage": "s9.5", "reason": "final_pre_publish_duplicate"}

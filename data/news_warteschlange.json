@@ -76,58 +76,6 @@
   "versuche": 2
  },
  {
-  "id": "66f8ca24d0",
-  "schluessel": "dresden|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "Dresden",
-  "klubs": [
-   "Dresden",
-   "Cottbus"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "SG Dynamo Dresden: Was kommt nach dem 3:0 gegen FC Energie Cottbus?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnBNUjJTalNMSGxOaUZCTHRxbGxmVTN6QzRmdWVta1RCZy01dWlfc1hMZE54clVCTExqWlZaN2VLY3pqZVdGd3M5MjAxRmJHQlRyUkkzNjN3TWVqaGR4WEFOaWFhMkx1Xy1mblRwMFdVODhqd2VQV29HMnhHZTVDRTNfWTN0ZWpEWnV6eUU2SVNEUWRuZ1lLX3RDS2ltaHhSR280MUpRX09UaC1ZQWhNdUNUOERiQ2VDV2FEUGVXZUVSdw?oc=5",
-    "aid": "2eaa65a0b3",
-    "titel": "SG Dynamo Dresden: Was kommt nach dem 3:0 gegen FC Energie Cottbus?",
-    "quelle": "News.de",
-    "beschr": " SG Dynamo Dresden: Was kommt nach dem 3:0 gegen FC Energie Cottbus? &nbsp;&nbsp; News.de ",
-    "zeit": "2026-12-13T09:31"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-13T12:01",
-  "archiv": [
-   {
-    "id": "4547e53bb6",
-    "titel": "Dynamo führt im Ost-Derby gegen Cottbus früh mit 2:0",
-    "datum": "12.12.",
-    "stufe": "spielbericht",
-    "summary": "Dynamo Dresden führt im Ost-Derby gegen Energie Cottbus nach Toren von Ben Bobzien und Patrice Covic früh mit 2:0. Ein Treffer von Christian Kinsombi wurde wegen Handspiels zurückgenommen."
-   },
-   {
-    "id": "69b3572f7b",
-    "titel": "Bielefeld und Dresden trennen sich im Stimmungsboykott 0:0",
-    "datum": "04.12.",
-    "stufe": "spielbericht",
-    "summary": "Arminia Bielefeld und Dynamo Dresden trennen sich am 14. Spieltag der 2. Bundesliga 0:0, beide Fanlager boykottierten die Stimmung. Bielefeld ist Sechster, Dresden Zehnter."
-   },
-   {
-    "id": "f8666038be",
-    "titel": "Dynamo dreht Spiel gegen St. Pauli in der Nachspielzeit",
-    "datum": "28.11.",
-    "stufe": "spielbericht",
-    "summary": "Dynamo Dresden gewinnt gegen St. Pauli 2:1, nachdem Keller per Foulelfmeter und Inanoglu in der Nachspielzeit einen 0:1-Rückstand drehen. Dresden springt mit 15 Punkten auf Platz 10."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "329bfe89af",
   "schluessel": "heidenheim|sonstiges",
   "person": "",
@@ -273,6 +221,775 @@
     "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
    }
   ],
+  "versuche": 1
+ },
+ {
+  "id": "5e3c56e287",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum",
+   "Heidenheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Was macht er?\": Wie Mbom seinen Kapitän mit dem Volley-Hammer überraschte",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/was-macht-er-wie-mbom-seinen-kapitaen-mit-dem-volley-hammer-ueberraschte-1280749/artikel#omrss",
+    "aid": "978a2fe21e",
+    "titel": "\"Was macht er?\": Wie Mbom seinen Kapitän mit dem Volley-Hammer überraschte",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Der VfL Bochum hat mit 4:2 gegen den 1. FC Heidenheim gewonnen und sich mit dem dritten Sieg in Folge an die Aufstiegsplätze herangepirscht. Den Schlusspunkt setzte Jean-Manuel Mbom mit einem Volley-Hammer, den Kapitän Timo Horn so nicht erwartet hatte.",
+    "zeit": "2026-12-13T16:48"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "e45b7a74c2",
+  "schluessel": "hannover|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "2. Liga: Kiels Hannover-Schreck Harres bedankt sich bei Sandro Wagner",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkF5VjU4VmRmTXdfSjR4ejVPSnpTV3JUbVZydjBSczA0aWpVZmFhSzYzOERlblFweDhRLUlaX1JzcHRyZS1seGpxdGJVTjVmRG1OQmdFM3QteExNVDliVHBsUmFOTkoyaW50SWtKWE5DVHNQRzRVSExMNDZDYzNtQzVldzFTVnZKbFllVGUyRzJpMXA3QjFqM1EtR1hkanJ6OUg2V1cxbGlGT3U1M2gweHVFWHN3SmxaNjRxNVA5OG82ZzlCNFE?oc=5",
+    "aid": "72ac1e18ca",
+    "titel": "2. Liga: Kiels Hannover-Schreck Harres bedankt sich bei Sandro Wagner",
+    "quelle": "BILD",
+    "beschr": " 2. Liga: Kiels Hannover-Schreck Harres bedankt sich bei Sandro Wagner &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-13T12:42"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "571c9db050",
+    "titel": "Kiel mit Rückenwind unter Kniat gegen formstarke Hannoveraner",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel empfängt am Sonnabend Hannover 96 und geht mit drei Pflichtspielsiegen unter Trainer Mitch Kniat in die Partie. Hannover muss weiter auf den verletzten Benedikt Pichler verzichten."
+   },
+   {
+    "id": "622c57a272",
+    "titel": "Hertha: Leitl stärkt Gersbeck nach Patzer in Hannover den Rücken",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Hertha-Trainer Stefan Leitl lobt Torwart Marius Gersbeck für dessen Selbstkritik nach dem 3:3 bei Hannover 96. Gersbeck hatte in dieser Woche bis Ende Juni 2028 verlängert."
+   },
+   {
+    "id": "2db9ac32c4",
+    "titel": "Hertha BSC reist ungeschlagen und mit fünf Siegen in Folge nach Hannover",
+    "datum": "03.12.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC reist als ungeschlagener Tabellenführer mit fünf Siegen in Folge zu Hannover 96. Die Gastgeber stehen mit 18 Punkten im Mittelfeld und gehen als Außenseiter in die Partie."
+   }
+  ]
+ },
+ {
+  "id": "6098650e7f",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen auswärtsschwache Gäste",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXpWcmRaUWVJYWJNMlltTnpDdGZjMkFOQ3ZqNXlkLXJUY2d1NWNmeGtYeWdzSFR5b1QtOG1fUkR4eUJtRU1tdmhjczc5Y3lqUzdtUDNvUUw5SzFzRnE5UHdBMlZtTkN3TWswbmpDdV9jOW5VU2pTelNXQkktVXZMR1B0Qzc4ZzVZdzY4ZTRFb2hBNzNSS05ZcEYtelVtQ2NreXdJWWVGM3A0M1JKak54aXk0bVppVzRPVnROWHh0bjlUYzFaYkdka2JkOFMxVGc0STJrRERR?oc=5",
+    "aid": "b4372b1697",
+    "titel": "Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen auswärtsschwache Gäste",
+    "quelle": "Frankfurter Rundschau",
+    "beschr": " Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen auswärtsschwache Gäste &nbsp;&nbsp; Frankfurter Rundschau ",
+    "zeit": "2026-12-13T14:20"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": []
+ },
+ {
+  "id": "20911e5118",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück",
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Trotz langer Überzahl: Osnabrück verzweifelt an St. Pauli",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUxYZTEyTDZjYW9QUW9YX3lKVjA3TjRWQTF6Qk1tWFJhLVdkQW5kVWFseUZGWm1KM09obWdfaFkxT2xyMG41ZmJkR0ZUaWY2cG9OdktNdXRFVkp2cnBVeGVJa3FiYkh2NDRSckMxQldKN243NzZ2OUduQTVDTk5FVHdUM2UxdjBXczkxUg?oc=5",
+    "aid": "4816379ee7",
+    "titel": "Trotz langer Überzahl: Osnabrück verzweifelt an St. Pauli",
+    "quelle": "Kicker",
+    "beschr": " Trotz langer Überzahl: Osnabrück verzweifelt an St. Pauli &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-13T15:51"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "aa3cda99a1",
+    "titel": "Cottbus gegen Osnabrück: Kellerduell mit zwei sieglosen Teams",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "9e9ffd62a5",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Alle Spiele der 2. Bundesliga: St. Pauli-Star mit Tunnel-Ausraster nach Roter Karte!",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbXZjdWx2QW9mU2FUendmWlR0ZUJnT3JOWG41OGVaSEVNa0kwRDB6Wm13QUJKelJzMkZEdW95R29mMVByN3VmVDB1VUtGLTRNM1JKZkd2blVFbHlENm5PN0duelJEVXNRdF84RWpKYmpVenZrRVlzZXBlZTVDa0lZbnFHbUIzSU05ZGxCWVVTWFU4SzZPdkVjc3hFaTB5ZXphZjhlWUtSd196bG9IV0VuVFJwNTJTeWdKeFM4c3hSVVJGeWVzMklvQXhmN1hZNDIyMEtqY2hCQWRPaTFVN2tXbFllc3BpbjdZ?oc=5",
+    "aid": "e5a12c1c63",
+    "titel": "Alle Spiele der 2. Bundesliga: St. Pauli-Star mit Tunnel-Ausraster nach Roter Karte!",
+    "quelle": "Sport Bild",
+    "beschr": " Alle Spiele der 2. Bundesliga: St. Pauli-Star mit Tunnel-Ausraster nach Roter Karte! &nbsp;&nbsp; Sport Bild ",
+    "zeit": "2026-12-13T15:53"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "8ac987994e",
+    "titel": "St. Pauli: Bornemann verteidigt Talent Series gegen Rapps Kritik",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Sportchef Andreas Bornemann verteidigt die Bundesliga Talent Series, an der St. Pauli mit zwei Siegen und einer Niederlage teilnahm. Trainer Marcel Rapp hatte zuvor erklärt, für den Klub bestehe kein Mehrwert."
+   },
+   {
+    "id": "f8a7fe5a3d",
+    "titel": "Rapp in der Kritik: Hat St. Paulis Trainer Dresden angestachelt?",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "St. Paulis Trainer Marcel Rapp steht nach dem 1:2 bei Dynamo Dresden in der Kritik, weil sein Zitat über fehlende individuelle Qualität Dresden motiviert haben soll. Sky-Experte Torsten Mattuschka rügte ihn, Dresdens Thomas Keller bestätigte einen gewissen Ansporn."
+   }
+  ]
+ },
+ {
+  "id": "c01e6dd19a",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Wolfsburg-Trainer Strobl: \"Erwachsene Reaktion\" auf Magdeburg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVF5M2hnc3dobFNKVWYwUE1QeXlEckptcFJQWFAyYWY1NWlEdGw4OVBmemNEY1JaQTgzRXZpQ2RLVUpySG1FN0pPU3FZekdoQW1tT25INGR0V00xRGNId2QyS3ZpcXNMTjlXNldYNVUtdTMtUGFLTWdQcEVNcFJrNmpBdVhXUEtqdW1GRUh3V2pvVHZoaFVMbS1lM3BiYXRGQkVXV3NVbmJqZFFrUVVXcw?oc=5",
+    "aid": "a7c3a7623a",
+    "titel": "Wolfsburg-Trainer Strobl: \"Erwachsene Reaktion\" auf Magdeburg",
+    "quelle": "NDR.de",
+    "beschr": " Wolfsburg-Trainer Strobl: \"Erwachsene Reaktion\" auf Magdeburg &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-13T16:17"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "01d0b90ba6",
+    "titel": "Wolfsburgs Strobl unter Druck: „Erste Mal in dieser Situation“",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Wolfsburgs Trainer Tobias Strobl steht nach dem 0:3 gegen Magdeburg und sechs Punkten Rückstand auf Rang zwei unter Druck. Vor dem Spiel in Fürth hat ihm die Klubführung das Vertrauen ausgesprochen."
+   },
+   {
+    "id": "37ccae49fe",
+    "titel": "Ex-Wolfsburg-Trainer Bauer traut dem FCM den Aufstieg zu",
+    "datum": "03.12.",
+    "stufe": "sonstiges",
+    "summary": "Daniel Bauer, Ex-Kapitän des FCM und freigestellter Wolfsburg-Trainer, sieht vor dem Duell am Sonntag den Druck beim VfL. Er traut Magdeburg den Aufstieg zu."
+   },
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   }
+  ]
+ },
+ {
+  "id": "75e6ae4711",
+  "schluessel": "dresden|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "rueckkehr",
+  "klasse": "verletzung",
+  "titel": "Missglückte Rückkehr: Ex-Dynamo Bogdanov erlebt in Dresden einen Abend zum Vergessen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUFrN0RhUDhoU2ZBTjNxVXM2OWFxR2Q5dmYxRGRzbTQtbC1LbXVucHhQcmdvbjN4U0wzd3hsMnBQNG9oTUl6QnRvVXRta2JJckx1d2dtRVAzTERMTWJ4bUc0bjRySlVJRnNhMGdRd0VkelpkV055SFVGVlhGc3lPZ3JPbnpzaDJULTlpWmk4aUVjWURYTkd2YS1yUGVnOFJmYjV6MF93?oc=5",
+    "aid": "c887375671",
+    "titel": "Missglückte Rückkehr: Ex-Dynamo Bogdanov erlebt in Dresden einen Abend zum Vergessen",
+    "quelle": "Die Sachsen News",
+    "beschr": " Missglückte Rückkehr: Ex-Dynamo Bogdanov erlebt in Dresden einen Abend zum Vergessen &nbsp;&nbsp; Die Sachsen News ",
+    "zeit": "2026-12-13T16:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "49436d7494",
+    "titel": "Bogdanov vor Dresden-Rückkehr: Jubel bei Tor gegen Ex-Klub fraglich",
+    "datum": "12.12.",
+    "stufe": "rueckkehr",
+    "summary": "Cottbus' Leihstürmer Dmytro Bogdanov kehrt am Samstag erstmals im Pflichtspiel nach Dresden zurück und würde bei einem Tor wohl nicht jubeln. Trainer Pele Wollitz lobt seinen Einsatz und ist unsicher, ob Union eine Rückholklausel besitzt."
+   },
+   {
+    "id": "a1ec58d20a",
+    "titel": "Bielefeld bangt gegen Dresden um Torjäger Grodowski",
+    "datum": "02.12.",
+    "stufe": "fraglich",
+    "summary": "Bielefelds Torjäger Joel Grodowski fehlte am Dienstag im Training, sein Einsatz gegen Dynamo Dresden ist offen. Der Stürmer hat sieben Ligatore erzielt und wirkte zuletzt in Fürth wenig spritzig."
+   }
+  ]
+ },
+ {
+  "id": "80b8cdda27",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Energie Cottbus: Warum Wollitz gegen Dynamo auf Malone statt Campulka setzte",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPenJRdUFWWnRUUDVXbzF0VWppdFB5VGRGMmRxR2tEZm93M0ZiZW1ZNDdLRnVrODhoYkhpYUpmc2RHam1iZzFLYnRLRkpsYm1zNTdLZUdxRDlKdEcwaFhsSlU4ajNlTWVaX0ctaHpSVEJBYUNUbEhmcUdnTU5TcDFyLVZ3RG1TcWZEM3pobFMxN3VHVEpjX1B1OXBNMnFYTWg2QVZtd0J0N29nNjZhdGdNOFc0bHBpU2I0VWNFUmJ0S1VOUFhleU9KR2FR?oc=5",
+    "aid": "e0c1d84935",
+    "titel": "Energie Cottbus: Warum Wollitz gegen Dynamo auf Malone statt Campulka setzte",
+    "quelle": "Lausitzer Rundschau",
+    "beschr": " Energie Cottbus: Warum Wollitz gegen Dynamo auf Malone statt Campulka setzte &nbsp;&nbsp; Lausitzer Rundschau ",
+    "zeit": "2026-12-13T17:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "4cf21d57cc",
+    "titel": "Wollitz schließt Rückzug als Cottbus-Trainer im Winter nicht aus",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Claus-Dieter Wollitz schließt einen Rückzug schon im Winter nicht aus, wenn dies dem Klassenerhalt hilft. Laut „Bild“ wäre ein Wechsel auf den Posten des Sportdirektors geplant."
+   },
+   {
+    "id": "085e13d48f",
+    "titel": "Iyoha ließ Cottbus abblitzen: Magdeburgs Torjäger wollte nicht verhandeln",
+    "datum": "03.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus wollte im Sommer Magdeburgs Emmanuel Iyoha verpflichten, laut Trainer Pele Wollitz verhandelte der Angreifer aber nicht. Iyoha erzielte für Magdeburg bislang sieben Tore in 13 Spielen."
+   },
+   {
+    "id": "6e7e6542b1",
+    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
+    "datum": "02.12.",
+    "stufe": "sonstiges",
+    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "edd136795a",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FC St. Pauli hadert mit Platzverweis – doch eine andere Szene ärgert Rapp mehr",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdy15RGxyUmVjcExjblV2ekpFZ2d6eF9NMFViX2FsUGw5dUpmVElpS0U5dlVxWEhuQ0wtNXl4c0NlZUpjeFk5Z3RrMTZYRnFLR0Rodm0wMmFVVHRVZ0pPdF81S0tWZ3lGRUVBakk4aGxJSGpRQmNIV2JhY3ZWNU1EUkVGZmMydU9FUjVIUFlYNDhBOWFnci1tM1JRMEhyT3V5S2NoM1d2cWUyaU9MekNyeXE3RnZ3d1lucEUxdkstOGliMkZPaDk4dVROSmlsbXhHYnc?oc=5",
+    "aid": "a6b44b2009",
+    "titel": "FC St. Pauli hadert mit Platzverweis – doch eine andere Szene ärgert Rapp mehr",
+    "quelle": "Hamburger Abendblatt",
+    "beschr": " FC St. Pauli hadert mit Platzverweis – doch eine andere Szene ärgert Rapp mehr &nbsp;&nbsp; Hamburger Abendblatt ",
+    "zeit": "2026-12-13T16:49"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "7f5d2c6572",
+    "titel": "St. Pauli kritisiert Polizeieinsatz bei Dresdner Fanprojekt",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Der FC St. Pauli kritisiert die Razzia bei Dresdner Ultras und die Durchsuchung des Fanprojekts nach dem 1:2 bei Dynamo. Er fordert rechtsstaatliche Standards und Verhältnismäßigkeit."
+   },
+   {
+    "id": "f8a7fe5a3d",
+    "titel": "Rapp in der Kritik: Hat St. Paulis Trainer Dresden angestachelt?",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "St. Paulis Trainer Marcel Rapp steht nach dem 1:2 bei Dynamo Dresden in der Kritik, weil sein Zitat über fehlende individuelle Qualität Dresden motiviert haben soll. Sky-Experte Torsten Mattuschka rügte ihn, Dresdens Thomas Keller bestätigte einen gewissen Ansporn."
+   }
+  ]
+ },
+ {
+  "id": "88b3adcc5e",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Osnabrück Trainer Schultz: \"Wieder für Riesen-Aufwand nicht belohnt\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjVYNkM1SXo4UlJVMTAwbm1SR0wxa2NpQnpaN2FLMGpNS0lfMGdEeTh6RTlaTDdNVVBFRUluUkxSbUttV01qMjhqUk9kVkxoR2NqSlhydkVISmtPdDluNTlGRDF4b3p2dm5mZURWcHlMeWZEYkpEU21sR3c1dnNXNjZGNDJnTHptRmo4NHZOOVRDMmM2dGt3TTV2dng5S1NqNzFIRkV3dUtON0k?oc=5",
+    "aid": "992792510d",
+    "titel": "Osnabrück Trainer Schultz: \"Wieder für Riesen-Aufwand nicht belohnt\"",
+    "quelle": "NDR.de",
+    "beschr": " Osnabrück Trainer Schultz: \"Wieder für Riesen-Aufwand nicht belohnt\" &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-13T15:58"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "1f1a3b9f74",
+    "titel": "Bakatukanda wartet in Osnabrück weiter auf seinen ersten Einsatz",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Der vom 1. FC Köln ausgeliehene Elias Bakatukanda wartet beim VfL Osnabrück weiter auf seinen ersten Pflichtspieleinsatz. Im Winter könnte die Leihe vorzeitig enden, Köln hat Personalsorgen in der Innenverteidigung."
+   }
+  ]
+ },
+ {
+  "id": "5206fe3e8d",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "St. Paulis Kapitän Nemeth: \"Müssen uns zufrieden geben\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2VrVUQ5emxoZ3NyVXVqX2lpZVZ0Mm4tRklOLVV6TUEwUXQ2ZnVXS0Q3ZFZ1X2pjZVhXazhSajVpT2NiYlg3Zjh2aDN6V0dFYWZublhrN0FObVNsVXFiM2FEWHJXa3Ztd2NVR2RuSXRqMHMwem9UQktoNUtZajMwb0cxNko1SlFveXV2NEFqWVh0SU00cGRkbENNcnVtZzBPOWlZRGk5LS1KUFc3?oc=5",
+    "aid": "2a53c88a0c",
+    "titel": "St. Paulis Kapitän Nemeth: \"Müssen uns zufrieden geben\"",
+    "quelle": "NDR.de",
+    "beschr": " St. Paulis Kapitän Nemeth: \"Müssen uns zufrieden geben\" &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-13T16:07"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "8ac987994e",
+    "titel": "St. Pauli: Bornemann verteidigt Talent Series gegen Rapps Kritik",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Sportchef Andreas Bornemann verteidigt die Bundesliga Talent Series, an der St. Pauli mit zwei Siegen und einer Niederlage teilnahm. Trainer Marcel Rapp hatte zuvor erklärt, für den Klub bestehe kein Mehrwert."
+   },
+   {
+    "id": "f8a7fe5a3d",
+    "titel": "Rapp in der Kritik: Hat St. Paulis Trainer Dresden angestachelt?",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "St. Paulis Trainer Marcel Rapp steht nach dem 1:2 bei Dynamo Dresden in der Kritik, weil sein Zitat über fehlende individuelle Qualität Dresden motiviert haben soll. Sky-Experte Torsten Mattuschka rügte ihn, Dresdens Thomas Keller bestätigte einen gewissen Ansporn."
+   }
+  ]
+ },
+ {
+  "id": "c4c8172f77",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Holstein Kiel: Therkelsen trifft, dankt Kelati und „nervt“ Trainer Kniat",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcVJIYVZwYUVuSExsUmlYRWNHV0FTWVNWMW9nNWhmV1dKc09yRUR4OUs0RXFScFF6d2pWdy1vLWRnRkg4VFhpTmNJYWswNkpwR0J6UFNsT1NNbHBzWnU0OS1rSmhzMlFHd1U5czc3RndhbU1yWGpEMlVLZndmdHBJaDNDSjNMY054OS1yeVI4TGd6MFZMZFdaY1l5VmRWWi0ycFNTU1h5eWtpeE9nQUZ1MHIzVkZNZldDaE42TUF3cEQxWTlia0o0Sm1ib3hWS1pqVFg4eTJjQdIB8wFBVV95cUxPMk5oRDM1YjExSkstSTI5bjNUSkZ5bGF5dU8yRWJuc2VIOFJ4ajRXLVM3SGQ1Q3NJZnhodUwwcHZCWk1odzV1UDRRS2paSlN2WHBaaFE2Ri1qanNUS0tJUE9WRXJ0QjRfVThjd0I0dUtfNmVUMkxWQTU4a0ZqYU5TT29uZWNVSHpiWWFESjFZUG84c19FRFQ2Vlk1dkhSQWJkNjZ6VWtvZTFZMWRxM3p0dmY2UHlYckZUUEFFbURnQ2lNTVl0bmpzT21VdXlrN2lHMU9yM3M5cXpkVUFvR09LQlg3LUpfeUMwM1JLQ3FUMjEteXM?oc=5",
+    "aid": "2aae40eca7",
+    "titel": "Holstein Kiel: Therkelsen trifft, dankt Kelati und „nervt“ Trainer Kniat",
+    "quelle": "Kieler Nachrichten",
+    "beschr": " Holstein Kiel: Therkelsen trifft, dankt Kelati und „nervt“ Trainer Kniat &nbsp;&nbsp; Kieler Nachrichten ",
+    "zeit": "2026-12-13T14:49"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "f3bcab8a66",
+    "titel": "Andreas Breitner wird neuer Präsident von Holstein Kiel",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Andreas Breitner wurde bei der Mitgliederversammlung zum neuen Präsidenten von Holstein Kiel gewählt und tritt am 1. Juli 2027 die Nachfolge von Steffen Schneekloth an. Außerdem wurden JAKO als neuer Ausrüster und die Vertragsverlängerung von Leon Parduzi bekanntgegeben."
+   }
+  ]
+ },
+ {
+  "id": "7c7d47949e",
+  "schluessel": "hertha|vertrag",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "vertrag",
+  "klasse": "vertrag",
+  "titel": "Gibt es Weihnachten einen neuen Hertha-Vertrag für Trainer Leitl?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGRDSTNEYlcwVy1ITlVvajM4V0ZtdkREX0haS0UtR3plQTZMQ09RNGlmZjdfemhWS1d0MDVwRUltNUh0bUlKUUcxTkxHMUlqRmJJTW5tTVlQemQ0VDczdEstQ0xsQlREZlNpcks5Y2RlaThRb2dqLWdyWW9CX2k4bDdESG9qZmFOZ1pSVUxWbmo3djVlSlB0bkU1b0dYTWEzRmNNUFlZX0xTQTRjcjZGMUdDVQ?oc=5",
+    "aid": "dcfbd1aa36",
+    "titel": "Gibt es Weihnachten einen neuen Hertha-Vertrag für Trainer Leitl?",
+    "quelle": "Berliner Kurier",
+    "beschr": " Gibt es Weihnachten einen neuen Hertha-Vertrag für Trainer Leitl? &nbsp;&nbsp; Berliner Kurier ",
+    "zeit": "2026-12-13T15:38"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "68faffed66",
+    "titel": "Hertha verlängert vorzeitig mit Torhüter Marius Gersbeck bis 2028",
+    "datum": "07.12.",
+    "stufe": "vertrag",
+    "summary": "Hertha BSC verlängert den Vertrag mit Torhüter Marius Gersbeck vorzeitig bis 2028. Sportdirektor Benjamin Weber lobt ihn als enorm wichtigen Faktor und vorbildlichen Teamplayer."
+   }
+  ]
+ },
+ {
+  "id": "85d0f4bba2",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Blitzstart des VfL Wolfsburg: Weil Torhüter Timon Wellenreuther schon vorher eine Idee hatte",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcEFlemZodm9NMWdNWktzWlBRR2h1cG4xZ0t5NzAxZi1MZkw3WGlWd1kwSDFVYlZLX2x3TDVPQnI3SjltNi1Od2daTTBVSGVvbHQzMGJYWkI5cHVqUHExS3gxRmtyMk1Kb3pJa3p2b1dwbloxOHJ4aWxYVjFDaVhOSTlYNnBQUzJpaGxIZUw4bkdWVE5RWjNNdTRudnlGUE80RWJnQUlRdm55WUtZcVNlTFVqQ0g3YmNDN0lSUm5aQ2tYcnRFSXBIRjdYUzQwdlA5RGdjMXNJNHdnUDNSM1k3dVVoZ18zQS1FZ3gzMVZaNG9CQVhVQzZuX9IBlAJBVV95cUxONFBzT3NfMkRGSlBtcktfcHlSdEwwZEtpNVpWRDdtWnBaUFdTMFQ4aGR4cEIxdXVzZndsN1VWcVdQSFoxalJhaUQ0SUhEXzB1UzdwVjJJQTI5S0hMaVdicDFJWXJKXzRNdlpKcFVZRndPT3Z1V190RU5WZ3NSYndwZVhrQVNUQUVPQUxyelNQaG9objJNSlhhQ0JYUjRYcE1kUnNsNjhWUU96aGV5bVVpc1ZCNFNFZW5Ic1NST1ZCUkVKd1h2Nk5NdGlEcTVFZl9nQ2NwYzdWX1Qyc0E0UzdpQnV4dFc0aFFEdFhLd1NFWnpGQlFTNHdkVHFWa0hfWDNHN0x2Nlp2bjZMWGh4RUhuZUo2TFM?oc=5",
+    "aid": "b2bbcb951d",
+    "titel": "Blitzstart des VfL Wolfsburg: Weil Torhüter Timon Wellenreuther schon vorher eine Idee hatte",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " Blitzstart des VfL Wolfsburg: Weil Torhüter Timon Wellenreuther schon vorher eine Idee hatte &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-13T16:59"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "01d0b90ba6",
+    "titel": "Wolfsburgs Strobl unter Druck: „Erste Mal in dieser Situation“",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Wolfsburgs Trainer Tobias Strobl steht nach dem 0:3 gegen Magdeburg und sechs Punkten Rückstand auf Rang zwei unter Druck. Vor dem Spiel in Fürth hat ihm die Klubführung das Vertrauen ausgesprochen."
+   },
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   },
+   {
+    "id": "2bdf1abde0",
+    "titel": "Magdeburg in Topform: FCM reist als Tabellenzweiter nach Wolfsburg",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "84688c4f76",
+  "schluessel": "bochum|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "VfL Bochum: Spektakel und Traumtore - VfL siegt erneut und klettert auf Platz sechs",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZC10RkhlMG9xYVJfaGJEYnpuLUN5VFFzOTJ2REI1Rm8zcUlYc0s0VTh2UXBvZkVWWEJTYl9vZFpTZnZZNE05MC1oUkI5cm9pbnFGOUl5ZGJGZDdIb1VXVjQwZ0hCV1kzSTRlRzZ4b04wbFF0MXJPTVd6OXNzLXpBczJCbUxIWXF5VTNMVnVoamFqeldyYWw2NWtNMW1HRzR5bGJSY1NlMnFvTjBQSUhZdXpXcmw0VnBaMVJkMWpvbGdrNDRXYy16Nm9Zcw?oc=5",
+    "aid": "25062dff3b",
+    "titel": "VfL Bochum: Spektakel und Traumtore - VfL siegt erneut und klettert auf Platz sechs",
+    "quelle": "RevierSport online",
+    "beschr": " VfL Bochum: Spektakel und Traumtore - VfL siegt erneut und klettert auf Platz sechs &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-13T15:27"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "59993c4889",
+    "titel": "Klose fordert nach 1:3 gegen Bochum mehr Selbstkritik vom Club",
+    "datum": "06.12.",
+    "stufe": "spielbericht",
+    "summary": "Nürnbergs Trainer Miroslav Klose fordert nach dem 1:3 gegen Bochum und der dritten Niederlage in Serie mehr Selbstkritik. Am Freitag geht es nach Magdeburg, wo Javier Fernandez und Alexios Kalogeropoulos fehlen."
+   },
+   {
+    "id": "14304a7dd7",
+    "titel": "Nürnberg verliert auch gegen Bochum und kassiert dritte Pleite in Serie",
+    "datum": "05.12.",
+    "stufe": "spielbericht",
+    "summary": "Der 1. FC Nürnberg verliert am 14. Spieltag 1:3 gegen den VfL Bochum und kassiert die dritte Niederlage in Folge. Holtmann, Rasmussen und Steuckers treffen für Bochum, Otto verkürzt spät."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "d93c048a94",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Bochum: VfL hat einen Lauf – Rösler schwärmt von der Mentalität",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzhVaUFQY3FlY3liVHd4aVEwN3VUZnE4NmlWcDUwOGM2Si1YWHphSlRLY0Fidy1QS0c1Mm5FMUF3bzM3NkJSTUdpMGdlandNYTdaaHpoUzl3SUJxaldDZm0zeXl3LUh0SnBIeE1GU1dCdkg0U1VGcmZoOW5ZZ1RUWjg1SV8za2V0UDltT0Q3VTh2NGZPbktMbzZwWThIVkxlRk5weG81MlZGV0ZCck9IN0VGblViQ0ctNjd4UWdpWQ?oc=5",
+    "aid": "4504c8de2a",
+    "titel": "VfL Bochum: VfL hat einen Lauf – Rösler schwärmt von der Mentalität",
+    "quelle": "RevierSport online",
+    "beschr": " VfL Bochum: VfL hat einen Lauf – Rösler schwärmt von der Mentalität &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-13T16:42"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "7eb284fae5",
+    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
+   },
+   {
+    "id": "092ea95ec4",
+    "titel": "Bochum will im Pokal gegen Augsburg die nächste Überraschung",
+    "datum": "01.12.",
+    "stufe": "sonstiges",
+    "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
+   }
+  ]
+ },
+ {
+  "id": "66287a3f38",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Bochum: Mbom erklärt seine Emotionen, Rösler schwärmt: „Ein Top-Mensch!“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUFhsR01tZEw2VWMyOXZvTFB2S2pFUngzM0p3aHJpUmRCZDRHRk1OQm9BbklVUnlqQVI0OV9LNkp4VlM5UVZDRFhEUHdmbThvQUNZSTZQVkpsTmxsckcwdVRlZ0x2dHFrWjBjM0c5WUVCTEVaZV9CZFZkSEJiekZ1ZkU1TmhLMjFwbmdVNzZ6NXpJUmJRV2xPaUJrT2haZmlIYV9tWUg0WUh4aXdtaElCR3J3YWw5bl9aX0hfR3RJUy04TkU0SlVTNC1PWnlPclZvc1RqbDZpNnhHSnM?oc=5",
+    "aid": "706c1a9ac3",
+    "titel": "VfL Bochum: Mbom erklärt seine Emotionen, Rösler schwärmt: „Ein Top-Mensch!“",
+    "quelle": "WAZ",
+    "beschr": " VfL Bochum: Mbom erklärt seine Emotionen, Rösler schwärmt: „Ein Top-Mensch!“ &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-13T17:33"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "7eb284fae5",
+    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "8b3dc07814",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Nach Heimsieg: Bochums Hofmann - \"Super Willens-Leistung von der Mannschaft\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb19NZ1ZHbktBQlpBR3RlSFFhT2hoWjJmOTZyMnFkaWcxN2tfNUV1NzdZdVM1d0V0RDBVdXl3SFZha3JlekZhaDBGa1Atai0tN2xCZ3NlaDVSb0M3VVhVbm1keERxYTZBM1ltUk80bmVjRWRERkdaVDczRnctNU5ZbVRWSG15MUdHYlZnUlhENUt2dzUwWEk4NnY4MnFicUhNend2TnJoNjR5M1lYekoxd2xmbl91elhPYnNwSXVGOEMyc05DdkJuQV94YUNKaFJmNWRwVjdCamk?oc=5",
+    "aid": "03bee0ddd9",
+    "titel": "Nach Heimsieg: Bochums Hofmann - \"Super Willens-Leistung von der Mannschaft\"",
+    "quelle": "sportschau.de",
+    "beschr": " Nach Heimsieg: Bochums Hofmann - \"Super Willens-Leistung von der Mannschaft\" &nbsp;&nbsp; sportschau.de ",
+    "zeit": "2026-12-13T16:54"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [
+   {
+    "id": "092ea95ec4",
+    "titel": "Bochum will im Pokal gegen Augsburg die nächste Überraschung",
+    "datum": "01.12.",
+    "stufe": "sonstiges",
+    "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
+   }
+  ]
+ },
+ {
+  "id": "3d7b7ed54f",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli",
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Zehn wackere Kiezkicker erkämpfen sich Punkt in Osnabrück",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUxiSHZVZm5fOGdGRmtuek93TlFJalB0NUh1anZkWkJ6ZDhtTXlTdm9UNEdMeUZ3UVVFRzVHOTVvamNXTUd2aTRpRzl1RF9TbVRLQmRIckRNcXAyT1lrUzJCNU1LVk5TdEFyM3F5bVplSThDNS15ZXFUYURydnRJc0ZoUWJFdmFMcHcwZm1MNlRDaU9PQWhlTnBSc3BrU0EwTFA0emF1bWl3ZGx4OUR2SHFB?oc=5",
+    "aid": "59b3d6d9ee",
+    "titel": "Zehn wackere Kiezkicker erkämpfen sich Punkt in Osnabrück",
+    "quelle": "Sky.de",
+    "beschr": " Zehn wackere Kiezkicker erkämpfen sich Punkt in Osnabrück &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-12-13T16:02"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-13T18:01",
+  "archiv": [],
   "versuche": 1
  }
 ]
