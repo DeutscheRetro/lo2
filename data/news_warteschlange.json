@@ -35,7 +35,7 @@
     "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "cfaffbb47c",
@@ -73,7 +73,7 @@
     "summary": "Fürths Geschäftsführer Daniel Meyer räumt Sorgen wegen Platz 16 ein, lehnt aber eine Trainerdiskussion um Heiko Vogel ab. Die SpVgg holte aus vier Spielen nur einen Punkt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "66f8ca24d0",
@@ -125,7 +125,7 @@
     "summary": "Dynamo Dresden gewinnt gegen St. Pauli 2:1, nachdem Keller per Foulelfmeter und Inanoglu in der Nachspielzeit einen 0:1-Rückstand drehen. Dresden springt mit 15 Punkten auf Platz 10."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "329bfe89af",
@@ -163,7 +163,7 @@
     "summary": "Bochum empfängt am Sonntag um 13:30 Uhr Heidenheim und geht mit zwölf Punkten aus fünf Spielen in die Partie. Der FCH ist auswärts mit vier Punkten schwach."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "b35348cd31",
@@ -192,6 +192,87 @@
   "status": "n",
   "erstmals": "2026-12-13T12:01",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "4e1709a643",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "2. Bundesliga: Fabian Reese mit Blitzstart für Wolfsburg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkl3N1ByOHJNNm5zNEFXdG1UdEpjRXRSM3FTMXdBc0lxR2VLQ1BjTktqM1cyRElXN1hybC1sU1VTS1ZqNTJMbDZzZzFHLTJib0JRb05YNGFpSi1nSjN2TjlGQU9rVUNoMGFVVnJhbTN3b1p6aDk3bEJmeW5QSDJadU9FdUxhbWVZWXBJVzA2Ylp2ZU9iODR5YjRuLVRTQkNWUFBxOS1FMlVUTHpvUGhwQnd3?oc=5",
+    "aid": "0d25d2a0ab",
+    "titel": "2. Bundesliga: Fabian Reese mit Blitzstart für Wolfsburg",
+    "quelle": "SPORT1",
+    "beschr": " 2. Bundesliga: Fabian Reese mit Blitzstart für Wolfsburg &nbsp;&nbsp; SPORT1 ",
+    "zeit": "2026-12-13T14:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T15:01",
+  "archiv": [
+   {
+    "id": "693663a28b",
+    "titel": "MacNulty vor Wolfsburg: „In unserem Kopf ist kein Aufstieg“",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Magdeburgs Abwehrchef Anselmo García MacNulty hat in vier Spielen dreimal getroffen und will vor dem Spiel in Wolfsburg nichts vom Aufstieg wissen. Für den ehemaligen VfL-Jugendspieler ist die Partie am Sonntag etwas Besonderes."
+   },
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "e3e64b08f0",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL-Wolfsburg-Geschäftsführer Hecking kontert Mattuschka-Kritik: „Das ist mir zu billig!“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZkU0SnljSFZrZ3NqOHYzeWJ5S09ZcmRyX09UZW9XQUdrazNhaEctbE14VVFuMDFqLVRLMnYxMHRpQUhkbDRwRTBybFBDWGNWU1Y2QWx6VGpUdHhEbW9UUWhvVk1lQ1lKZVVCdzFhMEtrWHVGdFNlRGw0dF9BZmdEamVnc2ZZNjY4b2VVNzdXQ0pQSmhScDNqQnBFUFBnSThlcGViSFo5em10ZGtkSzFFUl9nVExSWFp5MEVnYjNsaEw4T0U3eVE1NjVKVWFjZU1nYXF0X29BYjdyaVp4SWh6ZUlwQWxxa2VzTkRJY01lbUtvQdIBjgJBVV95cUxNV0ZlZUVjSkt3eHdEamJZVjNiOHhtT2tKWmpjcEExaFVmeVltS3JXOTRLdmZuSloyazMyek5OSGZvWWxMU0RFWGpYSkpjYktGbWlrQ0ZQMnlsTGJFbl9DeXRBUV9lMlM1aHV1T2JLYmtJdXdETDk0aVdqUGdzNHBpUm9HTW9jLW9rNE5hTnNWeGFDOEU1X0otWEhGS1BTRlNfUlhzaWdaMS1hc2lrMjBUcnZ3a3BaOHgtQ2VIOEQ1emFOS045T001eUc1Um1nSmFLcXR2c1RaajNhSU4zZVlNZ3JtNXZ6ZUZvUGhtUzFZaWpCZTVjeUdDSW5VdGlENk0wX21ULXBWN2d2bFBybWc?oc=5",
+    "aid": "f4b3992c6f",
+    "titel": "VfL-Wolfsburg-Geschäftsführer Hecking kontert Mattuschka-Kritik: „Das ist mir zu billig!“",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " VfL-Wolfsburg-Geschäftsführer Hecking kontert Mattuschka-Kritik: „Das ist mir zu billig!“ &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-13T13:56"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T15:01",
+  "archiv": [
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   }
+  ],
   "versuche": 1
  }
 ]
