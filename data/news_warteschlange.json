@@ -1,136 +1,197 @@
 [
  {
-  "id": "286a486e94",
-  "schluessel": "dresden|sonstiges",
+  "id": "e167a3a9b4",
+  "schluessel": "wolfsburg|sonstiges",
   "person": "",
   "spieler": [],
-  "klub": "Dresden",
+  "klub": "Wolfsburg",
   "klubs": [
-   "Dresden",
-   "Cottbus"
+   "Wolfsburg",
+   "Fürth"
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "\"Es war Fußball 3000\": Gonthers Riesenlob für Dresdner Auftritt",
+  "titel": "VfL Wolfsburg: Vor dem Duell gegen die Fürther - Die Lage bei Wolfsburg",
   "quellen": [
    {
-    "url": "https://www.kicker.de/es-war-fussball-3000-gonthers-riesenlob-fuer-dresdner-auftritt-1280571/artikel#omrss",
-    "aid": "5bbb62eb71",
-    "titel": "\"Es war Fußball 3000\": Gonthers Riesenlob für Dresdner Auftritt",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Dynamo Dresden hat das prestigeträchtige Ost-Derby gegen Energie Cottbus für sich entschieden - und mit dem 3:0 auch für große Begeisterung im eigenen Lager gesorgt. Zwei Dämpfer gab's dann aber doch.",
-    "zeit": "2026-12-13T00:14"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "u",
-  "erstmals": "2026-12-13T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "4cd6b22ada",
-  "schluessel": "dresden|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Dresden",
-  "klubs": [
-   "Dresden",
-   "Cottbus"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bittencourt kritisiert Mitspieler: \"Einige Jungs, die eine ganz andere Idee haben\"",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/bittencourt-kritisiert-mitspieler-einige-jungs-die-eine-ganz-andere-idee-haben-1280554/artikel#omrss",
-    "aid": "21342d2460",
-    "titel": "Bittencourt kritisiert Mitspieler: \"Einige Jungs, die eine ganz andere Idee haben\"",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Im Ost-Derby bei Dynamo Dresden hätte Cottbus eine kleine Serie starten können. Stattdessen setzte Energie die Anfangsphase komplett in den Sand - sehr zum Unverständnis von Leonardo Bittencourt.",
-    "zeit": "2026-12-12T23:45"
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1A2aHNSd1ZNRFVhNTlQcFBHcXVsak1ubEY0eGlhbzMyZG12TFB0QVlOdjQxbVYydGVQOGlnY3UyZ0RvZUN5ajlwMXA5QktTR24ybENMQWhmWTRvZmp1NTZDRVNsNkF0M3MxTk1pdnlQazMyTkRXQmwzclBWTkFMSUxJYkJvR1ZnS1JyVGFQS1lYQnozM3d2WHRkajB3dHVXdEtVLV9yWTNkN3RTUEprdl9xNXBpdGhkNldCaGRmZkt5blk?oc=5",
+    "aid": "eac909c2ef",
+    "titel": "VfL Wolfsburg: Vor dem Duell gegen die Fürther - Die Lage bei Wolfsburg",
+    "quelle": "News.de",
+    "beschr": " VfL Wolfsburg: Vor dem Duell gegen die Fürther - Die Lage bei Wolfsburg &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-13T09:31"
    }
   ],
   "archiv_status": "aehnlich",
   "prio": 2,
   "status": "n",
-  "erstmals": "2026-12-13T06:01",
+  "erstmals": "2026-12-13T12:01",
   "archiv": [
    {
-    "id": "f8a7fe5a3d",
-    "titel": "Rapp in der Kritik: Hat St. Paulis Trainer Dresden angestachelt?",
-    "datum": "29.11.",
+    "id": "2bdf1abde0",
+    "titel": "Magdeburg in Topform: FCM reist als Tabellenzweiter nach Wolfsburg",
+    "datum": "30.11.",
     "stufe": "sonstiges",
-    "summary": "St. Paulis Trainer Marcel Rapp steht nach dem 1:2 bei Dynamo Dresden in der Kritik, weil sein Zitat über fehlende individuelle Qualität Dresden motiviert haben soll. Sky-Experte Torsten Mattuschka rügte ihn, Dresdens Thomas Keller bestätigte einen gewissen Ansporn."
+    "summary": "Der 1. FC Magdeburg feierte nach dem 2:1 gegen Cottbus erstmals drei Zweitliga-Siege in Folge und ist Tabellenzweiter. Am Sonntag um 13.30 Uhr wartet das Spitzenspiel beim VfL Wolfsburg."
    }
   ],
-  "versuche": 2
+  "versuche": 1
  },
  {
-  "id": "29dc226c11",
-  "schluessel": "cottbus|verletzung",
+  "id": "cfaffbb47c",
+  "schluessel": "furth|sonstiges",
   "person": "",
   "spieler": [],
-  "klub": "Cottbus",
+  "klub": "Fürth",
   "klubs": [
-   "Cottbus"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Energie Cottbus Stimmen: Was Wollitz intern besprechen will - warum Stamm in der PK fehlt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTTNCaFJQRU5xVTZjWmQ0TjN0NVpRcnU2MWt4SzJfTE9JQ1oxd1Vkc1pGelV4TkhrLXlKVHkxNHVkMkxIaE5ReElIMUJBQzJwdFh1MGRWR2h2dEdxOHBacVlQNlo1TE1yVTFha2NibDFsNW11S005clBJd3VfMnd2c09PcllyaHY4cWEzY09ZU0ZvUTdxUHo0Nld1ZjJsZTlwYjdRVkZLWWo0dnZIaXY5ekdBUkc5QkZXenJLOHNZTi1lZWRDZXZwdlpuSmF1MG5LblJJV0stdms?oc=5",
-    "aid": "68ee53028c",
-    "titel": "Energie Cottbus Stimmen: Was Wollitz intern besprechen will - warum Stamm in der PK fehlt",
-    "quelle": "Lausitzer Rundschau",
-    "beschr": " Energie Cottbus Stimmen: Was Wollitz intern besprechen will - warum Stamm in der PK fehlt &nbsp;&nbsp; Lausitzer Rundschau ",
-    "zeit": "2026-12-12T23:44"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 2,
-  "status": "u",
-  "erstmals": "2026-12-13T06:01",
-  "archiv": [
-   {
-    "id": "49436d7494",
-    "titel": "Bogdanov vor Dresden-Rückkehr: Jubel bei Tor gegen Ex-Klub fraglich",
-    "datum": "12.12.",
-    "stufe": "rueckkehr",
-    "summary": "Cottbus' Leihstürmer Dmytro Bogdanov kehrt am Samstag erstmals im Pflichtspiel nach Dresden zurück und würde bei einem Tor wohl nicht jubeln. Trainer Pele Wollitz lobt seinen Einsatz und ist unsicher, ob Union eine Rückholklausel besitzt."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "c7e449ea31",
-  "schluessel": "hannover|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover"
+   "Fürth",
+   "Wolfsburg"
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Hannover 96 - Sandro Wagner geht auf Fans los: \"Unfassbar\"",
+  "titel": "SpVgg Greuther Fürth: Vor dem Duell gegen VfL Wolfsburg - Die Lage für die Fürther",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM01nVFNPTnpqLUVNWU4wSWxRWnQwWHd4TFZDb0lvRjhhc3ZXRnNqX0V2MGxfTmxQTkpoUjRrOHFBN3pDNjk1NnpfZkFFOVYwSlY4VDVRZUlPSTdyOEQ3dnQyb3dPRThqY001bmNjZklrMGRSeDdkVHp0REluTncyQ2o2cTJlTWtDVHlJYmItVHdOZkp6UXZ6ZDdXT0s5MDFMSlpoZFFqWE9GVXlodHlUMWJVNi13OGJudzItOHcxT0NVTkJORW1OV1Z5UHZqbTFUVWtPVzlCM0g?oc=5",
-    "aid": "c74818a3d9",
-    "titel": "Hannover 96 - Sandro Wagner geht auf Fans los: \"Unfassbar\"",
-    "quelle": "Joyn",
-    "beschr": " Hannover 96 - Sandro Wagner geht auf Fans los: \"Unfassbar\" &nbsp;&nbsp; Joyn ",
-    "zeit": "2026-12-12T19:18"
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnR2Mm5RVGFUTnUtT1FCODZnRHI1eDJpOUFhNWNjcV82cXBVZjZKbThyejJmSDJwM29tSWxHREdqTzdWWDdySUF6ZFFHQUFjUXFpQllGLUt5WktLd0prMnZCTTJOYnRtS0pKd09HazJvOXRnTFdhSENpNWdQbnFWYU4yX2lJc1kxT1lhVlFtNko1ZUJnTVJnUWhuN1Y0amxSQmpLWWhIUmlRYkNmMWM2SzFzWm15WU5lMmhGT3IxSXlQeE0?oc=5",
+    "aid": "6bc5899e83",
+    "titel": "SpVgg Greuther Fürth: Vor dem Duell gegen VfL Wolfsburg - Die Lage für die Fürther",
+    "quelle": "News.de",
+    "beschr": " SpVgg Greuther Fürth: Vor dem Duell gegen VfL Wolfsburg - Die Lage für die Fürther &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-13T09:32"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T12:01",
+  "archiv": [
+   {
+    "id": "4b8f8dc103",
+    "titel": "Fürth: Meyer sieht Sorgen, aber keinen Anlass für Debatte um Vogel",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Fürths Geschäftsführer Daniel Meyer räumt Sorgen wegen Platz 16 ein, lehnt aber eine Trainerdiskussion um Heiko Vogel ab. Die SpVgg holte aus vier Spielen nur einen Punkt."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "66f8ca24d0",
+  "schluessel": "dresden|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden",
+   "Cottbus"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "SG Dynamo Dresden: Was kommt nach dem 3:0 gegen FC Energie Cottbus?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnBNUjJTalNMSGxOaUZCTHRxbGxmVTN6QzRmdWVta1RCZy01dWlfc1hMZE54clVCTExqWlZaN2VLY3pqZVdGd3M5MjAxRmJHQlRyUkkzNjN3TWVqaGR4WEFOaWFhMkx1Xy1mblRwMFdVODhqd2VQV29HMnhHZTVDRTNfWTN0ZWpEWnV6eUU2SVNEUWRuZ1lLX3RDS2ltaHhSR280MUpRX09UaC1ZQWhNdUNUOERiQ2VDV2FEUGVXZUVSdw?oc=5",
+    "aid": "2eaa65a0b3",
+    "titel": "SG Dynamo Dresden: Was kommt nach dem 3:0 gegen FC Energie Cottbus?",
+    "quelle": "News.de",
+    "beschr": " SG Dynamo Dresden: Was kommt nach dem 3:0 gegen FC Energie Cottbus? &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-13T09:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-13T12:01",
+  "archiv": [
+   {
+    "id": "4547e53bb6",
+    "titel": "Dynamo führt im Ost-Derby gegen Cottbus früh mit 2:0",
+    "datum": "12.12.",
+    "stufe": "spielbericht",
+    "summary": "Dynamo Dresden führt im Ost-Derby gegen Energie Cottbus nach Toren von Ben Bobzien und Patrice Covic früh mit 2:0. Ein Treffer von Christian Kinsombi wurde wegen Handspiels zurückgenommen."
+   },
+   {
+    "id": "69b3572f7b",
+    "titel": "Bielefeld und Dresden trennen sich im Stimmungsboykott 0:0",
+    "datum": "04.12.",
+    "stufe": "spielbericht",
+    "summary": "Arminia Bielefeld und Dynamo Dresden trennen sich am 14. Spieltag der 2. Bundesliga 0:0, beide Fanlager boykottierten die Stimmung. Bielefeld ist Sechster, Dresden Zehnter."
+   },
+   {
+    "id": "f8666038be",
+    "titel": "Dynamo dreht Spiel gegen St. Pauli in der Nachspielzeit",
+    "datum": "28.11.",
+    "stufe": "spielbericht",
+    "summary": "Dynamo Dresden gewinnt gegen St. Pauli 2:1, nachdem Keller per Foulelfmeter und Inanoglu in der Nachspielzeit einen 0:1-Rückstand drehen. Dresden springt mit 15 Punkten auf Platz 10."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "329bfe89af",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim",
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "1.FC Heidenheim: Ausgangslage und News vor VfL Bochum am 13.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmFyQlhMZzRiSkxoS0pTa2JZS1haUnJLMlJWdFZ3ZU41cEwySWd4VWNwdEpEUGM2Yk9mcHdMaXVUaHNVUWRBcWNTZ0dBdld2RmlYN0lXNEdvY0lEaXNZdXdtamVlaDlVQnBOcFdxRHlPaHhudFA1d2hVWVotcnlRLXBMMUw4VVZlR2otMG9sNHUwTWRyMl9Wa1dySzA0d2dZRWQtWVlSc296aEZDUGMyZUZYWi02LXM?oc=5",
+    "aid": "083010b580",
+    "titel": "1.FC Heidenheim: Ausgangslage und News vor VfL Bochum am 13.12.2026",
+    "quelle": "News.de",
+    "beschr": " 1.FC Heidenheim: Ausgangslage und News vor VfL Bochum am 13.12.2026 &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-13T09:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-13T12:01",
+  "archiv": [
+   {
+    "id": "7f6c79d988",
+    "titel": "Bochum gegen Heidenheim: Serie trifft auf Auswärtsschwäche",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Bochum empfängt am Sonntag um 13:30 Uhr Heidenheim und geht mit zwölf Punkten aus fünf Spielen in die Partie. Der FCH ist auswärts mit vier Punkten schwach."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "b35348cd31",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen auswärtsschwache Gäste",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ0NjUVZjRjU3c2RnLTZubFppU1ZVX3l6RjJWaVJuUnJfSV9kV3JVUjJxTmV6VzJ2TFoxVFRNZ0RTN0xOdFI1RTU5aGFOOG5feWNpMTdEb0FFOFd5cDZxcmwzcFZIYzlJRXlmSzFla2E4SEhMNkJOSGRoWXRFR0RHVHFtenlTY05UeEF3bHdXeEhMRTRleDVPSjVNTlpjbHdQV1NBYzRWamR0ajhiZFVROURvSmRCRnRNaGplZnpqX0JoZjFpN2Z6X0FzS3g0Q2Rp?oc=5",
+    "aid": "8cd43e7aef",
+    "titel": "Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen auswärtsschwache Gäste",
+    "quelle": "Frankfurter Rundschau",
+    "beschr": " Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen auswärtsschwache Gäste &nbsp;&nbsp; Frankfurter Rundschau ",
+    "zeit": "2026-12-13T08:14"
    }
   ],
   "archiv_status": "neu",
   "prio": 2,
-  "status": "u",
-  "erstmals": "2026-12-13T06:01",
+  "status": "n",
+  "erstmals": "2026-12-13T12:01",
   "archiv": [],
-  "versuche": 2
+  "versuche": 1
  }
 ]
