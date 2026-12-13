@@ -1,5 +1,112 @@
 [
   {
+    "id": "f6f25a425d",
+    "titel": "Magdeburg bangt nach 1:1 gegen Nürnberg um Torjäger Iyoha",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "13.12.2026 21:04",
+    "wappen_url": "logos/magdeburg.png",
+    "vereine": [
+      "Bochum",
+      "Magdeburg",
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Magdeburg muss im letzten Spiel des Jahres wohl auf Torjäger Emmanuel Iyoha verzichten. Der 29-Jährige wurde im Heimspiel gegen Nürnberg (1:1) zur Pause ausgewechselt. Gegner im Topspiel ist der VfL Bochum. Iyoha hatte bereits nach der Partie gegen Wolfsburg über Schmerzen im",
+    "spielerstatus": [
+      {
+        "spieler": "Iyoha",
+        "klub": "Magdeburg",
+        "status": "faellt_aus",
+        "grund": "Oberschenkelprobleme, wohl Ausfall gegen Bochum"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Magdeburg",
+    "pfad": "artikel/magdeburg-bangt-nach-1-1-gegen-nuernberg-um-torjaeger-iyoha-f6f25a425d.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "c887375671",
+    "titel": "Cottbus bangt um Bogdanov: Rückenverletzung bei Rückkehr nach Dresden",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "13.12.2026 21:04",
+    "wappen_url": "logos/cottbus.png",
+    "vereine": [
+      "Cottbus",
+      "Dresden"
+    ],
+    "anriss": "Cottbus' Leihstürmer Dmytro Bogdanov hat sich im Ost-Derby bei Dynamo Dresden am Rücken verletzt. Der 19-Jährige musste zur Halbzeit raus, Energie verlor das Spiel mit 0:3. Trainer Claus-Dieter Wollitz schließt eine längere Pause nicht aus. Bogdanov war von Beginn an im Sturmzentrum aufgelaufen. In der",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Cottbus",
+    "pfad": "artikel/cottbus-bangt-um-bogdanov-rueckenverletzung-bei-rueckkehr-nach-dresden-c887375671.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "d3b784bd04",
+    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "13.12.2026 21:03",
+    "wappen_url": "logos/braunschweig.png",
+    "vereine": [
+      "Braunschweig"
+    ],
+    "anriss": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen eigenen Wunsch mit sofortiger Wirkung freigestellt. Der Aufsichtsrat stimmte der Bitte des früheren Eintracht-Profis am Sonntag in einer außerordentlichen Sitzung zu. Kessels Vertrag läuft unverändert bis zum 30. Juni 2027. Zuvor hatte Kessel mit dem Aufsichtsratsvorsitzenden",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Braunschweig",
+    "pfad": "artikel/braunschweig-stellt-sportchef-kessel-auf-eigenen-wunsch-frei-d3b784bd04.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "401ebebf53",
+    "titel": "St. Pauli hadert mit Rot für Pyrka und Gelb für Müller",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "13.12.2026 21:03",
+    "wappen_url": "logos/stpauli.png",
+    "vereine": [
+      "Osnabrück",
+      "St. Pauli"
+    ],
+    "anriss": "Der FC St. Pauli hat in Osnabrück mit zwei Entscheidungen von Schiedsrichter Felix Wagner gehadert. Arkadiusz Pyrka sah in der 34. Minute Rot, Osnabrücks Jannik Müller kam in der 22. Minute mit Gelb davon. Die Hamburger spielten gut eine Stunde in Unterzahl. Pyrka war an",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "St. Pauli",
+    "pfad": "artikel/st-pauli-hadert-mit-rot-fuer-pyrka-und-gelb-fuer-mueller-401ebebf53.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "a6c94de0df",
     "titel": "Hertha will Leitl halten: Vertrag läuft bis Juni 2027",
     "kategorie": "news",

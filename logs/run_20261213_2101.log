@@ -1,0 +1,243 @@
+2026-12-13 21:01:24,399 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-13 21:01:24,399 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-13 21:01:24,400 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-13 21:01:24,400 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-13 21:01:24,400 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-13 21:01:31,783 INFO 💶 Budget: dieser Lauf 0.094 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-13 21:01:31,805 INFO URL-Cache geladen: 19984 bekannte URLs (letzte 30 Tage)
+2026-12-13 21:01:31,805 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-13 21:01:31,806 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-13 21:01:32,139 INFO Feed: https://www.sport.de/rss/news/
+2026-12-13 21:01:32,836 INFO Feed: https://www.11freunde.de/feed
+2026-12-13 21:01:33,768 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:34,084 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:34,649 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:35,031 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:35,433 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:35,823 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:36,347 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:36,780 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:37,126 INFO S2 blacklist: Spielereignisse | 1. FC Kaiserslautern - 1. FC Magdeburg 4:3
+2026-12-13 21:01:37,129 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-13 21:01:37,129 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-13 21:01:37,129 INFO S3 keyword miss: Überzeugender Sieg: Kleinaitinger Volleyballerinnen gewinnen
+2026-12-13 21:01:37,132 INFO S3 keyword miss: Alle 2. Bundesliga-Torjäger am 9. Spieltag: Phil Harres glän
+2026-12-13 21:01:37,132 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:37,464 INFO S3 keyword miss: 2. Bundesliga 26/27: Alle Infos zum Spielplan und zu den Tei
+2026-12-13 21:01:37,467 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:37,816 INFO S3 keyword miss: FCN - Glücksbringer für Ex-Klub: Klose sieht Derby-Sieg von 
+2026-12-13 21:01:37,816 INFO S2 Liveticker übersprungen: VfB Stuttgart - RB Leipzig Liveticker, 13.12.2026
+2026-12-13 21:01:37,816 INFO S2 blacklist: Spielinfo | 1. FC Union Berlin - 1. FC Köln : | Viertelfinal
+2026-12-13 21:01:37,817 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:38,193 INFO S2 blacklist: Nur noch Achte: MSV-Frauen bleiben in Bielefeld hinter Erwar
+2026-12-13 21:01:38,197 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:38,739 INFO S2 blacklist: 15. Spieltag: SG Dynamo Dresden - FC Energie Cottbus - FC En
+2026-12-13 21:01:38,739 INFO S2 Liveticker übersprungen: Liveticker Dynamo Dresden - Energie Cottbus 3:0 | 15. Spielt
+2026-12-13 21:01:38,741 INFO S3 keyword miss: Riesen-Wirbel um Energies Derby-Tor! Schiri-Experte kritisie
+2026-12-13 21:01:38,745 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:39,081 INFO S2 blacklist: Spielereignisse | Hannover 96 - Hertha BSC 4:1 | Viertelfina
+2026-12-13 21:01:39,081 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:39,578 INFO S2 blacklist: 2. Liga 26/27: Live-Übertragung im Fernsehen oder Stream – l
+2026-12-13 21:01:39,578 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:40,010 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:40,487 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:40,906 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:41,319 INFO S2 blacklist: DFB-Pokal: Holstein Kiel empfängt Stuttgart - VfL-Frauen geg
+2026-12-13 21:01:41,323 INFO S2 Liveticker übersprungen: Holstein Kiel gegen VfB Stuttgart Liveticker - DFB-Pokal Vie
+2026-12-13 21:01:41,333 INFO S2 Liveticker übersprungen: DFB-Pokal Auslosung im Liveticker: Viertelfinal-Paarungen – 
+2026-12-13 21:01:41,333 INFO S2 Liveticker übersprungen: Auslosung DFB-Pokal - Live-Ticker & Termine
+2026-12-13 21:01:41,333 INFO S2 kein BL-Klub im Titel: Bayern muss zum FC Augsburg – Pokal-Viertelfinale ausgelost
+2026-12-13 21:01:41,334 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:41,671 INFO S2 kein BL-Klub im Titel: Newsblog: Im Viertelfinale des DFB-Pokals treten die SC Frei
+2026-12-13 21:01:41,671 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:42,054 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:42,335 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:42,696 INFO S2 Liveticker übersprungen: Liveticker VfL Bochum - 1. FC Heidenheim 1846 4:2 | 15. Spie
+2026-12-13 21:01:42,698 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:43,111 INFO S2 blacklist: Mehr Frauen im E-Sport – VfL Osnabrück will Zeichen setzten
+2026-12-13 21:01:43,113 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-13 21:01:43,800 INFO S2 blacklist: VfL Wolfsburg gewinnt gegen SC Freiburg in der Frauen-Bundes
+2026-12-13 21:01:43,802 INFO S2 blacklist: Kalt wie Wolfsschnauze: VfL-Frauen mit lockerem Sieg in Frei
+2026-12-13 21:01:43,807 INFO S2 blacklist: Spielinfo | VfL Wolfsburg - Werder Bremen : | Viertelfinale 
+2026-12-13 21:01:43,809 INFO S2 blacklist: Spielereignisse | 1. FC Heidenheim - VfL Wolfsburg 3:2 | Vie
+2026-12-13 21:01:43,815 INFO S3 keyword miss: Popp hat ein gutes Händchen: Pokal-Heimspiel für die VfL-Fuß
+2026-12-13 21:01:43,817 INFO S3 keyword miss: Hammerlos für Werders Fußballerinnen im DFB-Pokal
+2026-12-13 21:01:43,817 INFO S2 blacklist: Frauen-Bundesliga: Wolfsburg sichert Platz zwei ab
+2026-12-13 21:01:43,819 INFO S2 blacklist: Fußball Bundesliga Frauen: Freiburg gegen Wolfsburg - Aufste
+2026-12-13 21:01:43,820 INFO S2 Liveticker übersprungen: Liveticker: Fürth - Wolfsburg | 2. Bundesliga 15. Spieltag 2
+2026-12-13 21:01:43,822 INFO S2 blacklist: Aufstellung | SC Freiburg - VfL Wolfsburg : | 12. Spieltag |
+2026-12-13 21:01:43,822 INFO S2 blacklist: Frauen-Bundesliga Tabelle: Fußball Ergebnisse, Daten, Spielp
+2026-12-13 21:01:43,823 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-13 21:01:43,879 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-13 21:01:43,931 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-13 21:01:44,087 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-13 21:01:44,234 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-13 21:01:44,388 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-13 21:01:44,440 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-13 21:01:44,583 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-13 21:01:44,734 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-13 21:01:44,891 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-13 21:01:45,044 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-13 21:01:45,196 INFO Eingelesen: 66 Schlagzeilen nach den Gratis-Filtern
+2026-12-13 21:01:45,258 INFO S5 schon berichtet (Fürth verliert nach Blitz-Gegentor 0:2 gegen ): Strobls Sieg der Intensität und mit klaren Signalen
+2026-12-13 21:01:45,259 INFO S5 schon berichtet (Joker Mbom schießt Bochum zum 4:2 gegen Heide): Aufstellung VfL Bochum - 1. FC Heidenheim 1846 4:2 | 15. Spi
+2026-12-13 21:01:45,259 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Wiedersehen für Kniat: Kiel freut sich über Pokallos VfB
+2026-12-13 21:01:45,259 INFO S5 Sammelartikel: Bielefeld kompakt: Tragödie in Stieghorst, Traditionsimbiss schließt u
+2026-12-13 21:01:45,259 INFO S5 Fan-Wahl/Nachwuchs: Aufholjagd bleibt unbelohnt: Arminias Nachwuchs unterliegt bei Werder 
+2026-12-13 21:01:45,260 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Trotz vier Keepern im Aufgebot! Dynamo soll an diesem Schweizer Torhüt
+2026-12-13 21:01:45,260 INFO S5 schon berichtet (Cottbus nach 0:3 in Dresden: Bittencourt krit): Dynamo Dresden bezwingt Energie Cottbus im Ostderby klar mit
+2026-12-13 21:01:45,262 INFO S5 Randthema: Holstein Kiel - VfB Stuttgart: Direkter Vergleich & Bilanz
+2026-12-13 21:01:45,262 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Kniats starke Kiel-Bilanz - Ebnoutalib-Vergleich macht Harres verlegen
+2026-12-13 21:01:45,263 INFO S5 Randthema: "Abstiegskampf pur": Heidenheim droht ein unruhiges Weihnachten
+2026-12-13 21:01:45,265 INFO S5: 52 neue Geschichten, 3 schon berichtet, 0 zu wartenden Geschichten ergänzt, 25 warten
+2026-12-13 21:03:35,591 INFO S6 aussortiert (doppelt): "Von allen zu wenig" oder nicht? Fürths Aufarbeitung auf dem Abstiegsp
+2026-12-13 21:03:35,592 INFO S6 aussortiert (prio_0): Spielschema | 1. FC Kaiserslautern - 1. FC Magdeburg 4:3 | Viertelfina
+2026-12-13 21:03:35,592 INFO S6 aussortiert (prio_1): DFB-Pokal: Bayern muss im Viertelfinale nach Augsburg
+2026-12-13 21:03:35,592 INFO S6 aussortiert (prio_0): 13.12.1974: TSV 1860 besiegt den 1. FC Nürnberg
+2026-12-13 21:03:35,592 INFO S6 aussortiert (doppelt): Überraschend: Eintracht Braunschweig muss neuen Sport-Geschäftsführer 
+2026-12-13 21:03:35,592 INFO S6 aussortiert (doppelt): Braunschweigs Sportchef Kessel tritt zurück – Transferperiode schon vo
+2026-12-13 21:03:35,592 INFO S6 aussortiert (doppelt): Eintracht Braunschweig: Geschäftsführer Benjamin Kessel lässt sich fre
+2026-12-13 21:03:35,593 INFO S6 aussortiert (doppelt): Eintracht Braunschweig: Sportchef Benjamin Kessel tritt auf eigenen Wu
+2026-12-13 21:03:35,593 INFO S6 aussortiert (doppelt): Eintracht Braunschweig und Benjamin Kessel gehen getrennte Wege
+2026-12-13 21:03:35,593 INFO S6 aussortiert (doppelt): Auf eigenen Wunsch: Eintracht-Chef Kessel freigestellt
+2026-12-13 21:03:35,593 INFO S6 aussortiert (doppelt): Eigener Wunsch: Braunschweigs Geschäftsführer tritt zurück
+2026-12-13 21:03:35,593 INFO S6 aussortiert (doppelt): Paukenschlag in Braunschweig: Benjamin Kessel bittet um Freistellung
+2026-12-13 21:03:35,593 INFO S6 aussortiert (doppelt): Benjamin Kessel verlässt Braunschweig als Sportchef
+2026-12-13 21:03:35,593 INFO S6 aussortiert (prio_0): Janotta gibt Startelfdebüt in Liga zwei
+2026-12-13 21:03:35,593 INFO S6 aussortiert (prio_1): Hertha BSC: Hertha-Star Gechter hilft Obdachlosen mit toller Aktion
+2026-12-13 21:03:35,594 INFO S6 aussortiert (prio_0): Spielschema | Hannover 96 - Hertha BSC 4:1 | Viertelfinale | DFB-Junio
+2026-12-13 21:03:35,594 INFO S6 aussortiert (prio_1): DFB-Pokal: Holstein Kiel empfängt den VfB Stuttgart!
+2026-12-13 21:03:35,594 INFO S6 aussortiert (doppelt): Holstein Kiel empfängt VfB Stuttgart im DFB-Pokal-Viertelfinale – Chan
+2026-12-13 21:03:35,594 INFO S6 aussortiert (doppelt): Kiel wartet erneut im Viertelfinale
+2026-12-13 21:03:35,594 INFO S6 aussortiert (doppelt): Spielinfo | Holstein Kiel - VfB Stuttgart : | Viertelfinale | DFB-Poka
+2026-12-13 21:03:35,594 INFO S6 aussortiert (doppelt): Holstein Kiel v VfB Stuttgart
+2026-12-13 21:03:35,594 INFO S6 aussortiert (prio_1): „Das hätte tödlich enden können“: Entsetzen nach Pyro-Vorfall bei Hols
+2026-12-13 21:03:35,594 INFO S6 aussortiert (prio_1): Holstein Kiel: Fan irrtümlich als Tatverdächtiger bei Pyro-Vorfall aus
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): Pokal-Viertelfinale: VfB in Kiel, Freiburg in Frankfurt
+2026-12-13 21:03:35,595 INFO S6 aussortiert (doppelt): Gegentor nach zehn Sekunden: Nächster Fürther «Nackenschlag»
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_1): Fans des VfL Bochum nehmen Sven Jablonski aufs Korn: „Vielen Dank für 
+2026-12-13 21:03:35,595 INFO S6 aussortiert (doppelt): St. Pauli holt Punkt in Osnabrück nach 60 Minuten Unterzahl
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): SC Freiburg unterliegt VfL Wolfsburg
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): SC Freiburg - VfL Wolfsburg Statistiken: Fußball Ergebnisse & Infos
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): 2:0 in Freiburg: Die Fußballerinnen des VfL Wolfsburg sind Vize-Herbst
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): SC Freiburg - VfL Wolfsburg Mehr Videos: Fußball Live-Updates
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_1): PK nach Wolfsburg
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): Spielschema | 1. FC Heidenheim - VfL Wolfsburg 3:2 | Viertelfinale | D
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): Viertelfinale: Bayern und Wolfsburg erneut mit Heimspielen
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): Souveräne Wolfsburgerinnen gewinnen in Freiburg
+2026-12-13 21:03:35,595 INFO S6 aussortiert (prio_0): Bundesliga: Abgeklärte Wolfsburgerinnen eine Nummer zu groß für SC Fre
+2026-12-13 21:03:35,596 INFO S6 aussortiert (prio_0): 2. Bundesliga - SpVgg Greuther Fürth 0-2 VfL Wolfsburg
+2026-12-13 21:03:38,749 INFO S7 schreiben (Prio 3, 2 Quellen): Offiziell: Eintracht Braunschweig stellt Sportchef Kessel au
+2026-12-13 21:03:49,345 INFO   Kandidat: Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei
+2026-12-13 21:03:51,512 INFO S7 schreiben (Prio 3, 1 Quellen): Rote Karte für St. Pauli: Diese Szenen sorgen für Ärger
+2026-12-13 21:03:59,285 INFO   Kandidat: St. Pauli hadert mit Rot für Pyrka und Gelb für Müller
+2026-12-13 21:03:59,916 INFO S7 kein Volltext (too_short_8_words): Wie Dynamo Dresden desorientierte Cottbuser in wenigen Minut
+2026-12-13 21:04:00,140 INFO S7 Ersatzquellen für "Wie Dynamo Dresden desorientierte Cottbuser in wen": 0 passende Treffer
+2026-12-13 21:04:00,140 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Wie Dynamo Dresden desorientierte Cottbuser in wenigen Minut
+2026-12-13 21:04:03,452 INFO S7 schreiben (Prio 3, 1 Quellen): Nach Remis gegen Nürnberg: FCM bangt um Torjäger Iyoha
+2026-12-13 21:04:10,450 INFO   Kandidat: Magdeburg bangt nach 1:1 gegen Nürnberg um Torjäger Iyoha
+2026-12-13 21:04:10,726 INFO S7 Ersatzquellen für "Sportgeschäftsführer Kessel verlässt Braunschweig ": 0 passende Treffer
+2026-12-13 21:04:10,726 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Sportgeschäftsführer Kessel verlässt Braunschweig auf eigene
+2026-12-13 21:04:10,948 INFO S7 Ersatzquellen für ""Was macht er?": Wie Mbom seinen Kapitän mit dem V": 0 passende Treffer
+2026-12-13 21:04:10,948 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Was macht er?": Wie Mbom seinen Kapitän mit dem Volley-Hamm
+2026-12-13 21:04:11,347 INFO S7 kein Volltext (too_short_15_words): Zehn wackere Kiezkicker erkämpfen sich Punkt in Osnabrück
+2026-12-13 21:04:11,603 INFO S7 Ersatzquellen für "Zehn wackere Kiezkicker erkämpfen sich Punkt in Os": 0 passende Treffer
+2026-12-13 21:04:11,604 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Zehn wackere Kiezkicker erkämpfen sich Punkt in Osnabrück
+2026-12-13 21:04:12,078 INFO S7 Ersatzquellen für "Trotz langer Überzahl: Osnabrück verzweifelt an St": 0 passende Treffer
+2026-12-13 21:04:12,078 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Trotz langer Überzahl: Osnabrück verzweifelt an St. Pauli
+2026-12-13 21:04:12,709 INFO S7 kein Volltext (too_short_75_words): VfL Bochum: Spektakel und Traumtore - VfL siegt erneut und k
+2026-12-13 21:04:12,947 INFO S7 Ersatzquellen für "VfL Bochum: Spektakel und Traumtore - VfL siegt er": 0 passende Treffer
+2026-12-13 21:04:12,947 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Bochum: Spektakel und Traumtore - VfL siegt erneut und k
+2026-12-13 21:04:19,158 INFO S6.5 schon berichtet (St. Pauli hadert mit Rot für Pyrka und Gelb f): Osnabrück – St. Pauli 0:0: Kiezklub im Pfosten-Glück! VfL ma
+2026-12-13 21:04:23,288 INFO S6.5 schon berichtet (Braunschweig schlägt Karlsruhe 4:2: Sturm tri): KSC: Profi platzt im Interview der Kragen – „Bodenlos! Kotzt
+2026-12-13 21:04:23,936 INFO S7 kein Volltext (too_short_32_words): St. Pauli: „Wird nicht heulen“ – so begründet Rapp knallhart
+2026-12-13 21:04:24,204 INFO S7 Ersatzquellen für "St. Pauli: „Wird nicht heulen“ – so begründet Rapp": 0 passende Treffer
+2026-12-13 21:04:24,204 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): St. Pauli: „Wird nicht heulen“ – so begründet Rapp knallhart
+2026-12-13 21:04:25,615 INFO S7 kein Volltext (too_short_39_words): „Sehr wichtiger Sieg“
+2026-12-13 21:04:25,892 INFO S7 Ersatzquellen für "„Sehr wichtiger Sieg“": 0 passende Treffer
+2026-12-13 21:04:25,892 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): „Sehr wichtiger Sieg“
+2026-12-13 21:04:26,137 INFO S7 kein Volltext (too_short_75_words): VfL Bochum: Zoller über Aufschwung, Mbom nach Traumtor glück
+2026-12-13 21:04:26,440 INFO S7 Ersatzquellen für "VfL Bochum: Zoller über Aufschwung, Mbom nach Trau": 0 passende Treffer
+2026-12-13 21:04:26,441 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): VfL Bochum: Zoller über Aufschwung, Mbom nach Traumtor glück
+2026-12-13 21:04:26,946 INFO S7 kein Volltext (too_short_8_words): VfL Wolfsburg: Bitte noch einmal so wie in Fürth!
+2026-12-13 21:04:27,212 INFO S7 Ersatzquellen für "VfL Wolfsburg: Bitte noch einmal so wie in Fürth!": 0 passende Treffer
+2026-12-13 21:04:27,213 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): VfL Wolfsburg: Bitte noch einmal so wie in Fürth!
+2026-12-13 21:04:31,138 INFO S6.5 schon berichtet (Joker Mbom schießt Bochum zum 4:2 gegen Heide): Aufrüttelnde Worte: So ordnen Trainer Frank Schmidt und Kapi
+2026-12-13 21:04:31,724 INFO S7 kein Volltext (too_short_39_words): VfL Bochum: Mbom erklärt seine Emotionen, Rösler schwärmt: „
+2026-12-13 21:04:31,978 INFO S7 Ersatzquellen für "VfL Bochum: Mbom erklärt seine Emotionen, Rösler s": 0 passende Treffer
+2026-12-13 21:04:31,978 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Bochum: Mbom erklärt seine Emotionen, Rösler schwärmt: „
+2026-12-13 21:04:32,598 INFO S7 kein Volltext (too_short_28_words): Energie Cottbus: Warum Wollitz gegen Dynamo auf Malone statt
+2026-12-13 21:04:32,859 INFO S7 Ersatzquellen für "Energie Cottbus: Warum Wollitz gegen Dynamo auf Ma": 0 passende Treffer
+2026-12-13 21:04:32,859 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Energie Cottbus: Warum Wollitz gegen Dynamo auf Malone statt
+2026-12-13 21:04:33,204 INFO S7 kein Volltext (too_short_8_words): Blitzstart des VfL Wolfsburg: Weil Torhüter Timon Wellenreut
+2026-12-13 21:04:33,467 INFO S7 Ersatzquellen für "Blitzstart des VfL Wolfsburg: Weil Torhüter Timon ": 0 passende Treffer
+2026-12-13 21:04:33,467 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Blitzstart des VfL Wolfsburg: Weil Torhüter Timon Wellenreut
+2026-12-13 21:04:34,969 INFO S7 kein Volltext (too_short_33_words): Nach Heimsieg: Bochums Hofmann - "Super Willens-Leistung von
+2026-12-13 21:04:35,238 INFO S7 Ersatzquellen für "Nach Heimsieg: Bochums Hofmann - "Super Willens-Le": 0 passende Treffer
+2026-12-13 21:04:35,238 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Nach Heimsieg: Bochums Hofmann - "Super Willens-Leistung von
+2026-12-13 21:04:35,674 INFO S7 kein Volltext (too_short_37_words): FC St. Pauli hadert mit Platzverweis – doch eine andere Szen
+2026-12-13 21:04:35,921 INFO S7 Ersatzquellen für "FC St. Pauli hadert mit Platzverweis – doch eine a": 0 passende Treffer
+2026-12-13 21:04:35,921 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): FC St. Pauli hadert mit Platzverweis – doch eine andere Szen
+2026-12-13 21:04:36,152 INFO S7 kein Volltext (too_short_75_words): VfL Bochum: VfL hat einen Lauf – Rösler schwärmt von der Men
+2026-12-13 21:04:36,378 INFO S7 Ersatzquellen für "VfL Bochum: VfL hat einen Lauf – Rösler schwärmt v": 0 passende Treffer
+2026-12-13 21:04:36,378 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): VfL Bochum: VfL hat einen Lauf – Rösler schwärmt von der Men
+2026-12-13 21:04:39,434 INFO S7 schreiben (Prio 2, 1 Quellen): Missglückte Rückkehr: Ex-Dynamo Bogdanov erlebt in Dresden e
+2026-12-13 21:04:49,731 INFO   Kandidat: Cottbus bangt um Bogdanov: Rückenverletzung bei Rückkehr nac
+2026-12-13 21:04:50,384 INFO S7 kein Volltext (too_short_50_words): Wolfsburg-Trainer Strobl: "Erwachsene Reaktion" auf Magdebur
+2026-12-13 21:04:50,664 INFO S7 Ersatzquellen für "Wolfsburg-Trainer Strobl: "Erwachsene Reaktion" au": 0 passende Treffer
+2026-12-13 21:04:50,664 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Wolfsburg-Trainer Strobl: "Erwachsene Reaktion" auf Magdebur
+2026-12-13 21:04:50,911 INFO S7 kein Volltext (too_short_75_words): „Die Phasen werden länger“ – Rösler erklärt Bochums Erfolgsg
+2026-12-13 21:04:51,251 INFO S7 Ersatzquellen für "„Die Phasen werden länger“ – Rösler erklärt Bochum": 0 passende Treffer
+2026-12-13 21:04:51,251 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): „Die Phasen werden länger“ – Rösler erklärt Bochums Erfolgsg
+2026-12-13 21:04:51,803 INFO S7 kein Volltext (too_short_50_words): St. Paulis Kapitän Nemeth: "Müssen uns zufrieden geben"
+2026-12-13 21:04:52,025 INFO S7 Ersatzquellen für "St. Paulis Kapitän Nemeth: "Müssen uns zufrieden g": 0 passende Treffer
+2026-12-13 21:04:52,025 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): St. Paulis Kapitän Nemeth: "Müssen uns zufrieden geben"
+2026-12-13 21:04:52,806 INFO S7 kein Volltext (too_short_37_words): „Einfach gut“: Erfolgsstory von Holstein Kiel hat das Zeug z
+2026-12-13 21:04:53,050 INFO S7 Ersatzquellen für "„Einfach gut“: Erfolgsstory von Holstein Kiel hat ": 0 passende Treffer
+2026-12-13 21:04:53,050 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): „Einfach gut“: Erfolgsstory von Holstein Kiel hat das Zeug z
+2026-12-13 21:04:55,071 INFO S7 schreiben (Prio 2, 1 Quellen): Osnabrück Trainer Schultz: "Wieder für Riesen-Aufwand nicht 
+2026-12-13 21:05:05,376 INFO S7.6 doppelt (St. Pauli hadert mit Rot für Pyrka und Gelb für Mü): Osnabrück trotz langer Überzahl nur 0:0 gegen St. 
+2026-12-13 21:05:10,193 INFO S6.5 schon berichtet (St. Pauli hadert mit Rot für Pyrka und Gelb f): Alle Spiele der 2. Bundesliga: St. Pauli-Star mit Tunnel-Aus
+2026-12-13 21:05:12,234 INFO S6.5 schon berichtet (Hertha will Leitl halten: Vertrag läuft bis J): Gibt es Weihnachten einen neuen Hertha-Vertrag für Trainer L
+2026-12-13 21:05:12,995 INFO S7 kein Volltext (too_short_8_words): Holstein Kiel: Therkelsen trifft, dankt Kelati und „nervt“ T
+2026-12-13 21:05:13,244 INFO S7 Ersatzquellen für "Holstein Kiel: Therkelsen trifft, dankt Kelati und": 0 passende Treffer
+2026-12-13 21:05:13,244 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Holstein Kiel: Therkelsen trifft, dankt Kelati und „nervt“ T
+2026-12-13 21:05:14,089 INFO S7 kein Volltext (likely_paywall): Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen ausw
+2026-12-13 21:05:14,344 INFO S7 Ersatzquellen für "Kracher im Kult-Stadion: Heimschwache Osnabrücker ": 0 passende Treffer
+2026-12-13 21:05:14,345 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen ausw
+2026-12-13 21:05:15,047 INFO S7 kein Volltext (seite_zu_alt): 2. Bundesliga: Fabian Reese mit Blitzstart für Wolfsburg
+2026-12-13 21:05:15,297 INFO S7 Ersatzquellen für "2. Bundesliga: Fabian Reese mit Blitzstart für Wol": 1 passende Treffer
+2026-12-13 21:05:15,663 INFO S7 Ersatzquelle liefert Text (189 Wörter, 1 Quellen): 2. Bundesliga: Fabian Reese mit Blitzstart für Wolfsburg
+2026-12-13 21:05:17,131 INFO S6.5 schon berichtet (Fürth verliert nach Blitz-Gegentor 0:2 gegen ): 2. Bundesliga: Fabian Reese mit Blitzstart für Wolfsburg
+2026-12-13 21:05:18,055 INFO S7 kein Volltext (too_short_8_words): VfL-Wolfsburg-Geschäftsführer Hecking kontert Mattuschka-Kri
+2026-12-13 21:05:18,323 INFO S7 Ersatzquellen für "VfL-Wolfsburg-Geschäftsführer Hecking kontert Matt": 0 passende Treffer
+2026-12-13 21:05:18,324 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL-Wolfsburg-Geschäftsführer Hecking kontert Mattuschka-Kri
+2026-12-13 21:05:22,600 INFO S6.5 schon berichtet (KSC-Trainer Senft setzt trotz roter Laterne a): „Sollten uns alle schämen“ - Doch Senft bleibt KSC-Trainer
+2026-12-13 21:05:23,444 INFO S7 kein Volltext (too_short_38_words): 2. Liga: Kiels Hannover-Schreck Harres bedankt sich bei Sand
+2026-12-13 21:05:23,734 INFO S7 Ersatzquellen für "2. Liga: Kiels Hannover-Schreck Harres bedankt sic": 0 passende Treffer
+2026-12-13 21:05:23,734 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 2. Liga: Kiels Hannover-Schreck Harres bedankt sich bei Sand
+2026-12-13 21:05:25,295 INFO S7 kein Volltext (low_unique_content_ratio): SpVgg Greuther Fürth: Vor dem Duell gegen VfL Wolfsburg - Di
+2026-12-13 21:05:25,736 INFO S7 Ersatzquellen für "SpVgg Greuther Fürth: Vor dem Duell gegen VfL Wolf": 0 passende Treffer
+2026-12-13 21:05:25,736 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SpVgg Greuther Fürth: Vor dem Duell gegen VfL Wolfsburg - Di
+2026-12-13 21:05:26,920 INFO S7 kein Volltext (low_unique_content_ratio): VfL Wolfsburg: Vor dem Duell gegen die Fürther - Die Lage be
+2026-12-13 21:05:27,252 INFO S7 Ersatzquellen für "VfL Wolfsburg: Vor dem Duell gegen die Fürther - D": 1 passende Treffer
+2026-12-13 21:05:28,115 INFO S7 kein Volltext (low_unique_content_ratio): SpVgg Greuther Fürth: Vor dem Duell gegen VfL Wolfsburg - Di
+2026-12-13 21:05:28,115 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): VfL Wolfsburg: Vor dem Duell gegen die Fürther - Die Lage be
+2026-12-13 21:05:29,894 INFO S7 kein Volltext (low_unique_content_ratio): 1.FC Heidenheim: Ausgangslage und News vor VfL Bochum am 13.
+2026-12-13 21:05:30,333 INFO S7 Ersatzquellen für "1.FC Heidenheim: Ausgangslage und News vor VfL Boc": 0 passende Treffer
+2026-12-13 21:05:30,333 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 1.FC Heidenheim: Ausgangslage und News vor VfL Bochum am 13.
+2026-12-13 21:05:31,759 INFO S7 kein Volltext (likely_paywall): Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen ausw
+2026-12-13 21:05:31,790 INFO S7 Ersatzquellen für "Kracher im Kult-Stadion: Heimschwache Osnabrücker ": 0 passende Treffer
+2026-12-13 21:05:31,790 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Kracher im Kult-Stadion: Heimschwache Osnabrücker gegen ausw
+2026-12-13 21:05:31,797 INFO S9.5 FinalCheck: 4/4 durch
+2026-12-13 21:05:32,726 INFO Veröffentlicht: Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei
+2026-12-13 21:05:32,794 INFO Veröffentlicht: St. Pauli hadert mit Rot für Pyrka und Gelb für Müller
+2026-12-13 21:05:32,862 INFO Veröffentlicht: Magdeburg bangt nach 1:1 gegen Nürnberg um Torjäger Iyoha
+2026-12-13 21:05:32,931 INFO Veröffentlicht: Cottbus bangt um Bogdanov: Rückenverletzung bei Rückkehr nac
+2026-12-13 21:05:32,940 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-13 21:05:32,945 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.094 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 15× 0.000 $, schreiben (abo) 5× 0.000 $
+2026-12-13 21:05:32,945 INFO 🎫 Abo-Verbrauch: 60,221 Tokens rein (davon Cache gelesen 5,576), 22,872 raus, API-Gegenwert 0.37 $ | konferenz 1×: 5,455/14,170, dublette 15×: 18,286/1,673, schreiben 5×: 36,480/7,029
+2026-12-13 21:05:32,962 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-13 21:05:32,962 INFO URL-Cache gespeichert: 20028 URLs
+2026-12-13 21:05:32,962 INFO === Fertig. 4 neue Artikel. feed.json: 401 ===
+2026-12-13 21:05:32,962 INFO Stats: {"ts": "20261213_2101", "ingested": 112, "s2_pre_filter": 31, "s3_relevance": 7, "s4_dedup_early": 0, "gesammelt": 66, "geschichten_neu": 52, "s5_archiv_doppelt": 3, "s5_zusammengefuehrt": 0, "s6_aussortiert": 37, "s7_geschrieben": 5, "s7_verworfen": 8, "s5_fulltext_fail": 28, "s8_qa_rejected": 0, "published": 4, "s5_ohne_bezug": 3, "s5_randthema": 4, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0941, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 15, "usd": 0.0}, "schreiben (abo)": {"anzahl": 5, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 5445, "cache_lesen": 0, "aus": 14170, "api_wert_usd": 0.0817}, "dublette": {"aufrufe": 15, "ein": 30, "cache_schreiben": 18256, "cache_lesen": 0, "aus": 1673, "api_wert_usd": 0.0897}, "schreiben": {"aufrufe": 5, "ein": 10, "cache_schreiben": 30894, "cache_lesen": 5576, "aus": 7029, "api_wert_usd": 0.1945}}}}
