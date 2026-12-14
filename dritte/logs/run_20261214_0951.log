@@ -1,0 +1,200 @@
+2026-12-14 09:51:35,902 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-14 09:51:35,902 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-14 09:51:35,902 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-14 09:51:35,903 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-14 09:51:35,903 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-14 09:51:43,284 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-14 09:51:43,297 INFO URL-Cache geladen: 9611 bekannte URLs (letzte 30 Tage)
+2026-12-14 09:51:43,297 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-14 09:51:43,297 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-14 09:51:43,728 INFO Feed: https://www.sport.de/rss/news/
+2026-12-14 09:51:44,524 INFO Feed: https://www.11freunde.de/feed
+2026-12-14 09:51:46,973 INFO S2 kein BL-Klub im Titel: FC Bayern verliert: „Der letzte verbleibende Gegner für Dort
+2026-12-14 09:51:46,974 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:47,683 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-14 09:51:47,683 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-14 09:51:47,683 INFO S3 keyword miss: Mehrere Abgänge möglich: Stürmer vor Wechsel zu Traditionsve
+2026-12-14 09:51:47,688 INFO S3 keyword miss: Jetzt voten: Der "Spieler des 17. Spieltages"
+2026-12-14 09:51:47,689 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:48,126 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:48,476 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:48,842 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:49,156 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:49,596 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:49,910 INFO S3 keyword miss: sportarena am Sonntag (13.12.2026)
+2026-12-14 09:51:49,914 INFO S3 keyword miss: Fahrplanwechsel im Südwesten: Neue Züge und lange Sperrung
+2026-12-14 09:51:49,916 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:50,191 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:50,489 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:50,873 INFO S3 keyword miss: Lesernoten zur Köln-Pleite: Nur wenige Ausnahmen – Fortuna-F
+2026-12-14 09:51:50,876 INFO S3 keyword miss: Nach Elf-Tore-Saison der große Schritt: Fortuna-Scouting mit
+2026-12-14 09:51:50,877 INFO S2 kein BL-Klub im Titel: Ex-Spieler von Stuttgart, HSV und BVB – mögliche Fortuna-Kan
+2026-12-14 09:51:50,879 INFO S3 keyword miss: Wer hat den besten Punkteschnitt?: Nur ein Ex-Fortuna-Traine
+2026-12-14 09:51:50,881 INFO S3 keyword miss: „Handeln oder absteigen“ – aufgebrachte Fortuna-Fans fordern
+2026-12-14 09:51:50,883 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:51,161 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:51,436 INFO S2 blacklist: 17. Spieltag: FC Hansa Rostock - SC Verl - FC Hansa Rostock 
+2026-12-14 09:51:51,437 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:51,772 INFO S3 keyword miss: Ex-Austria-Coach liebäugelt mit Österreich-Rückkehr
+2026-12-14 09:51:51,773 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:52,086 INFO S2 blacklist: Spielereignisse | Arminia Bielefeld - MSV Duisburg 3:0 | 15.
+2026-12-14 09:51:52,088 INFO S3 keyword miss: Ergebniskrise? Arteta warnt seine Mannschaft
+2026-12-14 09:51:52,089 INFO S3 keyword miss: Ronaldo einen Schritt näher an historischer Marke
+2026-12-14 09:51:52,090 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:52,391 INFO S3 keyword miss: Fußball News: Berichte: Bisseck droht nach Autounfall Geldst
+2026-12-14 09:51:52,391 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:52,679 INFO S2 kein BL-Klub im Titel: Regionalliga: BVB und Schalke buhlen um 18-jähriges Mittelfe
+2026-12-14 09:51:52,681 INFO S3 keyword miss: Keller-Derby der Landesliga: Nächster Rückschlag für FC Kray
+2026-12-14 09:51:52,683 INFO S3 keyword miss: DJK Adler Union Frintrop: 15 Siege aus 16 Spielen - Cornelis
+2026-12-14 09:51:52,683 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:52,958 INFO S3 keyword miss: Vredener Doppelpack in der Nachspielzeit
+2026-12-14 09:51:52,959 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:53,218 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:53,492 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:53,802 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:54,113 INFO S2 kein BL-Klub im Titel: Bayer 04 up to second with 3-0 win at Werder Bremen
+2026-12-14 09:51:54,114 INFO S2 kein BL-Klub im Titel: VfB Stuttgart mit dominantem Auftritt zum Heimspielabschluss
+2026-12-14 09:51:54,116 INFO S3 keyword miss: Fußball: Tolle Aktion! So helfen Ex-Profis krebskranken Kind
+2026-12-14 09:51:54,116 INFO S2 blacklist: Rudelbildung und viele Tore beim U19-Hallenturnier in Ober-R
+2026-12-14 09:51:54,117 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:54,405 INFO S2 kein BL-Klub im Titel: TSG 1899 Hoffenheim: Was kommt nach dem 3:1 gegen FC Bayern 
+2026-12-14 09:51:54,406 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:54,704 INFO S3 keyword miss: Formel 1 News: Formel-1-Rechte: Was das RTL-Aus für Fans und
+2026-12-14 09:51:54,704 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:54,990 INFO S3 keyword miss: Im Video: Gummersbach zeigt Stuttgart die Grenzen auf | Dyn 
+2026-12-14 09:51:54,991 INFO S2 kein BL-Klub im Titel: SC Paderborn 07 II vs. SV Rödinghausen | Regionalliga West b
+2026-12-14 09:51:54,991 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:55,277 INFO S2 kein BL-Klub im Titel: Gladbach sucht verzweifelt Verstärkung – dabei liegt die Lös
+2026-12-14 09:51:55,277 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-14 09:51:55,629 INFO S2 blacklist: Minijob neben der Altersrente: Welche Jobs eignen sich für R
+2026-12-14 09:51:55,631 INFO S3 keyword miss: Kitzingen: Die schönsten Bilder vom Kitzinger Weihnachtsmark
+2026-12-14 09:51:55,633 INFO S3 keyword miss: Fußball: Pokal-Viertelfinale: VfB in Kiel, Freiburg in Frank
+2026-12-14 09:51:55,636 INFO S3 keyword miss: Rennen in Beaver Creek: Kein Happy End für Aicher in USA: Fr
+2026-12-14 09:51:55,636 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-14 09:51:55,843 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-14 09:51:56,051 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-14 09:51:56,261 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-14 09:51:56,466 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-14 09:51:56,669 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-14 09:51:56,879 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-14 09:51:57,085 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-14 09:51:57,293 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-14 09:51:57,495 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-14 09:51:57,712 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-14 09:51:57,916 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-14 09:51:58,158 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-14 09:51:58,574 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-14 09:51:58,796 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-14 09:51:59,189 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-14 09:51:59,393 INFO Eingelesen: 34 Schlagzeilen nach den Gratis-Filtern
+2026-12-14 09:51:59,421 INFO S5 Randthema: SC Fortuna Köln: Tabellenplatz 19! News, Bilanz und Highlights der Sai
+2026-12-14 09:51:59,422 INFO S5 schon berichtet (Klewin-Patzer: Hansa Rostock nur 1:1 gegen Ve): SC Verl: Was kommt nach dem 1:1 gegen F.C. Hansa Rostock?
+2026-12-14 09:51:59,423 INFO S5 schon berichtet (Essen entscheidet das Derby: 2:1 gegen Duisbu): Siebter Liga-Sieg in Serie: RWE sichert sich gegen Duisburg 
+2026-12-14 09:51:59,424 INFO S5: 29 neue Geschichten, 2 schon berichtet, 0 zu wartenden Geschichten ergänzt, 20 warten
+2026-12-14 09:53:30,458 INFO S6 aussortiert (prio_0): 3. Liga: So sähe die Tabelle beim Rückzug des TSV Havelse aus
+2026-12-14 09:53:30,458 INFO S6 aussortiert (prio_1): Faninfos zum Spiel bei der SG Sonnenhof Großaspach
+2026-12-14 09:53:30,458 INFO S6 aussortiert (prio_1): Rot-Weiss Essen: Derby als letzter Beweis - Der Aufstieg wird über Rot
+2026-12-14 09:53:30,459 INFO S6 aussortiert (doppelt): Großaspach unterliegt Aachen in Wasserschlacht
+2026-12-14 09:53:30,459 INFO S6 aussortiert (prio_0): Ein Jahr nach der "Revolution": Wie es um den 1. FC Saarbrücken steht
+2026-12-14 09:53:30,459 INFO S6 aussortiert (doppelt): Mit Video: Klewin patzt: Hansa lässt gegen Verl Punkte und verpasst gr
+2026-12-14 09:53:30,459 INFO S6 aussortiert (prio_0): Alemannia Aachen: So steht Aachen nach dem 17. Spieltag da
+2026-12-14 09:53:30,459 INFO S6 aussortiert (doppelt): Alemannia gegen Großaspach: "Habe selten ein Spiel wie das heutige erl
+2026-12-14 09:53:30,459 INFO S6 aussortiert (doppelt): "Das Spiel geht hochverdient an uns": Beierlorzer lobt Ingolstadt - mi
+2026-12-14 09:53:30,460 INFO S6 aussortiert (doppelt): "Auch von mir muss mehr kommen": Mause hadert mit Fortuna Kölns Auftri
+2026-12-14 09:53:30,460 INFO S6 aussortiert (doppelt): FC Ingolstadt 04: Was kommt nach dem 2:0 gegen SC Fortuna Köln?
+2026-12-14 09:53:30,460 INFO S6 aussortiert (doppelt): Kein Metaxas-Effekt: Fortuna Köln unterliegt Ingolstadt und taumelt we
+2026-12-14 09:53:30,460 INFO S6 aussortiert (prio_0): Polizei-News Düsseldorf, 13.12.26: A 3 bei Duisburg Richtung Köln - Sc
+2026-12-14 09:53:30,460 INFO S6 aussortiert (doppelt): Bei den Waldhof-​Fans sam­melt der In­te­rims­trai­ner Plus­punk­te
+2026-12-14 09:53:30,461 INFO S6 aussortiert (prio_0): SV Waldhof Mannheim im letzten Heimspiel des Jahres gefordert
+2026-12-14 09:53:30,461 INFO S6 aussortiert (prio_0): Polizei-News Münster, 14.12.26: Zoll entdeckt Verstöße in Lagerhalle W
+2026-12-14 09:53:30,461 INFO S6 aussortiert (doppelt): SC Verl verlässt Abstiegsränge
+2026-12-14 09:53:30,461 INFO S6 aussortiert (prio_0): Heddesheim siegt im Kellerduell gegen Ostfildern 33:31
+2026-12-14 09:53:30,461 INFO S6 aussortiert (prio_0): Rhein-Neckar Löwen: Kommt Einarsson aus Gummersbach?
+2026-12-14 09:53:30,462 INFO S6 aussortiert (prio_0): SV Wehen Wiesbaden: Heimspiel zum Jahresabschluss
+2026-12-14 09:53:30,462 INFO S6 aussortiert (prio_0): Meinung: Auch Wintertransfers machen die Würzburger Kickers nicht auto
+2026-12-14 09:53:30,462 INFO S6 aussortiert (prio_0): Hannes Steinbach im Wartestand: Warum der Würzburger Youngster bisher 
+2026-12-14 09:53:31,928 INFO S7 kein Volltext (low_unique_content_ratio): SG Sonnenhof Großaspach: Was kommt nach dem 0:1 gegen Aleman
+2026-12-14 09:53:33,226 INFO S7 schreiben (Prio 3, 1 Quellen): SG Sonnenhof Großaspach: Was kommt nach dem 0:1 gegen Aleman
+2026-12-14 09:53:40,366 INFO   Kandidat: Aachen gewinnt Schlammschlacht in Großaspach mit 1:0
+2026-12-14 09:53:42,636 INFO S7 kein Volltext (too_short_42_words): Schanzer feiern 2:0-Sieg im letzten Heimspiel des Jahres
+2026-12-14 09:53:42,840 INFO S7 Ersatzquellen für "Schanzer feiern 2:0-Sieg im letzten Heimspiel des ": 0 passende Treffer
+2026-12-14 09:53:42,840 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Schanzer feiern 2:0-Sieg im letzten Heimspiel des Jahres
+2026-12-14 09:53:43,665 INFO S7 kein Volltext (seite_zu_alt): SG Sonnenhof Großaspach - Alemannia Aachen: Nächster Erfolg 
+2026-12-14 09:53:43,949 INFO S7 Ersatzquellen für "SG Sonnenhof Großaspach - Alemannia Aachen: Nächst": 0 passende Treffer
+2026-12-14 09:53:43,949 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SG Sonnenhof Großaspach - Alemannia Aachen: Nächster Erfolg 
+2026-12-14 09:53:44,486 INFO S7 kein Volltext (seite_zu_alt): 3. Liga: Nur 1:1 gegen Verl: Rostock verpasst dritten Sieg i
+2026-12-14 09:53:44,788 INFO S7 Ersatzquellen für "3. Liga: Nur 1:1 gegen Verl: Rostock verpasst drit": 0 passende Treffer
+2026-12-14 09:53:44,788 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 3. Liga: Nur 1:1 gegen Verl: Rostock verpasst dritten Sieg i
+2026-12-14 09:53:45,204 INFO S7 kein Volltext (seite_zu_alt): FC Ingolstadt 04 - SC Fortuna Köln: Ingolstadt macht Boden g
+2026-12-14 09:53:45,445 INFO S7 Ersatzquellen für "FC Ingolstadt 04 - SC Fortuna Köln: Ingolstadt mac": 0 passende Treffer
+2026-12-14 09:53:45,445 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): FC Ingolstadt 04 - SC Fortuna Köln: Ingolstadt macht Boden g
+2026-12-14 09:53:45,834 INFO S7 Ersatzquellen für "3. Liga: Fortuna Köln unterliegt Ingolstadt und ta": 0 passende Treffer
+2026-12-14 09:53:45,834 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 3. Liga: Fortuna Köln unterliegt Ingolstadt und taumelt weit
+2026-12-14 09:53:48,523 INFO S6.5 schon berichtet (Boyd erlöst Waldhof: 1:0 gegen Regensburg nac): Dritte-Fußball-Liga: Waldhof Mannheim schlägt Jahn Regensbur
+2026-12-14 09:53:49,035 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Trainer-Zoff, Machtkampf, Abstiegsangst – Fortuna d
+2026-12-14 09:53:49,271 INFO S7 Ersatzquellen für "3. Liga: Trainer-Zoff, Machtkampf, Abstiegsangst –": 0 passende Treffer
+2026-12-14 09:53:49,271 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 3. Liga: Trainer-Zoff, Machtkampf, Abstiegsangst – Fortuna d
+2026-12-14 09:53:49,631 INFO S7 Ersatzquellen für "Schroers entscheidet die Schlammschlacht von Großa": 0 passende Treffer
+2026-12-14 09:53:49,631 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Schroers entscheidet die Schlammschlacht von Großaspach
+2026-12-14 09:53:51,095 INFO S7 kein Volltext (too_short_24_words): Sportschau 3. Liga - Essen feiert knappen Derbysieg gegen Du
+2026-12-14 09:53:51,330 INFO S7 Ersatzquellen für "Sportschau 3. Liga - Essen feiert knappen Derbysie": 2 passende Treffer
+2026-12-14 09:53:52,349 WARNING discarding data: None
+2026-12-14 09:53:52,350 INFO S7 kein Volltext (trafilatura_returned_empty): Essen feiert knappen Derbysieg gegen Duisburg
+2026-12-14 09:53:53,924 INFO S7 kein Volltext (too_short_7_words): Essen feiert knappen Sieg gegen Duisburg
+2026-12-14 09:53:53,924 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Sportschau 3. Liga - Essen feiert knappen Derbysieg gegen Du
+2026-12-14 09:53:54,270 INFO S7 Ersatzquellen für "Ein Hauch von Robben: Saabrücken dreht Spiel gegen": 0 passende Treffer
+2026-12-14 09:53:54,270 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Ein Hauch von Robben: Saabrücken dreht Spiel gegen Würzburg 
+2026-12-14 09:53:54,831 INFO S7 Ersatzquellen für "Havelses Ferchichi mit Tränen in den Augen: TSV be": 0 passende Treffer
+2026-12-14 09:53:54,831 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Havelses Ferchichi mit Tränen in den Augen: TSV beendet Nega
+2026-12-14 09:53:55,195 INFO S7 Ersatzquellen für "Mit Video: Lebenszeichen im Abstiegskampf: Havelse": 0 passende Treffer
+2026-12-14 09:53:55,195 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Mit Video: Lebenszeichen im Abstiegskampf: Havelse ringt Hof
+2026-12-14 09:53:55,374 INFO S7 kein Volltext (too_short_75_words): Fortuna Köln: Krisenmodus, Klartext vom Boss, viele Neue im 
+2026-12-14 09:53:55,575 INFO S7 Ersatzquellen für "Fortuna Köln: Krisenmodus, Klartext vom Boss, viel": 0 passende Treffer
+2026-12-14 09:53:55,575 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fortuna Köln: Krisenmodus, Klartext vom Boss, viele Neue im 
+2026-12-14 09:53:56,912 INFO S7 kein Volltext (too_short_23_words): "Nur mit Wollen wird es nicht reichen": Neuer Trainer Metaxa
+2026-12-14 09:53:57,143 INFO S7 Ersatzquellen für ""Nur mit Wollen wird es nicht reichen": Neuer Trai": 0 passende Treffer
+2026-12-14 09:53:57,144 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): "Nur mit Wollen wird es nicht reichen": Neuer Trainer Metaxa
+2026-12-14 09:54:00,674 INFO S6.5 schon berichtet (Wehen Wiesbaden schlägt Stuttgart II dank Dop): SV Wehen Wiesbaden: Paula und Seitz sprechen über Heimspiel
+2026-12-14 09:54:01,385 INFO S7 kein Volltext (too_short_44_words): Rot-Weiss Essen: Safi-Auftritt im Derby sinnbildlich für sei
+2026-12-14 09:54:01,590 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Safi-Auftritt im Derby sinnbildli": 0 passende Treffer
+2026-12-14 09:54:01,590 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Safi-Auftritt im Derby sinnbildlich für sei
+2026-12-14 09:54:02,026 INFO S7 kein Volltext (too_short_39_words): Rot-Weiss Essen: Note 1 für Brumme, Offensivkollegen bleiben
+2026-12-14 09:54:02,250 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Note 1 für Brumme, Offensivkolleg": 0 passende Treffer
+2026-12-14 09:54:02,250 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Note 1 für Brumme, Offensivkollegen bleiben
+2026-12-14 09:54:02,999 INFO S7 kein Volltext (too_short_34_words): MSV Duisburg: Warum jetzt vom letzten Spiel des Jahres viel 
+2026-12-14 09:54:03,256 INFO S7 Ersatzquellen für "MSV Duisburg: Warum jetzt vom letzten Spiel des Ja": 0 passende Treffer
+2026-12-14 09:54:03,256 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): MSV Duisburg: Warum jetzt vom letzten Spiel des Jahres viel 
+2026-12-14 09:54:03,718 INFO S7 kein Volltext (too_short_32_words): MSV-Trainer Hirsch reagiert auf Derbykritik: „Haben uns weit
+2026-12-14 09:54:03,902 INFO S7 Ersatzquellen für "MSV-Trainer Hirsch reagiert auf Derbykritik: „Habe": 0 passende Treffer
+2026-12-14 09:54:03,902 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): MSV-Trainer Hirsch reagiert auf Derbykritik: „Haben uns weit
+2026-12-14 09:54:04,233 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-14 09:54:04,463 INFO S7 Ersatzquellen für "Rot-Weiss Essen: RWE-Derbyheld Obuz lässt seinen W": 0 passende Treffer
+2026-12-14 09:54:04,463 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: RWE-Derbyheld Obuz lässt seinen Worten Tate
+2026-12-14 09:54:04,667 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Kommentar: Kein Angsthasen-Derby mit einem ent
+2026-12-14 09:54:04,892 INFO S7 Ersatzquellen für "MSV Duisburg: Kommentar: Kein Angsthasen-Derby mit": 0 passende Treffer
+2026-12-14 09:54:04,892 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): MSV Duisburg: Kommentar: Kein Angsthasen-Derby mit einem ent
+2026-12-14 09:54:06,570 INFO S7 kein Volltext (too_short_56_words): Schulze-Marmelings Mut wird belohnt: Preußen Münster deutlic
+2026-12-14 09:54:06,783 INFO S7 Ersatzquellen für "Schulze-Marmelings Mut wird belohnt: Preußen Münst": 0 passende Treffer
+2026-12-14 09:54:06,783 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Schulze-Marmelings Mut wird belohnt: Preußen Münster deutlic
+2026-12-14 09:54:07,246 INFO S7 kein Volltext (too_short_40_words): Rot-Weiss Essen und Winter-Transfers: Seriensieger RWE ist i
+2026-12-14 09:54:07,493 INFO S7 Ersatzquellen für "Rot-Weiss Essen und Winter-Transfers: Seriensieger": 0 passende Treffer
+2026-12-14 09:54:07,493 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen und Winter-Transfers: Seriensieger RWE ist i
+2026-12-14 09:54:07,745 INFO S7 kein Volltext (too_short_75_words): Rot-Weiss Essen: Jubilar Koschinat mit Schultz-Anekdote - Ob
+2026-12-14 09:54:07,977 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Jubilar Koschinat mit Schultz-Ane": 0 passende Treffer
+2026-12-14 09:54:07,977 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Jubilar Koschinat mit Schultz-Anekdote - Ob
+2026-12-14 09:54:08,421 INFO S7 kein Volltext (too_short_40_words): RWE: MSV-Spieler waren siegessicher – Lucas Brumme legt den 
+2026-12-14 09:54:08,614 INFO S7 Ersatzquellen für "RWE: MSV-Spieler waren siegessicher – Lucas Brumme": 0 passende Treffer
+2026-12-14 09:54:08,614 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): RWE: MSV-Spieler waren siegessicher – Lucas Brumme legt den 
+2026-12-14 09:54:09,839 INFO S7 kein Volltext (too_short_23_words): "Mein Mut wurde belohnt": Varelmann über seinen Treffer für 
+2026-12-14 09:54:10,054 INFO S7 Ersatzquellen für ""Mein Mut wurde belohnt": Varelmann über seinen Tr": 1 passende Treffer
+2026-12-14 09:54:11,330 INFO S7 kein Volltext (too_short_23_words): "Mein Mut wurde belohnt": Varelmann über seinen Treffer für 
+2026-12-14 09:54:11,330 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): "Mein Mut wurde belohnt": Varelmann über seinen Treffer für 
+2026-12-14 09:54:11,332 INFO FinalCheck SKIP: aachen/{'manuel riemann', 'mika schroers', 'mersad selimbegovic'} stage=spielbericht bereits in Archiv
+2026-12-14 09:54:11,332 INFO S9.5 FinalCheck: 0/1 durch
+2026-12-14 09:54:11,338 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-14 09:54:11,341 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, schreiben (abo) 1× 0.000 $, dublette (abo) 2× 0.000 $
+2026-12-14 09:54:11,341 INFO 🎫 Abo-Verbrauch: 13,452 Tokens rein (davon Cache gelesen 0), 13,811 raus, API-Gegenwert 0.12 $ | konferenz 1×: 3,574/12,589, schreiben 1×: 7,679/1,104, dublette 2×: 2,199/118
+2026-12-14 09:54:11,351 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-14 09:54:11,351 INFO URL-Cache gespeichert: 9679 URLs
+2026-12-14 09:54:11,351 INFO === Fertig. 0 neue Artikel. feed.json: 188 ===
+2026-12-14 09:54:11,351 INFO Stats: {"ts": "20261214_0951", "ingested": 68, "s2_pre_filter": 13, "s3_relevance": 21, "s4_dedup_early": 0, "gesammelt": 34, "geschichten_neu": 29, "s5_archiv_doppelt": 2, "s5_zusammengefuehrt": 0, "s6_aussortiert": 22, "s7_geschrieben": 1, "s7_verworfen": 2, "s5_fulltext_fail": 24, "s8_qa_rejected": 1, "published": 0, "s5_randthema": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "schreiben (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 2, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 3574, "cache_schreiben": 0, "cache_lesen": 0, "aus": 12589, "api_wert_usd": 0.0665}, "schreiben": {"aufrufe": 1, "ein": 2, "cache_schreiben": 7677, "cache_lesen": 0, "aus": 1104, "api_wert_usd": 0.0418}, "dublette": {"aufrufe": 2, "ein": 4, "cache_schreiben": 2195, "cache_lesen": 0, "aus": 118, "api_wert_usd": 0.0099}}}}
