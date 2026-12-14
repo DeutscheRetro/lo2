@@ -1,618 +1,5 @@
 [
  {
-  "id": "6adde56b1b",
-  "schluessel": "hannover|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Wagner rechnet schonungslos ab",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/wagner-rechnet-schonungslos-ab-1280686/artikel#omrss",
-    "aid": "31d46b70bc",
-    "titel": "Wagner rechnet schonungslos ab",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "0:4 in Kiel. Schon zur Pause. Welch historische Dimension dieses Desaster besitzt, verdeutlicht ein Fakt: Noch nie lag Hannover in der Zweitligageschichte nach einer Halbzeit so klar zurück.",
-    "zeit": "2026-12-13T23:49"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "aef92b9a70",
-  "schluessel": "bochum|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum",
-   "St. Pauli",
-   "Braunschweig"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Mainkas bitteres Fazit: \"Wir müssen den Zweitliga-Fußball annehmen\"",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/mainkas-bitteres-fazit-wir-muessen-den-zweitliga-fussball-annehmen-1280834/artikel#omrss",
-    "aid": "4b3b9a8456",
-    "titel": "Mainkas bitteres Fazit: \"Wir müssen den Zweitliga-Fußball annehmen\"",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Beim 2:4 in Bochum zeigt sich der Absteiger im Vergleich zum ernüchternden 1:2 auf St. Pauli zwar klar verbessert, war aber, weil mal wieder zu fehleranfällig und zu naiv, letztlich doch chancenlos. Um einigermaßen beruhigt Weihnachten feiern zu können, ist nun ein Sieg zu Hause gegen Braunschweig Pflicht.",
-    "zeit": "2026-12-13T22:25"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "3e9ac5959a",
-  "schluessel": "osnabruck|kader",
-  "person": "",
-  "spieler": [],
-  "klub": "Osnabrück",
-  "klubs": [
-   "Osnabrück",
-   "St. Pauli"
-  ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "VfL Osnabrück - FC St. Pauli, 13.12.2026: Aufstellungen & Startelf",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUgzVGZKOTZUQks5ZDVuSU9kUVlLa2hyb0MxT0JCUjItQmNOV0ZSbXBQNzlhWXdkT244VjdNRHoyck03cWxieWcxcWdFSmtQSllyYmt6UER2a0lnTjVEUnUzTHV5ZWxUZ0FYNGhmazVQeHBKU282Q0NrYVk2aVZSYmYyRW02OXZzYmFFWlBJcDZ0ajdLWjRBYUR6bmJpWFk3QXJvZk1jcnEwRjQ0bFpHV2dLTkdvRkxBRk1BZQ?oc=5",
-    "aid": "e42c741390",
-    "titel": "VfL Osnabrück - FC St. Pauli, 13.12.2026: Aufstellungen & Startelf",
-    "quelle": "weltfussball.de",
-    "beschr": " VfL Osnabrück - FC St. Pauli, 13.12.2026: Aufstellungen & Startelf &nbsp;&nbsp; weltfussball.de ",
-    "zeit": "2026-12-13T13:30"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "82b816700a",
-    "titel": "Osnabrück vor Kellerduell in Cottbus: Schultz fordert mehr Torgefahr",
-    "datum": "03.12.",
-    "stufe": "kader",
-    "summary": "Osnabrück tritt am Freitagabend im Kellerduell bei Schlusslicht Cottbus an und wartet seit vier Ligaspielen auf ein Tor. Trainer Timo Schultz fordert mehr Torgefahr, Robin Meißner könnte zurückkehren."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "3ed0b92cb9",
-  "schluessel": "bayern|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bayerisches Derby im DFB-Pokal-Viertelfinale!",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcnBGb2hYcFFHY0lVVzVsQTIxWS1LSTR0cXRDclN0eG9oRjNYV29DTGRZb2kzM2V4RlB0STExd1NwWkdqa2RrNUZqZ1p3U3VmTnZvbjVxaC02Wm5nZ0N5aC05TmxfQTBEYThDLWw3M1FFYkpmSWJjRm1VR1VpVlVITVp1RWVrQQ?oc=5",
-    "aid": "52ef5fb89d",
-    "titel": "Bayerisches Derby im DFB-Pokal-Viertelfinale!",
-    "quelle": "FC Bayern",
-    "beschr": " Bayerisches Derby im DFB-Pokal-Viertelfinale! &nbsp;&nbsp; FC Bayern ",
-    "zeit": "2026-12-14T02:04"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "b92372984c",
-  "schluessel": "furth|kader",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth",
-   "Wolfsburg"
-  ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "SpVgg Greuther Fürth - VfL Wolfsburg, 13.12.2026: Aufstellungen & Startelf",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb3JPYkJ6ckd3Z2R2TUxIdlVjWkhQTFRnT24yZWFsS21UM0tleU9hQ0JDdkd0d2RPMG9XNEp4ZEVBamlLUlFzdFB0UjRXTlhIRWJmSWtVblhETjN4Tno5czVCRWctUE5BbTdjdWVrbkVxY3A0RGxFSFc1ZVVUVEFjblR4UGVRX0ZUbmRDQnJJbDlXNW9ZM3ZyYjBIOEdQSE9uMml5R0pjd0d0SXRhbDgxM1FobmNMSi1fdklEeUZpV2tyUl9vSEJDdw?oc=5",
-    "aid": "7e38c80a92",
-    "titel": "SpVgg Greuther Fürth - VfL Wolfsburg, 13.12.2026: Aufstellungen & Startelf",
-    "quelle": "weltfussball.de",
-    "beschr": " SpVgg Greuther Fürth - VfL Wolfsburg, 13.12.2026: Aufstellungen & Startelf &nbsp;&nbsp; weltfussball.de ",
-    "zeit": "2026-12-13T17:34"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "f78a378f08",
-  "schluessel": "bayern|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern",
-   "Nürnberg"
-  ],
-  "stufe": "verletzung",
-  "klasse": "verletzung",
-  "titel": "Bayern München vs 1. FC Nürnberg: Anstoßzeit, wo sehen, Form, Vergleich und Verletzungen",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rc2ZqbEtOaTlmS2pXTFF0cjdZQUhMeHFmSVVJUnpwSmp2a250VXFESWNUMjQ5VGlEaUt2R3pmZmFvTmFTSFNLNEVCS2RMM0tiSFZ2MkdNaw?oc=5",
-    "aid": "25086079ed",
-    "titel": "Bayern München vs 1. FC Nürnberg: Anstoßzeit, wo sehen, Form, Vergleich und Verletzungen",
-    "quelle": "懂球帝",
-    "beschr": " Bayern München vs 1. FC Nürnberg: Anstoßzeit, wo sehen, Form, Vergleich und Verletzungen &nbsp;&nbsp; 懂球帝 ",
-    "zeit": "2026-12-13T07:01"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "5fb6e02849",
-  "schluessel": "cottbus|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Cottbus",
-  "klubs": [
-   "Cottbus",
-   "Dresden"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Heimsieg gegen Cottbus: Blitzstart bringt Dresdens Derbysieg auf den Weg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMWVsUWtXc2JzaTl0QXE3OVJHTnF0azE1X3ViQURuVVVPRDI4Vnc5XzhQSzZEN201dlBZQ3plakR1bFQxY0M5TVJGQ2MyTFhIWWMwOWU0VXNaWEptYWU4Wk0tN09xbWItSnh4bVNGZW0wTFlHTWp4bXdERjlkWEk2d2QyS1ZvWk10ck9qNXYtcjVoS1pFSnJVVDJIQnpmN2JWNXVQOWhWbUlyNFZRLXFmdHdBMG11YV9WYk1NNm5ZNFdoWEhXS2hGQy1YTF9rNUdyMzVlY3JOUzFYekVRSFgxYlQzdHpRTjl1MFpiVWpQT3pLeEtpVFJrWlZ0dmltekI2?oc=5",
-    "aid": "efd6d99578",
-    "titel": "Heimsieg gegen Cottbus: Blitzstart bringt Dresdens Derbysieg auf den Weg",
-    "quelle": "sportschau.de",
-    "beschr": " Heimsieg gegen Cottbus: Blitzstart bringt Dresdens Derbysieg auf den Weg &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-14T00:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "3e2a52381d",
-    "titel": "Dynamo Dresden rechnet im Derby gegen Cottbus mit Stille im K-Block",
-    "datum": "09.12.",
-    "stufe": "sonstiges",
-    "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
-   },
-   {
-    "id": "085e13d48f",
-    "titel": "Iyoha ließ Cottbus abblitzen: Magdeburgs Torjäger wollte nicht verhandeln",
-    "datum": "03.12.",
-    "stufe": "sonstiges",
-    "summary": "Cottbus wollte im Sommer Magdeburgs Emmanuel Iyoha verpflichten, laut Trainer Pele Wollitz verhandelte der Angreifer aber nicht. Iyoha erzielte für Magdeburg bislang sieben Tore in 13 Spielen."
-   },
-   {
-    "id": "6e7e6542b1",
-    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "14ced836ec",
-  "schluessel": "cottbus|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Cottbus",
-  "klubs": [
-   "Cottbus"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Energie Cottbus: Ryan Malone will mehr als die Joker-Rolle bei Wollitz",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGR0a1NMdGxEdTZSVHJ3dm5EMmtWVG1RVE9PY0w2OGdYRmh6YkRMenRqZ0x1b3NvbUNHUWVqaWIwMEg5NFg4aDhNSm01eUZXbXVDQmYzSVZNU09WS29tOVhCMml5NDNrZjkzMTZzeWhnZEVCZTdDS2hLai1sOXNvLWZ6RGhjLVNNbWFMSkNfenpDQWdVdXVDM3dyVEl4b0doWTFJc1RIUFRCRXFCY3VGeUVwSmNibzY4UlAwN21jSV9kQQ?oc=5",
-    "aid": "009b818190",
-    "titel": "Energie Cottbus: Ryan Malone will mehr als die Joker-Rolle bei Wollitz",
-    "quelle": "Lausitzer Rundschau",
-    "beschr": " Energie Cottbus: Ryan Malone will mehr als die Joker-Rolle bei Wollitz &nbsp;&nbsp; Lausitzer Rundschau ",
-    "zeit": "2026-12-14T04:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "4cf21d57cc",
-    "titel": "Wollitz schließt Rückzug als Cottbus-Trainer im Winter nicht aus",
-    "datum": "12.12.",
-    "stufe": "sonstiges",
-    "summary": "Cottbus-Trainer Claus-Dieter Wollitz schließt einen Rückzug schon im Winter nicht aus, wenn dies dem Klassenerhalt hilft. Laut „Bild“ wäre ein Wechsel auf den Posten des Sportdirektors geplant."
-   },
-   {
-    "id": "085e13d48f",
-    "titel": "Iyoha ließ Cottbus abblitzen: Magdeburgs Torjäger wollte nicht verhandeln",
-    "datum": "03.12.",
-    "stufe": "sonstiges",
-    "summary": "Cottbus wollte im Sommer Magdeburgs Emmanuel Iyoha verpflichten, laut Trainer Pele Wollitz verhandelte der Angreifer aber nicht. Iyoha erzielte für Magdeburg bislang sieben Tore in 13 Spielen."
-   },
-   {
-    "id": "6e7e6542b1",
-    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "201484af07",
-  "schluessel": "braunschweig|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig",
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Furiose erste Halbzeit : Braunschweiger Torreigen verschärft KSC-Krise",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTTN1OERZMkxoNHB2b1J0SDJxNThldURFU2dZTkZTZVdqcU14VVBvSWFDN2JXQmdzRkY3LUFqRTd1Y19USEMwMzRoQ05pc2tXd1ktbE1FeHNxS3c4VlZIUnVmd2JYRXg0aGRvMW8yMEIyelp4d1lWYzcxQU42ZXg0LUxUQVBnaGoyWGtLUDhEMHQ4VDRMWHM2ekFQdVBmVTNuc3hkY1NINFIxdy01alZtaHhfWHJMeGNXaGIwc2lLSXY4Sm5sS2diTVVnR1o3UTExWTVYRW1DaVlpSnd2aUd1TUYyOEhVTjY2Mkt5dkM4V3VOYUhEOENMSFQyMy1PazV5WGhaRUpfSzdNSk0?oc=5",
-    "aid": "5b5140874e",
-    "titel": "Furiose erste Halbzeit : Braunschweiger Torreigen verschärft KSC-Krise",
-    "quelle": "sportschau.de",
-    "beschr": " Furiose erste Halbzeit : Braunschweiger Torreigen verschärft KSC-Krise &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-14T00:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "d3b784bd04",
-    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
-    "datum": "13.12.",
-    "stufe": "sonstiges",
-    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
-   },
-   {
-    "id": "706ecb0698",
-    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
-   },
-   {
-    "id": "aedbd39bda",
-    "titel": "Darmstadt will Pokal-Schwung gegen Braunschweig nutzen",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Darmstadts Trainer Florian Kohfeldt will den Schwung aus dem 2:1 in Gladbach gegen Braunschweig nutzen und warnt vor dessen Umschaltspiel. Stürmer Fynn Lakenmacher nahm er trotz einer vergebenen Chance in Schutz."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "9c49f9559b",
-  "schluessel": "osnabruck|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Osnabrück",
-  "klubs": [
-   "Osnabrück",
-   "St. Pauli"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Es kann heute nur einen Sieger geben\" - Stimmen zu Osnabrück gegen St. Pauli",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmc4eVg2LWVhRGRCbl92a3FGd2gyMXd0cl9UUEhsNmFaVjF0b215dzcxVk1zTGhQbkE4MU1MandFZzk0bklaYnhjWUh2OGdBQVdXTk5zZ05nUE9aOXFsUndJbFhKaGMzb2dFZG82RDl6djJfN1d0Z3pydGwzNk9zVUVrQzdEUG9JbXRxUXlkNXkwMS15SkdXVzdQQ1BFWEZ2VkZUdWJsWEppRUZBVnZORzd0d3NmemlIT0Q0RmVuRFZ2a0pH?oc=5",
-    "aid": "5ab6847971",
-    "titel": "\"Es kann heute nur einen Sieger geben\" - Stimmen zu Osnabrück gegen St. Pauli",
-    "quelle": "Sky.de",
-    "beschr": " \"Es kann heute nur einen Sieger geben\" - Stimmen zu Osnabrück gegen St. Pauli &nbsp;&nbsp; Sky.de ",
-    "zeit": "2026-12-13T16:46"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "1f1a3b9f74",
-    "titel": "Bakatukanda wartet in Osnabrück weiter auf seinen ersten Einsatz",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Der vom 1. FC Köln ausgeliehene Elias Bakatukanda wartet beim VfL Osnabrück weiter auf seinen ersten Pflichtspieleinsatz. Im Winter könnte die Leihe vorzeitig enden, Köln hat Personalsorgen in der Innenverteidigung."
-   },
-   {
-    "id": "aa3cda99a1",
-    "titel": "Cottbus gegen Osnabrück: Kellerduell mit zwei sieglosen Teams",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "0992d60290",
-  "schluessel": "st. pauli|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "St. Pauli",
-  "klubs": [
-   "St. Pauli"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Klare Worte: Warum niemand bei St. Pauli wirklich happy ist",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng3WWxTSGNBRDlFQVpnV3FKbWg0dXFnVlE0MTFkUjJWYkZyU2ZiOEFMMGxnbEx2bVdaT1N4UVBkX3I4Sy1WYkY0YVNEV19Ud2JkWmZHcU1TVFNHcFRsUzVOT0xoX2tmcGRFSk9kUW9qaWxpcjZadEZ5Q0ZPbHJXSVFnM2NDSkJYYkFYUTZJQ2Q4bmd2LUZtQXVhcjJlVTRX?oc=5",
-    "aid": "874663f681",
-    "titel": "Klare Worte: Warum niemand bei St. Pauli wirklich happy ist",
-    "quelle": "StPauli24",
-    "beschr": " Klare Worte: Warum niemand bei St. Pauli wirklich happy ist &nbsp;&nbsp; StPauli24 ",
-    "zeit": "2026-12-13T22:02"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "a253faade2",
-    "titel": "St. Pauli wirbt mit Kindheitserinnerungen für War Child Deutschland",
-    "datum": "02.12.",
-    "stufe": "sonstiges",
-    "summary": "St. Pauli wirbt mit einem Instagram-Video, in dem Profis ihre Kindheitserinnerungen teilen, um Spenden für War Child Deutschland. Die Organisation hilft Kindern in Kriegs- und Krisengebieten."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "68e1dbdaf3",
-  "schluessel": "hertha|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha",
-   "Darmstadt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Highlights: Hertha BSC - Darmstadt 98",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVFaazA0NENOcFF1LVQ5aE5XeFFuZUpWYlJPU21uZHBpeTY4c3RPTFZyVmFQaGNDMEdzRUVTcENVRG5hY09obnREYXlZVVdXamxXc3JVNXRZX1NheExSX0VkdERkRDNDNG05cElTOWZWc3BmTEw2Q1BJOUxkVk1mOUx0ZDR3eVUzYmdSN3pWMUs4aHFJNk1EZUNBZkVvT0tya25NMFFmaGtidnNsbUo1QjJGeXJlcmN3VnRQRUxvQ0M4X1k?oc=5",
-    "aid": "5b5eda666a",
-    "titel": "Highlights: Hertha BSC - Darmstadt 98",
-    "quelle": "hessenschau.de",
-    "beschr": " Highlights: Hertha BSC - Darmstadt 98 &nbsp;&nbsp; hessenschau.de ",
-    "zeit": "2026-12-14T00:01"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "6e416bb33e",
-  "schluessel": "furth|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth",
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fürth nun Vorletzter: Schnelles Reese-Tor ebnet Wolfsburg den Weg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdER3Ui1EaXp2ck9xWDdmS2RpdDdHc05IV0VuZ1Q3R0xmckMtV2hNaHpCazVrdGNRSmZIMDQwUFRvaFJnVFRLbEhXekNxN2gxdmVRRW5xUDc0X0tBVjYyRGZxVGRVMVhleE9aZnZvWmQ3R0xPTEhvbFRZZTladHJCUmdINElaTEJGdHdkMGdtWnQ2enRlTUlCVVpMYXp1NU9WdFlYY2xUTnlqVWNfVDd1Y0lTQ2duZ0ZweXduS1dzdnEwVmlPdzJuZ25wWFFyRWVLVGd0MENiOWtLZEVvZmF1ZHA0Y0pmWThjR2VzUy14UWZ4WUt3bnFTSQ?oc=5",
-    "aid": "2277058f72",
-    "titel": "Fürth nun Vorletzter: Schnelles Reese-Tor ebnet Wolfsburg den Weg",
-    "quelle": "sportschau.de",
-    "beschr": " Fürth nun Vorletzter: Schnelles Reese-Tor ebnet Wolfsburg den Weg &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-14T00:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "4b8f8dc103",
-    "titel": "Fürth: Meyer sieht Sorgen, aber keinen Anlass für Debatte um Vogel",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Fürths Geschäftsführer Daniel Meyer räumt Sorgen wegen Platz 16 ein, lehnt aber eine Trainerdiskussion um Heiko Vogel ab. Die SpVgg holte aus vier Spielen nur einen Punkt."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "73ac32aa84",
-  "schluessel": "furth|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth",
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Es war ein erster Nackenschlag\" - Stimmen zu Fürth gegen Wolfsburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2tfMFFYMnpIbjZWR2JOeUowdzRiMmRia3RZUGE0OVc2cHlhcWx2dXZjOW9jc014WVo5ZHJQd1dvb0ZiTWpVaG9vOWdXdjFvUGFMYUZXVTF6ZmUtRHBrM093QV9rcDAwTE5SamhTRzVrUWx5cTFrUFZ4T242LTR1ZU81Qms1aTFaaXBIUFYwNi11LUF2c1JoanVVODhYdWFIbWxwQk5kLVp3clAwQ2tsemdOcTFlWjNB?oc=5",
-    "aid": "161fac70a4",
-    "titel": "\"Es war ein erster Nackenschlag\" - Stimmen zu Fürth gegen Wolfsburg",
-    "quelle": "Sky.de",
-    "beschr": " \"Es war ein erster Nackenschlag\" - Stimmen zu Fürth gegen Wolfsburg &nbsp;&nbsp; Sky.de ",
-    "zeit": "2026-12-13T16:29"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "4b8f8dc103",
-    "titel": "Fürth: Meyer sieht Sorgen, aber keinen Anlass für Debatte um Vogel",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Fürths Geschäftsführer Daniel Meyer räumt Sorgen wegen Platz 16 ein, lehnt aber eine Trainerdiskussion um Heiko Vogel ab. Die SpVgg holte aus vier Spielen nur einen Punkt."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "c6e3b33cb8",
-  "schluessel": "heidenheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Heidenheim",
-  "klubs": [
-   "Heidenheim",
-   "Bochum"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Nach unten gucken\": Heidenheims Kapitän Mainka nach dem Bochum-Spiel im Interview",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOERmQ25iempXai1xeDJTMjlUa2VxUXQzbm9TaW9RYTBUd25GMGN1UndTY3FFY1J4Qjk5OGVEdjlIY3lmS0lOLWNIWU5UX09KcWlGRTdHWjVJZFpwV3MyU3RmNWI5T3JiU01nck00STJUNm5FcWV5ZjJ6Qnd3QV9VdEFVdXdRRWJTSnZFVEtqRktseDVlZ3NsQkdRVURiWEM0VUVOR0UwOGZQd1FTSjc1Y1V4VG1yd2xmcDFRdUhPQ3ZUdUE0Yml3S3hsNFE1VnRTTXYtcW9LQVJ6OGtPWjByZ0Z2ZHY2WFJkR1FNT1BaZw?oc=5",
-    "aid": "d0303a8afa",
-    "titel": "\"Nach unten gucken\": Heidenheims Kapitän Mainka nach dem Bochum-Spiel im Interview",
-    "quelle": "sportschau.de",
-    "beschr": " \"Nach unten gucken\": Heidenheims Kapitän Mainka nach dem Bochum-Spiel im Interview &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-13T18:56"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "7f6c79d988",
-    "titel": "Bochum gegen Heidenheim: Serie trifft auf Auswärtsschwäche",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Bochum empfängt am Sonntag um 13:30 Uhr Heidenheim und geht mit zwölf Punkten aus fünf Spielen in die Partie. Der FCH ist auswärts mit vier Punkten schwach."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "34d9425b84",
-  "schluessel": "bochum|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum",
-   "Heidenheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Müssen dieses Muster durchbrechen\" - Stimmen zu Bochum gegen Heidenheim",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzVDUG5ERFBBWTlPUHVCTTlkVFZiZ0pIaFZjc1o5WFROY3BIbHkzZVpaSWZzLVFyUzhPMGp0LWVEOWtVSV9icmhmeVI0UTdPc3BDN1hrZHhwazRZanhKSXZqX1JfUnpYMEFkNFVKSDNVd3NSS0Z2alZxb285SlJDMDRzb0JKZ0doNGU5LWFDT1VBTkUzTTBYRjNZX003V3hQQkVQMkpMSllpNzNBUDA4a1JmS29QbXctVEwzMWdoMA?oc=5",
-    "aid": "1411d13390",
-    "titel": "\"Müssen dieses Muster durchbrechen\" - Stimmen zu Bochum gegen Heidenheim",
-    "quelle": "Sky.de",
-    "beschr": " \"Müssen dieses Muster durchbrechen\" - Stimmen zu Bochum gegen Heidenheim &nbsp;&nbsp; Sky.de ",
-    "zeit": "2026-12-13T16:51"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-14T06:01",
-  "archiv": [
-   {
-    "id": "7f6c79d988",
-    "titel": "Bochum gegen Heidenheim: Serie trifft auf Auswärtsschwäche",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Bochum empfängt am Sonntag um 13:30 Uhr Heidenheim und geht mit zwölf Punkten aus fünf Spielen in die Partie. Der FCH ist auswärts mit vier Punkten schwach."
-   },
-   {
-    "id": "092ea95ec4",
-    "titel": "Bochum will im Pokal gegen Augsburg die nächste Überraschung",
-    "datum": "01.12.",
-    "stufe": "sonstiges",
-    "summary": "Der VfL Bochum trifft im DFB-Pokal Achtelfinale am Mittwoch auf den FC Augsburg und will erstmals seit fünf Jahren ins Viertelfinale. Innenverteidiger Karol Mets fehlt nach einer Gesichtsfraktur, Yigit Karademir könnte ihn ersetzen."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "49f69a249a",
   "schluessel": "furth|sonstiges",
   "person": "",
@@ -639,7 +26,7 @@
   "status": "n",
   "erstmals": "2026-12-14T09:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "c8bb31b2bb",
@@ -683,7 +70,7 @@
     "summary": "Hertha BSC spielt heute Abend im DFB-Pokal bei den Bayern, Trainer Stefan Leitl will trotz Außenseiterrolle bei den Prinzipien bleiben. Kapitän Josip Brekalo ist mit sieben Toren und acht Vorlagen Topscorer der 2. Liga."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "2ac3ce3cfd",
@@ -734,7 +121,7 @@
     "summary": "Hertha-Trainer Stefan Leitl lobt Torwart Marius Gersbeck für dessen Selbstkritik nach dem 3:3 bei Hannover 96. Gersbeck hatte in dieser Woche bis Ende Juni 2028 verlängert."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "7282177e78",
@@ -772,7 +159,7 @@
     "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "0fdb955c7f",
@@ -810,7 +197,7 @@
     "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "daadbe124c",
@@ -861,6 +248,1578 @@
     "summary": "Hertha BSC spielt heute Abend im DFB-Pokal bei den Bayern, Trainer Stefan Leitl will trotz Außenseiterrolle bei den Prinzipien bleiben. Kapitän Josip Brekalo ist mit sieben Toren und acht Vorlagen Topscorer der 2. Liga."
    }
   ],
-  "versuche": 1
+  "versuche": 2
+ },
+ {
+  "id": "a1582781f5",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel",
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Kieler Quintett um Hattrick-Harres: Die kicker-Elf des 15. Spieltags",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/kieler-quintett-um-hattrick-harres-die-kicker-elf-des-15-spieltags-1281052/artikel#omrss",
+    "aid": "4a3af57b61",
+    "titel": "Kieler Quintett um Hattrick-Harres: Die kicker-Elf des 15. Spieltags",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Mit 4:0 versenkte Holstein Kiel Hannover 96 und verschaffte sich ordentlich Luft im Abstiegskampf. In der Elf des Tages stehen daher direkt fünf Störche - angeführt von Phil Harres, der vor der Pause gleich dreimal zuschlug.",
+    "zeit": "2026-12-14T11:33"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "ffa90514f3",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Austria-Wien-Fans mit fantastischer Choreo: „Wir scheißen auf euch!“",
+  "quellen": [
+   {
+    "url": "https://www.11freunde.de/international/austria-wien-fans-mit-fantastischer-choreo-wir-scheissen-auf-euch-a-31e3167c-df7f-4e06-a08c-817970ee9fde#ref=rss",
+    "aid": "675332bb6f",
+    "titel": "Austria-Wien-Fans mit fantastischer Choreo: „Wir scheißen auf euch!“",
+    "quelle": "11FREUNDE - Index",
+    "beschr": "Das ist unfair: Das ganze Jahr über haben sich Schalke-Fans („Nicht der bessere soll gewinnen, sondern immer nur Schalke“) oder Osnabrücker (die Achterbahn) berechtigte Hoffnungen auf den Titel „Choreo des Jahres“ gemacht. Und jetzt, kurz vor Ende des Erhebungszeitraumes, kommen die Fans von Austria Wien um die Ecke. Und klauen den Sieg mit dieser, nun ja, humoristisch ganz feinen Klinge.",
+    "zeit": "2026-12-14T11:47"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "ddcc418a1a",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Geiler\" Abschluss in Magdeburg, Horn will in der Tabelle \"angreifen\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWnV3V1lMVnd1UDh2TzE2TEJ1ZnpYcUJ6bkdIeXlQb0J3bGlpbHZCdEFLdDRNc1ZlV2lHT1BVejZwWmlKX3BVZU9hb0plR1BwRjhCYS1JWm9objV2YTJ1akRreFVzbXdibGlpZnk1OTY5enJBY1N3S0JrMDZpYldCcERhNTJaVk5IaWZPY18xZ2ttYjVrLS1ONTNoNzRvZjl0YUVwTWhEblEtR2hVSVZHNlpZLW5xMWF2Y1p6TGFWa19mbHIwX1N3?oc=5",
+    "aid": "e749511368",
+    "titel": "\"Geiler\" Abschluss in Magdeburg, Horn will in der Tabelle \"angreifen\"",
+    "quelle": "RevierSport online",
+    "beschr": " \"Geiler\" Abschluss in Magdeburg, Horn will in der Tabelle \"angreifen\" &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-14T09:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "2e104c17de",
+    "titel": "Franz traut Magdeburg den Aufstieg zu: „Warum soll der FCM nicht aufsteigen?“",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Ex-FCM-Profi Maik Franz hält den Bundesliga-Aufstieg des 1. FC Magdeburg für realistisch. Er lobt die geschlossene Mannschaft, die Defensive und den 3:0-Sieg in Wolfsburg."
+   },
+   {
+    "id": "6e7e6542b1",
+    "titel": "Cottbus am Tabellenende: Wollitz verweist auf Magdeburg und Dresden",
+    "datum": "02.12.",
+    "stufe": "sonstiges",
+    "summary": "Energie Cottbus ist nach 13 Spielen Tabellenletzter der 2. Liga. Trainer Pele Wollitz verweist auf Magdeburg und Dresden, die sich im Vorjahr aus der gleichen Lage retteten."
+   }
+  ]
+ },
+ {
+  "id": "2dee4a9c4c",
+  "schluessel": "bayern|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Bayern",
+  "klubs": [
+   "Bayern"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Bayern-Star Brown verrät Kompanys Worte nach der Niederlage",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1ZRMTB2cmhTMXZaUmNaLUlBTk1adE9mMlExeFJSYWJuQVFVNzdHTlFXRlFaQVN5NklaTHJ4bFEtTWNISGdIeDc4ZEs4cURuajlHdEJxcnBzRkNPaDNvTHRFaGRFazA4V2ZIQVdFeUt4WUl2Zy1aV19NMVpYNFdReURtYkpsenllejZYQmZvMA?oc=5",
+    "aid": "c33a1427e9",
+    "titel": "Bayern-Star Brown verrät Kompanys Worte nach der Niederlage",
+    "quelle": "fussballdaten.de",
+    "beschr": " Bayern-Star Brown verrät Kompanys Worte nach der Niederlage &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-14T09:05"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "b147887a92",
+    "titel": "Hertha scheitert im Pokal-Achtelfinale mit 1:6 an Bayern",
+    "datum": "02.12.",
+    "stufe": "spielbericht",
+    "summary": "Hertha BSC verliert das DFB-Pokal-Achtelfinale bei Bayern München mit 1:6 und scheidet aus. Kevin Sessa erzielte den Ehrentreffer, Aleksandar Pavlovic traf dreifach für Bayern."
+   }
+  ]
+ },
+ {
+  "id": "bdda1f1676",
+  "schluessel": "dresden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Dynamo Dresden dank Heimstärke auf dem Vormarsch",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSXVuNjNVZnhfNnhCNXhBMnZoX2hGV19vYkV3My1McUltN2xBQmVlZnFadTB1MGhwYVdGaURpZ0NjMksyNTBHMVdDTEU5SkRDd3Z1UC0yMEZMM01FUUNuNENYUU5jUG42Y3lJdkkyUm1ETjlVMUN4eTUydjJDZDZCdmlRZlZ3T05LX1FWR3RhV051UEUwTzEyeWVvT2ZIZw?oc=5",
+    "aid": "e11bd380fb",
+    "titel": "Dynamo Dresden dank Heimstärke auf dem Vormarsch",
+    "quelle": "MDR.de",
+    "beschr": " Dynamo Dresden dank Heimstärke auf dem Vormarsch &nbsp;&nbsp; MDR.de ",
+    "zeit": "2026-12-14T11:23"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "3e2a52381d",
+    "titel": "Dynamo Dresden rechnet im Derby gegen Cottbus mit Stille im K-Block",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
+   },
+   {
+    "id": "77b4f4fb6d",
+    "titel": "Dynamo Dresden reagiert mit „großer Verwunderung“ auf Polizeieinsatz",
+    "datum": "29.11.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden zeigt sich überrascht vom großen Polizeieinsatz nach dem 2:1 gegen St. Pauli, über den der Klub vorab nicht informiert wurde. Geschäftsführer Stephan Zimmermann zweifelt die Verhältnismäßigkeit an, andere Fanlager solidarisieren sich."
+   }
+  ]
+ },
+ {
+  "id": "a47b343e46",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "KSC am Boden - Mario Eggimann nimmt die Mannschaft \"in die Pflicht\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFVhQ0V4czY4YnZUa0hxd0FpUVl5c1BpMzM3TmQ3MjRxR1Zha2VFN1VWUjJMenNpSjBkc2NSMk1tSlo0M1RuTzFPODBSVXdpTktzQ09oUHZBZTZFRGFwbkZTSlBKeWhQYUpsTmJkNlRtcmZzcEx2cmdJclllR1hsRzZGZlVUWTJnYzVmOFpRTVJGdGhKX0NOUnR3UjhTZ01zSFE?oc=5",
+    "aid": "32c36df956",
+    "titel": "KSC am Boden - Mario Eggimann nimmt die Mannschaft \"in die Pflicht\"",
+    "quelle": "SWR",
+    "beschr": " KSC am Boden - Mario Eggimann nimmt die Mannschaft \"in die Pflicht\" &nbsp;&nbsp; SWR ",
+    "zeit": "2026-12-14T11:49"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "9d6b2ee3ec",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus",
+   "Kiel"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Energie Cottbus gegen Holstein Kiel: Hier läuft das Zweitliga-Duell live",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLU1Tck9NNlZVZHNWd0lHb0dRRkNYMDhQUWJhRl9PVUJhR3NUaFJhZVI2UFMtU0lZckc0ZC15c0xER08wTWFDVDZUMDhJemltc01xTXI3endHamNBLWs0X2RNd2luNGM2N2VTbWFEcllEV19Hd0tNSm9oYnZnQl9YRExCcWU0dWx4M2lNcXN6UzhnWm5vOHVHTExTbTdORFptQkdBRlhKNUdFUGsyOUhpa1ZFYnVVM2dHbXdvbnBB?oc=5",
+    "aid": "9e7ee9b2e0",
+    "titel": "Energie Cottbus gegen Holstein Kiel: Hier läuft das Zweitliga-Duell live",
+    "quelle": "swp.de",
+    "beschr": " Energie Cottbus gegen Holstein Kiel: Hier läuft das Zweitliga-Duell live &nbsp;&nbsp; swp.de ",
+    "zeit": "2026-12-14T10:11"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "4cf21d57cc",
+    "titel": "Wollitz schließt Rückzug als Cottbus-Trainer im Winter nicht aus",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Claus-Dieter Wollitz schließt einen Rückzug schon im Winter nicht aus, wenn dies dem Klassenerhalt hilft. Laut „Bild“ wäre ein Wechsel auf den Posten des Sportdirektors geplant."
+   },
+   {
+    "id": "3e2a52381d",
+    "titel": "Dynamo Dresden rechnet im Derby gegen Cottbus mit Stille im K-Block",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
+   },
+   {
+    "id": "812e51e5af",
+    "titel": "Osnabrücks Wensing feiert Zweitliga-Debüt in Cottbus",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Jonathan Wensing hat beim 1:2 des VfL Osnabrück in Cottbus sein Zweitliga-Debüt gegeben und kam in der 73. Minute für Bjarke Jacobsen. Am Sonntag gegen St. Pauli könnte er sein Heimdebüt feiern."
+   }
+  ]
+ },
+ {
+  "id": "57f3cc1fc3",
+  "schluessel": "osnabruck|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück",
+   "St. Pauli"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "VfL Osnabrück: Platz 16 nach Remis gegen FC St. Pauli",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnlGZE1lZ18wUUd1QUpwYTFHVm92bjFEMU0tTkgtTzFlLUdLVmNFUTRnbWdqbkNxSkUzellrc2VnMC0zTDBEcm8xRFpLTl90QkJrNVp6ay1KVm9TREtDN2VWNzItUVlPOEoydmgwcV9aYUI0TFJmekpCODVXd210aWJta3BDNV9mWDhqNFFXTk9xcVl4SDdaMVY0YkFQWDdXZEFxd0ItQjFfenNFMXNWYlpBeVI?oc=5",
+    "aid": "ee4d0bb115",
+    "titel": "VfL Osnabrück: Platz 16 nach Remis gegen FC St. Pauli",
+    "quelle": "News.de",
+    "beschr": " VfL Osnabrück: Platz 16 nach Remis gegen FC St. Pauli &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-14T09:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "737bb680a1",
+    "titel": "Cottbus beendet Serie: 2:1 gegen Osnabrück dank Kinsombi",
+    "datum": "05.12.",
+    "stufe": "spielbericht",
+    "summary": "Energie Cottbus gewinnt das Kellerduell gegen Osnabrück 2:1 und beendet eine Serie von acht Spielen ohne Sieg. Kinsombi sorgte für die Entscheidung nach Osnabrücker Führung."
+   }
+  ]
+ },
+ {
+  "id": "2588e420f7",
+  "schluessel": "furth|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Fürth",
+  "klubs": [
+   "Fürth"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SpVgg Greuther Fürth: So steht Fürth nach dem 15. Spieltag da",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmxPWG53SGVmQkF3U1lVX3NTbmRWVDQ2MkhuUG1GOWh6ZmplZ1BCdGFrbmJNcjJZRHo1V20zQ09GaTh2bl9sZWNaWDlnWS1DWkNjM0JLcmtDZEk1TXQ5YkxwaDV6VUZLWkhPMlAwTmxHZ3NYd1VMY1BOMlRnQm5qRmFROVZVbU9LY2VGUVozRUZ0SFJJNTJqY0Q0Yy1qcGx2aXJYanBVSV9aZ3NDcFhSTUJITTRSZHpBS1k2RThiZUo?oc=5",
+    "aid": "d940200800",
+    "titel": "SpVgg Greuther Fürth: So steht Fürth nach dem 15. Spieltag da",
+    "quelle": "News.de",
+    "beschr": " SpVgg Greuther Fürth: So steht Fürth nach dem 15. Spieltag da &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-14T09:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "4b8f8dc103",
+    "titel": "Fürth: Meyer sieht Sorgen, aber keinen Anlass für Debatte um Vogel",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Fürths Geschäftsführer Daniel Meyer räumt Sorgen wegen Platz 16 ein, lehnt aber eine Trainerdiskussion um Heiko Vogel ab. Die SpVgg holte aus vier Spielen nur einen Punkt."
+   }
+  ]
+ },
+ {
+  "id": "a32ea5c130",
+  "schluessel": "heidenheim|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Klare Ansage für personelle Verstärkungen: FCH-Boss Sanwald kündigt Transfers für die Winterpause an",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOTlIUFgtT2l4ODQyYVVuUEVSaFAwNkRHS1FzSUkwSTBxUml2X3VNU2dqODNYbUtPX2U3TVhNX1NMMHNma3hpNmV0VDQyZERicTRpRzZDcXh0RDJhaFFqUm1mX2VodW5XUWNfVV91cXlYaTZCWTBTUGhRS0tkZ3J2RXNfVFB2US1oeDBLcWdoSkx4bEp0U0hqeE9reVgxTjRna0JweEgwMkdZT0E3MElEZUl5QlhPbWFpY0hqd19LQ3pXNWNTaTR2ZTVuYWlucEptOWJZZzRB?oc=5",
+    "aid": "e8e92d8a6e",
+    "titel": "Klare Ansage für personelle Verstärkungen: FCH-Boss Sanwald kündigt Transfers für die Winterpause an",
+    "quelle": "Heidenheimer Zeitung",
+    "beschr": " Klare Ansage für personelle Verstärkungen: FCH-Boss Sanwald kündigt Transfers für die Winterpause an &nbsp;&nbsp; Heidenheimer Zeitung ",
+    "zeit": "2026-12-14T10:09"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "e8f3caab26",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim",
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FC Heidenheim vs Eintracht Braunschweig Tipp, Prognose & Quoten - 20. Dezember 2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVXhrX01EUHhMZ0JyMEEzSkRWTkJPSXhIS3p1UkU4ZHJSc1g0YnJXekxfVUJYRXNJV1RuZWR5a2RrZ0liaVVhaExuLWg3c2FKV0t6VmlLZVc5LUZzQ2VHN2szZ0djcHZ5MnRwTHJyeXktakJYX2sxUkxiV3NHclZHcThIVzlVYm1GLVdQYg?oc=5",
+    "aid": "8fae9f8c36",
+    "titel": "FC Heidenheim vs Eintracht Braunschweig Tipp, Prognose & Quoten - 20. Dezember 2026",
+    "quelle": "Wincomparator",
+    "beschr": " FC Heidenheim vs Eintracht Braunschweig Tipp, Prognose & Quoten - 20. Dezember 2026 &nbsp;&nbsp; Wincomparator ",
+    "zeit": "2026-12-13T13:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "857ad23809",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Gegner in Topform: VfL Bochum gegen FCM wird zum echten Spitzenspiel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYlpMMEtTbERIMEVBZklRVlphTll0ZDhHLUxmOHpGYm4yczFQQmpiTWw5ZlBqamliUVhrUDVuRDRsUHQ2cF9jb1VRei13SDZ2amFEa2RIeExEN0t2QXhKalZZVTlGUnNIR04xSFMwcnBVbzk2S2NNWHAySG9DekdMTjhyb250QjBWT3dIc2tvdFRtdXM?oc=5",
+    "aid": "664f82a815",
+    "titel": "Gegner in Topform: VfL Bochum gegen FCM wird zum echten Spitzenspiel",
+    "quelle": "Magdeburg Blau-Weiß",
+    "beschr": " Gegner in Topform: VfL Bochum gegen FCM wird zum echten Spitzenspiel &nbsp;&nbsp; Magdeburg Blau-Weiß ",
+    "zeit": "2026-12-14T10:12"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "14a3d62029",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Verdienstvolle FCM-Spieler geehrt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rNGVmR1FqNGszTEE3MU5IbWpMN1EwTDYzcG5HcjFjT1ZYRVV5bzB5MmhiYkpyUkhzZVhaaFdrenNxWlFIVk1rMno4S25lNVBhbUpIX20tcFlCRWJRdVY0SUNaSGhhLUZfNm5UVjR2OG5XYUs3eG5KVmNHVXFkdw?oc=5",
+    "aid": "ff270704d1",
+    "titel": "Verdienstvolle FCM-Spieler geehrt",
+    "quelle": "FC Magdeburg",
+    "beschr": " Verdienstvolle FCM-Spieler geehrt &nbsp;&nbsp; FC Magdeburg ",
+    "zeit": "2026-12-14T10:10"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "b0248ce203",
+  "schluessel": "bayern|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bayern",
+  "klubs": [
+   "Bayern",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "DFB-Pokal-Viertelfinale: Bayern in Augsburg - SGE empfängt Freiburg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTC0xby1LQlJhU2dRUS13Y3czbnktdWNhNXlBX0dqLTFPNE9BN3U3bjE4OG5hMGp2RUs3azFwRW1TQV9VVFJWaF9Ia2c2WEpuT19ieWhIdzF2N0ljQkdHMVVlR2g2UUVkU1hKUWxLdEJORklPdzdVRWkyRE8zMGl0UGlqSmVQR0xzRkJPUjkzT3FJcDJiTnRuY2tKWVFtcEJ3aE1ZREJsNlBRNDIyLXVV?oc=5",
+    "aid": "8682a06b93",
+    "titel": "DFB-Pokal-Viertelfinale: Bayern in Augsburg - SGE empfängt Freiburg",
+    "quelle": "MMnews",
+    "beschr": " DFB-Pokal-Viertelfinale: Bayern in Augsburg - SGE empfängt Freiburg &nbsp;&nbsp; MMnews ",
+    "zeit": "2026-12-13T18:01"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "e776530e2b",
+  "schluessel": "koln|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Köln",
+  "klubs": [
+   "Köln",
+   "Dresden"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Walter-Fritzsch-Turnier: Köln gewinnt – Dynamo Dresden scheitert im Halbfinale",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV29fdW9Ya2dsaElaUFJOWTJ5YlFhaVNYeFJ5Um5IUHBoMnJaY1loUEJYUzhlcm5ZeEhyWTduQkZTc1YzUjh5R29OSTVYbmtsYzlXS01XN0RLUlZrOHh6Wkp2TVdfdTR4dGVRanVqWjFZbG9mbHBvdUxVd2xyMm5uRGxuRkZHcURhbVQ4alh5U3JtMjBPUW5CYVcxenBtQjM2VXR1UDEwazZyNTNVai1TMkJqbXVzMmFUYXU3ODFscmFMMXY2ekVwdmd3cDU5dDlxTkZ2bXZiSWtYMVNnSkZ2NXBiRXbSAYACQVVfeXFMT0V4R2VXdXdmYjBmeU9qckNRX2Z6Z0UtY1JBSHVtajVubGU3OEtvM1F0TVlQU3lHTHFNSUdJUlFrbnFSelRod1Q2dlFadU5Idk9yekJVd2tQc0RnRDdibV9CQ3ZrZnZsaVJvSjdtLWh1dlAwOXRpT1V0REh2TmI2ZEdLdFZjZWRGTWxtNm9aYjYtY0U2OXRCREEtQVlfQTd6THBIWEFOd3VEbEc1eFdYMTNNOXp1TFRRT2dBekJnSlZrTXY0S1BOUUMzT1NpUXhqY2hnU255b3FUV183TFp6ZkdVM0pxUXlEQzFHWDh4V1FieVRFRW5HZ1hhVVpSMHUxWA?oc=5",
+    "aid": "f6421b50ce",
+    "titel": "Walter-Fritzsch-Turnier: Köln gewinnt – Dynamo Dresden scheitert im Halbfinale",
+    "quelle": "Sächsische Zeitung",
+    "beschr": " Walter-Fritzsch-Turnier: Köln gewinnt – Dynamo Dresden scheitert im Halbfinale &nbsp;&nbsp; Sächsische Zeitung ",
+    "zeit": "2026-12-13T12:13"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "636c6cfccc",
+    "titel": "Kiel schlägt Köln im Pokal-Achtelfinale mit 5:2",
+    "datum": "02.12.",
+    "stufe": "spielbericht",
+    "summary": "Holstein Kiel besiegt den 1. FC Köln im DFB-Pokal-Achtelfinale mit 5:2. Gyan de Regt trifft dreimal, Trainer Mitch Kniat bestätigt seinen Ruf als Pokalspezialist."
+   }
+  ]
+ },
+ {
+  "id": "a8558d8e5f",
+  "schluessel": "braunschweig|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Braunschweig",
+  "klubs": [
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Erst gezögert, jetzt der Abschied: Hat sich Eintracht Braunschweig bei Benjamin Kessel verzockt?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObHZsTHhJWnRtSEVQcWVrUVZ3N3RQVVBhUk9VSTlveHBVb2s2UkowUFRROVpGelh0RUdDNU9hS2FQeUV5UFBtLVNrc1BFQmlWVVZiVzBZcG94aWlNZzc3dW4xS1Fld2UxNlFyNEdkTUQ0bG93M29za3Y4SDNTMkhxTU10dXFWb0UtN3lSZGRMeFBNdEdLVThMdnUxekVHRkQzaVExOFBKYWliQXU3eDJ6SlFrTjBhbEx0UXRsMXZOVWMzQlpDZF9sZERkZlJndUg0WF9zVlJLNlE1VHBZ?oc=5",
+    "aid": "40fefcc46f",
+    "titel": "Erst gezögert, jetzt der Abschied: Hat sich Eintracht Braunschweig bei Benjamin Kessel verzockt?",
+    "quelle": "News38",
+    "beschr": " Erst gezögert, jetzt der Abschied: Hat sich Eintracht Braunschweig bei Benjamin Kessel verzockt? &nbsp;&nbsp; News38 ",
+    "zeit": "2026-12-14T09:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "d3b784bd04",
+    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
+    "datum": "13.12.",
+    "stufe": "sonstiges",
+    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
+   }
+  ]
+ },
+ {
+  "id": "350a14b461",
+  "schluessel": "braunschweig|trainer",
+  "person": "",
+  "spieler": [],
+  "klub": "Braunschweig",
+  "klubs": [
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "entlassung",
+  "klasse": "trainer",
+  "titel": "Hackenheimer wird freigestellt: Benny Kessel steigt bei Eintracht Braunschweig aus",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWREbXItNTZzS3lWTzdVMkdZdUtkUGM3eVVNcFJrSzRVN3RxTzlGTFQwck03aEpFS3dFYWU4N2JwdmxBU1ZyMDhMYXkwUmQtUC16VlFzLXJvUEVXTFRMeDktVExfZzhKbHRDamtfbVM1SzdwdGdZZWFaQmFFSEhYY3ZXcFFBOTJsSnJBckJXblU4dHljc0hORzY1T2EyM2JLWUtUSDBYaDc2U2FCeWZRTWxKNWRteXBnODJKdXlR?oc=5",
+    "aid": "1c7311dffa",
+    "titel": "Hackenheimer wird freigestellt: Benny Kessel steigt bei Eintracht Braunschweig aus",
+    "quelle": "Rhein-Zeitung",
+    "beschr": " Hackenheimer wird freigestellt: Benny Kessel steigt bei Eintracht Braunschweig aus &nbsp;&nbsp; Rhein-Zeitung ",
+    "zeit": "2026-12-14T11:07"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "de3f06804b",
+  "schluessel": "braunschweig|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Braunschweig",
+  "klubs": [
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hammer bei Eintracht Braunschweig! Kessel schmeißt hin – Nachfolge geregelt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdDFuV1VTZ2hVMTFQckkxNEZxRVZIb2lfbmdENENCQl9feWJzcGNpU1pJN05aUGNPa0tfejBvckFUUlE5TmRMQzBkRzd0RUJYaDdkSlRJR19taFVvMlhzSjlPS1lIUVljREpqR0VhbjhRaXk1eENfZEFoMmVBc2JjYTZILWxleU5yRXZfdGM2NHFHTU9JSlk2bXpvSVNCaWFhNFJBWmJuNlF6VkJLOUpobDhVU3BkWG55NkFsZEg0MF8wdTNnQUhpbDBLU3J3NGxNNHl2MQ?oc=5",
+    "aid": "66211c7506",
+    "titel": "Hammer bei Eintracht Braunschweig! Kessel schmeißt hin – Nachfolge geregelt",
+    "quelle": "News38",
+    "beschr": " Hammer bei Eintracht Braunschweig! Kessel schmeißt hin – Nachfolge geregelt &nbsp;&nbsp; News38 ",
+    "zeit": "2026-12-14T07:10"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "d3b784bd04",
+    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
+    "datum": "13.12.",
+    "stufe": "sonstiges",
+    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
+   },
+   {
+    "id": "aedbd39bda",
+    "titel": "Darmstadt will Pokal-Schwung gegen Braunschweig nutzen",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Darmstadts Trainer Florian Kohfeldt will den Schwung aus dem 2:1 in Gladbach gegen Braunschweig nutzen und warnt vor dessen Umschaltspiel. Stürmer Fynn Lakenmacher nahm er trotz einer vergebenen Chance in Schutz."
+   },
+   {
+    "id": "9c651f9152",
+    "titel": "Hecking kritisiert Wolfsburger Chaoten nach Randale in Braunschweig",
+    "datum": "30.11.",
+    "stufe": "sonstiges",
+    "summary": "VfL-Geschäftsführer Dieter Hecking hat nach dem 1:1 in Braunschweig die Randale Wolfsburger Fans scharf kritisiert und sich entschuldigt. Anhänger zerstörten Toiletten und Zäune, setzten Sitzschalen in Brand und schossen eine Leuchtrakete in einen Zuschauerbereich."
+   }
+  ]
+ },
+ {
+  "id": "3955d20838",
+  "schluessel": "braunschweig|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Braunschweig",
+  "klubs": [
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Eintracht Braunschweig stellt Sportchef Kessel frei",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3ZYVVlrbk5ob3FHNG01S3lrVTUycGJSbk9LRUxTckxIbEk3TGg2M0FCVjkxQi1Wd3A1ZWRGZ25uSlRBVy1TNEl6LVZVcjB2Y29yZWs2ZlBUN1J1YmlFWHRyanlXd05fQmpjTlFjNzFlV1cyM2NWbHJnSW5GNENMYzFUTUh0dXFZSVRFZ3N2Y0dIMnMzRXk2anl3?oc=5",
+    "aid": "f7fb67bce6",
+    "titel": "Eintracht Braunschweig stellt Sportchef Kessel frei",
+    "quelle": "Dosya Haber",
+    "beschr": " Eintracht Braunschweig stellt Sportchef Kessel frei &nbsp;&nbsp; Dosya Haber ",
+    "zeit": "2026-12-13T20:32"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "d3b784bd04",
+    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
+    "datum": "13.12.",
+    "stufe": "sonstiges",
+    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
+   },
+   {
+    "id": "706ecb0698",
+    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
+   },
+   {
+    "id": "aedbd39bda",
+    "titel": "Darmstadt will Pokal-Schwung gegen Braunschweig nutzen",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Darmstadts Trainer Florian Kohfeldt will den Schwung aus dem 2:1 in Gladbach gegen Braunschweig nutzen und warnt vor dessen Umschaltspiel. Stürmer Fynn Lakenmacher nahm er trotz einer vergebenen Chance in Schutz."
+   }
+  ]
+ },
+ {
+  "id": "97e1d7f8ff",
+  "schluessel": "kiel|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel",
+   "Hannover"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Holstein Kiel – Hannover 96 4:0",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5UlVNS2NDajhscXhkdUdla0VMbl85aEp4WHMtbkJ3d0FjWU96TkR0UlQ1YTFnQWRja1BVNTZIeXhuVVV5b3hrYU44TjJrTUxoTnBVak9LeEVBZGJOdGYtdXlMc2pJOVRZRi1GRzlkUFh0dmpleXNxdDRXbGx5dw?oc=5",
+    "aid": "7006493125",
+    "titel": "Holstein Kiel – Hannover 96 4:0",
+    "quelle": "Faszination Fankurve",
+    "beschr": " Holstein Kiel – Hannover 96 4:0 &nbsp;&nbsp; Faszination Fankurve ",
+    "zeit": "2026-12-14T11:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "1089683599",
+    "titel": "Kiel gewinnt unter Mitch Kniat alle drei Spiele der englischen Woche",
+    "datum": "08.12.",
+    "stufe": "spielbericht",
+    "summary": "Holstein Kiel hat unter dem neuen Cheftrainer Mitch Kniat alle drei Spiele der englischen Woche gewonnen. Kniat setzt auf Grundtugenden und gibt der Mannschaft neues Selbstvertrauen."
+   }
+  ]
+ },
+ {
+  "id": "f531dc0647",
+  "schluessel": "hannover|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Hannover-Legende führt USA zum ersten Sieg nach Pochettino - Große Talente dabei",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2F4aXlGRS1Hb0NtRGhHQ0FHMWlUUFhXaS1Da3Rkc0xNdXdKelNvOVlZa2F1THV2QlVzV1ZVRWNYUGhBX0MzNWgxUTdpS3pPT0xCOFZEc3FyUjluUVItbFh2djhQNTdqR3EzMHR6SjVNQmlnWGtkU2x3Y2JfS083eXNDbld1MkNmSHlLZg?oc=5",
+    "aid": "80e143042e",
+    "titel": "Hannover-Legende führt USA zum ersten Sieg nach Pochettino - Große Talente dabei",
+    "quelle": "fussballdaten.de",
+    "beschr": " Hannover-Legende führt USA zum ersten Sieg nach Pochettino - Große Talente dabei &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-14T09:29"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "1731b62aed",
+    "titel": "Kiel überrollt Hannover: Harres trifft dreifach beim 4:0",
+    "datum": "12.12.",
+    "stufe": "spielbericht",
+    "summary": "Holstein Kiel gewinnt gegen Hannover 96 mit 4:0, alle Tore fallen in der ersten Halbzeit. Phil Harres trifft dreifach, Jonas Therkelsen einmal."
+   },
+   {
+    "id": "61c768640c",
+    "titel": "Torwart-Tor in letzter Sekunde: Weinkauf rettet Hannover gegen Hertha",
+    "datum": "06.12.",
+    "stufe": "spielbericht",
+    "summary": "Hannover 96 holt gegen Tabellenführer Hertha BSC nach 1:3-Rückstand ein 3:3. Torwart Leo Weinkauf trifft in der letzten Sekunde zum Ausgleich."
+   }
+  ]
+ },
+ {
+  "id": "281144ba6c",
+  "schluessel": "hertha|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "14.12.1999: TSV 1860 punktet bei Hertha BSC",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2T3ktb1RoOXJMX1F5Wl9vU2xoYnQtRE1pY3ZQeEtubC1BdUZ3RlduX2l5OWhkbmxEZXBDeTJmb1ExZjdXMGltNkVXZ2JWNmZWMVZzWldjcjc0TEVQcWloOG1BbUdOeFhER0tRbG9IVmY?oc=5",
+    "aid": "ccb6705dec",
+    "titel": "14.12.1999: TSV 1860 punktet bei Hertha BSC",
+    "quelle": "sechzger.de",
+    "beschr": " 14.12.1999: TSV 1860 punktet bei Hertha BSC &nbsp;&nbsp; sechzger.de ",
+    "zeit": "2026-12-14T08:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "c03fe1ad6f",
+    "titel": "Hertha verpasst gegen Darmstadt den Heimsieg: 1:1 trotz Dominanz",
+    "datum": "12.12.",
+    "stufe": "spielbericht",
+    "summary": "Hertha BSC trennt sich trotz klarer Überlegenheit 1:1 von Darmstadt 98 und bleibt mit 13 Punkten Vorsprung Spitzenreiter. Thorsteinsson und Papela erzielten die Tore."
+   },
+   {
+    "id": "61c768640c",
+    "titel": "Torwart-Tor in letzter Sekunde: Weinkauf rettet Hannover gegen Hertha",
+    "datum": "06.12.",
+    "stufe": "spielbericht",
+    "summary": "Hannover 96 holt gegen Tabellenführer Hertha BSC nach 1:3-Rückstand ein 3:3. Torwart Leo Weinkauf trifft in der letzten Sekunde zum Ausgleich."
+   },
+   {
+    "id": "60a827520e",
+    "titel": "KSC nach 0:4 bei Hertha: „Die Alarmglocken sind an bei uns“",
+    "datum": "02.12.",
+    "stufe": "spielbericht",
+    "summary": "Der KSC unterlag bei Tabellenführer Hertha BSC mit 0:4 und wartet weiter auf den ersten Auswärtssieg. Kapitän Marvin Wanitzek warnte: „Die Alarmglocken sind an bei uns.“"
+   }
+  ]
+ },
+ {
+  "id": "76888b9470",
+  "schluessel": "hertha|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Kein Einsatz bislang: Großes Hertha-Talent wird umworben",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbHVvZTdRcVQ3RHlvSHNHdVFocTktcVFkdG91WF9EdUhGSmxSM2FLaF81RzFrWHI5cEs4SjJtMXBxdmJ3NXh0X190VWVXanZiOXUta285MEZqQVd0VE5nNDYwNDIzZVRXeURNMDZpYVBScFMwMXJTUmhqbWY2UXJ4SU90MVBMVnFGaVYxZnlQeV9rQllrc1E?oc=5",
+    "aid": "fce582abdd",
+    "titel": "Kein Einsatz bislang: Großes Hertha-Talent wird umworben",
+    "quelle": "fussballdaten.de",
+    "beschr": " Kein Einsatz bislang: Großes Hertha-Talent wird umworben &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-14T11:19"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "6ccb63a277",
+    "titel": "Hertha dementiert Santos-Gerücht: „Eine mediale Ente“",
+    "datum": "13.12.",
+    "stufe": "geplatzt",
+    "summary": "Hertha BSC dementiert Interesse an Frankfurts Torwart Kauã Santos. Sportdirektor Benjamin Weber nennt das Gerücht eine „mediale Ente“ und erwartet einen ruhigen Januar."
+   },
+   {
+    "id": "9da82d0312",
+    "titel": "Michelbrink weckt Interesse von Wolfsburg, Groningen und Colorado",
+    "datum": "08.12.",
+    "stufe": "geruecht",
+    "summary": "Herthas an Cottbus verliehener Lukas Michelbrink weckt laut Sky Interesse von Wolfsburg, Groningen und den Colorado Rapids. Cottbus hat eine Kaufoption, Hertha ein Rückkaufrecht."
+   },
+   {
+    "id": "1d0bc59bed",
+    "titel": "Hertha BSC soll an Frankfurts Torwart Kauã Santos interessiert sein",
+    "datum": "06.12.",
+    "stufe": "geruecht",
+    "summary": "Hertha BSC soll Interesse an Frankfurts Ersatztorhüter Kauã Santos haben, ein Wechsel nehme laut Reporter Christopher Michel konkrete Formen an. Frankfurt erwägt im Winter eine Leihe des 23-Jährigen."
+   }
+  ]
+ },
+ {
+  "id": "375ceab413",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Pressekonferenz vor dem Auswärtsspiel beim FC St. Pauli",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91eEFyUkt4ZGd6Tko2aDQxNUllb1hkUlh3eEhLN0VvdUxVRmxwLVVfbHZMQm02blRweTMteGJkRWhhd29YQi05dThsaXNkUVdqMUJGNE1SUQ?oc=5",
+    "aid": "692feaa316",
+    "titel": "Pressekonferenz vor dem Auswärtsspiel beim FC St. Pauli",
+    "quelle": "Presseportal",
+    "beschr": " Pressekonferenz vor dem Auswärtsspiel beim FC St. Pauli &nbsp;&nbsp; Presseportal ",
+    "zeit": "2026-12-14T10:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "04ca71088e",
+  "schluessel": "bayern|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bayern",
+  "klubs": [
+   "Bayern"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "DFB-Pokal ausgelost: Das ist der Bayern-Gegner im Viertelfinale",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkxvenZReDNYZER3ZFBsb2FBNFFZSDU3akkyN0Z1cW9rTGNfTjVmZmx5TWw2ZlY1dVo1SDdrNHVGRXVpQmk0ZG82QVhXYXJHU3kxMWdPSDIySWxIYzFhNWJDQ3R3VmhQYTk1UTg3Q19xMnRGUTA2QjNlSjRHZWhVbjRMY3R6dUtoWDBTV2dnQjIteVcwRmxHb2VjZw?oc=5",
+    "aid": "d1b6f970f6",
+    "titel": "DFB-Pokal ausgelost: Das ist der Bayern-Gegner im Viertelfinale",
+    "quelle": "FCBinside",
+    "beschr": " DFB-Pokal ausgelost: Das ist der Bayern-Gegner im Viertelfinale &nbsp;&nbsp; FCBinside ",
+    "zeit": "2026-12-13T17:42"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "9a52c5c51c",
+    "titel": "Hertha vor Pokalspiel bei Bayern: Leitl setzt auf eigene Prinzipien",
+    "datum": "01.12.",
+    "stufe": "sonstiges",
+    "summary": "Hertha BSC spielt heute Abend im DFB-Pokal bei den Bayern, Trainer Stefan Leitl will trotz Außenseiterrolle bei den Prinzipien bleiben. Kapitän Josip Brekalo ist mit sieben Toren und acht Vorlagen Topscorer der 2. Liga."
+   }
+  ]
+ },
+ {
+  "id": "dd364a4568",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Alexandra Popp zieht kurioses Pokallos für Holstein Kiel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1Q4TWFVOVNSLWNqS2gtMjFvMUF0N0NNM1ZEcU5qRFZaeHpiTGN0bXpVOXNwVkNhRHpnamFhVUtwUy1DVjJHTl9xN1RfQ21tUTlqNkxWZ2tDOXBQc3hzRlJTdERNbWx5RzYyWXlVRG1BMjRvc3dZdzZJZUpDM3NNWlRsYjFWamxNNnFaRld0bGwwR2xuM2dITVJOSU9kbXZROWFOaGNBSjFxNFJ6VmwyQWVLXzVPM3RHd2hDQ3VRbjZ2dw?oc=5",
+    "aid": "8c5e3924c4",
+    "titel": "Alexandra Popp zieht kurioses Pokallos für Holstein Kiel",
+    "quelle": "T-Online",
+    "beschr": " Alexandra Popp zieht kurioses Pokallos für Holstein Kiel &nbsp;&nbsp; T-Online ",
+    "zeit": "2026-12-14T08:08"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "f3bcab8a66",
+    "titel": "Andreas Breitner wird neuer Präsident von Holstein Kiel",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Andreas Breitner wurde bei der Mitgliederversammlung zum neuen Präsidenten von Holstein Kiel gewählt und tritt am 1. Juli 2027 die Nachfolge von Steffen Schneekloth an. Außerdem wurden JAKO als neuer Ausrüster und die Vertragsverlängerung von Leon Parduzi bekanntgegeben."
+   }
+  ]
+ },
+ {
+  "id": "10feebfd6f",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "DFB-Pokal: Holstein Kiel bekommt Chance zur Revanche | HL-SPORTS - Sport-News für die Region Lübeck",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkFqVnhIcG9fb0l1ZUM4UTFCdWJqTEtLYzNweXFjVWtYcmtiNG03Zm5QZ1pQNWw0R2tZZjRLRlFOUGpFRllqZ3R3MDFhRGkwRzVnYmtPVkdQZFJSVG1PcTJLOEpKS0NfRVQtZkRfa2pBb2NWRnlRa1BENGZCVXZtMVVHdk90bE9kWHkzd1RuN0xiU1U1cXfSAZsBQVVfeXFMTlpRa0hBZ3ZiM0JPYTlDMF9oUWZ2cldtY2VhNTlkcy1nazdJeG5KLUFCdzNzdWsxV3ZhWVNBeHMtSmh0bkJVS3llZ0JCcEluZGNadjVXaU8yVUtjWm5BTzNiLTdmcW8wenBJZWVYdS1uUzBMMm5pdjNydGlHWk9UNU5GM3N1TjdxNzk5djZPLTdpNkUxRnotRlRvUzg?oc=5",
+    "aid": "1f54533315",
+    "titel": "DFB-Pokal: Holstein Kiel bekommt Chance zur Revanche | HL-SPORTS - Sport-News für die Region Lübeck",
+    "quelle": "HL-SPORTS",
+    "beschr": " DFB-Pokal: Holstein Kiel bekommt Chance zur Revanche | HL-SPORTS - Sport-News für die Region Lübeck &nbsp;&nbsp; HL-SPORTS ",
+    "zeit": "2026-12-14T08:49"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "f3bcab8a66",
+    "titel": "Andreas Breitner wird neuer Präsident von Holstein Kiel",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Andreas Breitner wurde bei der Mitgliederversammlung zum neuen Präsidenten von Holstein Kiel gewählt und tritt am 1. Juli 2027 die Nachfolge von Steffen Schneekloth an. Außerdem wurden JAKO als neuer Ausrüster und die Vertragsverlängerung von Leon Parduzi bekanntgegeben."
+   }
+  ]
+ },
+ {
+  "id": "07848ab25c",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel",
+   "Stuttgart"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Holstein Kiel vs VfB Stuttgart - DFB-Pokal",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sZzNzX3dhV1dCUDEteUMxZzZYRGRDT0hBb0ZHS2pIenJ2NXVSekxEbE1Rb29HMkpXOFJPUTd1ZXh0dUVRWTlzcGE5TEFMUTBfNEE?oc=5",
+    "aid": "9246518355",
+    "titel": "Holstein Kiel vs VfB Stuttgart - DFB-Pokal",
+    "quelle": "OneFootball",
+    "beschr": " Holstein Kiel vs VfB Stuttgart - DFB-Pokal &nbsp;&nbsp; OneFootball ",
+    "zeit": "2026-12-13T17:45"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "f3bcab8a66",
+    "titel": "Andreas Breitner wird neuer Präsident von Holstein Kiel",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Andreas Breitner wurde bei der Mitgliederversammlung zum neuen Präsidenten von Holstein Kiel gewählt und tritt am 1. Juli 2027 die Nachfolge von Steffen Schneekloth an. Außerdem wurden JAKO als neuer Ausrüster und die Vertragsverlängerung von Leon Parduzi bekanntgegeben."
+   }
+  ]
+ },
+ {
+  "id": "3e8ca8db22",
+  "schluessel": "frankfurt|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Frankfurt",
+  "klubs": [
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Baden-Württemberg: Pokal-Viertelfinale: VfB in Kiel, Freiburg in Frankfurt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTVo1Z05lVUNqZ1NQd05kRkV3b002Wk1VdDFxVGQ1Z3ZUUVZtOFVXc0VTWDFVaTlvNEIzc1B1Vk9iaHRDbVVWM2daWDI0Y3JKeVFvUXBPMzFyY0l4aTRTTDJMRzRSa2w4dFFOVGNJQVJYYldTSlFnWThGRGFMTW1QZWJJdVpGSjFGdVI0ZkxoY2k5SEdSSVo0UUd6aFQ1Sm5rTHdmY25ZVXdMOUxIaDNtZWRVTXdFZXR5MVBB?oc=5",
+    "aid": "f458286bfe",
+    "titel": "Baden-Württemberg: Pokal-Viertelfinale: VfB in Kiel, Freiburg in Frankfurt",
+    "quelle": "n-tv.de",
+    "beschr": " Baden-Württemberg: Pokal-Viertelfinale: VfB in Kiel, Freiburg in Frankfurt &nbsp;&nbsp; n-tv.de ",
+    "zeit": "2026-12-13T18:06"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "4bcbb191fa",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "„Es reicht!“: KSC-Fans starten Petition zum Rücktritt von Eggimann, Becker und Co.",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTMzNnB5R0VvRlBHNlpOdEVna3NtOUptUjVndFJfZlhETGdxMVFMNGpWRGd2b2RRM0ZnTEZWUlR0M01rZ1R4NEtmRVBZcmlzMDJqZV9wbzhPZ0FHODduTFJyR2lFdURhYXQ2SFBQMUpPWkgyOGZmWHFGakhfYllZOGdhT3hkNmk3djJKN01iaG16bDBOakxqaUNQRXBXVkliLWFDYURpZUE5QQ?oc=5",
+    "aid": "eb11951f90",
+    "titel": "„Es reicht!“: KSC-Fans starten Petition zum Rücktritt von Eggimann, Becker und Co.",
+    "quelle": "ka-news",
+    "beschr": " „Es reicht!“: KSC-Fans starten Petition zum Rücktritt von Eggimann, Becker und Co. &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-14T09:55"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "50ee147274",
+    "titel": "Maik Franz kritisiert KSC-Sportchef Eggimann: „Er hat sich ein bisschen geändert“",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Ex-KSC-Kapitän Maik Franz kritisiert im Fanpodcast Sportchef Mario Eggimann für den Umgang mit Freis, Eichner und Bajramovic. Den Verkauf von Budu Zivzivadze nennt er den größten Fehler der vergangenen zehn Jahre."
+   }
+  ]
+ },
+ {
+  "id": "30ba2af43b",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Mario Eggimann und die Krise des KSC",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2RXT0lYVVN1Zzd2QkJnelFfOVVkenVpRUM1aHJGaVhTTDQ0cllsSUlGdFlkcDk4MUt1elZUZjNZUXI5X0c3dVBfUXF0a05RT2lzWlA5Z3pGRWtYOWQ5Wlo4TDRQZGpUWC05allXMmZxZlIxLU1GM3NZTWZqYWU5YTlR?oc=5",
+    "aid": "024536b94b",
+    "titel": "Mario Eggimann und die Krise des KSC",
+    "quelle": "SWR",
+    "beschr": " Mario Eggimann und die Krise des KSC &nbsp;&nbsp; SWR ",
+    "zeit": "2026-12-14T11:49"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "abfda9a65a",
+    "titel": "Eggimann stellt sich hinter KSC-Trainer Senft",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "KSC-Sportgeschäftsführer Mario Eggimann bekennt sich nach dem 0:1 gegen Kiel zu Trainer Maximilian Senft. Der Tabellenletzte will am Samstag in Braunschweig unbedingt gewinnen."
+   }
+  ]
+ },
+ {
+  "id": "5559be0ecd",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Nach Sieglos-Serie: Soll KSC-Trainer Senft durch Lukas Kwasniok ersetzt werden?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlp1V1VHZDFIcUg5NmVvWHhaZ19wbmlsU1NNNjZhOVhmUllsSzVxalJiUlRfWUNkZi1vbk5wYmw1c1c3eVhwQkJ3R3VJZV9hSWFEdy1idzJWU3lTUlEzYzFRYW9LRXhEczBHeGJraHFDaFdhb21BWmZRcHBDYjBMSWlJUHVBQ2NIZDR4M3Y4WkNUc1dxME50V24xNV82MjQy?oc=5",
+    "aid": "687a203afa",
+    "titel": "Nach Sieglos-Serie: Soll KSC-Trainer Senft durch Lukas Kwasniok ersetzt werden?",
+    "quelle": "ka-news",
+    "beschr": " Nach Sieglos-Serie: Soll KSC-Trainer Senft durch Lukas Kwasniok ersetzt werden? &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-14T08:41"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "706ecb0698",
+    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
+   },
+   {
+    "id": "abfda9a65a",
+    "titel": "Eggimann stellt sich hinter KSC-Trainer Senft",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "KSC-Sportgeschäftsführer Mario Eggimann bekennt sich nach dem 0:1 gegen Kiel zu Trainer Maximilian Senft. Der Tabellenletzte will am Samstag in Braunschweig unbedingt gewinnen."
+   }
+  ]
+ },
+ {
+  "id": "2d2c4c72ed",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Was läuft im Hintergrund zwischen dem KSC und Kwasniok?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMW5sZ3E4ZDFNVDhGWlhBcldqUU1zQkFNLVR4X21ZTUVzVk1OR2ZHZkVpN203Q1lfSmpHMTc5ZnBCVXhFRms2NXFITHJHLXpMcXlRY00waVZmaHAzeHc0OWFtTFViYzZqNDNCbDhkS3pkRHJzRWpHVjh0TFVZRm9oVUlrbGdKbFk?oc=5",
+    "aid": "72f7e0a492",
+    "titel": "Was läuft im Hintergrund zwischen dem KSC und Kwasniok?",
+    "quelle": "Badische Neueste Nachrichten",
+    "beschr": " Was läuft im Hintergrund zwischen dem KSC und Kwasniok? &nbsp;&nbsp; Badische Neueste Nachrichten ",
+    "zeit": "2026-12-14T11:06"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "abfda9a65a",
+    "titel": "Eggimann stellt sich hinter KSC-Trainer Senft",
+    "datum": "07.12.",
+    "stufe": "sonstiges",
+    "summary": "KSC-Sportgeschäftsführer Mario Eggimann bekennt sich nach dem 0:1 gegen Kiel zu Trainer Maximilian Senft. Der Tabellenletzte will am Samstag in Braunschweig unbedingt gewinnen."
+   }
+  ]
+ },
+ {
+  "id": "bc2648d452",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Spitznamen des Karlsruher SC – und wo sie herkommen: Ein Beiname geht auf das 18. Jahrhundert zurück",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWnZKR2NsNFMzNW8yODZXWlNpc0M2UkwybVNObWJ1Rl9SNG1PYklWVDN0RlZiTEMtVVI0TlBtZTZQRWJSeUhKc0I5dFNtVURZMDh6czYzUzNvQXJaVTZvQUJ3ZFFIQl9rSFVod2RFSE5vOUJjYWhDYXduLXRiOGo4QkY0UmttQmoxckt1d2J3bFctYzctRzdCRGpfOERGbXVBRnpYR0xZS01ndnRTUC1TWUtEZFB2SlR5b3l3MEtPczVhUUhUT3NuQ3RmRWxldw?oc=5",
+    "aid": "3ab4bc5c84",
+    "titel": "Spitznamen des Karlsruher SC – und wo sie herkommen: Ein Beiname geht auf das 18. Jahrhundert zurück",
+    "quelle": "ka-news",
+    "beschr": " Spitznamen des Karlsruher SC – und wo sie herkommen: Ein Beiname geht auf das 18. Jahrhundert zurück &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-14T06:20"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "18ad67570f",
+    "titel": "Kiel will beim Karlsruher SC den Aufwärtstrend bestätigen",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel reist nach dem 3:0 gegen Kaiserslautern und dem 5:2 im DFB-Pokal gegen Köln zum Karlsruher SC. Bei den Badenern ist Kapitän Marvin Wanitzek mit drei Toren und sechs Vorlagen der wichtigste Akteur."
+   }
+  ]
+ },
+ {
+  "id": "15d440bf64",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Gründungsmitglieder der Bundesliga: Wie sich der KSC hervortat – und wo die Klubs heute spielen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdVZVdkpRaEwtamdRWW1hbEdMNV9nVHp5bURkY1pXOUpzczgtVGlpdXktMkl6elhjNjRPczF6SkU0dnhPWXdSR3V2Skk0a2JHUk1fS05fVkRKR1hxanNERFFoR1l1eC1kX2htN2dBelJudS03U1dVY25YRWxsSmhsbFFKZksxakdpc0FPX3pWQVY4ZVc2aTg2bmtyVlA4SmtDMnNyMHFDdWJvQVZIYWpzYUNPZVFvRFBvZFg3MW1zSHJqa3BQUmRreVp5OE0?oc=5",
+    "aid": "62ed4c270e",
+    "titel": "Gründungsmitglieder der Bundesliga: Wie sich der KSC hervortat – und wo die Klubs heute spielen",
+    "quelle": "ka-news",
+    "beschr": " Gründungsmitglieder der Bundesliga: Wie sich der KSC hervortat – und wo die Klubs heute spielen &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-14T06:19"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "9cd66df9af",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Quo vadis, Karlsruhe? Defensive Aussetzer und Unruhe heizen Abstiegskampf beim KSC an",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGM3c01ObDdnNHBwU3RQVW9pU1FmY01mcHVfdHV6SWEzTzFsUEp4NTYzeHFQOGxkR2gwUndMUkJFYkdEYUpuYzBWc2dpbzA5UnFRUWwydElIb2NEa0o2UzdibUp6cC02MUx6UXhMODZFQzBoRXJMVU9vY3lDUTVOUEVDNVBqSmY3ekZ5akVWQlZYTkFtNEJSX0liWFpNMGp4Y25WN2ZXSEJiaTZLd3JZdjhDWQ?oc=5",
+    "aid": "1bd932ca06",
+    "titel": "Quo vadis, Karlsruhe? Defensive Aussetzer und Unruhe heizen Abstiegskampf beim KSC an",
+    "quelle": "ka-news",
+    "beschr": " Quo vadis, Karlsruhe? Defensive Aussetzer und Unruhe heizen Abstiegskampf beim KSC an &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-14T07:06"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "18ad67570f",
+    "titel": "Kiel will beim Karlsruher SC den Aufwärtstrend bestätigen",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel reist nach dem 3:0 gegen Kaiserslautern und dem 5:2 im DFB-Pokal gegen Köln zum Karlsruher SC. Bei den Badenern ist Kapitän Marvin Wanitzek mit drei Toren und sechs Vorlagen der wichtigste Akteur."
+   }
+  ]
+ },
+ {
+  "id": "d982dc07db",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Abwehr-Held allein auf weiter Flur: Kobalds Leistung beim KSC bleibt unbelohnt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FzUGVDR3ZPSHVXZWliWTJUZGFuUnhlcWNIRVFzR1RkdkZrTGd6YzFsMzE1VmpXOEx6UEdOTEkxNVZOeWhyQ0otOVpKUlNHSzJycEJuZ00zTjBoZTJiSFJMNWJEU2cwanhkV1VYaVh4YlRKVEJzdDBuRExDYTBtMHdhWXhRSDRuN2hZV2lKN2kySFNEcDNrTmt0SDE1TWtHNjhfY2U4UnM4Sks5T1lPMEU0YlQ?oc=5",
+    "aid": "90c1bf1efe",
+    "titel": "Abwehr-Held allein auf weiter Flur: Kobalds Leistung beim KSC bleibt unbelohnt",
+    "quelle": "ka-news",
+    "beschr": " Abwehr-Held allein auf weiter Flur: Kobalds Leistung beim KSC bleibt unbelohnt &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-14T06:11"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "e72612c11c",
+    "titel": "KSC hält an Trainer Senft fest: Eggimann gibt Rückendeckung",
+    "datum": "05.12.",
+    "stufe": "sonstiges",
+    "summary": "Karlsruhes Sportchef Mario Eggimann hat sich bei Sky klar zu Cheftrainer Maximilian Senft bekannt. Der Österreicher sitzt trotz Tabellenkeller auch in der kommenden Woche auf der KSC-Bank."
+   }
+  ]
+ },
+ {
+  "id": "bc1286224f",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Lukas Kwasniok bleibt ein Thema beim Karlsruher SC - Bericht",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVFsMkZzWHpWZkJGazB5TUxMZEhKMGFCTkJadEN5T0tyRzBVclZsdUR2ajlmSWZpRFVBdHJ0eTZtVUxTSzNpeDFzZnVuQlNtQ190QUNFRGozRlhacFIwQ3FPanlaMHNyc25PSTNhT1RKQlVGa2pIXzY1N1BHemVZY2VFNGpVWmxnMlRxN3pSMVlfeW5XYUNjZXQwQVl0YU3SAaQBQVVfeXFMTnh2LThpc0M2VnN3bzNLT1hIUlhrbUFQMlVpSVlNMWlUaGQtTjdES2FTODlycDBSdlRQSE41QnRRVkFfYXJYenJDVEZlZ3ItSHRYckxTSm9OSUxmWWNPcnVBRjN5UzdkSWRmdjJwaV9YeWxuT1RUb3BfU2hxblpLMkFzbXdPZkNqS2UwbC1IR3J1Vm1lQzVoNlVYbTdFMjhxZzA1Tko?oc=5",
+    "aid": "4510335b41",
+    "titel": "Lukas Kwasniok bleibt ein Thema beim Karlsruher SC - Bericht",
+    "quelle": "Tribuna.com",
+    "beschr": " Lukas Kwasniok bleibt ein Thema beim Karlsruher SC - Bericht &nbsp;&nbsp; Tribuna.com ",
+    "zeit": "2026-12-14T10:50"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "18ad67570f",
+    "titel": "Kiel will beim Karlsruher SC den Aufwärtstrend bestätigen",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel reist nach dem 3:0 gegen Kaiserslautern und dem 5:2 im DFB-Pokal gegen Köln zum Karlsruher SC. Bei den Badenern ist Kapitän Marvin Wanitzek mit drei Toren und sechs Vorlagen der wichtigste Akteur."
+   }
+  ]
+ },
+ {
+  "id": "e0774faf38",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg",
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Topspiel gegen Magdeburg: Das spricht jetzt für den VfL Bochum",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3BzV015Y1I0OXFVcTRzSG9wTVFCVk4xV1FFaUpSS2d1ODhFdUpyUExNWkNyYXdRSGFWeTF6NFR4WHRGMDl2VW83TUxIWlcxYzJYVldvWnFJSV9hTzQwNW5Fek5FTnczOHZKaW5YLXdDZ2s2YVNYNHllVE5WWU9YaFlvVE9OZW9wZ0NwcmNLazJ1eXBLTzV1RUdlemNGckVGR0tCQnBCNEFUVE54Z0phRA?oc=5",
+    "aid": "1d96e5e5f1",
+    "titel": "Topspiel gegen Magdeburg: Das spricht jetzt für den VfL Bochum",
+    "quelle": "WAZ",
+    "beschr": " Topspiel gegen Magdeburg: Das spricht jetzt für den VfL Bochum &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-14T11:47"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "2e104c17de",
+    "titel": "Franz traut Magdeburg den Aufstieg zu: „Warum soll der FCM nicht aufsteigen?“",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Ex-FCM-Profi Maik Franz hält den Bundesliga-Aufstieg des 1. FC Magdeburg für realistisch. Er lobt die geschlossene Mannschaft, die Defensive und den 3:0-Sieg in Wolfsburg."
+   }
+  ]
+ },
+ {
+  "id": "de2d373426",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim",
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FC Heidenheim bestreitet torreiches Spiel in Bochum",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcDNsZEpKTTZ1VldkV3UzMjQtX1BXc0RxOEMxeUpWR1BJSnpxaGd6U21hUzdiM1BWNzZmNTVqRk1jeFVEakN2dExQVnJPZlN6eW4zdmdxZEZzV2lKbS0wUnMwYnI1NlRBQThCcExfNXczR1FjV1UxbUVOa285bm9BNmNfV2tYR2RhVUFpUFlaRGJkYjMwWVYtSXcweU9XTXFyOUYxR2F3?oc=5",
+    "aid": "d80e5a8abc",
+    "titel": "FC Heidenheim bestreitet torreiches Spiel in Bochum",
+    "quelle": "Wochenblatt Reporter",
+    "beschr": " FC Heidenheim bestreitet torreiches Spiel in Bochum &nbsp;&nbsp; Wochenblatt Reporter ",
+    "zeit": "2026-12-14T10:21"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "7f6c79d988",
+    "titel": "Bochum gegen Heidenheim: Serie trifft auf Auswärtsschwäche",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Bochum empfängt am Sonntag um 13:30 Uhr Heidenheim und geht mit zwölf Punkten aus fünf Spielen in die Partie. Der FCH ist auswärts mit vier Punkten schwach."
+   }
+  ]
+ },
+ {
+  "id": "874c4cb9f7",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FC Heidenheim beklagt fehlende Stabilität in der Defensive",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmdSOXFUckpkUmJmeGFfWjBycXRFOFM5WTRQNTF5N2hYMWhTVWJVMDhSYWpjaHBCTWRiMTFjdV80UE5GMTJZQWRkX280Uk9vZ1h0clNwRE4wUXY0MWxuWFV2Qk8xWGZTR19uWWY1Y0syUWRQSDhVdUtZN19fSVBNOGdOZG5fN21jN05wY0ozM0pjRlR0blc3UGY3dmdyUE9wUE1PYi1udmxKeWtQY2wxWA?oc=5",
+    "aid": "a240b38db8",
+    "titel": "FC Heidenheim beklagt fehlende Stabilität in der Defensive",
+    "quelle": "Wochenblatt Reporter",
+    "beschr": " FC Heidenheim beklagt fehlende Stabilität in der Defensive &nbsp;&nbsp; Wochenblatt Reporter ",
+    "zeit": "2026-12-14T10:21"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "7f6c79d988",
+    "titel": "Bochum gegen Heidenheim: Serie trifft auf Auswärtsschwäche",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Bochum empfängt am Sonntag um 13:30 Uhr Heidenheim und geht mit zwölf Punkten aus fünf Spielen in die Partie. Der FCH ist auswärts mit vier Punkten schwach."
+   }
+  ]
+ },
+ {
+  "id": "3efb3c5210",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück",
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Osnabrück - St. Pauli",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2bGx6ekVoamFOSHdkcEptZ1ZpSnRRRnpaQ2M0NE9zYjZIV0N2QjN1eWR4Vml2aVcwRlhFOU5sN3N6dFlxSGl0MEF0UlBTLVVYWlRPb0RWc3Vocm8?oc=5",
+    "aid": "8b271bfc5c",
+    "titel": "Osnabrück - St. Pauli",
+    "quelle": "FC St. Pauli",
+    "beschr": " Osnabrück - St. Pauli &nbsp;&nbsp; FC St. Pauli ",
+    "zeit": "2026-12-13T19:51"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": []
+ },
+ {
+  "id": "13e0228b2f",
+  "schluessel": "st. pauli|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Rote Karte für Arkadiusz Pyrka: St. Pauli nur 0:0 bei VfL Osnabrueck",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56TkQwbGNVajRrS0ZXaWJsSV9lbXo4NDdkaHROaUlDeXBtWVpPbW1GeHFSaDVMSEctQzA5U0dKWHN2ck9zRC1HXy00WmtqTlE?oc=5",
+    "aid": "8fdc5ee1aa",
+    "titel": "Rote Karte für Arkadiusz Pyrka: St. Pauli nur 0:0 bei VfL Osnabrueck",
+    "quelle": "懂球帝",
+    "beschr": " Rote Karte für Arkadiusz Pyrka: St. Pauli nur 0:0 bei VfL Osnabrueck &nbsp;&nbsp; 懂球帝 ",
+    "zeit": "2026-12-13T19:48"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-14T12:01",
+  "archiv": [
+   {
+    "id": "3cca9ce6fb",
+    "titel": "Kyereh vor Rückkehr nach St. Pauli: Comeback nach 1.301 Tagen",
+    "datum": "12.12.",
+    "stufe": "rueckkehr",
+    "summary": "Osnabrücks Daniel-Kofi Kyereh trifft am Sonntag auf seinen Ex-Klub St. Pauli. Nach 1.301 Tagen ohne Profifußball und mehreren Knieeingriffen kämpfte er sich unter Trainer Timo Schultz zurück."
+   },
+   {
+    "id": "17d7a3594c",
+    "titel": "Osnabrück gegen St. Pauli ohne gesperrten Abwehrchef Fabinski",
+    "datum": "10.12.",
+    "stufe": "ausfall",
+    "summary": "Osnabrücks Abwehrchef Robin Fabinski ist gegen St. Pauli nach seiner fünften Gelben Karte gesperrt. Trainer Timo Schultz könnte ihn durch Theo Janotta ersetzen."
+   },
+   {
+    "id": "8cebdd7bf3",
+    "titel": "St. Pauli: Smith fehlt in Osnabrück, Comeback gegen Hertha offen",
+    "datum": "08.12.",
+    "stufe": "ausfall",
+    "summary": "St. Paulis Eric Smith fehlt wegen einer Hüftbeuger-Verletzung mit ziemlicher Sicherheit in Osnabrück. Ob er zum Jahresfinale gegen Hertha BSC zurückkehrt, ist offen."
+   }
+  ]
  }
 ]
