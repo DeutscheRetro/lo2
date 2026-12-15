@@ -1,5 +1,131 @@
 [
   {
+    "id": "460b359ead",
+    "titel": "St. Pauli: Pyrka nach Roter Karte für zwei Spiele gesperrt",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "15.12.2026 15:03",
+    "wappen_url": "logos/stpauli.png",
+    "vereine": [
+      "Hertha",
+      "St. Pauli"
+    ],
+    "anriss": "St. Paulis Flügelverteidiger Arkadiusz Pyrka ist nach seiner Roten Karte für zwei Pflichtspiele gesperrt. Das hat das DFB-Sportgericht entschieden. Für den 24 Jahre alten Polen ist das Fußballjahr 2026 damit beendet. Pyrka war am Sonntag beim 0:0 in Osnabrück vom Platz gestellt worden. Das Urteil",
+    "spielerstatus": [
+      {
+        "spieler": "Pyrka",
+        "klub": "St. Pauli",
+        "status": "faellt_aus",
+        "grund": "Zwei Spiele Sperre nach Roter Karte"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "St. Pauli",
+    "pfad": "artikel/st-pauli-pyrka-nach-roter-karte-fuer-zwei-spiele-gesperrt-460b359ead.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "b92dc398f7",
+    "titel": "Nürnberg vor Osnabrück: Klose hat plötzlich Kader-Luxus",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "15.12.2026 15:03",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Magdeburg",
+      "Nürnberg",
+      "Osnabrück"
+    ],
+    "anriss": "Nürnbergs Trainer Miroslav Klose kann im Heimspiel gegen den VfL Osnabrück am Freitagabend (18.30 Uhr) aus dem Vollen schöpfen. Besonders im Mittelfeld hat er mehr Optionen, auch in der Abwehr wächst die Auswahl. In den vergangenen Wochen musste Klose häufig umstellen. Mohamed Ali Zoma (Schulter-OP)",
+    "spielerstatus": [
+      {
+        "spieler": "Becker",
+        "klub": "Nürnberg",
+        "status": "spielt",
+        "grund": "nach Knie-OP wieder einsatzbereit"
+      },
+      {
+        "spieler": "Fernández",
+        "klub": "Nürnberg",
+        "status": "spielt",
+        "grund": "Gelb-Rot-Sperre abgelaufen"
+      },
+      {
+        "spieler": "Kalogeropoulos",
+        "klub": "Nürnberg",
+        "status": "spielt",
+        "grund": "Gelbsperre abgelaufen"
+      },
+      {
+        "spieler": "Otto",
+        "klub": "Nürnberg",
+        "status": "fraglich",
+        "grund": "Wadenprobleme"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-vor-osnabrueck-klose-hat-ploetzlich-kader-luxus-b92dc398f7.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "ee0ed551e4",
+    "titel": "Hannover 96 lässt Stürmer Pichler im Winter ziehen",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "15.12.2026 15:03",
+    "wappen_url": "logos/hannover.png",
+    "vereine": [
+      "Hannover"
+    ],
+    "anriss": "Hannover 96 will Stürmer Benedikt Pichler im Winter abgeben. Laut Bild wurden der Österreicher und sein Management bereits informiert, dass er den Klub verlassen darf. Pichler fällt seit Ende Oktober mit einer hartnäckigen Wadenverletzung aus und kam in dieser Zweitliga-Saison erst auf einen Startelfeinsatz. In",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hannover",
+    "pfad": "artikel/hannover-96-laesst-stuermer-pichler-im-winter-ziehen-ee0ed551e4.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Ist ein Pichler-Abgang im Winter ein guter Deal für Hannover 96?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "f3b029aee8",
+    "titel": "Wolfsburg: Maehle nur bei ungewöhnlich hohem Angebot zu haben",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "15.12.2026 15:03",
+    "wappen_url": "logos/wolfsburg.png",
+    "vereine": [
+      "Wolfsburg"
+    ],
+    "anriss": "Wolfsburgs Außenverteidiger Joakim Maehle dürfte den VfL im Winter nur bei einem ungewöhnlich hohen Angebot verlassen. Das berichten die „Wolfsburger Allgemeine“ und die „Aller-Zeitung“. Die Niedersachsen haben demnach wenig Interesse daran, den Dänen abzugeben. Der VfL würde laut den Berichten sogar einen ablösefreien Abgang im",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Wolfsburg",
+    "pfad": "artikel/wolfsburg-maehle-nur-bei-ungewoehnlich-hohem-angebot-zu-haben-f3b029aee8.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "9609a11548",
     "titel": "Kwarteng trifft mit Magdeburg erstmals auf Ex-Club Bochum",
     "kategorie": "news",
