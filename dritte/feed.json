@@ -1,5 +1,117 @@
 [
   {
+    "id": "6c2ace7d93",
+    "titel": "Hansa Rostock: Holten wieder dabei, Sportchef sucht Offensivkraft",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "15.12.2026 05:24",
+    "wappen_url": "logos/rostock.png",
+    "vereine": [
+      "Münster",
+      "Rostock"
+    ],
+    "anriss": "Hansa Rostocks Stürmer Emil Holten ist nach überstandener Knieblessur zurück im Kader. Beim 1:1 gegen den SC Verl kam der Däne in der Schlussphase zu einem Kurzeinsatz. Gleichzeitig hält der Drittligist Ausschau nach Verstärkung in der Offensive. Holten war in der vergangenen Saison mit 15",
+    "spielerstatus": [
+      {
+        "spieler": "Holten",
+        "klub": "Rostock",
+        "status": "spielt",
+        "grund": "nach Knieblessur zurück, 25 Minuten möglich"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Rostock",
+    "pfad": "artikel/hansa-rostock-holten-wieder-dabei-sportchef-sucht-offensivkraft-6c2ace7d93.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "e5a127852e",
+    "titel": "Havelse in Finanznot: Mittlerer sechsstelliger Betrag fehlt",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "15.12.2026 05:24",
+    "wappen_url": "logos/havelse.png",
+    "vereine": [
+      "Havelse"
+    ],
+    "anriss": "Der TSV Havelse kämpft als Tabellenletzter der 3. Liga nicht nur sportlich ums Überleben. In einer am Freitag veröffentlichten Stellungnahme räumt der Klub erhebliche Finanzierungsprobleme ein. „Nach aktuellem Stand fehlt bis zum Saisonende noch ein mittlerer sechsstelliger Betrag“, erklärt der Verein und sucht dringend neue",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Havelse",
+    "pfad": "artikel/havelse-in-finanznot-mittlerer-sechsstelliger-betrag-fehlt-e5a127852e.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "b22235aada",
+    "titel": "Ingolstadt schlägt Fortuna Köln 2:0 und klettert auf 25 Punkte",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "15.12.2026 05:23",
+    "wappen_url": "logos/ingolstadt.png",
+    "vereine": [
+      "Fortuna Köln",
+      "Ingolstadt"
+    ],
+    "anriss": "Der FC Ingolstadt hat am Sonntag im Audi Sportpark Fortuna Köln mit 2:0 besiegt. Die Tore erzielten Keanan Bennetts in der 31. Minute und Benjamin Kanuric in der 53. Minute. Zur Pause hatte es 1:0 gestanden. Beide Treffer wurden von Mitspielern vorbereitet. Bennetts traf nach",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Ingolstadt",
+    "pfad": "artikel/ingolstadt-schlaegt-fortuna-koeln-2-0-und-klettert-auf-25-punkte-b22235aada.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "d6b1f4e96f",
+    "titel": "Aachen will in Duisburg den Rückstand auf Rang drei halbieren",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "15.12.2026 05:23",
+    "wappen_url": "logos/aachen.png",
+    "vereine": [
+      "Aachen",
+      "Duisburg",
+      "Großaspach",
+      "RW Essen"
+    ],
+    "anriss": "Alemannia Aachen hat mit dem 1:0 bei der SG Sonnenhof Großaspach den vierten Sieg in Folge gefeiert. Am Samstag, 19. Dezember, um 14 Uhr trifft die Mannschaft von Trainer Mersad Selimbegović beim MSV Duisburg direkt auf den Tabellendritten und kann den Rückstand halbieren. Das Tor",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Aachen",
+    "pfad": "artikel/aachen-will-in-duisburg-den-rueckstand-auf-rang-drei-halbieren-d6b1f4e96f.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "826ec5cb4a",
     "titel": "Saarbrücken kämpft sich zurück: Giannikis lobt Reaktion nach Rückstand",
     "kategorie": "interview",
