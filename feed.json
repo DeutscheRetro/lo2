@@ -1,5 +1,117 @@
 [
   {
+    "id": "ab1485ca71",
+    "titel": "Kaiserslautern in Hannover: Mehrere Fragezeichen vor dem Jahresabschluss",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "16.12.2026 15:04",
+    "wappen_url": "logos/kaiserslautern.png",
+    "vereine": [
+      "Bielefeld",
+      "Hannover",
+      "Kaiserslautern"
+    ],
+    "anriss": "Der 1. FC Kaiserslautern bestreitet bei Hannover 96 das letzte Spiel des Kalenderjahres. Vor der Partie sind die Einsätze von Naatan Skyttä, Jan Elvedi und Maxwell Gyamfi fraglich. Mit einem guten Gefühl in die Winterpause gehen und möglicherweise Rang 3 zurückerobern, lautet das Ziel nach",
+    "spielerstatus": [
+      {
+        "spieler": "Skyttä",
+        "klub": "Kaiserslautern",
+        "status": "fraglich",
+        "grund": "grippaler Infekt"
+      },
+      {
+        "spieler": "Elvedi",
+        "klub": "Kaiserslautern",
+        "status": "fraglich",
+        "grund": "Knieprellung"
+      },
+      {
+        "spieler": "Gyamfi",
+        "klub": "Kaiserslautern",
+        "status": "fraglich",
+        "grund": "Oberschenkelprobleme"
+      },
+      {
+        "spieler": "Sahin",
+        "klub": "Kaiserslautern",
+        "status": "fraglich",
+        "grund": "Zerrung"
+      }
+    ],
+    "formation": "3-4-2-1",
+    "hauptklub": "Kaiserslautern",
+    "pfad": "artikel/kaiserslautern-in-hannover-mehrere-fragezeichen-vor-dem-ab1485ca71.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "b1ceedbea0",
+    "titel": "St. Pauli bangt vor Hertha um Kapitän David Nemeth",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "16.12.2026 15:03",
+    "wappen_url": "logos/stpauli.png",
+    "vereine": [
+      "Hertha",
+      "Osnabrück",
+      "St. Pauli"
+    ],
+    "anriss": "St. Paulis Kapitän David Nemeth ist krank, sein Einsatz im Heimspiel gegen Hertha BSC am Samstag (13 Uhr) ist ungewiss. Beim einzigen öffentlichen Training der Woche am Mittwoch fehlte der Innenverteidiger krankheitsbedingt. Auch hinter dem Einsatz von Eric Smith steht ein Fragezeichen. Nemeth stand in",
+    "spielerstatus": [
+      {
+        "spieler": "Nemeth",
+        "klub": "St. Pauli",
+        "status": "fraglich",
+        "grund": "krank, fehlte im Training"
+      },
+      {
+        "spieler": "Smith",
+        "klub": "St. Pauli",
+        "status": "fraglich",
+        "grund": "trainierte individuell, Comeback offen"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "St. Pauli",
+    "pfad": "artikel/st-pauli-bangt-vor-hertha-um-kapitaen-david-nemeth-b1ceedbea0.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "652b585677",
+    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "16.12.2026 15:03",
+    "wappen_url": "logos/bielefeld.png",
+    "vereine": [
+      "Bielefeld",
+      "Wolfsburg"
+    ],
+    "anriss": "Arminia Bielefeld will bei Tabellenführer-Verfolger VfL Wolfsburg die Serie von vier Spielen ohne Sieg beenden. Die Gäste treffen auf einen Gegner, der als Dritter 26 Punkte gesammelt hat. Wolfsburg gewann zuletzt mit 2:0 gegen die SpVgg Greuther Fürth. Die Bilanz der Saison lautet sieben Siege,",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Bielefeld",
+    "pfad": "artikel/bielefeld-sucht-bei-wolfsburg-den-weg-aus-der-flaute-652b585677.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "0415a1606a",
     "titel": "Straudi warnt Dynamo vor KSC: „Messer zwischen den Zähnen“",
     "kategorie": "interview",
