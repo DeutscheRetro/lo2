@@ -1,0 +1,136 @@
+2026-12-16 23:01:11,585 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-16 23:01:11,594 INFO URL-Cache geladen: 9745 bekannte URLs (letzte 30 Tage)
+2026-12-16 23:01:11,594 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-16 23:01:11,594 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-16 23:01:11,838 INFO Feed: https://www.sport.de/rss/news/
+2026-12-16 23:01:12,080 INFO Feed: https://www.11freunde.de/feed
+2026-12-16 23:01:13,346 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:13,618 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:13,966 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:14,312 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:14,712 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:15,095 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:15,449 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:15,849 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:16,124 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:16,402 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:16,829 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:17,119 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:17,482 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-16 23:01:17,482 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-16 23:01:17,482 INFO S3 keyword miss: Lucio Geral: „Ein persönliches Weihnachtsgeschenk an den Ver
+2026-12-16 23:01:17,484 INFO S3 keyword miss: Kevin Pannewitz tritt bei Delay Sports zurück, Kamarieh über
+2026-12-16 23:01:17,484 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:17,835 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:18,116 INFO S2 blacklist: Spielereignisse | Bayer 04 Leverkusen II - MSV Duisburg 3:2 
+2026-12-16 23:01:18,117 INFO S2 blacklist: Auf diese Teams treffen U17 und U19 des HSV in der Meisterru
+2026-12-16 23:01:18,117 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:18,378 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:18,643 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:18,862 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:19,087 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:19,340 INFO S2 kein BL-Klub im Titel: Erhöht der VfL Wolfsburg den Druck?
+2026-12-16 23:01:19,340 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:19,596 INFO S2 blacklist: Baden-Württembergischer Landtag beschließt mehr Schutzplätze
+2026-12-16 23:01:19,597 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:19,854 INFO S2 blacklist: Hertha BSCs U19 und U17 in den DFB-Nachwuchsrunden
+2026-12-16 23:01:19,854 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:20,055 INFO S3 keyword miss: MT Melsungen gegen THW Kiel: 26:27
+2026-12-16 23:01:20,055 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:20,518 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:20,740 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:21,006 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-16 23:01:21,480 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-16 23:01:21,995 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-16 23:01:22,192 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-16 23:01:22,388 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-16 23:01:22,588 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-16 23:01:22,795 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-16 23:01:22,993 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-16 23:01:23,190 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-16 23:01:23,388 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-16 23:01:23,682 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-16 23:01:23,995 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-16 23:01:24,247 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-16 23:01:24,442 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-16 23:01:24,759 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-16 23:01:25,069 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-16 23:01:25,415 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-16 23:01:25,663 INFO Eingelesen: 9 Schlagzeilen nach den Gratis-Filtern
+2026-12-16 23:01:25,674 INFO S5: 9 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 17 warten
+2026-12-16 23:02:24,975 INFO S6 aussortiert (prio_0): Ex-Hansa-Stürmer Naderi: Vom Drittliga-Kicker zum schottischen Pokalhe
+2026-12-16 23:02:24,975 INFO S6 aussortiert (prio_0): Preußen Münster gegen FC Gütersloh im Datenvergleich | 5. Spieltag | L
+2026-12-16 23:02:24,976 INFO S6 aussortiert (prio_0): Tödliche Schüsse in Mannheim: 39-Jähriger in Untersuchungshaft
+2026-12-16 23:02:24,976 INFO S6 aussortiert (prio_0): Geldstrafen in Mannheim: Urteil nach tödlichem Wandsturz
+2026-12-16 23:02:26,980 INFO S7 schreiben (Prio 3, 1 Quellen): Sinani bremst Duisburg: Bayer Leverkusen schlägt MSV nach Rü
+2026-12-16 23:02:29,686 INFO S7 verworfen (nicht_relevant): Sinani bremst Duisburg: Bayer Leverkusen schlägt MSV nach Rü
+2026-12-16 23:02:30,138 INFO S7 Ersatzquellen für "Aufstellung | Würzburger Kickers - SG Sonnenhof Gr": 0 passende Treffer
+2026-12-16 23:02:30,138 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Aufstellung | Würzburger Kickers - SG Sonnenhof Großaspach :
+2026-12-16 23:02:30,572 INFO S7 Ersatzquellen für "Aufstellung | MSV Duisburg - Alemannia Aachen : | ": 2 passende Treffer
+2026-12-16 23:02:32,553 WARNING discarding data: None
+2026-12-16 23:02:32,554 INFO S7 kein Volltext (trafilatura_returned_empty): MSV Duisburg gegen Alemannia Aachen
+2026-12-16 23:02:33,834 INFO S7 kein Volltext (seite_zu_alt): MSV Duisburg – Alemannia Aachen: Aufstellung, Tipp & Statist
+2026-12-16 23:02:33,834 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Aufstellung | MSV Duisburg - Alemannia Aachen : | 18. Spielt
+2026-12-16 23:02:34,257 INFO S7 Ersatzquellen für "Aufstellung | SV Meppen - FC Ingolstadt 04 : | 18.": 1 passende Treffer
+2026-12-16 23:02:34,999 INFO S7 kein Volltext (seite_zu_alt): SV Meppen gegen FC Ingolstadt 04: Aufstellung, Tipp & Statis
+2026-12-16 23:02:34,999 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Aufstellung | SV Meppen - FC Ingolstadt 04 : | 18. Spieltag 
+2026-12-16 23:02:35,449 INFO S7 Ersatzquellen für "Aufstellung | Hansa Rostock - Preußen Münster : | ": 1 passende Treffer
+2026-12-16 23:02:37,816 INFO S7 kein Volltext (too_short_35_words): 3. Liga live : Hansa Rostock gegen Preußen Münster
+2026-12-16 23:02:37,816 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Aufstellung | Hansa Rostock - Preußen Münster : | 18. Spielt
+2026-12-16 23:02:38,243 INFO S7 Ersatzquellen für "Aufstellung | TSG Hoffenheim II - SV Wehen Wiesbad": 1 passende Treffer
+2026-12-16 23:02:39,682 INFO S7 kein Volltext (seite_zu_alt): Hoffenheim II – SV Wehen Wiesbaden: Aufstellung & Tipp
+2026-12-16 23:02:39,682 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Aufstellung | TSG Hoffenheim II - SV Wehen Wiesbaden : | 18.
+2026-12-16 23:02:40,236 INFO S7 Ersatzquellen für "Aufstellung | VfB Stuttgart II - 1. FC Saarbrücken": 0 passende Treffer
+2026-12-16 23:02:40,237 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Aufstellung | VfB Stuttgart II - 1. FC Saarbrücken : | 18. S
+2026-12-16 23:02:44,063 INFO S6.5 schon berichtet (Viktoria Köln empfängt Mannheim: Spitzenreite): Stürmer in Topform: David Otto - Viktoria Kölns Torgarant lä
+2026-12-16 23:02:45,046 INFO S7 kein Volltext (too_short_46_words): Said El Mala über den Erfolg von Viktoria Köln - "Gönne den 
+2026-12-16 23:02:45,261 INFO S7 Ersatzquellen für "Said El Mala über den Erfolg von Viktoria Köln - "": 1 passende Treffer
+2026-12-16 23:02:45,769 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-16 23:02:45,770 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Said El Mala über den Erfolg von Viktoria Köln - "Gönne den 
+2026-12-16 23:02:48,543 INFO S7 schreiben (Prio 2, 1 Quellen): Podcast „Buwe Gebabbel“: Gerüchte zum neuen Waldhof-Trainer
+2026-12-16 23:02:51,394 INFO S7 verworfen (zu_wenig_stoff): Podcast „Buwe Gebabbel“: Gerüchte zum neuen Waldhof-Trainer
+2026-12-16 23:02:51,972 INFO S7 kein Volltext (too_short_29_words): MSV-Sportdirektor Schmoldt über Max Besuschkow: „Wir schreib
+2026-12-16 23:02:52,158 INFO S7 Ersatzquellen für "MSV-Sportdirektor Schmoldt über Max Besuschkow: „W": 0 passende Treffer
+2026-12-16 23:02:52,159 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): MSV-Sportdirektor Schmoldt über Max Besuschkow: „Wir schreib
+2026-12-16 23:02:53,112 INFO S7 schreiben (Prio 2, 1 Quellen): FC Würzburger Kickers - SG Sonnenhof Großaspach: Würzburg un
+2026-12-16 23:03:02,747 INFO   Kandidat: Würzburg gegen Großaspach: Duell zweier Abstiegskandidaten
+2026-12-16 23:03:03,358 INFO S7 schreiben (Prio 2, 1 Quellen): TSG 1899 Hoffenheim II - SV Wehen Wiesbaden: Wehen Wiesbaden
+2026-12-16 23:03:09,716 INFO   Kandidat: Wehen Wiesbaden will bei Hoffenheim II oben dranbleiben
+2026-12-16 23:03:10,016 INFO S7 kein Volltext (too_short_75_words): Rot-Weiss Essen: Von Müsel bis Hüning - das sind Essens Wint
+2026-12-16 23:03:10,217 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Von Müsel bis Hüning - das sind E": 0 passende Treffer
+2026-12-16 23:03:10,217 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Von Müsel bis Hüning - das sind Essens Wint
+2026-12-16 23:03:14,015 INFO S7 schreiben (Prio 2, 1 Quellen): Ben Nink beim SV Wehen Wiesbaden: Das schüchterne Juwel trit
+2026-12-16 23:03:22,230 INFO   Kandidat: Ben Nink: Wehens Eigengewächs trifft erstmals und ist rechts
+2026-12-16 23:03:22,905 INFO S7 kein Volltext (too_short_31_words): Rot-Weiss Essen: MSV Duisburg kündigt Transfers an – Aachen 
+2026-12-16 23:03:23,124 INFO S7 Ersatzquellen für "Rot-Weiss Essen: MSV Duisburg kündigt Transfers an": 0 passende Treffer
+2026-12-16 23:03:23,124 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: MSV Duisburg kündigt Transfers an – Aachen 
+2026-12-16 23:03:25,339 INFO S6.5 schon berichtet (Aachen will in Duisburg den Rückstand auf Ran): Warum das Aachen-Spiel für de MSV Duisburg enorm wichtig ist
+2026-12-16 23:03:27,438 INFO S6.5 schon berichtet (Aachen will in Duisburg den Rückstand auf Ran): Warum das Aachen-Spiel für den MSV Duisburg enorm wichtig is
+2026-12-16 23:03:27,640 INFO S7 Ersatzquellen für "FCI-Präsident Jackwerth zieht sich vorzeitig aus d": 2 passende Treffer
+2026-12-16 23:03:31,022 INFO S7 kein Volltext (too_short_73_words): Paukenschlag beim FCI: Präsident Peter Jackwerth zieht sich 
+2026-12-16 23:03:31,023 INFO S7 Ersatzquelle liefert Text (397 Wörter, 1 Quellen): FCI-Präsident Jackwerth zieht sich vorzeitig aus dem Amt zur
+2026-12-16 23:03:32,617 INFO S7 schreiben (Prio 2, 1 Quellen): FCI-Präsident Jackwerth zieht sich vorzeitig aus dem Amt zur
+2026-12-16 23:03:39,233 INFO   Kandidat: Ingolstadt: Präsident Peter Jackwerth legt Amt vorzeitig nie
+2026-12-16 23:03:39,762 WARNING discarding data: None
+2026-12-16 23:03:39,763 INFO S7 kein Volltext (trafilatura_returned_empty): MSV Duisburg gegen Alemannia Aachen
+2026-12-16 23:03:40,020 INFO S7 Ersatzquellen für "MSV Duisburg gegen Alemannia Aachen": 3 passende Treffer
+2026-12-16 23:03:43,061 INFO S7 kein Volltext (too_short_40_words): Livestream - 3. Liga: MSV Duisburg gegen Alemannia Aachen
+2026-12-16 23:03:44,376 INFO S7 Ersatzquelle liefert Text (535 Wörter, 2 Quellen): MSV Duisburg gegen Alemannia Aachen
+2026-12-16 23:03:45,906 INFO S6.5 schon berichtet (Aachen will in Duisburg den Rückstand auf Ran): MSV Duisburg gegen Alemannia Aachen
+2026-12-16 23:03:46,275 INFO S7 Ersatzquellen für "Pick mit dem späten Lucky Punch: Saarbrücken beend": 0 passende Treffer
+2026-12-16 23:03:46,275 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Pick mit dem späten Lucky Punch: Saarbrücken beendet Wiesbad
+2026-12-16 23:03:46,473 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Preetz über Rekordergebnis, Verstärkungen und 
+2026-12-16 23:03:46,669 INFO S7 Ersatzquellen für "MSV Duisburg: Preetz über Rekordergebnis, Verstärk": 0 passende Treffer
+2026-12-16 23:03:46,669 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): MSV Duisburg: Preetz über Rekordergebnis, Verstärkungen und 
+2026-12-16 23:03:46,672 INFO S9.5 FinalCheck: 4/4 durch
+2026-12-16 23:03:47,319 INFO Veröffentlicht: Würzburg gegen Großaspach: Duell zweier Abstiegskandidaten
+2026-12-16 23:03:47,359 INFO Veröffentlicht: Wehen Wiesbaden will bei Hoffenheim II oben dranbleiben
+2026-12-16 23:03:47,400 INFO Veröffentlicht: Ben Nink: Wehens Eigengewächs trifft erstmals und ist rechts
+2026-12-16 23:03:47,440 INFO Veröffentlicht: Ingolstadt: Präsident Peter Jackwerth legt Amt vorzeitig nie
+2026-12-16 23:03:47,445 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-16 23:03:47,447 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 9× 0.000 $, schreiben (abo) 6× 0.000 $
+2026-12-16 23:03:47,447 INFO 🎫 Abo-Verbrauch: 53,307 Tokens rein (davon Cache gelesen 7,130), 14,309 raus, API-Gegenwert 0.28 $ | konferenz 1×: 2,249/8,856, dublette 9×: 10,026/30, schreiben 6×: 41,032/5,423
+2026-12-16 23:03:47,453 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-16 23:03:47,453 INFO URL-Cache gespeichert: 9765 URLs
+2026-12-16 23:03:47,453 INFO === Fertig. 4 neue Artikel. feed.json: 205 ===
+2026-12-16 23:03:47,453 INFO Stats: {"ts": "20261216_2301", "ingested": 20, "s2_pre_filter": 6, "s3_relevance": 3, "s4_dedup_early": 0, "gesammelt": 9, "geschichten_neu": 9, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 4, "s7_geschrieben": 6, "s7_verworfen": 6, "s5_fulltext_fail": 12, "s8_qa_rejected": 0, "published": 4, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 9, "usd": 0.0}, "schreiben (abo)": {"anzahl": 6, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 2249, "cache_schreiben": 0, "cache_lesen": 0, "aus": 8856, "api_wert_usd": 0.0465}, "dublette": {"aufrufe": 9, "ein": 18, "cache_schreiben": 10008, "cache_lesen": 0, "aus": 30, "api_wert_usd": 0.0404}, "schreiben": {"aufrufe": 6, "ein": 12, "cache_schreiben": 33890, "cache_lesen": 7130, "aus": 5423, "api_wert_usd": 0.1905}}}}
