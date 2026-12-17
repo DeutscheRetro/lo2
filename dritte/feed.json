@@ -1,5 +1,98 @@
 [
   {
+    "id": "737acae425",
+    "titel": "Jahn Regensburg: Fünf Ausfälle vor dem Duell mit Fortuna Köln",
+    "kategorie": "aufstellung",
+    "badge": "Aufstellung",
+    "badge_bg": "#2e7d32",
+    "badge_fg": "#fff",
+    "datum": "17.12.2026 19:51",
+    "wappen_url": "logos/regensburg.png",
+    "vereine": [
+      "Fortuna Köln",
+      "Regensburg"
+    ],
+    "anriss": "Der SSV Jahn Regensburg bestreitet am Samstag um 14 Uhr gegen Fortuna Köln sein letztes Drittligaspiel des Jahres. Personell gibt es bei den Oberpfälzern einmal mehr Probleme: Felix Strauss, Oscar Schönfelder, Davis Asante, Ben Kieffer und Erik Majetschak stehen fix nicht zur Verfügung. Jakob Seibold",
+    "spielerstatus": [
+      {
+        "spieler": "Strauss",
+        "klub": "Regensburg",
+        "status": "faellt_aus",
+        "grund": "steht fix nicht zur Verfügung"
+      },
+      {
+        "spieler": "Schönfelder",
+        "klub": "Regensburg",
+        "status": "faellt_aus",
+        "grund": "steht fix nicht zur Verfügung"
+      },
+      {
+        "spieler": "Asante",
+        "klub": "Regensburg",
+        "status": "faellt_aus",
+        "grund": "steht fix nicht zur Verfügung"
+      },
+      {
+        "spieler": "Kieffer",
+        "klub": "Regensburg",
+        "status": "faellt_aus",
+        "grund": "steht fix nicht zur Verfügung"
+      },
+      {
+        "spieler": "Majetschak",
+        "klub": "Regensburg",
+        "status": "faellt_aus",
+        "grund": "steht fix nicht zur Verfügung"
+      },
+      {
+        "spieler": "Seibold",
+        "klub": "Regensburg",
+        "status": "fraglich",
+        "grund": "erkrankt"
+      },
+      {
+        "spieler": "Mühl",
+        "klub": "Regensburg",
+        "status": "fraglich",
+        "grund": "Fragezeichen vor dem Spiel"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Regensburg",
+    "pfad": "artikel/jahn-regensburg-fuenf-ausfaelle-vor-dem-duell-mit-fortuna-koeln-737acae425.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "cef68d04c1",
+    "titel": "Duisburgs Symalla vor Wechsel zum 1. FC Nürnberg",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "17.12.2026 19:51",
+    "wappen_url": "logos/duisburg.png",
+    "vereine": [
+      "Duisburg"
+    ],
+    "anriss": "Jan-Simon Symalla vom MSV Duisburg steht offenbar vor einem Wechsel zum 1. FC Nürnberg. Wie die „Bild“ berichtet, soll der Flügelstürmer spätestens zur kommenden Saison beim Club unterschreiben. Dann läuft sein Vertrag in Duisburg aus, er wäre ablösefrei. Dem Vernehmen nach sind die Gespräche weit",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Duisburg",
+    "pfad": "artikel/duisburgs-symalla-vor-wechsel-zum-1-fc-nuernberg-cef68d04c1.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Symalla ein guter Deal für den 1. FC Nürnberg?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "0e000c246b",
     "titel": "Regensburg bangt vor Fortuna Köln um Abwehrmann Lukas Mühl",
     "kategorie": "verletzung",
