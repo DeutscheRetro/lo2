@@ -1,56 +1,5 @@
 [
  {
-  "id": "6289512ef8",
-  "schluessel": "hertha|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha"
-  ],
-  "stufe": "vollzogen",
-  "klasse": "transfer",
-  "titel": "Hertha BSC zurrt Sommer-Neuzugang fest",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZFE0V3NuaGFTVGVPbENwN2cxcm1oeWpocFdVaFprbzZ3bUdYSmlxNkJmM19QZ19fV1NjN3FMajAxY3UwUGVacHBDR0RuLU5QTFpMODRENWdpQ2NmSmNlZG85cl9FeWVRNllUeWJPZ3BJdmlJazdZLVJ4NENVN2I3cERR?oc=5",
-    "aid": "2c7d8c492c",
-    "titel": "Hertha BSC zurrt Sommer-Neuzugang fest",
-    "quelle": "sport.de",
-    "beschr": " Hertha BSC zurrt Sommer-Neuzugang fest &nbsp;&nbsp; sport.de ",
-    "zeit": "2026-12-17T11:05"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-17T12:01",
-  "archiv": [
-   {
-    "id": "831afa7250",
-    "titel": "Hertha: Interesse an Mamuzah Lum aus dem In- und Ausland",
-    "datum": "14.12.",
-    "stufe": "geruecht",
-    "summary": "Hertha BSC droht laut ‚Bild‘ im Winter der Abgang von Boris Mamuzah Lum. Für den 19-Jährigen gibt es Interessenten aus dem In- und Ausland."
-   },
-   {
-    "id": "6ccb63a277",
-    "titel": "Hertha dementiert Santos-Gerücht: „Eine mediale Ente“",
-    "datum": "13.12.",
-    "stufe": "geplatzt",
-    "summary": "Hertha BSC dementiert Interesse an Frankfurts Torwart Kauã Santos. Sportdirektor Benjamin Weber nennt das Gerücht eine „mediale Ente“ und erwartet einen ruhigen Januar."
-   },
-   {
-    "id": "9da82d0312",
-    "titel": "Michelbrink weckt Interesse von Wolfsburg, Groningen und Colorado",
-    "datum": "08.12.",
-    "stufe": "geruecht",
-    "summary": "Herthas an Cottbus verliehener Lukas Michelbrink weckt laut Sky Interesse von Wolfsburg, Groningen und den Colorado Rapids. Cottbus hat eine Kaufoption, Hertha ein Rückkaufrecht."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "a8f5a4ef12",
   "schluessel": "cottbus|verletzung",
   "person": "",
@@ -92,7 +41,7 @@
     "summary": "Cottbus' Leihstürmer Dmytro Bogdanov kehrt am Samstag erstmals im Pflichtspiel nach Dresden zurück und würde bei einem Tor wohl nicht jubeln. Trainer Pele Wollitz lobt seinen Einsatz und ist unsicher, ob Union eine Rückholklausel besitzt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "c30b30a75b",
@@ -121,7 +70,7 @@
   "status": "n",
   "erstmals": "2026-12-17T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a5abfd0bb5",
@@ -151,7 +100,7 @@
   "status": "n",
   "erstmals": "2026-12-17T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "89c9196007",
@@ -181,7 +130,7 @@
   "status": "n",
   "erstmals": "2026-12-17T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "9633f3e012",
@@ -210,7 +159,7 @@
   "status": "n",
   "erstmals": "2026-12-17T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "6b98538398",
@@ -248,7 +197,7 @@
     "summary": "Wolfsburgs Torjäger Robert Glatzel fällt für das Topspiel gegen Magdeburg aus, auch Vinicius Souza fehlt gesperrt. Ob Glatzel noch in diesem Jahr zurückkehrt, ist offen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "914d784aca",
@@ -292,7 +241,7 @@
     "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "dd339543cb",
@@ -329,7 +278,7 @@
     "summary": "Hannovers Stürmer Benedikt Pichler fehlt wegen Wadeproblemen auch gegen Hertha. Trainer Sandro Wagner hält eine Rückkehr im Jahresabschluss gegen Kaiserslautern nur im Optimalfall für möglich."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "e9bc618dd9",
@@ -364,6 +313,589 @@
     "datum": "10.12.",
     "stufe": "geruecht",
     "summary": "Holstein Kiel meldet für 2025/26 einen Gewinn von rund 6,4 Millionen Euro, vor allem dank Transfers. Der Umsatz sank nach dem Bundesliga-Abstieg auf 65,1 Millionen Euro."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "abeea0f0e6",
+  "schluessel": "karlsruhe|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Kwasniok wird nicht KSC-Trainer - Steffen neuer Top-Kandidat",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/kwasniok-wird-nicht-ksc-trainer-steffen-neuer-top-kandidat-1276765/artikel#omrss",
+    "aid": "ec8ea0d4ae",
+    "titel": "Kwasniok wird nicht KSC-Trainer - Steffen neuer Top-Kandidat",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Maximilian Senft steht vor seinem persönlichen \"Endspiel\" als Trainer des Karlsruher SC. Dessen Verantwortlichen haben nicht nur mit einem potenziellen Nachfolger gesprochen.",
+    "zeit": "2026-12-17T17:19"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "9f7c027e5e",
+    "titel": "Héliton beim KSC: Eyüpspor zeigt Interesse am Innenverteidiger",
+    "datum": "13.12.",
+    "stufe": "geruecht",
+    "summary": "Eyüpspor interessiert sich laut dem Journalisten Reşat Can Özbudak für KSC-Innenverteidiger Héliton. Der Brasilianer kam erst am Deadline Day, stand aber nur in vier Spielen auf dem Platz."
+   },
+   {
+    "id": "4bab6841bb",
+    "titel": "KSC an Lepenant dran: Physis und Gehalt bremsen den Transfer",
+    "datum": "12.12.",
+    "stufe": "geruecht",
+    "summary": "Der Karlsruher SC zeigt Interesse an Nantes-Mittelfeldspieler Johann Lepenant, der im Winter gehen darf. Sein körperliches Profil und die Gehaltsforderung von nahe 80.000 Euro monatlich erschweren den Deal."
+   },
+   {
+    "id": "d794f9f408",
+    "titel": "KSC hat Stuttgarts Abwehrtalent Maximilian Herwerth im Visier",
+    "datum": "09.12.",
+    "stufe": "geruecht",
+    "summary": "Der Tabellenletzte Karlsruher SC hat Stuttgarts Abwehrtalent Maximilian Herwerth im Blick, der eine Vertragsverlängerung abgelehnt hat. Im Winter wäre eine Ablöse im sechsstelligen Bereich fällig, im Sommer könnte er ablösefrei wechseln."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "baf85b092e",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Wir trauen ihm sehr viel zu\": Wolfsburg bindet Zielinski langfristig",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/wir-trauen-ihm-sehr-viel-zu-wolfsburg-bindet-zielinski-langfristig-1282058/artikel#omrss",
+    "aid": "f1cd42f5ce",
+    "titel": "\"Wir trauen ihm sehr viel zu\": Wolfsburg bindet Zielinski langfristig",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Der VfL Wolfsburg und Youngster Jakub Zielinski haben sich auf die Verlängerung ihrer Zusammenarbeit verständigt. Der 18-jährige Keeper setzte seine Unterschrift unter ein neues Arbeitspapier, das ihn bis 2030 an die Wölfe bindet.",
+    "zeit": "2026-12-17T16:36"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "01d0b90ba6",
+    "titel": "Wolfsburgs Strobl unter Druck: „Erste Mal in dieser Situation“",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Wolfsburgs Trainer Tobias Strobl steht nach dem 0:3 gegen Magdeburg und sechs Punkten Rückstand auf Rang zwei unter Druck. Vor dem Spiel in Fürth hat ihm die Klubführung das Vertrauen ausgesprochen."
+   },
+   {
+    "id": "ac92bedef5",
+    "titel": "Christian Eriksen beendet mit 34 Jahren seine Karriere",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Der frühere Wolfsburger Christian Eriksen beendet mit 34 Jahren seine Karriere. Der Däne nennt die Entscheidung allein seine eigene und kein ärztlicher Rat habe sie ausgelöst."
+   },
+   {
+    "id": "693663a28b",
+    "titel": "MacNulty vor Wolfsburg: „In unserem Kopf ist kein Aufstieg“",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Magdeburgs Abwehrchef Anselmo García MacNulty hat in vier Spielen dreimal getroffen und will vor dem Spiel in Wolfsburg nichts vom Aufstieg wissen. Für den ehemaligen VfL-Jugendspieler ist die Partie am Sonntag etwas Besonderes."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "8db1b2aff7",
+  "schluessel": "hertha|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Hertha muss erneut auf Nilsson verzichten - OP wegen Handbruch",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/hertha-muss-erneut-auf-nilsson-verzichten-op-wegen-handbruch-1282051/artikel#omrss",
+    "aid": "28593eba2d",
+    "titel": "Hertha muss erneut auf Nilsson verzichten - OP wegen Handbruch",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Gustaf Nilsson fehlt Hertha BSC auch im Gastspiel bei St. Pauli. Die Verletzungspause nutzt Hertha BSC stattdessen, um eine notwendige OP vorzuziehen.",
+    "zeit": "2026-12-17T16:12"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "b1ceedbea0",
+    "titel": "St. Pauli bangt vor Hertha um Kapitän David Nemeth",
+    "datum": "16.12.",
+    "stufe": "fraglich",
+    "summary": "St. Paulis Kapitän David Nemeth fehlte am Mittwoch krank im Training, sein Einsatz gegen Hertha BSC ist ungewiss. Auch Eric Smith, der zuletzt zwei Spiele verpasste, trainierte nur individuell."
+   },
+   {
+    "id": "d56bddcbf2",
+    "titel": "Hertha ohne Nilsson gegen Darmstadt: Grönning rückt in die Startelf",
+    "datum": "12.12.",
+    "stufe": "ausfall",
+    "summary": "Herthas Stürmer Gustaf Nilsson fällt wegen einer Knöchelverletzung im Heimspiel gegen Darmstadt aus. Sebastian Grönning rückt in die Startelf, auch Luca Schuler fehlt."
+   },
+   {
+    "id": "41eff5f460",
+    "titel": "Darmstadt muss bei Spitzenreiter Hertha ohne Milan Smit auskommen",
+    "datum": "08.12.",
+    "stufe": "ausfall",
+    "summary": "Darmstadts Stürmer Milan Smit fehlt wegen seiner fünften Gelben Karte am Samstag bei Hertha BSC. Der Niederländer ist mit vier Liga- und drei Pokaltoren der beste Torschütze des Teams."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "e2ab4a2bd9",
+  "schluessel": "nurnberg|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg"
+  ],
+  "stufe": "rueckkehr",
+  "klasse": "verletzung",
+  "titel": "Faye bringt Klose ins Grübeln - Becker vor Comeback",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/faye-bringt-klose-ins-gruebeln-becker-vor-comeback-1281719/artikel#omrss",
+    "aid": "4c125a556e",
+    "titel": "Faye bringt Klose ins Grübeln - Becker vor Comeback",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Der Nürnberger Trainer hat sie wieder, die angebliche Qual der Wahl, die er jedoch begrüßt. Während Marc Kornwachs Barjuan nach seinem starken Startelf-Debüt direkt das nächste Highlight bevorsteht, ist die Situation bei Mikayil Faye etwas kniffliger. Immerhin wird Taktgeber Finn Ole Becker sein Comeback geben.",
+    "zeit": "2026-12-17T14:48"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "601474e12b",
+    "titel": "Nürnbergs Zoma fällt mit Schulterproblem wohl bis ins neue Jahr aus",
+    "datum": "15.12.",
+    "stufe": "verletzung",
+    "summary": "Nürnbergs Stürmer Mohamed Alì Zoma fällt mit einem Schulterproblem aus und kehrt wohl erst im neuen Jahr zurück. Vor der Verletzung erzielte er in acht Spielen sieben Tore."
+   },
+   {
+    "id": "f6f25a425d",
+    "titel": "Magdeburg bangt nach 1:1 gegen Nürnberg um Torjäger Iyoha",
+    "datum": "13.12.",
+    "stufe": "ausfall",
+    "summary": "Magdeburgs Torjäger Emmanuel Iyoha wurde beim 1:1 gegen Nürnberg zur Pause ausgewechselt und fehlt wohl im letzten Spiel des Jahres gegen Bochum. Trainer Petrik Sander spricht von einer wieder aufgebrochenen alten Sache im Oberschenkel."
+   },
+   {
+    "id": "5f74d5ee6d",
+    "titel": "Nürnbergs Kalogeropoulos nach fünfter Gelber gesperrt",
+    "datum": "06.12.",
+    "stufe": "ausfall",
+    "summary": "Nürnbergs Innenverteidiger Alexios Kalogeropoulos ist nach seiner fünften Gelben Karte in acht Spielen gesperrt. Trainer Miroslav Klose kritisiert die fehlende Disziplin und hat wenige Alternativen in der Abwehr."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "3b2db4e43f",
+  "schluessel": "magdeburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Magdeburg",
+  "klubs": [
+   "Magdeburg",
+   "Bochum"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "1. FC Magdeburg: Sonderlob für VfL-Torjäger, so will der FCM in Bochum bestehen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZjdPLVlQekxpX1F3OXZ3dEVPZXlpRURwNDdqMGoxODhNSzg0QkdvLXlhel85Wk9uRFVqbF9YclY5VGhEVy1hR0hVaHAwNjdhc3BBYjJrcGFRa0EtSHVOaE91R0s3MlVkZnlGTE5TTWxwVlFYZFhBcEhUZWk5N0sydUdYZWFfTF9yd3dSSFpnVGNYWGJvZzNfU1hmWndaUzJnUlNmaHdWaDF3WmZNOFl0a19aS3RLNUU2a3dZTGJlb3c0WWQtZVEtSGRtWQ?oc=5",
+    "aid": "2ace0a533d",
+    "titel": "1. FC Magdeburg: Sonderlob für VfL-Torjäger, so will der FCM in Bochum bestehen",
+    "quelle": "RevierSport online",
+    "beschr": " 1. FC Magdeburg: Sonderlob für VfL-Torjäger, so will der FCM in Bochum bestehen &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-17T17:43"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "2e104c17de",
+    "titel": "Franz traut Magdeburg den Aufstieg zu: „Warum soll der FCM nicht aufsteigen?“",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Ex-FCM-Profi Maik Franz hält den Bundesliga-Aufstieg des 1. FC Magdeburg für realistisch. Er lobt die geschlossene Mannschaft, die Defensive und den 3:0-Sieg in Wolfsburg."
+   },
+   {
+    "id": "085e13d48f",
+    "titel": "Iyoha ließ Cottbus abblitzen: Magdeburgs Torjäger wollte nicht verhandeln",
+    "datum": "03.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus wollte im Sommer Magdeburgs Emmanuel Iyoha verpflichten, laut Trainer Pele Wollitz verhandelte der Angreifer aber nicht. Iyoha erzielte für Magdeburg bislang sieben Tore in 13 Spielen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "2cdc1d4040",
+  "schluessel": "dresden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden",
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Dynamo Dresden beim KSC: „Mit Sicherheit mit das schwierigste Spiel“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYURVaTk4ZzZRZEVoQld3ei1jRGszRjQ4TmY5NF9EQTBhYWx1TGZmbFF2WXpkZkd2Y2s5RlFwaF9Od3dINVF4SXhZS21wVVo1d1RkcFlHRzI1MkJUR3hGWmQ4SkFjUU1lR01LRDFsRDEtbXV5eVZfQVRUamdBMnJ4VHlwZldqYTBZMUlKR1Z5TlNpem1CUllVU1kxbTVYWXpmUXpyYXhZcWJpckQ5VlRQUWk4eU1XSnRLNVlaQ1RxSDlWdG9zdkU2a1hHUdIB5wFBVV95cUxPZ2FaSnd4cWZtY2gyLXNpY2h4R0hrVUlRazRzY0luOHpKenl2REphcmhKWVJEV3Y0ZV9xWElFVW9WYk9RZ2Z0LXNkeTJ0eFV2QzZDZmVaeXZsRHZyWW1RUjVmTlFsazA3Ymt2Z0lfRE9rb1ZIZ1k2Q1VybUpNVl9SbmdVZ083NEJJT0Y2QjdUcng4Z1ZkSFNBODhRdDcxRUhpalMwcExVeTRhS0pfVjNpd250b0JKUlp6WFo5Z2t2Sl9fVFRHbDdkMHVxQTVodnBkOVRTNVV6Zm1ibkxPS0VBcHdCWENzNDg?oc=5",
+    "aid": "6f3267e90b",
+    "titel": "Dynamo Dresden beim KSC: „Mit Sicherheit mit das schwierigste Spiel“",
+    "quelle": "DNN - Dresdner Neueste Nachrichten",
+    "beschr": " Dynamo Dresden beim KSC: „Mit Sicherheit mit das schwierigste Spiel“ &nbsp;&nbsp; DNN - Dresdner Neueste Nachrichten ",
+    "zeit": "2026-12-17T16:51"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "282b14d382",
+    "titel": "Dynamo: Zimmermann sieht keinen Einfluss der Razzia aufs Hertha-Verfahren",
+    "datum": "17.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamos Finanzgeschäftsführer Stephan Zimmermann erwartet keinen Einfluss der Ermittlungen gegen die Ultras auf das Hertha-Verfahren. Dem Klub drohen 91.200 Euro Geldstrafe und eine Sperrung des K-Blocks, ein Urteil kommt dieses Jahr nicht mehr."
+   },
+   {
+    "id": "0415a1606a",
+    "titel": "Straudi warnt Dynamo vor KSC: „Messer zwischen den Zähnen“",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Dresdens Simon Straudi warnt vor dem Gastspiel beim Tabellenletzten Karlsruhe vor einem kämpferischen Gegner. Der Verteidiger hofft auf den ersten Auswärtssieg der Saison und traut Ex-Klub Cottbus den Klassenerhalt zu."
+   },
+   {
+    "id": "5690cb3eb1",
+    "titel": "Dynamo Dresden klettert dank Heimstärke auf Rang acht",
+    "datum": "15.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden hat sich mit dem 3:0 gegen Energie Cottbus, dem vierten Heimsieg in Serie, auf Rang acht verbessert. Vor fünf Spieltagen war die SGD noch Tabellenletzter."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "f1232e3c6a",
+  "schluessel": "cottbus|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "fraglich",
+  "klasse": "verletzung",
+  "titel": "Energie Cottbus 2. Liga: Sorgen um Lucas Copado - FCE steht vor einem Rätsel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXhuSkJlYTRtOVpSNkY4V1dVMGJ0a05BczBuV0EyZDgzd0tzUDVOZy1RZGdOc0lWVGdqQkNZQ2VhSFRMcUZacEdkV21BUnI0ZU0yYmgtLWVObUZKajBwOVRuRDM5MHFBMDdDbk1DVXhoUXIwYjFWdFRnS2h0TEdMbWhwVjljelhFRjd5NFRDRmQ5VUVjRVo2YTUxN25Rd2xOb1RLcE5VNnRaRUNnNkg4aEstZHVFTXBLQ21oMWtqRklpS2xCcEJj?oc=5",
+    "aid": "d8a1869e20",
+    "titel": "Energie Cottbus 2. Liga: Sorgen um Lucas Copado - FCE steht vor einem Rätsel",
+    "quelle": "Lausitzer Rundschau",
+    "beschr": " Energie Cottbus 2. Liga: Sorgen um Lucas Copado - FCE steht vor einem Rätsel &nbsp;&nbsp; Lausitzer Rundschau ",
+    "zeit": "2026-12-17T16:00"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "c887375671",
+    "titel": "Cottbus bangt um Bogdanov: Rückenverletzung bei Rückkehr nach Dresden",
+    "datum": "13.12.",
+    "stufe": "verletzung",
+    "summary": "Cottbus' Leihstürmer Dmytro Bogdanov musste im Derby bei Dynamo Dresden (0:3) zur Halbzeit mit Rückenproblemen raus. Trainer Claus-Dieter Wollitz befürchtet eine längere Pause."
+   },
+   {
+    "id": "49436d7494",
+    "titel": "Bogdanov vor Dresden-Rückkehr: Jubel bei Tor gegen Ex-Klub fraglich",
+    "datum": "12.12.",
+    "stufe": "rueckkehr",
+    "summary": "Cottbus' Leihstürmer Dmytro Bogdanov kehrt am Samstag erstmals im Pflichtspiel nach Dresden zurück und würde bei einem Tor wohl nicht jubeln. Trainer Pele Wollitz lobt seinen Einsatz und ist unsicher, ob Union eine Rückholklausel besitzt."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "357c4a664b",
+  "schluessel": "dresden|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Dynamo Dresden 2. Liga: Der Transferwinter bei der SGD - was ist mit Kofi Amoako?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3NfWGNpaFdESGVvcUdKNG1OaDBFTmYzNDBRUTlEQUIzYnVfTnZjZHpaVlVKR3FYMkNjMExxY1ZDSHBhallkdVUyd1oydGY3RnBSXzduOGV1YnJld3dHckJFVG1KeWwyOU5IaWNtR2YwR08tUzJpMWlCY1dKUlFTa3BuWVJURVhveWpjRTg1amVLS3FKNk9hVllsT2NLZWN3aWpsNjVsR2VzdWxYUURFTHBlMW5pVU1kQmpXVGtvNnhvUWZ4c1dvUm00ZmdBeW5CNVE?oc=5",
+    "aid": "6bf9fc0912",
+    "titel": "Dynamo Dresden 2. Liga: Der Transferwinter bei der SGD - was ist mit Kofi Amoako?",
+    "quelle": "Lausitzer Rundschau",
+    "beschr": " Dynamo Dresden 2. Liga: Der Transferwinter bei der SGD - was ist mit Kofi Amoako? &nbsp;&nbsp; Lausitzer Rundschau ",
+    "zeit": "2026-12-17T15:05"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "3b6a5641ec",
+    "titel": "Dynamo Dresden beobachtet Sparta Pragers Stürmer Matyas Vojta",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Dynamo Dresden hat Sparta Pragers Stürmer Matyas Vojta im Blick, Scouts waren beim Spiel in Teplice. Eine Leihe gilt als wahrscheinlichste Variante."
+   },
+   {
+    "id": "fbba1d042b",
+    "titel": "Dynamo Dresden: Torwart Bojan Milosavljevic ablösefrei im Gespräch",
+    "datum": "12.12.",
+    "stufe": "geruecht",
+    "summary": "Dynamo Dresden soll laut bulgarischen Berichten Interesse an Torwart Bojan Milosavljevic von Lokomotiv Plovdiv haben. Der 28-Jährige ist ab Sommer ablösefrei und hat mehrere Interessenten."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "1b82fd4eaa",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Wolfsburg: Für Fabian Reese geht es gegen Bielefeld nur um diese Frage",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRS1xNkEwZlp1YVhfdXNHOGVvTDdyeGNQTU9YcXJnRzU3OEhaV1VWS0NqQ1FRMEZ1WGN6d3lFNlFPWkxReGo4QUNOX1VwbXBueEhQb24yR1Fqc193dTA3eHUxM25sdFJjMXc3N1B0V1dLdXNHRjhQZmhzSDRENTEyZEtIRnVWaWxKY3lESksyUkJuTENjeEJ2c29NWGhYQ2RtRlpRSTg2ZlRWZEo0SXNYc0Q3N040S3duRzJZckpBLVRrMXE4ZWhyX0MyMGFsNF90aFJPOXBLSWJiUTBpSVVoZDY4cUFULXZYMXc?oc=5",
+    "aid": "e8dbf22edd",
+    "titel": "VfL Wolfsburg: Für Fabian Reese geht es gegen Bielefeld nur um diese Frage",
+    "quelle": "Braunschweiger Zeitung",
+    "beschr": " VfL Wolfsburg: Für Fabian Reese geht es gegen Bielefeld nur um diese Frage &nbsp;&nbsp; Braunschweiger Zeitung ",
+    "zeit": "2026-12-17T17:59"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "652b585677",
+    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
+   },
+   {
+    "id": "693663a28b",
+    "titel": "MacNulty vor Wolfsburg: „In unserem Kopf ist kein Aufstieg“",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Magdeburgs Abwehrchef Anselmo García MacNulty hat in vier Spielen dreimal getroffen und will vor dem Spiel in Wolfsburg nichts vom Aufstieg wissen. Für den ehemaligen VfL-Jugendspieler ist die Partie am Sonntag etwas Besonderes."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "1dc9c8a784",
+  "schluessel": "bielefeld|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld",
+   "Wolfsburg"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Vor Duell mit Bielefeld: VfL-Wolfsburg-Coach Strobl spricht über Sommer-Flirt mit der Arminia",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcmN0UEhoT1RtLUpLNGhISFA1UlphbVhESGVwWnNMY1B3MGYtd2xtclBzZklITnZXTmo1VjR4OFRSTTV3MnRBNlZrX1paUTljcWRCYkF0N1d0ZW5OVk1VMktIUXoxNHRVMzIzYjJsdko4ZTgxbnJYMFN3cVhZaHBvYzVZa3lDdFEtcl9TYzBDRmNmdlFSd1lYdmQtUXBsY2dNVGN4SnMtTUNZM1Rlc0QtamkyV2hJSk9WMGhnVkp1b0pqbTBlMG9UaVBrNjliN0JERS04a1NIakE2N0FPSHZPWDhyN2p6eUZVbW5ZelQ4aktMdVY1T2tzQ3RR0gGWAkFVX3lxTE1PbENiQmJWdGFTUmlUb3A5MUVyak9RbjQ3V0pULVdFSk9xWEtRaW94eW9EeTdGbEZ5Q2lVa2RMTTZqVFB6SUN0U1VkVmNuVG5MRjBBZmFVVGJSOENtanYxTkd5SkQya3Q2bmliaG5UbXdWMVEzOEYyRWFjcFgxakdsMTdLSkh2SVY1NS1qMkxhaXFhRThHWEJzOFpZOG1BSUR2bVZDMHRGNVBuTGVQS21RWE41ZlBSMU5XN0tMSVFldW5jQ21TaHF6bFoyM1c4WWo0aXpLTk5qejhzbHM4T0pZUU9TWmxwN0JCenFCTEZXUExPRTZhRUVCX1ZCaU1pWGVfUDJUVXEwZ1dKMkt6UHdzY1M2TmhB?oc=5",
+    "aid": "f33a5a24ba",
+    "titel": "Vor Duell mit Bielefeld: VfL-Wolfsburg-Coach Strobl spricht über Sommer-Flirt mit der Arminia",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " Vor Duell mit Bielefeld: VfL-Wolfsburg-Coach Strobl spricht über Sommer-Flirt mit der Arminia &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-17T16:28"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "08ed78a76e",
+    "titel": "Schalke hat Bielefelds Torjäger Joel Grodowski weiter auf dem Zettel",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Schalke 04 hat Bielefelds besten Torschützen Joel Grodowski laut „Bild“ weiter auf der Scoutingliste. Eine neue Anfrage beim DSC gab es bisher nicht."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "adf4580f16",
+  "schluessel": "dresden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Dynamo-Dresden-Blog: Thomas Stamm zurück auf dem Platz und dem Podium",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd0lweFhyUVlIMG1oR2Q5RlhDY1pveHQ2MWtET1BLVnR3TnB0Nko1a0JPRlRuT1JVV1dPRlNLMi1XcUk0SGhYMjA0WHp3eEZGZFBIOXlmbGxITDFOR0hvZnl1b2VHWlB3U01DR2ZIR0Y0bU94M0pKRTdFZi1sUzEzNU1QTUxFbkcyY3pmUTlLSkVuSURaQnFrV3piU25aWXREMkoxYncxVjNaX3Z5eXhvX2tYTi1JejR2c0U1bUhiampocFRDeDdTeGVpSW00NkVMZmp4WA?oc=5",
+    "aid": "92894c38e3",
+    "titel": "Dynamo-Dresden-Blog: Thomas Stamm zurück auf dem Platz und dem Podium",
+    "quelle": "TAG24",
+    "beschr": " Dynamo-Dresden-Blog: Thomas Stamm zurück auf dem Platz und dem Podium &nbsp;&nbsp; TAG24 ",
+    "zeit": "2026-12-17T15:15"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "f577070381",
+  "schluessel": "dresden|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "vollzogen",
+  "klasse": "transfer",
+  "titel": "Transfers bei Dynamo Dresden: Winterabgang? Bei einem Neuzugang stehen die Zeichen auf Abschied",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVWNVRF9PZ294U29LMTFzY1pTVzF4dEFLZkpEbVpQNlZHOGs5OUxPRTY2ZjBYbXZZMDhyaDNENm9ZRENlUkRsYURIZnVGY3I3M3E1QTlzUldKUkR5R0dWTVVFUV9nN0FhZWdZWmxBQzUwd2RvMWVpMjZOWnZjYWhHdzdwNlhDTGpseks3UV83aEpTRlVHYkVyZmEweEp4VHQ3NnMta1dELUJZY2lRSTlEeU5HSVV4dE9EZ3Fmb3JVTk5kaW9vSllIZldvbHNtWU5qM2hRRnRNYmlHdjkxblV2ZmxuNnNRZENob1djRkZhcw?oc=5",
+    "aid": "4cc4fdaeab",
+    "titel": "Transfers bei Dynamo Dresden: Winterabgang? Bei einem Neuzugang stehen die Zeichen auf Abschied",
+    "quelle": "Lausitzer Rundschau",
+    "beschr": " Transfers bei Dynamo Dresden: Winterabgang? Bei einem Neuzugang stehen die Zeichen auf Abschied &nbsp;&nbsp; Lausitzer Rundschau ",
+    "zeit": "2026-12-17T17:00"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "3b6a5641ec",
+    "titel": "Dynamo Dresden beobachtet Sparta Pragers Stürmer Matyas Vojta",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Dynamo Dresden hat Sparta Pragers Stürmer Matyas Vojta im Blick, Scouts waren beim Spiel in Teplice. Eine Leihe gilt als wahrscheinlichste Variante."
+   },
+   {
+    "id": "fbba1d042b",
+    "titel": "Dynamo Dresden: Torwart Bojan Milosavljevic ablösefrei im Gespräch",
+    "datum": "12.12.",
+    "stufe": "geruecht",
+    "summary": "Dynamo Dresden soll laut bulgarischen Berichten Interesse an Torwart Bojan Milosavljevic von Lokomotiv Plovdiv haben. Der 28-Jährige ist ab Sommer ablösefrei und hat mehrere Interessenten."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "61a3696ec3",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli",
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FC St. Pauli empfängt Spitzenreiter Hertha BSC",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRExTMTlHYVozQ2dTZDAzQlVMSF9lbVpjOUFZdnJHYzhadlo0U0pSNm8tWnNRZXdWSzVIN2pUdTUxVWFxaTF2cEFDSzNjRFpPMHFWZHNGaXVSaDFJVDdiNWZJTm54YUdjRVFEbjRnNk5LLS0xVDNJMDU2NzVRQ2tIbDhBSlBISkFMNFE?oc=5",
+    "aid": "d0486f382d",
+    "titel": "FC St. Pauli empfängt Spitzenreiter Hertha BSC",
+    "quelle": "SAT.1 Regional",
+    "beschr": " FC St. Pauli empfängt Spitzenreiter Hertha BSC &nbsp;&nbsp; SAT.1 Regional ",
+    "zeit": "2026-12-17T16:26"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T18:01",
+  "archiv": [
+   {
+    "id": "8ac987994e",
+    "titel": "St. Pauli: Bornemann verteidigt Talent Series gegen Rapps Kritik",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Sportchef Andreas Bornemann verteidigt die Bundesliga Talent Series, an der St. Pauli mit zwei Siegen und einer Niederlage teilnahm. Trainer Marcel Rapp hatte zuvor erklärt, für den Klub bestehe kein Mehrwert."
    }
   ],
   "versuche": 1
