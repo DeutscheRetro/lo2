@@ -1,34 +1,5 @@
 [
  {
-  "id": "a5a55c1e51",
-  "schluessel": "nurnberg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Nürnberg",
-  "klubs": [
-   "Nürnberg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Faye bringt Klose ins Grübeln",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/faye-bringt-klose-ins-gruebeln-1281719/artikel#omrss",
-    "aid": "75d11af16e",
-    "titel": "Faye bringt Klose ins Grübeln",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Der Nürnberger Trainer hat sie wieder, die angebliche Qual der Wahl, die er jedoch begrüßt. Während Marc Kornwachs Barjuan nach seinem starken Startelf-Debüt direkt das nächste Highlight bevorsteht, ist die Situation bei Mikayil Faye etwas kniffliger. Zugleich könnte Taktgeber Finn Ole Becker sein Comeback geben.",
-    "zeit": "2026-12-17T06:19"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-17T09:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "6289512ef8",
   "schluessel": "hertha|transfer",
   "person": "",
@@ -75,6 +46,324 @@
     "datum": "08.12.",
     "stufe": "geruecht",
     "summary": "Herthas an Cottbus verliehener Lukas Michelbrink weckt laut Sky Interesse von Wolfsburg, Groningen und den Colorado Rapids. Cottbus hat eine Kaufoption, Hertha ein Rückkaufrecht."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "a8f5a4ef12",
+  "schluessel": "cottbus|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "Wollitz hatte Tränen in den Augen: Beifus muss erneut operiert werden",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/wollitz-hatte-traenen-in-den-augen-beifus-muss-erneut-operiert-werden-1281964/artikel#omrss",
+    "aid": "399f371f27",
+    "titel": "Wollitz hatte Tränen in den Augen: Beifus muss erneut operiert werden",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Marcel Beifus muss ein weiteres Mal am Knie operiert werden. Ein Wechsel zu Energie Cottbus ist damit allerdings nicht vom Tisch - ganz im Gegenteil.",
+    "zeit": "2026-12-17T12:35"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [
+   {
+    "id": "c887375671",
+    "titel": "Cottbus bangt um Bogdanov: Rückenverletzung bei Rückkehr nach Dresden",
+    "datum": "13.12.",
+    "stufe": "verletzung",
+    "summary": "Cottbus' Leihstürmer Dmytro Bogdanov musste im Derby bei Dynamo Dresden (0:3) zur Halbzeit mit Rückenproblemen raus. Trainer Claus-Dieter Wollitz befürchtet eine längere Pause."
+   },
+   {
+    "id": "49436d7494",
+    "titel": "Bogdanov vor Dresden-Rückkehr: Jubel bei Tor gegen Ex-Klub fraglich",
+    "datum": "12.12.",
+    "stufe": "rueckkehr",
+    "summary": "Cottbus' Leihstürmer Dmytro Bogdanov kehrt am Samstag erstmals im Pflichtspiel nach Dresden zurück und würde bei einem Tor wohl nicht jubeln. Trainer Pele Wollitz lobt seinen Einsatz und ist unsicher, ob Union eine Rückholklausel besitzt."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "c30b30a75b",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SGD-Coach Thomas Stamm: \"KSC immer auf Augenhöhe\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLTBnVUt5MHYwV2tTTXctYlc0bHFrTWRmSlFwT01ENmdGel9fSVRpLTJQS0dsVUkwUGZPZWoxdU9iOWFmWmJPZjcxMXFfWEFkWjM0SzdORk1nT09xNm5YRENPQjJHNzdKLW1weWJuNDFzdF9FcVZkR3B5MDJ0T2FxYVB3bWMyaHd0MkQtSndmSXZfMl9tRTRVSWFoS0JELVRvb2JLQk9rOXNOQlJ4YXR0d0plRHpZWXRmbXNKc3IzektXUQ?oc=5",
+    "aid": "3b56e139dc",
+    "titel": "SGD-Coach Thomas Stamm: \"KSC immer auf Augenhöhe\"",
+    "quelle": "MDR.de",
+    "beschr": " SGD-Coach Thomas Stamm: \"KSC immer auf Augenhöhe\" &nbsp;&nbsp; MDR.de ",
+    "zeit": "2026-12-17T14:38"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "a5abfd0bb5",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus",
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Energie Cottbus 2. Liga: Hertha BSC holt Lukas Michelbrink offenbar zurück nach Berlin",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUVVwV1UtNnpWcEw0RUU1LXBfUkdWYW03RGRKY19kVWh0eEdjQlBiQ3JzOGxGVkd6cTBqeVlyYVhmNDZLMzRvZ1ZYZ2FtbU4taVhLbmJsenI4OWNsTGVwWG9HS1VHOWx4ZWFxVDI5ajVDeXVjTzQzRndwcGJ4UFBvWXBNSm5XZ0VKTFlyWHc4Vnd1Y1NCYnRxbzJOTVh6a19lMm50aU5GNG8zYVNuc1NaUHg0TDJ5NEc5cjA2clpRNjU0V3BHMlJ4am1EMDlGR3g0UW1XYTNXMA?oc=5",
+    "aid": "27bb7f207d",
+    "titel": "Energie Cottbus 2. Liga: Hertha BSC holt Lukas Michelbrink offenbar zurück nach Berlin",
+    "quelle": "Lausitzer Rundschau",
+    "beschr": " Energie Cottbus 2. Liga: Hertha BSC holt Lukas Michelbrink offenbar zurück nach Berlin &nbsp;&nbsp; Lausitzer Rundschau ",
+    "zeit": "2026-12-17T13:15"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "89c9196007",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum",
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Bochum vor Magdeburg-Kracher: Gute TV-Nachrichten und drei Wiedersehen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPXzNsYUJZR3N1VnNlR211RGZrbElPQVgzd0t1c1kwbUJJcDdFM1NKYjFxYml2eDc0OG5OcFRGZVRNYnVBQlktSTNENVdDZm1HU2VoZ204MmFIQ2RYbmtYazZLQXJjV1drd1B1ZEpyQ1N4Y0ZwcFJ2a0pvM0dVNnVuM3JucUVkaHI1NHlzTC1sRjBvcDNVaDBReXptM0ppSURYbzV5VHBqV1Vkdk1tUHUwSERQZnFIX2gzRENjMGYxQXV5eVdQNVpqamROcw?oc=5",
+    "aid": "bd0b789308",
+    "titel": "VfL Bochum vor Magdeburg-Kracher: Gute TV-Nachrichten und drei Wiedersehen",
+    "quelle": "WAZ",
+    "beschr": " VfL Bochum vor Magdeburg-Kracher: Gute TV-Nachrichten und drei Wiedersehen &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-17T12:03"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "9633f3e012",
+  "schluessel": "bochum|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "verletzung",
+  "klasse": "verletzung",
+  "titel": "FCM beim VfL Bochum: So steht's um Iyoha und die anderen Verletzten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEhlTzg2MnlScUlrUUc2YTVXYnFkNGtSeWNxaF9hQzRERU1Qa1g1eE9CZWNOdjhkbmdYNmZjTElyRG5lSjVLR2RkZ1lQNzZCWDkyY3FuSzRUb3dXS2RfMVN0aEJubV8wc181d3MxUXdMVmZVNS1BeG9LV1RuSTA3Q2ZQbUVYcmFiMXFYc1AxOWFpcUx3a01qd0ZlbFF6TURhd2lZ?oc=5",
+    "aid": "08212c065e",
+    "titel": "FCM beim VfL Bochum: So steht's um Iyoha und die anderen Verletzten",
+    "quelle": "Magdeburg Blau-Weiß",
+    "beschr": " FCM beim VfL Bochum: So steht's um Iyoha und die anderen Verletzten &nbsp;&nbsp; Magdeburg Blau-Weiß ",
+    "zeit": "2026-12-17T14:55"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "6b98538398",
+  "schluessel": "wolfsburg|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Bielefeld"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "„Es hat ihn richtig erwischt”: Beim VfL Wolfsburg droht gegen Bielefeld der nächste Offensiv-Ausfall",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSVY4aTBCX0RGUTItb1Mxd1RmdW0wUlV3UTdNWldTbjNXN3hVb1htTVVuWVotUmt6UFpHVXk5MFEtS1JpQzlvYkRMalRmVEVhLUp6VF9nS1NLQnQ4WWV6amNDcXpaVUhtR25rOEFpc3AwUFZGQVFGXzhNcDFEYnhYaTkyYUZqTmxaeDVsb09EaFNvTVRpbkpQM2JtUkFPMEhMakVPUm5wVmRyUC1pdkpVcmxoR2lwc00xUndrVXF2cmFja09Dci1KdEpKWjllWnVIY1ZMdV9KUWFyZDE2Mm5ia3RreUNjOFlFR2todmtPLVFKQ19OeVRiOWl2QlNQT2dG0gGcAkFVX3lxTE9rVUJETFUyb296SjdReTF5WnFwdm9kTy01NmFoNFB0cU91REpZT2JKcnV2ODdGOXg4ZlYtMGZpZWhzWjRBcTAxMnowLUE3V1YyYkZrVzVPM1ZRU1U4ZnZxZXFVOEIzTllkcnZuelpWdkZSOVcwVWhNSlpGblFKRkxERUtZZVRwc2RqUW1PSFRJRHIydzB6WVBMTi1oYlpTU2hoZjFMUURSbG9CSEJyaXgtTjgwNTlXVTYxMVN1aF8wMDRxTWpaU3k5RUQ4X2g1YnlSNGhzUE5fTi12bDRqX3lPcnl3MlZ4WXJlYU5IQnJnWnAzVEF2U3VJaDdNM2FhdjNjTkRLb2ZIR3ZiV3c1cVdJcUtob2x4SUV2MXZm?oc=5",
+    "aid": "6c66ee5b20",
+    "titel": "„Es hat ihn richtig erwischt”: Beim VfL Wolfsburg droht gegen Bielefeld der nächste Offensiv-Ausfall",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " „Es hat ihn richtig erwischt”: Beim VfL Wolfsburg droht gegen Bielefeld der nächste Offensiv-Ausfall &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-17T14:46"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [
+   {
+    "id": "f41a367e9c",
+    "titel": "Wolfsburg ohne Glatzel und Souza im Topspiel gegen Magdeburg",
+    "datum": "04.12.",
+    "stufe": "ausfall",
+    "summary": "Wolfsburgs Torjäger Robert Glatzel fällt für das Topspiel gegen Magdeburg aus, auch Vinicius Souza fehlt gesperrt. Ob Glatzel noch in diesem Jahr zurückkehrt, ist offen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "914d784aca",
+  "schluessel": "dresden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Dresden",
+  "klubs": [
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Vier Millionen, aber Bankdrücker – holt Dynamo Dresden diesen Stürmer?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZDkxX00tdngyNWNvNlEyUEF1SVo1QnpKMUoxeC1KeWwxdGU5Qk56akRzRjI0UGFhTlJkXzFIZlRlc2FnMTNrWUNNY1JKWWRCSHpaa3N0ZDRNSWxJRDZTQ1ZUQkRNdjBnZTk4V0dVMDQyOW5EVWlZRlVaMHhOT0FfVnQzWHJoTGVpdExxeWxMb28tcXBzNVJJUFFhbW00ZzF3SFdZa1FJT19ub3BSLXV1X2pqMmxCc2NzX3dJLUZTTTVkYVNRc2dGaEExbWNUMWvSAesBQVVfeXFMT0laa0l3anRjWEgtdVRJa1lYRTdrT2FqR2xSZHYteEtGTGZmV2hCVVFPYnRTMm8zaEFkNnZqRWtGZVYycmxHYm1FRHlLNU1DOEhEOTJXT0J2OWktbl9RNjZ0VTNXTTQyVEFpRXB4NmJxTld6cEJpWG1QSVFlbXRJVjBsOWREVm9MM0Q4bEFpQkJRZzlXck8wOFVpb2hITjRtZlIxT29xZEw3R25VXzljaW44clVXYUFYQ3ZGZWU2TTRuTmg3VHV4NjJTeVRzcXlBMm5Rclg4WkgzblhjR2NGVS03SnNVMHRCVzRYWQ?oc=5",
+    "aid": "19c4de7465",
+    "titel": "Vier Millionen, aber Bankdrücker – holt Dynamo Dresden diesen Stürmer?",
+    "quelle": "DNN - Dresdner Neueste Nachrichten",
+    "beschr": " Vier Millionen, aber Bankdrücker – holt Dynamo Dresden diesen Stürmer? &nbsp;&nbsp; DNN - Dresdner Neueste Nachrichten ",
+    "zeit": "2026-12-17T11:51"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [
+   {
+    "id": "5690cb3eb1",
+    "titel": "Dynamo Dresden klettert dank Heimstärke auf Rang acht",
+    "datum": "15.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden hat sich mit dem 3:0 gegen Energie Cottbus, dem vierten Heimsieg in Serie, auf Rang acht verbessert. Vor fünf Spieltagen war die SGD noch Tabellenletzter."
+   },
+   {
+    "id": "3e2a52381d",
+    "titel": "Dynamo Dresden rechnet im Derby gegen Cottbus mit Stille im K-Block",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "dd339543cb",
+  "schluessel": "hannover|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "verletzung",
+  "klasse": "verletzung",
+  "titel": "Hannover 96: Nach Trainingsunfall steht Diagnose bei Joschua Siewert fest",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYTJhNFU0Ui1hVnNvVDl1NFlxUnZ4aVRHd2pYb1h2RGVSRVR5dVBpQU4yRGVvakFSQmZjSWVHVFh4c3VnNkVCSGNSSU9PVk81bnBMQkMyTFkyRHFHZ0FVVjEzVVV1dnZFbXR0d3o1YjdMVVZuUDBMR0RNcG91azZ5OWlSV1lWNm4wZmJkMW9NaUFCUElZQXlOMmV6QUZOUHJZVWxYeVg4UWdCY2ZMd1A0Nm1zSzdyWVpCb3B1UTA4a0ZBY2tMaU1pLVhYQ0Q?oc=5",
+    "aid": "56de70f68f",
+    "titel": "Hannover 96: Nach Trainingsunfall steht Diagnose bei Joschua Siewert fest",
+    "quelle": "BILD",
+    "beschr": " Hannover 96: Nach Trainingsunfall steht Diagnose bei Joschua Siewert fest &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-17T15:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [
+   {
+    "id": "cf2b3d5818",
+    "titel": "Hannover: Pichler fehlt weiter, Rückkehr gegen Kaiserslautern möglich",
+    "datum": "03.12.",
+    "stufe": "ausfall",
+    "summary": "Hannovers Stürmer Benedikt Pichler fehlt wegen Wadeproblemen auch gegen Hertha. Trainer Sandro Wagner hält eine Rückkehr im Jahresabschluss gegen Kaiserslautern nur im Optimalfall für möglich."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "e9bc618dd9",
+  "schluessel": "kiel|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Telefonate unterm Weihnachtsbaum: Wie Kniat und Holstein Kiel Transfers planen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTJMVndpQTBJUTBJaHBFNWx5eERYT25wQUIzNzZkdllNSnoxaXB3YTNyU0FkYU5YNW50R1Jwa3NDT0ptbHlPaGJHdS0taG10OEx2Zm5yS0UtQVIzbmVWNjdLSmZFMlpNREk2WHZrQkdsbThFSXRTME5LSHRBbWR2UWRpUDVKZk1IN2VHbHc3TDBZOFBPcW1RUTdpUlZ2LU9YeksxWVdpQzhZNmxLTmxPM2JGSFRmeXhSSG9HeQ?oc=5",
+    "aid": "1292140446",
+    "titel": "Telefonate unterm Weihnachtsbaum: Wie Kniat und Holstein Kiel Transfers planen",
+    "quelle": "shz",
+    "beschr": " Telefonate unterm Weihnachtsbaum: Wie Kniat und Holstein Kiel Transfers planen &nbsp;&nbsp; shz ",
+    "zeit": "2026-12-17T12:30"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-17T15:01",
+  "archiv": [
+   {
+    "id": "4e574177e8",
+    "titel": "Holstein Kiel meldet 6,4 Millionen Euro Gewinn dank Transfers",
+    "datum": "10.12.",
+    "stufe": "geruecht",
+    "summary": "Holstein Kiel meldet für 2025/26 einen Gewinn von rund 6,4 Millionen Euro, vor allem dank Transfers. Der Umsatz sank nach dem Bundesliga-Abstieg auf 65,1 Millionen Euro."
    }
   ],
   "versuche": 1
