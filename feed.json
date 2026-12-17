@@ -1,5 +1,68 @@
 [
   {
+    "id": "8b57fc3a50",
+    "titel": "Kyereh verletzt sich im Training und fehlt Osnabrück in Nürnberg",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "17.12.2026 21:04",
+    "wappen_url": "logos/osnabrueck.png",
+    "vereine": [
+      "Nürnberg",
+      "Osnabrück"
+    ],
+    "anriss": "Osnabrücks Offensivspieler Daniel-Kofi Kyereh fällt für das letzte Spiel des Jahres beim 1. FC Nürnberg aus. Der 30-Jährige zog sich im Training eine Verletzung zu und tritt die Reise nach Franken nicht mit an. Laut kicker passierte die Verletzung im Training. Kyereh fehlt damit im",
+    "spielerstatus": [
+      {
+        "spieler": "Kyereh",
+        "klub": "Osnabrück",
+        "status": "faellt_aus",
+        "grund": "Trainingsverletzung"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Osnabrück",
+    "pfad": "artikel/kyereh-verletzt-sich-im-training-und-fehlt-osnabrueck-in-nuernberg-8b57fc3a50.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "6ad950f189",
+    "titel": "Wolfsburg bindet Torwart Jakub Zielinski bis 2030",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "17.12.2026 21:04",
+    "wappen_url": "logos/wolfsburg.png",
+    "vereine": [
+      "Wolfsburg"
+    ],
+    "anriss": "Der VfL Wolfsburg hat Torwart Jakub Zielinski langfristig gebunden. Der 18-Jährige unterschrieb einen Vertrag bis 2030, wie der Klub offiziell bekanntgab. Zielinski stand in der laufenden Saison schon achtmal für die Wölfe zwischen den Pfosten. Das gelang ihm in Abwesenheit von Stammkeeper Timon Wellenreuther (31).",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Wolfsburg",
+    "pfad": "artikel/wolfsburg-bindet-torwart-jakub-zielinski-bis-2030-6ad950f189.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Ist Zielinskis Vertrag bis 2030 ein guter Deal für Wolfsburg?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "757afbbbe3",
     "titel": "Wolfsburg plant Leihe von Jonas Adjetey im Winter",
     "kategorie": "transfer",

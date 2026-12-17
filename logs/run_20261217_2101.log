@@ -1,0 +1,271 @@
+2026-12-17 21:01:51,894 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-17 21:01:51,894 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-17 21:01:51,895 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-17 21:01:51,895 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-17 21:01:51,895 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-17 21:01:58,524 INFO 💶 Budget: dieser Lauf 0.078 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-17 21:01:58,540 INFO URL-Cache geladen: 20423 bekannte URLs (letzte 30 Tage)
+2026-12-17 21:01:58,540 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-17 21:01:58,540 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-17 21:01:58,750 INFO Feed: https://www.sport.de/rss/news/
+2026-12-17 21:01:59,147 INFO Feed: https://www.11freunde.de/feed
+2026-12-17 21:02:00,312 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:01,118 INFO S2 blacklist: FC St. Pauli gegen Hertha BSC live im TV und Stream: Hier se
+2026-12-17 21:02:01,119 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-17 21:02:01,120 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-17 21:02:01,120 INFO S3 keyword miss: Nach Werder-Aus: Horst Steffen winkt neuer Trainerjob
+2026-12-17 21:02:01,120 INFO S2 kein BL-Klub im Titel: Letzte Einlage folgt: Mäzen Dietmar Hopp gibt letzte Anteile
+2026-12-17 21:02:01,123 INFO S2 kein BL-Klub im Titel: Offiziell: 1. FC Köln holt Abwehrtalent aus Hamburg
+2026-12-17 21:02:01,123 INFO S2 kein BL-Klub im Titel: Nur 39 Bundesliga-Minuten – verlässt Kühn Gladbach schon wie
+2026-12-17 21:02:01,124 INFO S3 keyword miss: 3. Liga: RWE mit guten Erinnerungen an Fortuna, historische 
+2026-12-17 21:02:01,125 INFO S2 blacklist: Hannover 96 gegen 1. FC Kaiserslautern live im TV und Stream
+2026-12-17 21:02:01,125 INFO S2 blacklist: VfL Bochum gegen 1. FC Magdeburg live im TV und Stream: Hier
+2026-12-17 21:02:01,126 INFO S3 keyword miss: Droht Schalke der Abstieg? Matthäus fällt hartes Urteil
+2026-12-17 21:02:01,128 INFO S2 blacklist: Topspiel VfL Bochum - 1. FC Magdeburg im Live-Stream und TV:
+2026-12-17 21:02:01,129 INFO S3 keyword miss: Hopp zieht sich endgültig zurück: 70-Millionen-Abschied bei 
+2026-12-17 21:02:01,129 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:01,631 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:02,033 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:02,410 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:02,937 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:03,514 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:04,088 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:04,421 INFO S3 keyword miss: Tim Falck ist neuer Direktor für Finanzen & Recht beim FCK
+2026-12-17 21:02:04,422 INFO S2 kein BL-Klub im Titel: Viktoria Köln gegen Waldhof Mannheim: TV-Sender, Live-Stream
+2026-12-17 21:02:04,424 INFO S3 keyword miss: Darts-Beisterung und ein echtes Malle-Duell: Pepe Palme trif
+2026-12-17 21:02:04,424 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:04,762 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:05,119 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:05,531 INFO S3 keyword miss: Schalke will für den Abstiegskampf ans Sommerbudget - Grodow
+2026-12-17 21:02:05,532 INFO S2 blacklist: 16. Spieltag: VfL Wolfsburg - Arminia Bielefeld - Arminia Bi
+2026-12-17 21:02:05,534 INFO S3 keyword miss: Schalke hat Zweitliga-Sprinter auf dem Zettel – erneuter Vor
+2026-12-17 21:02:05,534 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:05,950 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:06,359 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:06,755 INFO S3 keyword miss: Land unter bei diesem Zweitligisten! Neuer Trainingsplatz st
+2026-12-17 21:02:06,757 INFO S3 keyword miss: Greifswalder FC verlängert mit Trainer bis 2030
+2026-12-17 21:02:06,758 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:07,150 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:07,536 INFO S2 blacklist: Hallenfußball auf Top-Niveau: Diese Frauen-Teams spielen um 
+2026-12-17 21:02:07,538 INFO S3 keyword miss: Drittes Derby zwischen Scorpions und Indians: Gewinnt wieder
+2026-12-17 21:02:07,539 INFO S3 keyword miss: Fußball - Entdecker Pagelsdorf lobt Barbarez: „Stolz auf ihn
+2026-12-17 21:02:07,541 INFO S2 blacklist: Die Meisterrunde der DFB-Nachwuchsliga: Diese fünf Gegner wa
+2026-12-17 21:02:07,542 INFO S3 keyword miss: In Rechtskurve gegen Baum – Autofahrerin aus Nienburg schwer
+2026-12-17 21:02:07,543 INFO S3 keyword miss: Das aktuelle Sportstudio
+2026-12-17 21:02:07,543 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:07,903 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:08,320 INFO S3 keyword miss: Hallenfußball Lübeck: Turniere und Termine zwischen Weihnach
+2026-12-17 21:02:08,320 INFO S2 kein BL-Klub im Titel: Bayer Leverkusen bestätigt Übergriffe der eigenen Fans gegen
+2026-12-17 21:02:08,322 INFO S3 keyword miss: Portugals I Liga mit Rekord-Zuschauerschnitt nach 14 Spielta
+2026-12-17 21:02:08,322 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:08,697 INFO S3 keyword miss: Vertrag liegt bereit: Neuer Job für Christian Eichner
+2026-12-17 21:02:08,699 INFO S3 keyword miss: Zweitliga-Spur ohne Happy End: Ex-FC-Coach Kwasniok vorerst 
+2026-12-17 21:02:08,707 INFO S3 keyword miss: Senft reagiert auf Entlassungs-Gerüchte
+2026-12-17 21:02:08,708 INFO S3 keyword miss: Trainer vor neuem Job: Im Sommer FC-Kandidat, jetzt zu Europ
+2026-12-17 21:02:08,709 INFO S3 keyword miss: (k+) Das immense Risiko mit Senft
+2026-12-17 21:02:08,710 INFO S3 keyword miss: Sturm Graz: Christian Eichner offenbar Favorit auf den Train
+2026-12-17 21:02:08,711 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:09,078 INFO S3 keyword miss: „Ich bleibe ein Greuther“: Helmut Lottes verlässt Ehrenrat
+2026-12-17 21:02:09,087 INFO S3 keyword miss: Schleierfahndung: Autos im Wert von 300.000 Euro gesichert
+2026-12-17 21:02:09,089 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:09,510 INFO S3 keyword miss: Das sind die Tops und Flops im Odenwälder Fußball
+2026-12-17 21:02:09,510 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:09,974 INFO S3 keyword miss: Der beste Philipp Hofmann, den der VfL je gesehen hat
+2026-12-17 21:02:09,975 INFO S2 blacklist: Regionalliga: Neun Tage Türkei und fünf Tests – so plant der
+2026-12-17 21:02:09,976 INFO S2 kein BL-Klub im Titel: Das Horrorjahr des Drittliga-Riesen – so steht es um RWE-Geg
+2026-12-17 21:02:09,977 INFO S3 keyword miss: Hallenstadtmeisterschaft der Reserveteams: Auf diese zehn Sp
+2026-12-17 21:02:09,978 INFO S2 blacklist: Von Scharfenstein bis heute: Neues Buch erzählt die Geschich
+2026-12-17 21:02:09,979 INFO S3 keyword miss: RevierSport Tippspiel
+2026-12-17 21:02:09,980 INFO S3 keyword miss: Andrzej Iwan | 1978/79 | Spielerprofil
+2026-12-17 21:02:09,980 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:10,355 INFO S2 blacklist: Schultz: ''Wird ein cooler Jahresabschluss''
+2026-12-17 21:02:10,357 INFO S3 keyword miss: Bremer Brücke: Stadiongesellschaft und VfL sprechen wieder m
+2026-12-17 21:02:10,359 INFO S3 keyword miss: Klose grübelt wegen Faye – Becker vor seinem Comeback
+2026-12-17 21:02:10,359 INFO S3 keyword miss: Bremer Brücke
+2026-12-17 21:02:10,360 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-17 21:02:10,721 INFO S3 keyword miss: Dante: Upamecano ist der beste Innenverteidiger der Welt | "
+2026-12-17 21:02:10,721 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-17 21:02:10,891 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-17 21:02:11,059 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-17 21:02:11,244 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-17 21:02:11,415 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-17 21:02:11,578 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-17 21:02:11,745 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-17 21:02:11,917 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-17 21:02:12,090 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-17 21:02:12,328 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-17 21:02:12,399 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-17 21:02:12,792 INFO Eingelesen: 65 Schlagzeilen nach den Gratis-Filtern
+2026-12-17 21:02:12,831 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: 2. Bundesliga: Verletzter nach Kieler Pyro-Vorfall aus Klinik entlasse
+2026-12-17 21:02:12,832 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Dynamo-Fans "brutal gefoult"? Minister Schuster muss im Landtag einste
+2026-12-17 21:02:12,833 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: „Wir haben geliefert“: Wie Sachsens Innenminister die Razzia gegen „Ul
+2026-12-17 21:02:12,833 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: „Es wäre sehr fahrlässig“: Dynamo vor dem Jahresabschluss gewarnt
+2026-12-17 21:02:12,833 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: State Legislature Debates Police Action Against Dynamo Ultras
+2026-12-17 21:02:12,833 INFO S5 Randthema: Freier Eintritt am 24. Dezember: Krippenspiel und Weihnachtssingen im 
+2026-12-17 21:02:12,834 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Konzert von Leo in the Lioncage in Kiel: Groovende Geburtstagsparty
+2026-12-17 21:02:12,834 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Marineverband der Nato startet von Kiel aus zu Einsatz auf der Ostsee
+2026-12-17 21:02:12,834 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: MT Melsungen gegen THW Kiel: 26:27
+2026-12-17 21:02:12,836 INFO S5 Randthema: Rot-Weiße Weihnachten: Geschenkideen für alle Kleeblätter
+2026-12-17 21:02:12,836 INFO S5: 53 neue Geschichten, 0 schon berichtet, 1 zu wartenden Geschichten ergänzt, 22 warten
+2026-12-17 21:03:42,799 INFO S6 aussortiert (prio_1): Fußball | 2. Bundesliga: 1. FC Magdeburg erwartet in Bochum heißen Tan
+2026-12-17 21:03:42,800 INFO S6 aussortiert (prio_0): 1. FC Nürnberg vs. Osnabrück heute live sehen: Wer zeigt / überträgt i
+2026-12-17 21:03:42,800 INFO S6 aussortiert (prio_1): Dynamo Dresden: Noch einmal punkten für den Vereinsrekord
+2026-12-17 21:03:42,800 INFO S6 aussortiert (prio_1): Energie Cottbus ist Brandenburgs Team des Jahres 2026 – vor den Kanute
+2026-12-17 21:03:42,800 INFO S6 aussortiert (prio_1): Den attraktivsten Fußball in der 2.Liga spielt Magdeburg!
+2026-12-17 21:03:42,800 INFO S6 aussortiert (prio_0): FCK-Doku über turbulente Jahre feiert Premiere in Kaiserslautern
+2026-12-17 21:03:42,800 INFO S6 aussortiert (prio_0): Adventssingen, FCK und große Bühne: Das ist am Wochenende in Kaisersla
+2026-12-17 21:03:42,800 INFO S6 aussortiert (prio_0): Hannover 96 - 1. FC Kaiserslautern Tipp & beste Quoten | 20.12.2026
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_1): FCM zum Jahresabschluss beim VfL Bochum gefordert
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_1): Re-LIVE: PK vor Bielefeld
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_1): Kurze Arminia-Auszeit für Kopf und Körper
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_1): Streit im Landtag: War Polizeieinsatz gegen Hardcore-Fans von Dynamo D
+2026-12-17 21:03:42,801 INFO S6 aussortiert (doppelt): Wie verhältnismäßig war der Polizei-Einsatz bei Dynamo Dresden?
+2026-12-17 21:03:42,801 INFO S6 aussortiert (doppelt): Viel Kritik im Sächsischen Landtag an Polizeieinsatz gegen Dynamo-Dres
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_1): Ultras Dynamo: Innenminister nennt weitere Vorwürfe nach Razzia in Dre
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_0): Cottbus-Holstein, Freitag: Holstein gewann 3 der letzten 5 Duelle
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_0): Female St. Pauli Stories #43: Anita
+2026-12-17 21:03:42,801 INFO S6 aussortiert (prio_1): Hertha zum Jahresabschluss bei St. Pauli zu Gast: Hertha zum Abschluss
+2026-12-17 21:03:42,802 INFO S6 aussortiert (prio_0): St. Pauli vs. Hertha Tipp, Prognose & Quoten 19.12.2026
+2026-12-17 21:03:42,802 INFO S6 aussortiert (prio_0): Hannover-Torwart schießt Tor in letzter Sekunde – das schaffte auch di
+2026-12-17 21:03:42,802 INFO S6 aussortiert (prio_0): Hannover: Entscheidung über marode Leinebrücke kommende Woche
+2026-12-17 21:03:42,802 INFO S6 aussortiert (prio_0): Hannover: Wie ist die Luftqualität am 17.12.2026? Feinstaub, Ozon und 
+2026-12-17 21:03:42,802 INFO S6 aussortiert (prio_0): Überraschende Länderstudie: Schleswig-Holstein investiert besonders vi
+2026-12-17 21:03:42,802 INFO S6 aussortiert (doppelt): Kwasniok sagt KSC ab und Senft wünscht sich „Klarheit“ auf dem Platz
+2026-12-17 21:03:42,802 INFO S6 aussortiert (prio_1): „Ein Warnsignal an die Vereinsführung“: Steven Weschenfelder ist der F
+2026-12-17 21:03:42,802 INFO S6 aussortiert (prio_1): Ex-KSC-Trainer Eichner bei österreichischem Vizemeister im Gespräch
+2026-12-17 21:03:42,802 INFO S6 aussortiert (doppelt): Vom KSC in die Europa League? Eichner spricht mit Sturm Graz
+2026-12-17 21:03:42,802 INFO S6 aussortiert (doppelt): Steffen neuer Top-Kandidat in Karlsruhe
+2026-12-17 21:03:42,802 INFO S6 aussortiert (doppelt): KSC Coach Remains Unfazed by Transfer Rumors
+2026-12-17 21:03:42,803 INFO S6 aussortiert (prio_0): Vom Millionen-Hype zum größten Verlierer: KSC-Profi Ben Farhat stürzt 
+2026-12-17 21:03:42,803 INFO S6 aussortiert (prio_0): SpVgg Greuther Fürth II - TSV Aubstadt, 0:0
+2026-12-17 21:03:42,803 INFO S6 aussortiert (prio_0): SpVgg Greuther Fürth gegen 1. FC Nürnberg im Datenvergleich | Achtelfi
+2026-12-17 21:03:42,803 INFO S6 aussortiert (doppelt): VfL Osnabrück: Ohne Kyereh nach Nürnberg – aber mit Lust auf einen gut
+2026-12-17 21:03:42,803 INFO S6 aussortiert (doppelt): VfL Osnabrück vor schwerer Nürnberg-Prüfung zum Jahresende
+2026-12-17 21:03:42,803 INFO S6 aussortiert (doppelt): Kyereh verletzt sich im Training und fehlt Osnabrück in Nürnberg
+2026-12-17 21:03:42,803 INFO S6 aussortiert (prio_0): Nürnberg-Osnabrück, Freitag: Nürnberg gewann 3 der letzten 5 Duelle
+2026-12-17 21:03:42,803 INFO S6 aussortiert (prio_0): Nürnberg vs. Osnabrück Tipp, Prognose & Quoten 18.12.2026
+2026-12-17 21:03:42,803 INFO S6 aussortiert (doppelt): Zielinski unterschreibt in Wolfsburg bis 2030
+2026-12-17 21:03:48,667 INFO S6.5 schon berichtet (KSC als Schlusslicht: Ultras-Einfluss und Dru): Trainerfrage beim KSC: Senft vor Dresden-Spiel unter großem 
+2026-12-17 21:03:49,177 ERROR lxml parsing failed: Document is empty
+2026-12-17 21:03:49,177 ERROR lxml parser bytestring Document is empty
+2026-12-17 21:03:49,177 ERROR lxml parsing failed: Document is empty
+2026-12-17 21:03:49,178 ERROR lxml parser bytestring Document is empty
+2026-12-17 21:03:49,178 ERROR empty HTML tree: None
+2026-12-17 21:03:49,178 WARNING discarding data: None
+2026-12-17 21:03:49,178 INFO S7 kein Volltext (trafilatura_returned_empty): Hertha muss erneut auf Nilsson verzichten - OP wegen Handbru
+2026-12-17 21:03:49,435 INFO S7 Ersatzquellen für "Hertha muss erneut auf Nilsson verzichten - OP weg": 0 passende Treffer
+2026-12-17 21:03:49,435 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hertha muss erneut auf Nilsson verzichten - OP wegen Handbru
+2026-12-17 21:03:49,860 INFO S7 kein Volltext (too_short_15_words): Hertha BSC: Entscheidung steht! Dieser Profi kommt im Sommer
+2026-12-17 21:03:50,156 INFO S7 Ersatzquellen für "Hertha BSC: Entscheidung steht! Dieser Profi kommt": 0 passende Treffer
+2026-12-17 21:03:50,156 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hertha BSC: Entscheidung steht! Dieser Profi kommt im Sommer
+2026-12-17 21:03:50,445 INFO S7 Ersatzquellen für "Trainingsverletzung: Osnabrück ohne Kyereh nach Nü": 1 passende Treffer
+2026-12-17 21:03:54,031 INFO S7 Ersatzquelle liefert Text (425 Wörter, 1 Quellen): Trainingsverletzung: Osnabrück ohne Kyereh nach Nürnberg
+2026-12-17 21:03:56,315 INFO S7 schreiben (Prio 3, 1 Quellen): Trainingsverletzung: Osnabrück ohne Kyereh nach Nürnberg
+2026-12-17 21:04:05,023 INFO   Kandidat: Kyereh verletzt sich im Training und fehlt Osnabrück in Nürn
+2026-12-17 21:04:07,129 INFO S7 schreiben (Prio 3, 1 Quellen): Hertha-Stürmer wieder verletzt: Nilsson muss operiert werden
+2026-12-17 21:04:14,700 INFO   Kandidat: Hertha ohne Nilsson: Stürmer muss an der Hand operiert werde
+2026-12-17 21:04:15,209 INFO S7 kein Volltext (too_short_15_words): Senft in Karlsruhe vor dem Aus: Möglicher Nachfolger sagt ab
+2026-12-17 21:04:15,523 INFO S7 Ersatzquellen für "Senft in Karlsruhe vor dem Aus: Möglicher Nachfolg": 0 passende Treffer
+2026-12-17 21:04:15,523 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Senft in Karlsruhe vor dem Aus: Möglicher Nachfolger sagt ab
+2026-12-17 21:04:16,135 ERROR lxml parsing failed: Document is empty
+2026-12-17 21:04:16,135 ERROR lxml parser bytestring Document is empty
+2026-12-17 21:04:16,136 ERROR lxml parsing failed: Document is empty
+2026-12-17 21:04:16,136 ERROR lxml parser bytestring Document is empty
+2026-12-17 21:04:16,136 ERROR empty HTML tree: None
+2026-12-17 21:04:16,136 WARNING discarding data: None
+2026-12-17 21:04:16,136 INFO S7 kein Volltext (trafilatura_returned_empty): Karlsruher SC: Steffen neuer Top-Kandidat für mögliche Senft
+2026-12-17 21:04:16,421 INFO S7 Ersatzquellen für "Karlsruher SC: Steffen neuer Top-Kandidat für mögl": 1 passende Treffer
+2026-12-17 21:04:16,922 ERROR lxml parsing failed: Document is empty
+2026-12-17 21:04:16,922 ERROR lxml parser bytestring Document is empty
+2026-12-17 21:04:16,923 ERROR lxml parsing failed: Document is empty
+2026-12-17 21:04:16,923 ERROR lxml parser bytestring Document is empty
+2026-12-17 21:04:16,923 ERROR empty HTML tree: None
+2026-12-17 21:04:16,923 WARNING discarding data: None
+2026-12-17 21:04:16,923 INFO S7 kein Volltext (trafilatura_returned_empty): Karlsruher SC: Steffen neuer Top-Kandidat für mögliche Senft
+2026-12-17 21:04:16,924 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Karlsruher SC: Steffen neuer Top-Kandidat für mögliche Senft
+2026-12-17 21:04:20,331 INFO S7 schreiben (Prio 3, 1 Quellen): Offiziell: VfL Wolfsburg verkündet ganz wichtigen Deal
+2026-12-17 21:04:26,463 INFO   Kandidat: Wolfsburg bindet Torwart Jakub Zielinski bis 2030
+2026-12-17 21:04:28,817 INFO S7 schreiben (Prio 3, 1 Quellen): Trainer-Karussell beim KSC: Kwasniok sagt ab – Labbadia sagt
+2026-12-17 21:04:37,538 INFO   Kandidat: KSC kassiert Absagen von Kwasniok und Labbadia, Steffen im F
+2026-12-17 21:04:37,816 INFO S7 Ersatzquellen für "Kwasniok wird nicht KSC-Trainer - Steffen neuer To": 0 passende Treffer
+2026-12-17 21:04:37,816 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Kwasniok wird nicht KSC-Trainer - Steffen neuer Top-Kandidat
+2026-12-17 21:04:38,069 INFO S7 Ersatzquellen für ""Wir trauen ihm sehr viel zu": Wolfsburg bindet Zi": 0 passende Treffer
+2026-12-17 21:04:38,069 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Wir trauen ihm sehr viel zu": Wolfsburg bindet Zielinski la
+2026-12-17 21:04:40,513 INFO S6.5 schon berichtet (Wolfsburg bindet Torwart Jakub Zielinski bis ): Jakub Zieliński verlängert beim VfL Wolfsburg bis 2030
+2026-12-17 21:04:41,552 INFO S7 kein Volltext (too_short_43_words): Energie Cottbus 2. Liga: Sorgen um Lucas Copado - FCE steht 
+2026-12-17 21:04:41,839 INFO S7 Ersatzquellen für "Energie Cottbus 2. Liga: Sorgen um Lucas Copado - ": 0 passende Treffer
+2026-12-17 21:04:41,839 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Energie Cottbus 2. Liga: Sorgen um Lucas Copado - FCE steht 
+2026-12-17 21:04:43,277 INFO S7 kein Volltext (likely_paywall): Dynamo-Dresden-Blog: Thomas Stamm zurück auf dem Platz und d
+2026-12-17 21:04:43,549 INFO S7 Ersatzquellen für "Dynamo-Dresden-Blog: Thomas Stamm zurück auf dem P": 0 passende Treffer
+2026-12-17 21:04:43,549 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Dynamo-Dresden-Blog: Thomas Stamm zurück auf dem Platz und d
+2026-12-17 21:04:44,266 INFO S7 kein Volltext (too_short_32_words): Hannover 96: Nach Trainingsunfall steht Diagnose bei Joschua
+2026-12-17 21:04:44,534 INFO S7 Ersatzquellen für "Hannover 96: Nach Trainingsunfall steht Diagnose b": 0 passende Treffer
+2026-12-17 21:04:44,534 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hannover 96: Nach Trainingsunfall steht Diagnose bei Joschua
+2026-12-17 21:04:45,450 INFO S7 kein Volltext (seite_zu_alt): FCM beim VfL Bochum: So steht's um Iyoha und die anderen Ver
+2026-12-17 21:04:45,689 INFO S7 Ersatzquellen für "FCM beim VfL Bochum: So steht's um Iyoha und die a": 0 passende Treffer
+2026-12-17 21:04:45,689 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): FCM beim VfL Bochum: So steht's um Iyoha und die anderen Ver
+2026-12-17 21:04:45,938 INFO S7 Ersatzquellen für "Faye bringt Klose ins Grübeln - Becker vor Comebac": 0 passende Treffer
+2026-12-17 21:04:45,938 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Faye bringt Klose ins Grübeln - Becker vor Comeback
+2026-12-17 21:04:46,695 INFO S7 kein Volltext (too_short_8_words): „Es hat ihn richtig erwischt”: Beim VfL Wolfsburg droht gege
+2026-12-17 21:04:46,937 INFO S7 Ersatzquellen für "„Es hat ihn richtig erwischt”: Beim VfL Wolfsburg ": 0 passende Treffer
+2026-12-17 21:04:46,937 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): „Es hat ihn richtig erwischt”: Beim VfL Wolfsburg droht gege
+2026-12-17 21:04:47,247 INFO S7 Ersatzquellen für "Wollitz hatte Tränen in den Augen: Beifus muss ern": 0 passende Treffer
+2026-12-17 21:04:47,248 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Wollitz hatte Tränen in den Augen: Beifus muss erneut operie
+2026-12-17 21:04:47,934 INFO S7 kein Volltext (too_short_32_words): VfL Bochum vor Magdeburg-Kracher: Gute TV-Nachrichten und dr
+2026-12-17 21:04:48,329 INFO S7 Ersatzquellen für "VfL Bochum vor Magdeburg-Kracher: Gute TV-Nachrich": 0 passende Treffer
+2026-12-17 21:04:48,329 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): VfL Bochum vor Magdeburg-Kracher: Gute TV-Nachrichten und dr
+2026-12-17 21:04:49,249 INFO S7 kein Volltext (too_short_8_words): Dynamo Dresden: Trainer Thomas Stamm meldet sich nach Krankh
+2026-12-17 21:04:49,505 INFO S7 Ersatzquellen für "Dynamo Dresden: Trainer Thomas Stamm meldet sich n": 0 passende Treffer
+2026-12-17 21:04:49,505 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Dynamo Dresden: Trainer Thomas Stamm meldet sich nach Krankh
+2026-12-17 21:04:52,328 INFO S6.5 schon berichtet (KSC kassiert Absagen von Kwasniok und Labbadi): KSC: Horst Steffen statt Lukas Kwasniok?
+2026-12-17 21:04:53,046 INFO S7 kein Volltext (too_short_39_words): VfL Wolfsburg: Für Fabian Reese geht es gegen Bielefeld nur 
+2026-12-17 21:04:53,361 INFO S7 Ersatzquellen für "VfL Wolfsburg: Für Fabian Reese geht es gegen Biel": 0 passende Treffer
+2026-12-17 21:04:53,361 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Wolfsburg: Für Fabian Reese geht es gegen Bielefeld nur 
+2026-12-17 21:04:57,503 INFO S6.5 schon berichtet (Straudi warnt Dynamo vor KSC: „Messer zwische): KSC vor dem Jahresfinale unter Druck: Senft fordert Mut und 
+2026-12-17 21:04:58,016 INFO S7 kein Volltext (too_short_75_words): 1. FC Magdeburg: Sonderlob für VfL-Torjäger, so will der FCM
+2026-12-17 21:04:58,312 INFO S7 Ersatzquellen für "1. FC Magdeburg: Sonderlob für VfL-Torjäger, so wi": 0 passende Treffer
+2026-12-17 21:04:58,312 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 1. FC Magdeburg: Sonderlob für VfL-Torjäger, so will der FCM
+2026-12-17 21:04:58,832 INFO S7 kein Volltext (too_short_8_words): HSV-Profi Kofi Amoako zu Dynamo Dresden? Eine Rückkehr ist i
+2026-12-17 21:04:59,062 INFO S7 Ersatzquellen für "HSV-Profi Kofi Amoako zu Dynamo Dresden? Eine Rück": 0 passende Treffer
+2026-12-17 21:04:59,062 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): HSV-Profi Kofi Amoako zu Dynamo Dresden? Eine Rückkehr ist i
+2026-12-17 21:05:00,045 INFO S7 kein Volltext (too_short_45_words): Transfers bei Dynamo Dresden: Winterabgang? Bei einem Neuzug
+2026-12-17 21:05:00,294 INFO S7 Ersatzquellen für "Transfers bei Dynamo Dresden: Winterabgang? Bei ei": 0 passende Treffer
+2026-12-17 21:05:00,295 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Transfers bei Dynamo Dresden: Winterabgang? Bei einem Neuzug
+2026-12-17 21:05:01,240 INFO S7 kein Volltext (too_short_8_words): Dynamo Dresden beim KSC: „Mit Sicherheit mit das schwierigst
+2026-12-17 21:05:01,485 INFO S7 Ersatzquellen für "Dynamo Dresden beim KSC: „Mit Sicherheit mit das s": 0 passende Treffer
+2026-12-17 21:05:01,485 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Dynamo Dresden beim KSC: „Mit Sicherheit mit das schwierigst
+2026-12-17 21:05:03,812 INFO S6.5 schon berichtet (Kaiserslautern in Hannover: Mehrere Fragezeic): Hannover 96: Vier-Augen-Gespräch zwischen Topstar Hartel und
+2026-12-17 21:05:04,257 INFO S7 kein Volltext (too_short_8_words): Vor Duell mit Bielefeld: VfL-Wolfsburg-Coach Strobl spricht 
+2026-12-17 21:05:04,498 INFO S7 Ersatzquellen für "Vor Duell mit Bielefeld: VfL-Wolfsburg-Coach Strob": 0 passende Treffer
+2026-12-17 21:05:04,498 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Vor Duell mit Bielefeld: VfL-Wolfsburg-Coach Strobl spricht 
+2026-12-17 21:05:07,432 INFO S7 kein Volltext (too_short_61_words): FC St. Pauli empfängt Spitzenreiter Hertha BSC
+2026-12-17 21:05:07,763 INFO S7 Ersatzquellen für "FC St. Pauli empfängt Spitzenreiter Hertha BSC": 0 passende Treffer
+2026-12-17 21:05:07,764 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): FC St. Pauli empfängt Spitzenreiter Hertha BSC
+2026-12-17 21:05:11,523 INFO S6.5 schon berichtet (Straudi warnt Dynamo vor KSC: „Messer zwische): Trainergerüchte und Fan-Boykott überschatten KSC-Spiel gegen
+2026-12-17 21:05:12,099 INFO S7 kein Volltext (too_short_51_words): Dynamo Dresden 2. Liga: Der Transferwinter bei der SGD - was
+2026-12-17 21:05:12,358 INFO S7 Ersatzquellen für "Dynamo Dresden 2. Liga: Der Transferwinter bei der": 0 passende Treffer
+2026-12-17 21:05:12,358 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Dynamo Dresden 2. Liga: Der Transferwinter bei der SGD - was
+2026-12-17 21:05:13,696 INFO S7 kein Volltext (too_short_16_words): SGD-Coach Thomas Stamm: "KSC immer auf Augenhöhe"
+2026-12-17 21:05:13,943 INFO S7 Ersatzquellen für "SGD-Coach Thomas Stamm: "KSC immer auf Augenhöhe"": 0 passende Treffer
+2026-12-17 21:05:13,943 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SGD-Coach Thomas Stamm: "KSC immer auf Augenhöhe"
+2026-12-17 21:05:15,012 INFO S7 kein Volltext (too_short_49_words): Energie Cottbus 2. Liga: Hertha BSC holt Lukas Michelbrink o
+2026-12-17 21:05:15,292 INFO S7 Ersatzquellen für "Energie Cottbus 2. Liga: Hertha BSC holt Lukas Mic": 0 passende Treffer
+2026-12-17 21:05:15,293 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Energie Cottbus 2. Liga: Hertha BSC holt Lukas Michelbrink o
+2026-12-17 21:05:16,136 INFO S7 kein Volltext (too_short_36_words): Telefonate unterm Weihnachtsbaum: Wie Kniat und Holstein Kie
+2026-12-17 21:05:16,375 INFO S7 Ersatzquellen für "Telefonate unterm Weihnachtsbaum: Wie Kniat und Ho": 0 passende Treffer
+2026-12-17 21:05:16,375 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Telefonate unterm Weihnachtsbaum: Wie Kniat und Holstein Kie
+2026-12-17 21:05:16,897 INFO S7 kein Volltext (too_short_8_words): Vier Millionen, aber Bankdrücker – holt Dynamo Dresden diese
+2026-12-17 21:05:17,211 INFO S7 Ersatzquellen für "Vier Millionen, aber Bankdrücker – holt Dynamo Dre": 0 passende Treffer
+2026-12-17 21:05:17,212 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Vier Millionen, aber Bankdrücker – holt Dynamo Dresden diese
+2026-12-17 21:05:17,215 INFO FinalCheck SKIP: hertha/{'gustaf nilsson', 'stefan leitl'} stage=ausfall bereits in Archiv
+2026-12-17 21:05:17,216 INFO FinalCheck SKIP: karlsruhe/{'horst steffen', 'bruno labbadia', 'lukas kwasniok'} stage=trainer_kandidat bereits in Archiv
+2026-12-17 21:05:17,216 INFO S9.5 FinalCheck: 2/4 durch
+2026-12-17 21:05:17,847 INFO Veröffentlicht: Kyereh verletzt sich im Training und fehlt Osnabrück in Nürn
+2026-12-17 21:05:17,893 INFO Veröffentlicht: Wolfsburg bindet Torwart Jakub Zielinski bis 2030
+2026-12-17 21:05:17,900 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-17 21:05:17,909 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.078 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 13× 0.000 $, schreiben (abo) 4× 0.000 $
+2026-12-17 21:05:17,909 INFO 🎫 Abo-Verbrauch: 51,106 Tokens rein (davon Cache gelesen 4,182), 17,392 raus, API-Gegenwert 0.29 $ | konferenz 1×: 5,234/12,116, dublette 13×: 16,916/503, schreiben 4×: 28,956/4,773
+2026-12-17 21:05:17,919 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-17 21:05:17,919 INFO URL-Cache gespeichert: 20541 URLs
+2026-12-17 21:05:17,920 INFO === Fertig. 2 neue Artikel. feed.json: 441 ===
+2026-12-17 21:05:17,920 INFO Stats: {"ts": "20261217_2101", "ingested": 117, "s2_pre_filter": 18, "s3_relevance": 33, "s4_dedup_early": 0, "gesammelt": 65, "geschichten_neu": 53, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 1, "s6_aussortiert": 38, "s7_geschrieben": 4, "s7_verworfen": 6, "s5_fulltext_fail": 27, "s8_qa_rejected": 2, "published": 2, "s5_ohne_bezug": 8, "s5_randthema": 2, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0777, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 13, "usd": 0.0}, "schreiben (abo)": {"anzahl": 4, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 5224, "cache_lesen": 0, "aus": 12116, "api_wert_usd": 0.071}, "dublette": {"aufrufe": 13, "ein": 26, "cache_schreiben": 16890, "cache_lesen": 0, "aus": 503, "api_wert_usd": 0.0726}, "schreiben": {"aufrufe": 4, "ein": 8, "cache_schreiben": 24766, "cache_lesen": 4182, "aus": 4773, "api_wert_usd": 0.1473}}}}
