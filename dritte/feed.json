@@ -1,5 +1,83 @@
 [
   {
+    "id": "0e000c246b",
+    "titel": "Regensburg bangt vor Fortuna Köln um Abwehrmann Lukas Mühl",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "17.12.2026 15:50",
+    "wappen_url": "logos/regensburg.png",
+    "vereine": [
+      "Fortuna Köln",
+      "Regensburg"
+    ],
+    "anriss": "Der SSV Jahn Regensburg bangt vor dem Heimspiel gegen Fortuna Köln um den Einsatz von Abwehrspieler Lukas Mühl. Der Defensivmann musste am Mittwoch das Training abbrechen. Es ist das letzte Spiel des Fußballjahres. „Lukas Mühl musste gestern das Training abbrechen. Er hat Rückenprobleme. Ich hoffe,",
+    "spielerstatus": [
+      {
+        "spieler": "Mühl",
+        "klub": "Regensburg",
+        "status": "fraglich",
+        "grund": "Rückenprobleme, Trainingsabbruch"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Regensburg",
+    "pfad": "artikel/regensburg-bangt-vor-fortuna-koeln-um-abwehrmann-lukas-muehl-0e000c246b.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "0ffad2245e",
+    "titel": "Saarbrücken plant Winterzugang und peilt den Aufstieg an",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "17.12.2026 15:50",
+    "wappen_url": "logos/saarbruecken.png",
+    "vereine": [
+      "Saarbrücken"
+    ],
+    "anriss": "Der 1. FC Saarbrücken will im Winter noch einen weiteren Neuzugang verpflichten. Das deutete Sportvorstand Markus Thiele an, Details wollte er aber noch nicht nennen. Zuvor hatte der Klub bereits Noel Atom unter Vertrag genommen. Wie berichtet, hatte Saarbrücken Anfang Dezember den vereinslosen Innenverteidiger verpflichtet.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Saarbrücken",
+    "pfad": "artikel/saarbruecken-plant-winterzugang-und-peilt-den-aufstieg-an-0ffad2245e.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "18be8cdace",
+    "titel": "Stuttgart II will Negativtrend gegen Saarbrücken stoppen",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "17.12.2026 15:50",
+    "wappen_url": "logos/stuttgart2.png",
+    "vereine": [
+      "Saarbrücken",
+      "Stuttgart II"
+    ],
+    "anriss": "Die Reserve des VfB Stuttgart will im Heimspiel gegen den 1. FC Saarbrücken nach drei Spielen ohne Sieg den Abwärtstrend in der 3. Liga stoppen. Zuletzt kassierte Stuttgart II beim SV Wehen Wiesbaden die siebte Saisonniederlage. Besonders zu Hause läuft es für die Stuttgarter durchwachsen.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Stuttgart II",
+    "pfad": "artikel/stuttgart-ii-will-negativtrend-gegen-saarbruecken-stoppen-18be8cdace.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "a3ca18ff9e",
     "titel": "MSV Duisburg plant Winter-Zugänge: Hirsch bestätigt erste Gespräche",
     "kategorie": "transfer",
