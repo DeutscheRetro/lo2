@@ -1,5 +1,75 @@
 [
   {
+    "id": "ea1a0993d3",
+    "titel": "Magdeburg bangt vor Topspiel in Bochum um Iyoha",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "18.12.2026 06:03",
+    "wappen_url": "logos/magdeburg.png",
+    "vereine": [
+      "Bochum",
+      "Magdeburg",
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Magdeburg muss im Topspiel am Samstagabend beim VfL Bochum möglicherweise auf Torjäger Emmanuel Iyoha verzichten. Der Rechtsaußen klagte nach Oberschenkelproblemen und wurde beim 1:1 gegen Nürnberg vorzeitig ausgewechselt. Es ist das letzte Spiel des Jahres in der 2. Liga. FCM-Trainer Petrik Sander",
+    "spielerstatus": [
+      {
+        "spieler": "Iyoha",
+        "klub": "Magdeburg",
+        "status": "fraglich",
+        "grund": "Oberschenkelprobleme"
+      },
+      {
+        "spieler": "Simic",
+        "klub": "Magdeburg",
+        "status": "fraglich",
+        "grund": "Erkältung"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Magdeburg",
+    "pfad": "artikel/magdeburg-bangt-vor-topspiel-in-bochum-um-iyoha-ea1a0993d3.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "31c2782cff",
+    "titel": "Nürnberg will Duisburgs Jan-Simon Symalla ablösefrei verpflichten",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "18.12.2026 06:03",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Nürnberg"
+    ],
+    "anriss": "Der 1. FC Nürnberg beschäftigt sich laut Bild intensiv mit einer Verpflichtung von Jan-Simon Symalla vom Drittligisten MSV Duisburg. Der 21-jährige Rechtsaußen ist bei den Zebras noch bis zum 30. Juni 2027 gebunden und wäre im Sommer ablösefrei zu haben. FCN-Sportvorstand Dieter Frey wollte den",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-will-duisburgs-jan-simon-symalla-abloesefrei-verpflichten-31c2782cff.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Symalla ein guter Deal für Nürnberg?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "8b57fc3a50",
     "titel": "Kyereh verletzt sich im Training und fehlt Osnabrück in Nürnberg",
     "kategorie": "verletzung",
