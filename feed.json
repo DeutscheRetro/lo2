@@ -1,5 +1,34 @@
 [
   {
+    "id": "14f895b8b0",
+    "titel": "Hertha: England-Scouts beobachten Eitschberger bei St. Pauli",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "18.12.2026 12:04",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha",
+      "St. Pauli"
+    ],
+    "anriss": "Herthas Rechtsverteidiger Julian Eitschberger weckt Interesse aus England. Laut „Bild“ haben Klubs aus Deutschland und England den 22-Jährigen auf der Liste. Am Samstag sollen beim Auswärtsspiel des Tabellenführers beim FC St. Pauli Scouts aus England im Stadion sein. Vor allem Championship-Klub Queens Park Rangers soll",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-england-scouts-beobachten-eitschberger-bei-st-pauli-14f895b8b0.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre ein Eitschberger-Wechsel zu den QPR ein guter Deal für Hertha?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "ea1a0993d3",
     "titel": "Magdeburg bangt vor Topspiel in Bochum um Iyoha",
     "kategorie": "verletzung",
@@ -13,7 +42,7 @@
       "Magdeburg",
       "Nürnberg"
     ],
-    "anriss": "Der 1. FC Magdeburg muss im Topspiel am Samstagabend beim VfL Bochum möglicherweise auf Torjäger Emmanuel Iyoha verzichten. Der Rechtsaußen klagte nach Oberschenkelproblemen und wurde beim 1:1 gegen Nürnberg vorzeitig ausgewechselt. Es ist das letzte Spiel des Jahres in der 2. Liga. FCM-Trainer Petrik Sander",
+    "anriss": "Der 1. FC Magdeburg muss im Topspiel am Samstagabend beim VfL Bochum möglicherweise auf Torjäger Emmanuel Iyoha verzichten. Der Rechtsaußen mit acht Saisontoren klagte über Oberschenkelprobleme. Beim 1:1 gegen Nürnberg wurde er vorzeitig ausgewechselt. Es ist das letzte Spiel des Jahres in der 2. Liga.",
     "spielerstatus": [
       {
         "spieler": "Iyoha",
@@ -43,7 +72,7 @@
   },
   {
     "id": "31c2782cff",
-    "titel": "Nürnberg will Duisburgs Jan-Simon Symalla ablösefrei verpflichten",
+    "titel": "Bericht: Nürnberg will Duisburgs Jan-Simon Symalla ablösefrei holen",
     "kategorie": "transfer",
     "badge": "Transfer",
     "badge_bg": "#e8c000",
@@ -82,7 +111,7 @@
       "Nürnberg",
       "Osnabrück"
     ],
-    "anriss": "Osnabrücks Offensivspieler Daniel-Kofi Kyereh fällt für das letzte Spiel des Jahres beim 1. FC Nürnberg aus. Der 30-Jährige zog sich im Training eine Verletzung zu und tritt die Reise nach Franken nicht mit an. Laut kicker passierte die Verletzung im Training. Kyereh fehlt damit im",
+    "anriss": "Der VfL Osnabrück muss im letzten Spiel des Jahres beim 1. FC Nürnberg auf Daniel-Kofi Kyereh verzichten. Er hat sich im Training verletzt und tritt die Reise nach Franken nicht an. Laut kicker passierte die Verletzung im Training. Kyereh fehlt damit im Kader, der zum",
     "spielerstatus": [
       {
         "spieler": "Kyereh",
@@ -116,7 +145,7 @@
     "vereine": [
       "Wolfsburg"
     ],
-    "anriss": "Der VfL Wolfsburg hat Torwart Jakub Zielinski langfristig gebunden. Der 18-Jährige unterschrieb einen Vertrag bis 2030, wie der Klub offiziell bekanntgab. Zielinski stand in der laufenden Saison schon achtmal für die Wölfe zwischen den Pfosten. Das gelang ihm in Abwesenheit von Stammkeeper Timon Wellenreuther (31).",
+    "anriss": "Der VfL Wolfsburg hat Torwart Jakub Zielinski langfristig gebunden. Der 18-Jährige unterschrieb einen Vertrag bis 2030, wie der Klub bekanntgab. In der laufenden Saison stand Zielinski schon achtmal für die Wölfe zwischen den Pfosten. Er vertrat dabei Stammkeeper Timon Wellenreuther (31), der fehlte. Damit hat",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Wolfsburg",
