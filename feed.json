@@ -1,5 +1,61 @@
 [
   {
+    "id": "4253f306ad",
+    "titel": "Heidenheim zeigt starkes Interesse an Altachs Filip Milojevic",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "18.12.2026 18:04",
+    "wappen_url": "logos/heidenheim.png",
+    "vereine": [
+      "Heidenheim"
+    ],
+    "anriss": "Der 1. FC Heidenheim bemüht sich im Winter offenbar um Verstärkung für die Innenverteidigung. Wie „Sky“ berichtet, hat der Zweitligist starkes Interesse an Filip Milojevic vom SCR Altach. Der 21-jährige Innenverteidiger war demnach bereits für Gespräche vor Ort. Milojevic spielte von 2022 bis 2024 für",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Heidenheim",
+    "pfad": "artikel/heidenheim-zeigt-starkes-interesse-an-altachs-filip-milojevic-4253f306ad.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Milojevic ein guter Deal für Heidenheim?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "114cf6f7fe",
+    "titel": "Cottbus verzichtet gegen Kiel auf Topscorer Tolcay Cigerci",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "18.12.2026 18:03",
+    "wappen_url": "logos/cottbus.png",
+    "vereine": [
+      "Cottbus"
+    ],
+    "anriss": "Energie Cottbus verzichtet im Spiel gegen Holstein Kiel am Freitag (18.30 Uhr) auf Tolcay Cigerci. Nach TAG24-Recherchen fehlt der Topscorer des Zweitliga-Aufsteigers mindestens im letzten Spiel des Jahres. Der Verein wollte die Personalie auf Anfrage nicht kommentieren. Cigerci (31) kommt in dieser Saison auf fünf",
+    "spielerstatus": [
+      {
+        "spieler": "Cigerci",
+        "klub": "Cottbus",
+        "status": "faellt_aus",
+        "grund": "Verein verzichtet auf ihn gegen Kiel"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Cottbus",
+    "pfad": "artikel/cottbus-verzichtet-gegen-kiel-auf-topscorer-tolcay-cigerci-114cf6f7fe.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "9f7f28d77e",
     "titel": "Rapp über Emotionen: „Wer viel schreit, der geht“",
     "kategorie": "interview",
@@ -63,7 +119,7 @@
       "Magdeburg",
       "Wolfsburg"
     ],
-    "anriss": "Baris Atik ist beim Zweitliga-Zweiten 1. FC Magdeburg in der Form seines Lebens. Beim 3:0 in Wolfsburg vor zwei Wochen traf der Offensivmann mit links und legte ein Tor vor. Der kicker bewertete ihn mit der Note 1,5. Die Sportschau schrieb „Atik überragt“. Atik zeigte",
+    "anriss": "Baris Atik vom Zweitliga-Zweiten 1. FC Magdeburg gilt derzeit als wohl bester Einzelkönner der 2. Liga. Beim 3:0 im Spitzenspiel in Wolfsburg vor zwei Wochen traf der Offensivmann mit links und bereitete ein Tor vor. Der kicker gab ihm die Note 1,5. Die ARD-Sportschau schrieb:",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Magdeburg",
@@ -85,7 +141,7 @@
       "Braunschweig",
       "Heidenheim"
     ],
-    "anriss": "Braunschweigs Trainer Lars Kornetka hat den überraschenden Abschied von Sportchef Benjamin Kessel bedauert. Vor dem letzten Spiel des Jahres am Sonntag (13.30 Uhr) beim 1. FC Heidenheim sprach der 48-Jährige von einem „hochemotionalen Prozess, der mit jedem Einzelnen etwas macht“. Kessel habe sich am vergangenen",
+    "anriss": "Braunschweigs Trainer Lars Kornetka bedauert den überraschenden Abschied von Sportchef Benjamin Kessel. Vor dem letzten Spiel des Jahres am Sonntag (13.30 Uhr) beim 1. FC Heidenheim sprach der 48-Jährige von einem „hochemotionalen Prozess, der mit jedem Einzelnen etwas macht“. Kessel habe sich am vergangenen Dienstag",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Braunschweig",
