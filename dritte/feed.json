@@ -1,5 +1,91 @@
 [
   {
+    "id": "1035e98a15",
+    "titel": "Aachen verhandelt mit Selimbegovic über Vertragsverlängerung",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "19.12.2026 23:45",
+    "wappen_url": "logos/aachen.png",
+    "vereine": [
+      "Aachen"
+    ],
+    "anriss": "Alemannia Aachen will den Vertrag mit Trainer Mersad Selimbegovic verlängern. Sport-Geschäftsführer Rachid Azzouzi bestätigte in der „Aachener Zeitung“, dass beide Seiten bereits verhandeln. Der aktuelle Vertrag läuft bis zum 30. Juni 2027. „Wir sind bereits in Gesprächen und werden diese fortsetzen“, sagte Azzouzi. Er hoffe",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Aachen",
+    "pfad": "artikel/aachen-verhandelt-mit-selimbegovic-ueber-vertragsverlaengerung-1035e98a15.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Ist eine Verlängerung mit Selimbegovic ein guter Deal für Aachen?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "1f9c0d997c",
+    "titel": "Fields trifft in der 92. Minute: Hoffenheim II schlägt Wiesbaden 1:0",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "19.12.2026 23:44",
+    "wappen_url": "logos/hoffenheim2.png",
+    "vereine": [
+      "Hoffenheim II",
+      "Wiesbaden"
+    ],
+    "anriss": "Die Reserve der TSG 1899 Hoffenheim hat den SV Wehen Wiesbaden am 18. Spieltag der 3. Liga mit 1:0 bezwungen. Den Siegtreffer erzielte Jykese Fields in der Nachspielzeit (92.). Die erste Halbzeit blieb ohne Tore. In der 59. Minute wechselte Wiesbaden doppelt: Tarik Gözüsirin und",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hoffenheim II",
+    "pfad": "artikel/fields-trifft-in-der-92-minute-hoffenheim-ii-schlaegt-wiesbaden-1-0-1f9c0d997c.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "7c0653ca6e",
+    "titel": "Waldhof Mannheim: Tolgay Arslan soll Sportgeschäftsführer werden",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "19.12.2026 23:44",
+    "wappen_url": "logos/mannheim.png",
+    "vereine": [
+      "Mannheim"
+    ],
+    "anriss": "Der SV Waldhof Mannheim steht offenbar vor einer weiteren Personalentscheidung in der sportlichen Führung. Wie Sky Sport am Samstag berichtet, soll Tolgay Arslan neuer Sportgeschäftsführer des Drittligisten werden. Eine offizielle Bestätigung des Vereins steht noch aus. Demnach ist für den gebürtigen Paderborner ein Vertrag über",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Mannheim",
+    "pfad": "artikel/waldhof-mannheim-tolgay-arslan-soll-sportgeschaeftsfuehrer-werden-7c0653ca6e.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Tolgay Arslan ein guter Deal für Waldhof Mannheim?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "bbf33250df",
     "titel": "Regensburg verliert Kellerduell 1:3 gegen Fortuna Köln",
     "kategorie": "news",
@@ -12,7 +98,7 @@
       "Fortuna Köln",
       "Regensburg"
     ],
-    "anriss": "Jahn Regensburg hat das Kellerduell gegen Fortuna Köln mit 1:3 (1:1) verloren. Die Gäste gingen schon in der zweiten Minute in Führung und entschieden die Partie vor der Winterpause für sich. Für Köln trafen Jannik Mause, Robin Afamefuna und Adrian Stanilewicz, für den Jahn traf",
+    "anriss": "Jahn Regensburg hat das Kellerduell gegen Fortuna Köln mit 1:3 (1:1) verloren. Für die Gäste war der Sieg vor der Winterpause ein Befreiungsschlag im Kampf um den Klassenerhalt. Für Köln trafen Jannik Mause, Robin Afamefuna und Adrian Stanilewicz, für den Jahn traf Sascha Hingerl (45.).",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Regensburg",
@@ -42,7 +128,7 @@
       "Aachen",
       "Duisburg"
     ],
-    "anriss": "Der MSV Duisburg und Alemannia Aachen haben sich zum Jahresabschluss der 3. Liga 3:3 (2:1) getrennt. Vor 25.796 Zuschauern in der MSV-Arena sahen die Fans ein Offensivspektakel. Aachen holte dreimal einen Rückstand auf. Die Tore für Duisburg erzielten Ben Schlicke (17.) und zweimal Dominik Kother",
+    "anriss": "Der MSV Duisburg und Alemannia Aachen haben sich zum Jahresabschluss der 3. Liga 3:3 (2:1) getrennt. Die 25.796 Zuschauer in der MSV-Arena sahen ein Offensivspektakel. Aachen holte dreimal einen Rückstand auf. Die Tore für Duisburg erzielten Ben Schlicke (17.) und zweimal Dominik Kother (31., 51.).",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Duisburg",
