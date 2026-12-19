@@ -1,558 +1,5 @@
 [
  {
-  "id": "90e0d529f1",
-  "schluessel": "hamburger|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hamburger",
-  "klubs": [
-   "Hamburger"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bornemanns Devise für 2027",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/bornemanns-devise-fuer-2027-1281774/artikel#omrss",
-    "aid": "44aa926692",
-    "titel": "Bornemanns Devise für 2027",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Der Sportchef der Hamburger ist mit der Entwicklung der Elf von Marcel Rapp zufrieden - nicht aber mit der Ausbeute. Nach der Winterpause fordert er deswegen vor allem auswärts eine konsequentere Spielweise.",
-    "zeit": "2026-12-18T14:01"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "afec7dcd92",
-  "schluessel": "hannover|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover"
-  ],
-  "stufe": "geruecht",
-  "klasse": "transfer",
-  "titel": "2. Bundesliga: Transfer-Gipfel bei Hannover 96",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbDR6NUpFbGhwUzRTT1dvTDBuUy1FVmxnQVRIb2NybTF1RkVwVklMSXZzeW1jR21ZN0UxRkdnRHdQbWUzTVVsbWRnUnBJejJtNl85ZkprWERSSmRoRnJwYjFJZkx2dUVfYmFZZ2lvVW5mam1HUDMzcG9LNHdsTVAzMFhJOWNwdmY0NmY1am5TMVBnaG9DdHltRjhlVDYwWEE3TUZxUzhLVQ?oc=5",
-    "aid": "b0a54197b7",
-    "titel": "2. Bundesliga: Transfer-Gipfel bei Hannover 96",
-    "quelle": "BILD",
-    "beschr": " 2. Bundesliga: Transfer-Gipfel bei Hannover 96 &nbsp;&nbsp; BILD ",
-    "zeit": "2026-12-18T15:00"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "u",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "ee0ed551e4",
-    "titel": "Hannover 96 lässt Stürmer Pichler im Winter ziehen",
-    "datum": "15.12.",
-    "stufe": "geruecht",
-    "summary": "Hannover 96 will Stürmer Benedikt Pichler im Winter abgeben, wie die Bild berichtet. Der verletzungsanfällige Österreicher könnte gegen Kaiserslautern sein Abschiedsspiel bekommen."
-   },
-   {
-    "id": "3cbe9f2c8d",
-    "titel": "Hannover 96: Loretz nur Nummer zwei, Winterabgang denkbar",
-    "datum": "09.12.",
-    "stufe": "geruecht",
-    "summary": "Hannovers Torhüter Pascal Loretz ist trotz Vertrags bis 2030 nur die Nummer zwei hinter Leo Weinkauf. Ein Abschied im Winter gilt als nicht ausgeschlossen."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "02134f7777",
-  "schluessel": "bochum|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "VfL Bochum: VfL heiß auf den vierten Streich – doch ein Youngster fehlt!",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUswUFl0ZURBbkRGUmJraFJ4OHNfcC1wX2QwdGNiOXBPVVRzZU01aGxTSVNpaHpnOWdYWG1pYVc0dVpjckJJZDNnM1k1djdDV3VzYmdQYkpKQUM4bmZzTDVVd0VzRGJJYVhzZTEwekxkWXYzRmpUaVozekk0UTZTVm1pSkFJU3A2eXdGcU1XOERjX3JzZzNkM0RDTnpROTE4MWV1NFhyVVdXZkxuek1lR2ViWUduVmlMdTNDWg?oc=5",
-    "aid": "9f756d926c",
-    "titel": "VfL Bochum: VfL heiß auf den vierten Streich – doch ein Youngster fehlt!",
-    "quelle": "RevierSport online",
-    "beschr": " VfL Bochum: VfL heiß auf den vierten Streich – doch ein Youngster fehlt! &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-12-18T13:37"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "ea1a0993d3",
-    "titel": "Magdeburg bangt vor Topspiel in Bochum um Iyoha",
-    "datum": "18.12.",
-    "stufe": "fraglich",
-    "summary": "Magdeburgs Torjäger Emmanuel Iyoha ist wegen Oberschenkelproblemen für das Topspiel in Bochum fraglich. Trainer Petrik Sander prüft Ersatzlösungen wie Richmond Tachie, Roko Simic ist erkältet."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "da8b53309e",
-  "schluessel": "bochum|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum",
-   "Magdeburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "VfL Bochum: Röslers Warnung vor Magdeburg – aber mit Ansage an die Liga",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkxsX1F1OWpiRnZ4YnZuYk5sYjh4eU51V3lyQVpNbjAyMmhOeXVXSEw5V0VHRnllbGhZUnF4M1FzVmFFZ3FoWnhKNHNTT0VMc1dpLTJxY09Hck9QQXF4SEFZTjN0X2pnV2d2Z2hlbHJRUml3emhNVWFyMnE5S0ZnNDlDUTlfYl9feWxaalNKWThmR0JPLWRhQ2prTHVXWUZGQXNhazNYekRjbURZUVQxc0dRZU1ScXIxUU5xZ0xLeUhtNkVkY1E?oc=5",
-    "aid": "ab054c5124",
-    "titel": "VfL Bochum: Röslers Warnung vor Magdeburg – aber mit Ansage an die Liga",
-    "quelle": "WAZ",
-    "beschr": " VfL Bochum: Röslers Warnung vor Magdeburg – aber mit Ansage an die Liga &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-18T14:48"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "9609a11548",
-    "titel": "Kwarteng trifft mit Magdeburg erstmals auf Ex-Club Bochum",
-    "datum": "15.12.",
-    "stufe": "sonstiges",
-    "summary": "Moritz-Broni Kwarteng trifft mit Magdeburg am Samstagabend erstmals auf seinen Ex-Club Bochum. Mit 74 Minuten hätte er in Magdeburg mehr gespielt als in seiner gesamten VfL-Zeit."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "8c696688a1",
-  "schluessel": "bielefeld|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Bielefeld",
-  "klubs": [
-   "Bielefeld",
-   "Magdeburg"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "2. Liga: Arminia verpasst Remis gegen Magdeburg hauchzart",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkR6Ui1ITlpROEpQaWo0YnNMQmhUR2plbHY4bkRYRmk4Qnd3eUJyVURfaXpDSWRlZDM5VzdqYmkyRGdsbmg4anNabVRtWUVwUkdkQXBnOHRzWFJqMmNmTVhzMko1YXhNZUN4RTNpNGo3akdGYzR1cGdrUnJhUG1FYjVRRmt5Z0xjUklKamdpbXdGeFZWbS1uSnU2UjVhWEd5RHc?oc=5",
-    "aid": "4282a21527",
-    "titel": "2. Liga: Arminia verpasst Remis gegen Magdeburg hauchzart",
-    "quelle": "Kicker",
-    "beschr": " 2. Liga: Arminia verpasst Remis gegen Magdeburg hauchzart &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-18T02:49"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "3920d89aa6",
-  "schluessel": "bielefeld|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bielefeld",
-  "klubs": [
-   "Bielefeld"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Arminia Bielefeld gegen Hansa Rostock im Datenvergleich | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVW9icHhrSWQ3U09yWE9xZVo2NFV1cm9hdjBHWVdMcVdHaThPVmd4bVRLVks0ejc1RVdoeFVBUWlTVXgtUlh6Smhvbjg4T2c4OUVoN2hQX013cTdjWEVGSnhyeE1PR1IzNEZXVHREemtiWHk3TXUwSzBFRVZPcU93SUFzcWlodk1CRGU4SFFUTkpZXy1nZThUa0ZXT3R0RXktSEVtN3BBUGZTVDV1Y01IamZn?oc=5",
-    "aid": "5fb582f221",
-    "titel": "Arminia Bielefeld gegen Hansa Rostock im Datenvergleich | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27",
-    "quelle": "kicker.ch",
-    "beschr": " Arminia Bielefeld gegen Hansa Rostock im Datenvergleich | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27 &nbsp;&nbsp; kicker.ch ",
-    "zeit": "2026-12-17T18:57"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDBGZ2gwNFFkUmdtSXVHQjlGaDdfbW41T0hJaHpheldNWlV4WEhWN25aVWZ0TWpfTDdYUkx3UTd0dVZha1VpdnBSdFNpNmd0WnFzaGZkSFFONWlzYWM2T01YbW1BQV9wY3RobWtRcmdUd2Foako1RGNLZzV0VzVBWDd2cWFsNTJfTGVhQXRfSlkzSTc2U1pid1ZkcC0?oc=5",
-    "aid": "3e8b864fc6",
-    "titel": "Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27",
-    "quelle": "kicker",
-    "beschr": " Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27 &nbsp;&nbsp; kicker ",
-    "zeit": "2026-12-17T17:05"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "b64ba04342",
-  "schluessel": "frankfurt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Frankfurt",
-  "klubs": [
-   "Frankfurt",
-   "Braunschweig"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Nicht so einfach …“ Eintracht-Braunschweig-Coach Kornetka verrät neue Details über Kessel-Abgang",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUk9Ld1Z5Zm9IWXI1M2NNNVQ5cG9FcUl0cVpnMjFrNGdOR3FoZHJGSWJmaUtfRlpMb3BwMkhvX0FXak1GcktPaWpjQ2FIWlB0SGEtVnBnSExxUkp1WkNiZ3pwUG9yVzJBYVYybmtVeXdXcV80UGgta28tZTZkZjRvVTRvNzUtQzVzcjhOUmFDb3ExWG1sSzZpSG90TWxLYi1nVE0teEhvZXl2LTd2NmtOTnJQZXVJSDJWMExDNEIycGdrQlZ4UWV5cl9ncmNsOFFBdTM0ZFJfbEpPSVJJUGdwS1NYT0IzVVB5U3Z1emVFQzNENnh3MTh6RzV4ZWrSAZgCQVVfeXFMUEhSTlhFZmh1UTJVUzZCenpvN1R1TnM2SXlaaUlCZ3VMS1NFY3hHQW1aVFZNNUZNdnMtM0ZTSU92YkFvaUpfdUJrbElHdmxmVlQzc0NhQ3ItN3NGbTVVd0RaV3ZUdHFHaDlXVXN1eGljblp0Zk9XNnMxN25GTWFPdUFiQTl6SXJ3WXFNMVhQSDloYlFYYUdhRHpza01KdVhkNUZyMEtDVFBBbExGUF9BbzBrX3FXa1FkS2Nuek83TVNUYzF5c2EycHJ5Z1pKa296M2xscVg1Qms2S0VMTUdYMTlNRlZ4Snk1Z3IyczBFZ0ZwUUllOWx1X2kzeVM0NTBiYzlaY1JHN3VMTmpMSzQxWkhBeHlWTWR3LQ?oc=5",
-    "aid": "e8c6d24c5b",
-    "titel": "„Nicht so einfach …“ Eintracht-Braunschweig-Coach Kornetka verrät neue Details über Kessel-Abgang",
-    "quelle": "WAZ-ONLINE.de",
-    "beschr": " „Nicht so einfach …“ Eintracht-Braunschweig-Coach Kornetka verrät neue Details über Kessel-Abgang &nbsp;&nbsp; WAZ-ONLINE.de ",
-    "zeit": "2026-12-18T13:52"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "u",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "83dff8df29",
-  "schluessel": "braunschweig|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig",
-   "Frankfurt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Eintracht Braunschweig - Würzburger Kickers | Weitere Spiele: Fußball Live-Updates",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZEhqcWh3c1VIdGdHNDRtZ0kzb1piTWY2aVE1VFBHYV92djAxWFlkWFYyWm5UWU1ZMHdfNk5tcXg5c1FFb1pJdDVXSTJYSzJKcGVlZnJyLXd0aG5pemtQLThoZUh3aXlmM3hxbC1GR3N6cDd4d3JCUTlNRXpSREZDWERlbzdLQVdNUGJWbUVxZjZPVWkzNE1VS3JuZjRqN20yWlBGanFrVXF2U21iclBQVWY1LUZpWDk4NDd6ZWJEeC0?oc=5",
-    "aid": "c79597e6f8",
-    "titel": "Eintracht Braunschweig - Würzburger Kickers | Weitere Spiele: Fußball Live-Updates",
-    "quelle": "Eurosport",
-    "beschr": " Eintracht Braunschweig - Würzburger Kickers | Weitere Spiele: Fußball Live-Updates &nbsp;&nbsp; Eurosport ",
-    "zeit": "2026-12-18T10:37"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "f774b72ee5",
-    "titel": "Kobald überzeugt in Braunschweigs Dreierkette, doch der KSC bleibt harmlos",
-    "datum": "17.12.",
-    "stufe": "sonstiges",
-    "summary": "Karlsruhes Christoph Kobald stand in Braunschweig nach drei Spielen auf der Bank wieder in der Dreierkette. Er überzeugte mit starken Zweikampfwerten, sein Einsatz blieb aber unbelohnt."
-   },
-   {
-    "id": "d3b784bd04",
-    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
-    "datum": "13.12.",
-    "stufe": "sonstiges",
-    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "5dd64360ce",
-  "schluessel": "wolfsburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "VfL Wolfsburg: Schwegler über ein „extremes Jahr“, den Abstiegsschock und neue Hoffnung",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQXNoOU1GV0xsWHh1ZXROaXRVc1FfSzdDenlPOVM1MXBZLTBQajBUS2xFNHk0bWRaZHZHRmZNZzRZTFF3TTNLckRoUElLa0R0NVk2X2JOV2VYcnFsUm5lQWlodE1mNDRHVFZtY2h3UDdFMVNsSmMzT1VJTV9UclRWNkFSbjAtd2NnVWc1d2s4czhjd2c2cFVpd3R3VE43bzZSYXJnMTZzaTg3aGRtcjVVZUtmaC1rTHYxb2U1QVRKY2VVN09qMGFsMDZuaS1HMnl1bXJhMGplU1FGWkM3WXo2Unp2YkMxbkVsQUl6dnlR0gGKAkFVX3lxTE1qaGVybm14bXp2ZDI1V0EzMlBaWGpaWTR1MGhmN0V1T3VreldOSlR2bWNXNS1CR2h2a2pDMTlMR0FnWjBZR3F5T3NxTDZMWGZvNHFTRWluRW9QbTFZd25OU3NkY2VtbHRlMGZuSjJodjJNWFJES1NTdnh0eWZaSHpEdUNESnM0NDNlaW14X28wNVpoSXpTdTFUOS1Ecm1pamhoQXo4aURjSnhoY0tOUExLSUo0Z2ltbXNYbXNuQnU3NVdtT1QwVkNmSlpYd0Vrd0l3djR5dTlQSEFyTmVXNzRCMHR0YVJ1U1VtSDBLdTZuNDM2Ql84aFV3MHlLbnJEdkZNQkhITTdHWW1n?oc=5",
-    "aid": "de69cedf8b",
-    "titel": "VfL Wolfsburg: Schwegler über ein „extremes Jahr“, den Abstiegsschock und neue Hoffnung",
-    "quelle": "WAZ-ONLINE.de",
-    "beschr": " VfL Wolfsburg: Schwegler über ein „extremes Jahr“, den Abstiegsschock und neue Hoffnung &nbsp;&nbsp; WAZ-ONLINE.de ",
-    "zeit": "2026-12-18T14:27"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "652b585677",
-    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
-    "datum": "16.12.",
-    "stufe": "sonstiges",
-    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
-   },
-   {
-    "id": "01d0b90ba6",
-    "titel": "Wolfsburgs Strobl unter Druck: „Erste Mal in dieser Situation“",
-    "datum": "12.12.",
-    "stufe": "sonstiges",
-    "summary": "Wolfsburgs Trainer Tobias Strobl steht nach dem 0:3 gegen Magdeburg und sechs Punkten Rückstand auf Rang zwei unter Druck. Vor dem Spiel in Fürth hat ihm die Klubführung das Vertrauen ausgesprochen."
-   },
-   {
-    "id": "693663a28b",
-    "titel": "MacNulty vor Wolfsburg: „In unserem Kopf ist kein Aufstieg“",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Magdeburgs Abwehrchef Anselmo García MacNulty hat in vier Spielen dreimal getroffen und will vor dem Spiel in Wolfsburg nichts vom Aufstieg wissen. Für den ehemaligen VfL-Jugendspieler ist die Partie am Sonntag etwas Besonderes."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "39b7de14de",
-  "schluessel": "cottbus|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Cottbus",
-  "klubs": [
-   "Cottbus"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Cottbus-Präsident Lemke: \"Für uns war es eine Herzensangelegenheit\"",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9idHVDbVhiV1BWcGVHMUVDVElIclJqTE9tVmhwa1RVVHl4dFREa25UVXpVSFNpUlpYUVVxUzBuVE5FaHJjMDVKcUgxSXZyS3d6M1VJNjhoZWZUWWh1b0NUM1lWMnRDNnZuaElPbw?oc=5",
-    "aid": "c940fe7923",
-    "titel": "Cottbus-Präsident Lemke: \"Für uns war es eine Herzensangelegenheit\"",
-    "quelle": "MDR.de",
-    "beschr": " Cottbus-Präsident Lemke: \"Für uns war es eine Herzensangelegenheit\" &nbsp;&nbsp; MDR.de ",
-    "zeit": "2026-12-18T12:46"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "u",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "812e51e5af",
-    "titel": "Osnabrücks Wensing feiert Zweitliga-Debüt in Cottbus",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Jonathan Wensing hat beim 1:2 des VfL Osnabrück in Cottbus sein Zweitliga-Debüt gegeben und kam in der 73. Minute für Bjarke Jacobsen. Am Sonntag gegen St. Pauli könnte er sein Heimdebüt feiern."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "b861948363",
-  "schluessel": "st. pauli|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "St. Pauli",
-  "klubs": [
-   "St. Pauli"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Zum Abschluss des Jahres: FC St. Pauli will Ungeschlagen-Serie von Tabellenführer Herta BSC beenden",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFZqcHZuS3Y4Sk5KVHc5bklzY2xSaDZNcTZ0c04tVzQ5UkxGVGdrM3dhc09ZNkpiUjRoaExhYTZURFNBT1dQYldQOU1JT3hQY3RIcUxpUHlqdEN5b3JYckxxQ20wU25wZHpzbk9sSzNfaHlBT0NWajRPZURkYXBNeFlERnJoOUN4cHVlcTZEbU4zSjdyeVpxQ0xiUlNwWWhtMzhQY1E3OFBuWlVmNVRWVVlVVzkwbm1rRkJvckhENA?oc=5",
-    "aid": "d54fa936e5",
-    "titel": "Zum Abschluss des Jahres: FC St. Pauli will Ungeschlagen-Serie von Tabellenführer Herta BSC beenden",
-    "quelle": "Hamburg 1",
-    "beschr": " Zum Abschluss des Jahres: FC St. Pauli will Ungeschlagen-Serie von Tabellenführer Herta BSC beenden &nbsp;&nbsp; Hamburg 1 ",
-    "zeit": "2026-12-18T11:22"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "70ffb4243b",
-  "schluessel": "hertha|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha"
-  ],
-  "stufe": "vollzogen",
-  "klasse": "transfer",
-  "titel": "Bericht: Hertha BSC zieht ersten Sommer-Neuzugang an Land",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDQ2QXdDMjNWM3NxVHo2eTlzUEEwVVVaQ3lWMFFWT2VEanIwQV9rV3U0UzdGaERTNVRQNGhKbTR3al9PaUVXejdlZ0NhQXd3YjBMRXhYRVhJSEpqaW13dDVWOHVsX3VNTTZ4cXZfQzdrV0pfSkZyQUxfbDN5RjFaZ1BRYlRUT0I2UjJoNTN5MUd1TVAtZVNpZ3p4em1aVENwQUFUdlJKYU1lSTNoQVE?oc=5",
-    "aid": "8c23b92096",
-    "titel": "Bericht: Hertha BSC zieht ersten Sommer-Neuzugang an Land",
-    "quelle": "MSN",
-    "beschr": " Bericht: Hertha BSC zieht ersten Sommer-Neuzugang an Land &nbsp;&nbsp; MSN ",
-    "zeit": "2026-12-18T11:38"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "14f895b8b0",
-    "titel": "Hertha: England-Scouts beobachten Eitschberger bei St. Pauli",
-    "datum": "18.12.",
-    "stufe": "geruecht",
-    "summary": "Herthas Rechtsverteidiger Julian Eitschberger wird laut „Bild“ von englischen Klubs, vor allem den Queens Park Rangers, beobachtet. Hertha hat den Spieler bis 2029 gebunden und steht unter keinem Verkaufsdruck."
-   },
-   {
-    "id": "2d3c0a9afa",
-    "titel": "Hertha holt Michelbrink laut Bericht von Cottbus zurück",
-    "datum": "17.12.",
-    "stufe": "einigung",
-    "summary": "Hertha BSC will Lukas Michelbrink laut „Bild“ im Sommer von Energie Cottbus zurückholen und die Rückkaufoption über 700.000 Euro nutzen. Wolfsburg und Groningen hatten Interesse an dem litauischen Nationalspieler."
-   },
-   {
-    "id": "831afa7250",
-    "titel": "Hertha: Interesse an Mamuzah Lum aus dem In- und Ausland",
-    "datum": "14.12.",
-    "stufe": "geruecht",
-    "summary": "Hertha BSC droht laut ‚Bild‘ im Winter der Abgang von Boris Mamuzah Lum. Für den 19-Jährigen gibt es Interessenten aus dem In- und Ausland."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "eefa892f7c",
-  "schluessel": "furth|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "„Kann nur um Geduld bitten“: Vogel wünscht sich einen guten Jahresabschluss fürs Kleeblatt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWW5LSzZHdEhlYVMxZ01qNHRPYktrcTdDT0dMdjZ4TENQRk1IbmhTLWRUM3FydFlrU1JOUDdQM2xvZjRVTmFBdmJ1WlBGN1hXc1VxVm1Rc3lVVVFIcmZzTWFLV1UwRVpSbTU3NVd4VzVobjFSMlRRamhwaG1aajhSbjVBdW5RMWZkcVhMcEV4ZUlIUnlGV0QyaTlNTGxMQndBUGx1aUF2MWg2VGd3dUVqeVpidVBBcmZTcXRwZUtBTFRGZ1VkZ3ZUb19qODUtR0pJMGJsOFViYWg1THBG?oc=5",
-    "aid": "95d804a338",
-    "titel": "„Kann nur um Geduld bitten“: Vogel wünscht sich einen guten Jahresabschluss fürs Kleeblatt",
-    "quelle": "NN.de",
-    "beschr": " „Kann nur um Geduld bitten“: Vogel wünscht sich einen guten Jahresabschluss fürs Kleeblatt &nbsp;&nbsp; NN.de ",
-    "zeit": "2026-12-18T14:49"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "0ea7ce4f0c",
-  "schluessel": "furth|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Sorgt der Aufstiegsheld für Abstiegsangst? Dickson Abiama trifft auf seinen Ex-Klub Fürth",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd3A3d3dabF9xNURpRVZZUTVmX2ZWRUdnYlo4OVBGeFd4NllYbjA1a1FlRHA4R09XX2NpVWtBRHpoVGVELXRNRjcyRzFDejFaY0NYUWx1MzlwaU1hVThXbEhweVk4UXRCZE93NmhMNHZTeXRMZjRtQUx2ZnJJc3ZsXy04THk5bkdqS241UTFJX1EtYmxrM0FqeFRSRXRLXy1fTTJvNENBbW01RFdtS2VFTEpUaFd2ZDVzOEdkNFlhQkhMTlMzVXo1SHVWTmhNVUVQU0pVS1BDQ3AyUWJEVW9UZ0h2TnluWkpYaGwwYlJB?oc=5",
-    "aid": "cffdb2defc",
-    "titel": "Sorgt der Aufstiegsheld für Abstiegsangst? Dickson Abiama trifft auf seinen Ex-Klub Fürth",
-    "quelle": "NN.de",
-    "beschr": " Sorgt der Aufstiegsheld für Abstiegsangst? Dickson Abiama trifft auf seinen Ex-Klub Fürth &nbsp;&nbsp; NN.de ",
-    "zeit": "2026-12-18T02:17"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "f1c88d5711",
-  "schluessel": "furth|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Die gesamte Lilien-Pk vor dem Heimspiel gegen Fürth",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS3VyVkxkanhlMkZpUzVJaGJodkloek83MnBsd3pwdWI3VjdxMzFaYUgwLTJuQjcta1gtVTA2eVFlMFNDOHhPN0lVOHhOSGhCVENwRWVCV0hLRE5oaUFqYXloaFFwb3dZS0xjQWlNZTR4WFh1bjJCSVBKT0pBR3lFRGxSajZDWEx2bFo3R3NaYVoyTGluUDh3YWI3dDFaaVI0RFNTblJxaHY3V1VLZDZIMW1pZ01jZUZGTjdLNFZvUEQ3eTQ2eGZhQUJyVjB1U3J4ckpv?oc=5",
-    "aid": "f9c3d74fb8",
-    "titel": "Die gesamte Lilien-Pk vor dem Heimspiel gegen Fürth",
-    "quelle": "hessenschau.de",
-    "beschr": " Die gesamte Lilien-Pk vor dem Heimspiel gegen Fürth &nbsp;&nbsp; hessenschau.de ",
-    "zeit": "2026-12-18T13:56"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T15:02",
-  "archiv": [
-   {
-    "id": "4b8f8dc103",
-    "titel": "Fürth: Meyer sieht Sorgen, aber keinen Anlass für Debatte um Vogel",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Fürths Geschäftsführer Daniel Meyer räumt Sorgen wegen Platz 16 ein, lehnt aber eine Trainerdiskussion um Heiko Vogel ab. Die SpVgg holte aus vier Spielen nur einen Punkt."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "bee3368f4f",
   "schluessel": "osnabruck|sonstiges",
   "person": "",
@@ -601,7 +48,7 @@
     "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "053c9db6d2",
@@ -630,7 +77,7 @@
   "status": "n",
   "erstmals": "2026-12-18T18:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "3f304cd8f6",
@@ -661,58 +108,7 @@
   "status": "n",
   "erstmals": "2026-12-18T18:02",
   "archiv": [],
-  "versuche": 1
- },
- {
-  "id": "21d4506f6d",
-  "schluessel": "hannover|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "FCK reist nach Hannover – Niedersachsen wollen Revanche für Pokal-Aus",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3lITlRuU0JRX1RmMUhVVUJiOFlzWlRMVG1QemkzU3lvSERnTXctZWhzdmJqcGY3UG1xbnY2amdFaDBVOWtySTRVQW5BakJUX1o1a3NDODBta1kwWHRrYldZdE1NSmo0SmdWX2VXT3RBRmRHbnpubzR5ZTh5Sjl2ekFSWmFIQXBfY0JmVGNEd1dzX3lrREtScVh5dGJCTmZ6Z2V6Ug?oc=5",
-    "aid": "93b5d409d9",
-    "titel": "FCK reist nach Hannover – Niedersachsen wollen Revanche für Pokal-Aus",
-    "quelle": "lokalo.de",
-    "beschr": " FCK reist nach Hannover – Niedersachsen wollen Revanche für Pokal-Aus &nbsp;&nbsp; lokalo.de ",
-    "zeit": "2026-12-18T12:45"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T18:02",
-  "archiv": [
-   {
-    "id": "571c9db050",
-    "titel": "Kiel mit Rückenwind unter Kniat gegen formstarke Hannoveraner",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Holstein Kiel empfängt am Sonnabend Hannover 96 und geht mit drei Pflichtspielsiegen unter Trainer Mitch Kniat in die Partie. Hannover muss weiter auf den verletzten Benedikt Pichler verzichten."
-   },
-   {
-    "id": "a425caa1c7",
-    "titel": "Woltemade schwärmt von Weinkaufs Last-Minute-Tor für Hannover 96",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Nationalspieler Nick Woltemade lobt im Podcast „Copa TS“ das Last-Minute-Tor von Hannovers Torhüter Leo Weinkauf beim 3:3 gegen Hertha. Er hofft zudem auf eine Nominierung durch Bundestrainer Jürgen Klopp im März."
-   },
-   {
-    "id": "622c57a272",
-    "titel": "Hertha: Leitl stärkt Gersbeck nach Patzer in Hannover den Rücken",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Hertha-Trainer Stefan Leitl lobt Torwart Marius Gersbeck für dessen Selbstkritik nach dem 3:3 bei Hannover 96. Gersbeck hatte in dieser Woche bis Ende Juni 2028 verlängert."
-   }
-  ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "7b06bf5fed",
@@ -749,51 +145,7 @@
     "summary": "Magdeburgs Torjäger Emmanuel Iyoha ist wegen Oberschenkelproblemen für das Topspiel in Bochum fraglich. Trainer Petrik Sander prüft Ersatzlösungen wie Richmond Tachie, Roko Simic ist erkältet."
    }
   ],
-  "versuche": 1
- },
- {
-  "id": "38e616ea3b",
-  "schluessel": "nurnberg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Nürnberg",
-  "klubs": [
-   "Nürnberg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Kloses Nürnberger vor Jahresfinale: „Absolut wichtig“",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3NncUhabXNtTjdnZTRJTjNXMVdhNmlLMkNKaHNkT2p6ZlhUWHczZnNXUzltOEdBTndrNmtsVHNYM3p0bC1aQUN6ajVPblpXaGE0eTVxRl9QQUxyTlVKVlpaTUVDV2JsQjVYUHVHeWxHbWtJTHpUblBaR2xNWFBpRXdSaVd6TVFWb01OeEdvMndza3dTLXpmX1VmQmFQb1FDNXNjWjk0MERBV3U4cGxMcnBn?oc=5",
-    "aid": "d3101ff883",
-    "titel": "Kloses Nürnberger vor Jahresfinale: „Absolut wichtig“",
-    "quelle": "Kreiszeitung Wesermarsch",
-    "beschr": " Kloses Nürnberger vor Jahresfinale: „Absolut wichtig“ &nbsp;&nbsp; Kreiszeitung Wesermarsch ",
-    "zeit": "2026-12-17T20:12"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-18T18:02",
-  "archiv": [
-   {
-    "id": "e89b9fb72d",
-    "titel": "Nürnberg hadert mit Effizienz: Klose spricht von „brotloser Kunst“",
-    "datum": "05.12.",
-    "stufe": "sonstiges",
-    "summary": "Nürnberg trifft ohne den verletzten Mohamed Ali Zoma im Schnitt nur noch 1,4 statt 2,65 Tore pro Spiel. Trainer Miroslav Klose spricht von „brotloser Kunst“ und hat das Training vor dem Spiel gegen Bochum angepasst."
-   },
-   {
-    "id": "7eb284fae5",
-    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
-    "datum": "04.12.",
-    "stufe": "sonstiges",
-    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
-   }
-  ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "f1c83c99ea",
@@ -822,6 +174,1430 @@
   "status": "n",
   "erstmals": "2026-12-18T18:02",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "ff331516e0",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha noch nicht",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/leihe-mit-luft-nach-oben-alfa-ruprecht-klickt-bei-hertha-noch-nicht-1281728/artikel#omrss",
+    "aid": "e4d1296c9d",
+    "titel": "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha noch nicht",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Viel Tempo, aber erst ein Tor: Leverkusen-Leihgabe Farid Alfa-Ruprecht wartet bei Hertha BSC noch auf den Klick-Moment.",
+    "zeit": "2026-12-18T19:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "622c57a272",
+    "titel": "Hertha: Leitl stärkt Gersbeck nach Patzer in Hannover den Rücken",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Hertha-Trainer Stefan Leitl lobt Torwart Marius Gersbeck für dessen Selbstkritik nach dem 3:3 bei Hannover 96. Gersbeck hatte in dieser Woche bis Ende Juni 2028 verlängert."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "90e2d1c990",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Wollitz begründet Cigerci-Suspendierung: \"Ob er nochmal für Cottbus spielt, wird man sehen\"",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/wollitz-begruendet-cigerci-suspendierung-ob-er-nochmal-fuer-cottbus-spielt-wird-man-sehen-1282366/artikel#omrss",
+    "aid": "a32baa3362",
+    "titel": "Wollitz begründet Cigerci-Suspendierung: \"Ob er nochmal für Cottbus spielt, wird man sehen\"",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Tolcay Cigerci hatte in Cottbus einen Sonderstatus - bis zum Freitagabend. Da stand der Unterschiedsspieler der Lausitzer gegen Kiel nicht im Kader. Ob er nochmal das Cottbuser Trikot trägt, ist unklar.",
+    "zeit": "2026-12-18T18:29"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "4cf21d57cc",
+    "titel": "Wollitz schließt Rückzug als Cottbus-Trainer im Winter nicht aus",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Claus-Dieter Wollitz schließt einen Rückzug schon im Winter nicht aus, wenn dies dem Klassenerhalt hilft. Laut „Bild“ wäre ein Wechsel auf den Posten des Sportdirektors geplant."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "42eeb2cf9a",
+  "schluessel": "cottbus|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Energie Cottbus: Wirbel um Cigerci, Sieg gegen Kiel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUWVZSEFBUXFDTU1QOURWV29yOG9tdnRlOGlTY0g3dnhZRDVVclczRnVhSE9qTDFKRmtlNFFreFZydEI3VUQtdW1pRGZQWVB0ZkNvam42T0cwNXFoMEJRV1JaTk5UTFlkc1ZjS3prQzFqbUxFN2lrRFpLMVp3UVlCVjFuTkVDRFdvTEFGTXF4NlUtNV9BVTM3Q19QN1dCMTdydURuZy1MVm9Bc3VlZm92LTZ5YmdpbnViZzJ2Zkh1bG9nTDBDTHE5OU1NcGhhbllpSjFFZEN3QkpTUE9ZRkpqbHZR?oc=5",
+    "aid": "1869d8ab17",
+    "titel": "Energie Cottbus: Wirbel um Cigerci, Sieg gegen Kiel",
+    "quelle": "rbb24.de",
+    "beschr": " Energie Cottbus: Wirbel um Cigerci, Sieg gegen Kiel &nbsp;&nbsp; rbb24.de ",
+    "zeit": "2026-12-18T18:59"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "91054047e5",
+    "titel": "Kiel will bei Cottbus den vierten Sieg in Folge einfahren",
+    "datum": "16.12.",
+    "stufe": "spielbericht",
+    "summary": "Holstein Kiel will beim Aufsteiger Cottbus den vierten Ligasieg in Folge schaffen. Trainer Mitch Kniat fordert vollen Fokus und schließt Neuzugänge im Winter nicht aus, hält sie aber nicht für zwingend."
+   },
+   {
+    "id": "962721c265",
+    "titel": "Dynamo-Joker Lemmer trifft 29 Sekunden nach Einwechslung",
+    "datum": "14.12.",
+    "stufe": "spielbericht",
+    "summary": "Jakob Lemmer erzielte beim 3:0 von Dynamo Dresden gegen Energie Cottbus 29 Sekunden nach seiner Einwechslung das Tor zum Endstand. Es war sein siebter Joker-Treffer unter bisher 27 für Dynamo."
+   },
+   {
+    "id": "e6459e1e64",
+    "titel": "Cottbus nach 0:3 in Dresden: Bittencourt kritisiert Mitspieler scharf",
+    "datum": "13.12.",
+    "stufe": "spielbericht",
+    "summary": "Energie Cottbus verliert das Derby bei Dynamo Dresden mit 0:3. Leonardo Bittencourt kritisiert Mitspieler scharf, am Freitag wartet Holstein Kiel."
+   }
+  ]
+ },
+ {
+  "id": "1b65b4cfe8",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe",
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Karlsruhe vs. Dresden Tipp, Quoten, News & Prognose | 19.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWgzMGdVaXZhLTVvUTNZSGlOeFJnVGZHdWhMb0dKbklRNkY5ZUIwY3FqZkdGdzBUdU9GTmZDLWRSTkRYM21YVVE0aFREb3YwaFlNS1VxSllFalpVekY3ckdmb2xaTkROX2laOVJWUVpBVmI1UmZ2SWNLVnRnWFpJaWJIX1BqQktRX2xNREZFTDRqTXJJWmZuMER2c2R6MjFIZTR4c2padmM1dkk?oc=5",
+    "aid": "128204564f",
+    "titel": "Karlsruhe vs. Dresden Tipp, Quoten, News & Prognose | 19.12.2026",
+    "quelle": "Tipico",
+    "beschr": " Karlsruhe vs. Dresden Tipp, Quoten, News & Prognose | 19.12.2026 &nbsp;&nbsp; Tipico ",
+    "zeit": "2026-12-19T05:41"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "b0e68f6d7a",
+  "schluessel": "nurnberg|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Cottbus",
+   "Nürnberg",
+   "Osnabrück",
+   "Kiel"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Fußball 2. Bundesliga: Nürnberg gegen Osnabrück - Aufstellung - 16. Spieltag - 2026/2027",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFNTbjdpaEx5MkRoUUFfd2ZzV212OV8tc09YWjJqRUNkaV84Nm82RWFUY3pHOHY5eC1LTVhyQWJISkExZE9ZNHBXX1czUTByTThTR1hKM1JRS0d6VmlidFc1LTBNQ2xtWEZ2dC11blpoWDNtMnNuRmprLVVWc3BQa05tcm1SbGxfc29adC02TmNOZlFHTXVVR1NPdzNidUZ2NFpiaXdUcFgzalJyUEZYd29SSnpfMG5vQkI5TlRjci1RN3NRWHdJYkFJb2czNjB6bjFycGtlbzF3QQ?oc=5",
+    "aid": "4d68a3ecac",
+    "titel": "Fußball 2. Bundesliga: Nürnberg gegen Osnabrück - Aufstellung - 16. Spieltag - 2026/2027",
+    "quelle": "sportschau.de",
+    "beschr": " Fußball 2. Bundesliga: Nürnberg gegen Osnabrück - Aufstellung - 16. Spieltag - 2026/2027 &nbsp;&nbsp; sportschau.de ",
+    "zeit": "2026-12-18T19:44"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWE0NnRCeTJ3TnYzVEZQWlJIbUhvZ0tMZmxDejRXTUkxRlgzZXJyaWl6ODg5dmhtTnZIMGdSQ0p4alJ0Sk9QUVBreG00SXRmd3BzQnZ2Q25EdC1zbE9OaUt1d1UtR2RpaGlRaEV2VzRGYzc0UW9KcF9seEpjcGtLUHAtdjg2S3VudmF2dWdPbEZhcGlKcF8yWU9fakxhRl9zQk1TY3FzM3lscGFyR1M0Y0IxNUdwVTh0bE50WEZMeENHaE5RZkJ2WVl2cDlCR3o1VVBUMWJKb2hwQQ?oc=5",
+    "aid": "a57e57151d",
+    "titel": "Fußball 2. Bundesliga: Cottbus gegen Kiel - Aufstellung - 16. Spieltag - 2026/2027",
+    "quelle": "sportschau.de",
+    "beschr": " Fußball 2. Bundesliga: Cottbus gegen Kiel - Aufstellung - 16. Spieltag - 2026/2027 &nbsp;&nbsp; sportschau.de ",
+    "zeit": "2026-12-18T20:28"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTZaREV1UWJyQTF5VnB3SzFteHktS3UydU5iOVpHYVdxVFZrWWRlNG9DVGFxS290RjlFdWtEY0FyUjJ2dVpqOXF6MlNucUxXVlBKd3hBM0I3VTBmN1E1VG5OR0NmQkxONWRsdTBINlQyZFF1QlRxRnJ3anllZ01QVEo5YXJNUEFXc1lEMDgzZ3ZRZG9OSGYyTGMwYzdnUXdL?oc=5",
+    "aid": "62ffe2766d",
+    "titel": "Energie Cottbus gegen Holstein Kiel Aufstellung - 2. Bundesliga 16. Spieltag 2026/2027",
+    "quelle": "BILD",
+    "beschr": " Energie Cottbus gegen Holstein Kiel Aufstellung - 2. Bundesliga 16. Spieltag 2026/2027 &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-18T19:38"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUplNEpqdWItZ1VaWnE5dWhBZ29PNFVTeGcwanNhcE1wZVAwamdvMU1vdGJnZHQyLVRxSTQ3UnI4WTBBb0xVbU9oU3o0ZlJWUzlZdGQwck5Qa25hcGlXZWMycWZQYmpZNFVxQnN4RXlpd05zRzR6MnkwMnFYeGVOTFZKNHVVQXhMZXVNdXd3UXQ5VERhZ1hCTVExR05rN05W?oc=5",
+    "aid": "6826c11096",
+    "titel": "1. FC Nürnberg gegen VfL Osnabrück Aufstellung - 2. Bundesliga 16. Spieltag 2026/2027",
+    "quelle": "BILD",
+    "beschr": " 1. FC Nürnberg gegen VfL Osnabrück Aufstellung - 2. Bundesliga 16. Spieltag 2026/2027 &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-18T18:57"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "b92dc398f7",
+    "titel": "Nürnberg vor Osnabrück: Klose hat plötzlich Kader-Luxus",
+    "datum": "15.12.",
+    "stufe": "kader",
+    "summary": "Nürnbergs Trainer Miroslav Klose hat vor dem Heimspiel gegen Osnabrück mehr Personal, unter anderem sind Becker, Fernández und Kalogeropoulos zurück. Ob Otto wegen Wadenproblemen spielen kann, ist offen."
+   }
+  ]
+ },
+ {
+  "id": "6332fe1952",
+  "schluessel": "nurnberg|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg",
+   "Osnabrück",
+   "Kiel",
+   "Cottbus"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Nürnberg rettet einen Punkt, Butler trifft für Cottbus zum Sieg – die 2. Liga am Freitag",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ib2MwQkVyaXFNTkd2TFU4czhnTlAtMHBwZW9CdnQtMzRaclpod0YxcF94bVBHNzByTWNVSS1PQ2tPbk16bWZrVlkwSHg1WENyNHVDdTRGRi1kODZ3a2xRME1RYXE4aHpvbFgteUVHQ0Iydw?oc=5",
+    "aid": "9ed1a61a01",
+    "titel": "Nürnberg rettet einen Punkt, Butler trifft für Cottbus zum Sieg – die 2. Liga am Freitag",
+    "quelle": "fussballdaten.de",
+    "beschr": " Nürnberg rettet einen Punkt, Butler trifft für Cottbus zum Sieg – die 2. Liga am Freitag &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-18T20:26"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbjI1R2hLWWxhMTA4cklMUTh1SmRqWmJFOG9ndjRmTkxBeVVUM0I5XzVmbHVVdUNsNXFreXpCOHN6MXhES0dTRTlKYzFKeDNKenpDM0JLQVNBNFNLa3hfWWhOVld3cjhIQkxlQVZNTGxVdFY2d0FJMzZqRXRhQ0UzUkxsOWtnX2NZV2JHczF1MnM1dVBMYkJLcFNEZkJTclFmRFNRdDBwQzBKSW9oejBmYmdadUZURnlWRnNEc0hRVzFTbWJHWVBwd3ZIV1lESXZpclJkcUF3YjVqWDVmX0Q4SFFwcldqWGFRcWpXZkhEdmRSWHN3SmJiTDVBLV9ELU1EZmdzODlhNUh1Q0Z6ckw4?oc=5",
+    "aid": "960ff16f8a",
+    "titel": "FC Energie Cottbus vs. Holstein Kiel: Butler trifft spät und sichert Cottbus den Sieg gegen Kiel",
+    "quelle": "News.de",
+    "beschr": " FC Energie Cottbus vs. Holstein Kiel: Butler trifft spät und sichert Cottbus den Sieg gegen Kiel &nbsp;&nbsp; News.de ",
+    "zeit": "2026-12-18T20:35"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPX1lPYTBaWFZYbDI0SHBWUUJpczdheldsUVdxZ3NqZGFvamdmYkhpcXd3Q2VTckp2U2VDSE81VE14WjRRZWhGTm5KZ3lWZzdiQ3VqMFh2NHpxOFpRNHFBenBPTEQ3TlUzb3pLZFpMMTExMjdUejQwT0VoWWI4OERTb0hOWVBlSV9hYVIyT0FBMy1ib2JRc2hSdS1CLWRLMUxVbjd6ZEtPU3BiUnlRTVZ5WVY2aGVybVFTazFpNnpJS25sdFRRclZYNUhfUVNXdndacXNLMFpoMnc0cGlLM3dLd2Fxa1JmSjNJRjRFUnZTTkpkd0RlWlRGcGJqdzU?oc=5",
+    "aid": "4ff4b5203d",
+    "titel": "1. FC Nürnberg - VfL Osnabrück: Punkteteilung trotz Doppelpack von Opitz - 2. Bundesliga",
+    "quelle": "WELT",
+    "beschr": " 1. FC Nürnberg - VfL Osnabrück: Punkteteilung trotz Doppelpack von Opitz - 2. Bundesliga &nbsp;&nbsp; WELT ",
+    "zeit": "2026-12-17T19:45"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVhCYmRtRVZYWUU2ODh1N1ZBWG82UUh5ekdOUE9FZS1hNlNNdi1wSEwxSmtNU3l5Y09FaU9sMzNhUWg4RzMwWnRibmRLX25UM3ZsbnhlenFOU0xaZ3NMNkdRT0Z4bGMyS0hPYkNvQWJjd1FxeFZjaVBKRmxmWnJMSWRPS1ZfQmdNRExIYlpDTms3QUFOREdlczZUcHB0Sm50bkMyWGlMMHpwZw?oc=5",
+    "aid": "0e8b327700",
+    "titel": "2:2-Krimi in Nürnberg: VfL Osnabrück gibt Sieg kurz vor Schluss noch aus der Hand",
+    "quelle": "noz.de",
+    "beschr": " 2:2-Krimi in Nürnberg: VfL Osnabrück gibt Sieg kurz vor Schluss noch aus der Hand &nbsp;&nbsp; noz.de ",
+    "zeit": "2026-12-18T20:39"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDdseXJjMUtma01RV0g5a1JISzlCT1lnUnBUZkpheHFPTU9kSDg5QjV2QVctMFlHTDJXWVVOZ2hxX1ZTV1MzbnNEOHIyS2hvMnl2bk9RY21nTEI5LW9zOEthYk5SMHVDVU9PZVRuNnczVkR5MGJrVS1nb3ZhWU1ub3pDUG1xTU9UT3B4WU9md1d1VXpEeW5EYWZaZVNQbEVaa2MyQjRaU25ubTZOOEVHZjZuNjZsUjR5?oc=5",
+    "aid": "ddd4884d4b",
+    "titel": "Die 2. Bundesliga am Freitag – Nürnberg nur Remis – Späte Treffer",
+    "quelle": "Osthessen-Zeitung",
+    "beschr": " Die 2. Bundesliga am Freitag – Nürnberg nur Remis – Späte Treffer &nbsp;&nbsp; Osthessen-Zeitung ",
+    "zeit": "2026-12-18T19:04"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNckZFdEY1SVFTeUtuM1lGYTE4M0pkQWY1dzZaUExjcUoxR2ZhMkk3b1lfMHkzcnYyOG1rVlNyY1d6cHhrTzRsVFlJN3o5ZlhhajltYzR2YmRsSFBGUjdDazJaU1hSM1BVanVlVjBKdWFVV3cwSi1kczdiSUdva3lVM1hxS2RxeDF6cWc?oc=5",
+    "aid": "6d5c66faf8",
+    "titel": "FC Energie Cottbus – Holstein Kiel 1:0: Fanfotos (18.12.2026)",
+    "quelle": "Faszination Fankurve",
+    "beschr": " FC Energie Cottbus – Holstein Kiel 1:0: Fanfotos (18.12.2026) &nbsp;&nbsp; Faszination Fankurve ",
+    "zeit": "2026-12-18T23:14"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb3FFZ19qaS1iS3plVnVabDg3UG41QWR2X0Q2UldrYW0zTVFkdlBCYi1jWkRLTUVMbTNaXzFkUlBwV0NKU1ZsbXpnelc4Nllwd25heGVxOXdWejhOV0NQc0FLYnd2a2NqLWRRQ3YxX24wY3pmYWZwVzg3ci1vUUNhZ3VTQjdRbWNXOG1YLWJKbFptOGt5bGhlNA?oc=5",
+    "aid": "fe68d43708",
+    "titel": "2. Bundesliga: Nürnberg und Osnabrück remis – Cottbus schlägt Kiel",
+    "quelle": "Presse Augsburg",
+    "beschr": " 2. Bundesliga: Nürnberg und Osnabrück remis – Cottbus schlägt Kiel &nbsp;&nbsp; Presse Augsburg ",
+    "zeit": "2026-12-18T20:43"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEJ4VnFUeWQwQ1BsUkQzcTdWYmo0SXZNUFhtNElkUTNKQUNydmZnbnFnZjBEYkRIcWZTcjZBamI5SnkyVkhxOXZZd1pFbGlVS09FTDgtOGYwcjdieS1ETmZ2SnZYcW9sOVpTYmxnQmFBRkJHUlhoc09ZNERWRjByWldwMmc3cE9TbVBiZElrMmpsWnBOMGs2Tkp0aE9tUzRBN3V0S20zcU5UMGhzS1E?oc=5",
+    "aid": "2818917076",
+    "titel": "Energie Cottbus 1:0 Holstein Kiel: Butler-Elfmeter in der 86. Minute",
+    "quelle": "Tu Futbolero",
+    "beschr": " Energie Cottbus 1:0 Holstein Kiel: Butler-Elfmeter in der 86. Minute &nbsp;&nbsp; Tu Futbolero ",
+    "zeit": "2026-12-18T21:09"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOURqM3o0ZTA1YnU5N1hwVU5vRUtrYzZ3N3M5bnRrZFhpeEFDeGwwWXRwT2lwZE5RWWYtWlVRWGhmSkRyTks0QTJocXZiSWk1V2N6QkRMbl9DeVk3MTlGcjFBTzF1LXlNMmhzdlI0QUpxLWJaWlJqVmZaN18tWHRSaW40OVprVHdsSklkNndn?oc=5",
+    "aid": "72fe54c16e",
+    "titel": "2. Fußball-Bundesliga: Joker Fernández bewahrt 1. FC Nürnberg vor Pleite",
+    "quelle": "DIE ZEIT",
+    "beschr": " 2. Fußball-Bundesliga: Joker Fernández bewahrt 1. FC Nürnberg vor Pleite &nbsp;&nbsp; DIE ZEIT ",
+    "zeit": "2026-12-18T20:31"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGpRQURDRmdqZldUWnFzazZFcjJaX0hfcUhZNkZxWEhIczNwNmgybDZZdWlUUDh1Z01XaVNHYkRQSi1yaGx0RHJWazM4TEJsTjBHTkU0SGx3d3FISURfWlhNUFpIRkZGUVJhZ2ZSZ1hQdHQ1RUpwVHlJNzJKUVB2ZFRsd0NsX29BdVZrVlNiOFFCMlNoSU1GZmt6cjdWbzRJQkVJdmhMVVE0Y003Q0E?oc=5",
+    "aid": "860970a931",
+    "titel": "1. FC Nürnberg 2:2 VfL Osnabrück: Fernández gleicht in der 86. aus",
+    "quelle": "Tu Futbolero",
+    "beschr": " 1. FC Nürnberg 2:2 VfL Osnabrück: Fernández gleicht in der 86. aus &nbsp;&nbsp; Tu Futbolero ",
+    "zeit": "2026-12-18T21:11"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkNsNzJpTC1qRHhYdEdrS01wZkctd1JfSWN5N05NV0pkTDJsSDJVVFJtMnBYc3NqZWZZSU1MV3p3OXkzN0x3WEF1Q1IzbkJJYkZnMXREYi1ybUhKQm5VaTczWmNPc3NuQkRnMlpxbml4NTlEa1Zub21wRWJIMGFHamRfcnQ2dmhleXJWNmtkUmoxUjZaN2NVTzJqLTRFRjZ5WEoxSUJLOVhlMFVHWWF0WXk2elNDN3REanRwcU5n?oc=5",
+    "aid": "aaab4f242e",
+    "titel": "2. Bundesliga: VfL Osnabrück feiert Auswärtsremis beim 1. FC Nürnberg",
+    "quelle": "NDR.de",
+    "beschr": " 2. Bundesliga: VfL Osnabrück feiert Auswärtsremis beim 1. FC Nürnberg &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-18T21:13"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS3lRcTVSREFYc1YwaEtmakRROXRhbG1RWUhzS2FMLTZBT0VSQk5KSXROeXV6c0pBdzV4SmdtT0FhVW9tYnlZVE5JczkwSTg1LXlwR2pkUm5sSUxGZUlmQzBpNUJXa2hqaDg1WEpJQXJQSUVvXzlURlYwTTVYTFdMV0hJYWZzUUg1UTd0VnF0RkJqbmJ2SmlYbWNQTk5DVm1oY1dod3BuSjZ5cE1ITUt5RE9YcE1KUzQ0Y1IwNVpPRkVHVGlFQkU2ZlczaTR3MmlxaWRhTDBB0gHyAUFVX3lxTE0xeUFWaG1qdzBwYmxjaDJkM3pJdW1SVWJfWFVVMzVYeEFOX1B6NXctTGFrZUN4anFreS1za1R3Z1VwUGM1TEZvc0dPcHlmQm5fZ3M3S2N1enlTMXpOWWJia0MxcldUQ1FXb2ZUTDFkZ00ySmMzWXFwMGFuTDBXMUU1ZEhaZVFXcXFYN0dFTzVlYjVUb05RQUxVaDFDVF9BeVRUS2J1NVZtenEzOGhNX3pEd2kxZHBNZlk4R2FnWDlLN2dzVno3a1dmRFdzZE5KTUIzekhKM3VZVkt5NUtTeG0tTXZpaDFmeFRid0tJb3c4NFh3?oc=5",
+    "aid": "10f7d630ce",
+    "titel": "Holstein Kiel: Cottbus-Pleite kann die KSV stärker machen",
+    "quelle": "Kieler Nachrichten",
+    "beschr": " Holstein Kiel: Cottbus-Pleite kann die KSV stärker machen &nbsp;&nbsp; Kieler Nachrichten ",
+    "zeit": "2026-12-18T22:13"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHVsUFlnclBDLWdzcERzNEZIQmhHUjhxbFBmVk9uMFFPUFRXQm5Wc2stNFRIOGc0anR1cVhvOW5zdUZHOC1qM3ptdmFRLTR2QjBfNHBPVXdRc1BfSnRselpPX3RKVnZCemJsQ05UY040V0FoZkFKeWtLTWZ2QnFITl9QOTIySmtqRVBkUWRZbzQtUVY3bHNxNmVXeng5M3Z3UW5uRnRtWU44N0ZlVkpyaXN4Q2EyNXFv?oc=5",
+    "aid": "183f3c7c49",
+    "titel": "Drama um 1. FC Nürnberg: Führung gegen VfL Osnabrück verspielt (2:2)",
+    "quelle": "RTL.de",
+    "beschr": " Drama um 1. FC Nürnberg: Führung gegen VfL Osnabrück verspielt (2:2) &nbsp;&nbsp; RTL.de ",
+    "zeit": "2026-12-18T21:19"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdzFQRVJLa1dSQ2l2SmxaeXpZNDQzcE12N1JIak9jTzNFclgyR3ZiVHVtU0JxdWRMSFd2SU1PQlpMU1BYSHF6blRrV25EZ2QzU2RTRVNHVkhyc1phYWxOeEZ5SWRad2VrZVNpYU5ibHI5ZnBsWnBveVFkemtlQ3Bwb3N3V25NaEM4QWFUUTJzT1VMekFTNXhTVkhrSFhsZWJaT0liaVZUQjcwcWF6T0N5MWFrcjZ5U3d4NE9rVHJaQ3B0MFlEbmE1Uw?oc=5",
+    "aid": "f8af126208",
+    "titel": "Späte Elfmeter-Erlösung: Butler schießt Energie Cottbus zum Sieg!",
+    "quelle": "BZ Berlin",
+    "beschr": " Späte Elfmeter-Erlösung: Butler schießt Energie Cottbus zum Sieg! &nbsp;&nbsp; BZ Berlin ",
+    "zeit": "2026-12-18T20:59"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0w1Rm40bTE1RzEyRFRnTU03SFByRnpCX2ozbG16SGMtbE1rVU53UEFadEZsdnBjeXcwRWNkbWZCTTdlOGtOMEtLblk5d0tPTWs5a3FBV0VVWmd1d2YzQjNvbDlMOV9MVDc0QjJ2dEEtcExZaGkzS1gtbUU1OTVyWDZwekk?oc=5",
+    "aid": "8875f9124f",
+    "titel": "2. Bundesliga: Holstein Kiel unterliegt 0:1 beim FC Energie Cottbus",
+    "quelle": "NDR.de",
+    "beschr": " 2. Bundesliga: Holstein Kiel unterliegt 0:1 beim FC Energie Cottbus &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-18T20:45"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjF6S2dLNFR4NFpHSkpRTmdPYTdrOHFEYXBCaVB0ZTFTelpwRnA3WVI0Zk1ZTFdqRTQxSHFSWFl1Qk9ZUjBBSVI2QnozbTVGdEt4UzBYMjBTZ2RKUlNpOW9yT1VweFdWYy1oUUpLRmp6eDZYU0NuZ2pJRVZxUWdaMXZWX3lmRVRpY2dkSTJ2OENocHpOeEItMWdLUmpCMDNYVzlOdldIX0ZSLUxMcV8zU1NXRk5YQTA?oc=5",
+    "aid": "310f5e8ecb",
+    "titel": "Nürnberg spielt 2:2 gegen Osnabrück, Cottbus schlägt Kiel 1:0",
+    "quelle": "AD HOC NEWS",
+    "beschr": " Nürnberg spielt 2:2 gegen Osnabrück, Cottbus schlägt Kiel 1:0 &nbsp;&nbsp; AD HOC NEWS ",
+    "zeit": "2026-12-18T20:36"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcllUMmNRVFhsUXN3R1VkR0NoZnVRYnZ4WlAtSWFWSjUyYnRHTU1ncEw0UThHZ3UyZnlJZDhwSDJUWGpCVE1pN0dTVEo5VjlGSE5pX2hQQ1BybDdiX0J2WVVDZ3pobjFWd3U5VDFFRmdtYWNmbExRSHhwaGJiNDE0T2FNNTNyUTlQa3EwZHF6dldoTUhqelE?oc=5",
+    "aid": "cb75216f9f",
+    "titel": "2. Bundesliga - FC Energie Cottbus 1-0 Holstein Kiel",
+    "quelle": "OneFootball",
+    "beschr": " 2. Bundesliga - FC Energie Cottbus 1-0 Holstein Kiel &nbsp;&nbsp; OneFootball ",
+    "zeit": "2026-12-18T20:40"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2hubkJmQnRWeUVJTUhjZ0t2b0lpeXFsS0tYb1hHVHpYT28xSjhVeDJ3eGlnd1BkMm1HSjlkTHdScDloclRFQzlYZXhBQVFKVnNUWU1ZSktqWnViTC1ibVViQ05YZkVWN21lcm9qUl9rb2ZxZWxJZWlTbDhxNXZxSWIyTzVMVXB6SFBmSnpPYWk1MEtOUnN4c0ZsQzh0UmVf?oc=5",
+    "aid": "e80041a99d",
+    "titel": "Nach vier Siegen in Folge: Kiel verliert spät in Cottbus",
+    "quelle": "NDR.de",
+    "beschr": " Nach vier Siegen in Folge: Kiel verliert spät in Cottbus &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-18T20:33"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0d4dDZCQnBwM0hXY1FOS0s1dnc4cnhIdXhaeHBCbXU2TTlVaDI1bTd4d0xEamVxSzAyYklaTURBc1BDdEpUT3prV2ZIN0tOSTVjcXRSTGU3V3YzWlJBeDZmaGI4QmZVZzl0NF9IdVliMmd3ZnBuNlR2TjNLWFg1QzBYdGRNQW9GWHN6azg2blJ0c3NMZXY1QlhVR01SSGU4RlJtQ1JWUGpQNnM?oc=5",
+    "aid": "76818b34e9",
+    "titel": "2. Bundesliga: Energie Cottbus schlägt Holstein Kiel 1:0",
+    "quelle": "Nau.ch",
+    "beschr": " 2. Bundesliga: Energie Cottbus schlägt Holstein Kiel 1:0 &nbsp;&nbsp; Nau.ch ",
+    "zeit": "2026-12-18T18:00"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc1hkVjQwNnVFQ2NlNUhrNXdyRERMNnMtMy1pSlBHN2wtQjlCMlJtalV5SU9YMmJrUkN1WGo1ODZIQlFPLUJpbWhYS0RSSmVWUzhFUXZZcm9LNWhERnowYzJUdDJPSEd3eENiNVRuSnZtQ210bDRqQ3BzekgwTG1sRUhKOA?oc=5",
+    "aid": "758919ae7b",
+    "titel": "1. FC Nürnberg – VfL Osnabrück 2:2",
+    "quelle": "Faszination Fankurve",
+    "beschr": " 1. FC Nürnberg – VfL Osnabrück 2:2 &nbsp;&nbsp; Faszination Fankurve ",
+    "zeit": "2026-12-18T22:45"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmUySGdUa0JyM2t3cGRYSEJzY2FmRFFwUnAxLVd1cmJrWjd0YTFKRmJ0UnhlOVNPS19TcU8teHIxQ0xDYUVneml2VjVibTRMOEdkdUhMeGdnOC03andCMW9tSjhqWG53SHQ2dzRjcUZqQTV5dVp5UHFYZXUyc1RjeHhaSWhTVUNxLW93X2xqaHJfZTlIWnRTdk5wZGljdw?oc=5",
+    "aid": "9d45b27459",
+    "titel": "Joker Fernandez bewahrt Nürnberg vor Pleite",
+    "quelle": "Sky.de",
+    "beschr": " Joker Fernandez bewahrt Nürnberg vor Pleite &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-12-18T21:10"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "e512b1a5c1",
+    "titel": "Magdeburg verpasst siebten Heimsieg: 1:1 gegen Nürnberg",
+    "datum": "12.12.",
+    "stufe": "spielbericht",
+    "summary": "Der 1. FC Magdeburg verpasst gegen den 1. FC Nürnberg den siebten Heimsieg in Folge und spielt 1:1. Falko Michel traf in der 88. Minute, Rafael Lubach glich in der 90. Minute aus."
+   },
+   {
+    "id": "59993c4889",
+    "titel": "Klose fordert nach 1:3 gegen Bochum mehr Selbstkritik vom Club",
+    "datum": "06.12.",
+    "stufe": "spielbericht",
+    "summary": "Nürnbergs Trainer Miroslav Klose fordert nach dem 1:3 gegen Bochum und der dritten Niederlage in Serie mehr Selbstkritik. Am Freitag geht es nach Magdeburg, wo Javier Fernandez und Alexios Kalogeropoulos fehlen."
+   },
+   {
+    "id": "14304a7dd7",
+    "titel": "Nürnberg verliert auch gegen Bochum und kassiert dritte Pleite in Serie",
+    "datum": "05.12.",
+    "stufe": "spielbericht",
+    "summary": "Der 1. FC Nürnberg verliert am 14. Spieltag 1:3 gegen den VfL Bochum und kassiert die dritte Niederlage in Folge. Holtmann, Rasmussen und Steuckers treffen für Bochum, Otto verkürzt spät."
+   }
+  ]
+ },
+ {
+  "id": "f15da136a6",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Wolfsburg vs. Bielefeld Tipp, KI Prognose & Quoten 19.12.2026 – 2. Bundesliga",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkxCUU1JdEhxS1dUc1JIcDRuQjV2UHJmQ2N3bktFY3R6b0s1cTFqaXIxVS1MNkxYME9pTjhOYTMtdGQyZmJsVklaMDdzUHhYOFA0c19YVnBIMWJlUjNUalQtY2t2cUR1N1o5bk4yOEpWQTBickZkMmN6MkNyU292QjNTNTZiQzlncnAxUUh2RkE2UFU4V1BkdHNtWjlNbmoxSzgw?oc=5",
+    "aid": "6b4ffc9144",
+    "titel": "Wolfsburg vs. Bielefeld Tipp, KI Prognose & Quoten 19.12.2026 – 2. Bundesliga",
+    "quelle": "Wettbasis",
+    "beschr": " Wolfsburg vs. Bielefeld Tipp, KI Prognose & Quoten 19.12.2026 – 2. Bundesliga &nbsp;&nbsp; Wettbasis ",
+    "zeit": "2026-12-18T07:22"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzdZNU96QjJoVGNPaldiYzdvazR1MnBMZnN0WGV6TTkzaWhxMW9YMWMxdEg0czY0QU01VmY4MU00NWtPcXU1UVdTOXVPU2hCQVB3WjJSLWlZdWtfYjd0OTIwVnk5bjQtVk5vb2prOFY2Q0NncGJ2WW0wVWRmbTRtbVJ3MGsxOUxoc2w5WGZiZ0RmSDM0UW1aY1k4Yl9VSGhHMTE2QW91ZkV0LXhQc1E?oc=5",
+    "aid": "5887e51e2a",
+    "titel": "Wolfsburg vs. Bielefeld Tipp, Quoten, News & Prognose | 19.12.2026",
+    "quelle": "Tipico",
+    "beschr": " Wolfsburg vs. Bielefeld Tipp, Quoten, News & Prognose | 19.12.2026 &nbsp;&nbsp; Tipico ",
+    "zeit": "2026-12-19T05:15"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "652b585677",
+    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
+   }
+  ]
+ },
+ {
+  "id": "fa89adea9e",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli",
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "St. Pauli vs. Hertha Tipp, KI Prognose & Quoten 19.12.2026 - 2. Bundesliga",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNndxM3dQbFpwbk1uZHBiNTVsTy0xR3J4VXppMU5IZGlib2oxbUh2Y19WSmE3dnE5VmR3MGhPaWtfdU1pNm9qXzlWeEhQdWd5NXBkZl9QZFhFRW5ZdFRyVXVDSzl4M3hXaG9IYzJZalBQbzVaUXpvNXhZcnJUUkhFT080T0p2SC1HWUVKb3lyWkN5eHhCOGUyT0s2Y0wyUQ?oc=5",
+    "aid": "371e0a4068",
+    "titel": "St. Pauli vs. Hertha Tipp, KI Prognose & Quoten 19.12.2026 - 2. Bundesliga",
+    "quelle": "Wettbasis",
+    "beschr": " St. Pauli vs. Hertha Tipp, KI Prognose & Quoten 19.12.2026 - 2. Bundesliga &nbsp;&nbsp; Wettbasis ",
+    "zeit": "2026-12-18T07:22"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamFOTXhWU21Nd0hRSW5VVl9DamwzWXlXSGs3Y2pzUlhTOWp5WVQ1NUpUOXpNamRYc2JhVkpSUXk5QndaQmRIRlJrRDc2TmZyeUJ3SUxIQTFVR1prRGlyaVBNTmRhU29YS3lwOHNEc0ZxRzE2d1JsU2UtNXh3WUpqVmpCOEh4dGw3WVJmT1hRd2VFd0tYRmJURGdSVVFLalVlX0xDS0NKVVE?oc=5",
+    "aid": "8a8aec0a12",
+    "titel": "St. Pauli vs. Hertha Tipp, Quoten, News & Prognose | 19.12.2026",
+    "quelle": "Tipico",
+    "beschr": " St. Pauli vs. Hertha Tipp, Quoten, News & Prognose | 19.12.2026 &nbsp;&nbsp; Tipico ",
+    "zeit": "2026-12-19T05:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "4658d9c7eb",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg",
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Spielstatistik | 1. FC Nürnberg - VfL Osnabrück | 16. Spieltag | 2. Bundesliga 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFZqdXpvWWZId2ZMdThMZWZKaEx6WkdvN2FhVlppZDFNRmlsZkttdnZlcnpRT2ZnQUhMUWhOM3NyZDR5YnJOc2lIN001QnhxMk5VVUlNRHljMF9ZQzRhTFE0eVFZLWlKVTE1NmhCYkMybUFMQlZuRmtkSnlyZFFQbVh6aFNWTXgwMXpB?oc=5",
+    "aid": "b69c7d373f",
+    "titel": "Spielstatistik | 1. FC Nürnberg - VfL Osnabrück | 16. Spieltag | 2. Bundesliga 2026/27",
+    "quelle": "Kicker",
+    "beschr": " Spielstatistik | 1. FC Nürnberg - VfL Osnabrück | 16. Spieltag | 2. Bundesliga 2026/27 &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-18T18:58"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "69f8d98001",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg",
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Nürnberg erneut sieglos: Kyereh-Ersatz Opitz glänzt bei Osnabrück – Energie schlägt Kiel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWGk2VWRNNkZfM1JVcExma1ItTVZRbGlBZkRiWVl2bHZRQVhpSEdkSkFPOWQ3V1ByUDYtejZHMGFmQjNHQ1E3Q3NqNG5GMkI0XzYwS3ZEdklxRDBNRUhEb25jbWRjVmEwZlNuVzdkSFZ6dktTY1VfaWZKcUwtbTZMblJpejlHeEp2R3JvWW5SanJEOEdIS3JvaDNCZy1uNVd0Y2l0LVBjN09MZTBmbF9PTW9iUmM0c2Vxa1psUWMxZnRIZW9OMHctOUF1VQ?oc=5",
+    "aid": "c76c6c069c",
+    "titel": "Nürnberg erneut sieglos: Kyereh-Ersatz Opitz glänzt bei Osnabrück – Energie schlägt Kiel",
+    "quelle": "Transfermarkt",
+    "beschr": " Nürnberg erneut sieglos: Kyereh-Ersatz Opitz glänzt bei Osnabrück – Energie schlägt Kiel &nbsp;&nbsp; Transfermarkt ",
+    "zeit": "2026-12-18T20:44"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "9d79324786",
+    "titel": "Nürnberg ohne Zoma: Offensive stockt, Lubach ersetzt ihn nicht",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnberg ist nach der vierten Saisonniederlage gegen Bochum von den Aufstiegsrängen gerutscht. Seit der Schulterverletzung von Mohamed Ali Zoma sank die Torausbeute von 2,86 auf ein Tor pro Spiel."
+   },
+   {
+    "id": "e89b9fb72d",
+    "titel": "Nürnberg hadert mit Effizienz: Klose spricht von „brotloser Kunst“",
+    "datum": "05.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnberg trifft ohne den verletzten Mohamed Ali Zoma im Schnitt nur noch 1,4 statt 2,65 Tore pro Spiel. Trainer Miroslav Klose spricht von „brotloser Kunst“ und hat das Training vor dem Spiel gegen Bochum angepasst."
+   },
+   {
+    "id": "7eb284fae5",
+    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
+   }
+  ]
+ },
+ {
+  "id": "b23e38f94d",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg",
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Nächster Dämpfer für Kloses Nürnberger – Cottbus stoppt Kieler Höhenflug",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLUNicDNfREdoSU5BNHRJNEU2LU5aSzk0OGRqNVlOQUxWbW05eklNX0I4UHFWMkNJV3c5X2I5MUI5NnJkSEtSYXZlR2tLaE5hZ0J2d2l6Tzl2clVGbXBHdkpDZjZkRE5JM1B0MEI0WGhPTURHX181RUVDa3JUS3ZpRlpJUUUtWGp6cVBwNVFaMjF5TEt5Qm9QdE5GeEZTNUctSmlsQXpjT3lQUHAtUmJhYWtaR01BeE1JTEszWmNvZ1pPYTA?oc=5",
+    "aid": "7bf192decd",
+    "titel": "Nächster Dämpfer für Kloses Nürnberger – Cottbus stoppt Kieler Höhenflug",
+    "quelle": "WEB.DE",
+    "beschr": " Nächster Dämpfer für Kloses Nürnberger – Cottbus stoppt Kieler Höhenflug &nbsp;&nbsp; WEB.DE ",
+    "zeit": "2026-12-18T20:30"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "7eb284fae5",
+    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
+   }
+  ]
+ },
+ {
+  "id": "118817cdf9",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg",
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "2. Bundesliga: Miroslav Klose und Nürnberg patzen erneut – Energie Cottbus feiert Heimsieg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOXAxMlRsN0JaRUZBYi1yU1ZZUXc0N0QxZnZpZ1RnX1Q1TnJaYkFUSUUxYmI2ejRqMWZZUE14OGxCYjB5ejhVczJILTlZR2lxc0h5NHktTTJmYUxyVEd1Ty1LdzlLVk11cEJrR0h0SVI0UzgwZ0JoZWdhczZmT2NGNWNoVk5GU01SZ2Y3dTFxQjEwLWlOSEdxcjhodFl3cWotd1hFVnZYTDJNZFc5eEx3OW52OVZOc19obE83eHlnbjFCYW9wUEJTbFc2eDk3ZFdFVGxlek5jRXg2ZFR5MTVwd1RGQ29lRGdaMjJ6SlpJS284UQ?oc=5",
+    "aid": "7163327d08",
+    "titel": "2. Bundesliga: Miroslav Klose und Nürnberg patzen erneut – Energie Cottbus feiert Heimsieg",
+    "quelle": "Sport Bild",
+    "beschr": " 2. Bundesliga: Miroslav Klose und Nürnberg patzen erneut – Energie Cottbus feiert Heimsieg &nbsp;&nbsp; Sport Bild ",
+    "zeit": "2026-12-18T20:32"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "7d98c80890",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe",
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Karlsruher SC - Dynamo Dresden",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1VFbUNMM0ZWUndGMU03QWloOHI4M3Bjc19tdkNtZzZycnpYcWY5VUxGYnVGbTlFZWc1YS1MYmJvaTlBbUFfRDhQbnVkekdyN08xNGwydWNzT3pZeHlRNklTZHliaDlQOV93MHZpZks4cUZoT3kzcTdsRzE0aHlfS0NoMnBPYzUzSE9uMHpaRVhkTzhMSGdWd1FoeURrdGMxc2xMeVRrb2d5eGtwQXc?oc=5",
+    "aid": "0d944cb738",
+    "titel": "Karlsruher SC - Dynamo Dresden",
+    "quelle": "Eurosport",
+    "beschr": " Karlsruher SC - Dynamo Dresden &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-19T00:05"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "0415a1606a",
+    "titel": "Straudi warnt Dynamo vor KSC: „Messer zwischen den Zähnen“",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Dresdens Simon Straudi warnt vor dem Gastspiel beim Tabellenletzten Karlsruhe vor einem kämpferischen Gegner. Der Verteidiger hofft auf den ersten Auswärtssieg der Saison und traut Ex-Klub Cottbus den Klassenerhalt zu."
+   },
+   {
+    "id": "18ad67570f",
+    "titel": "Kiel will beim Karlsruher SC den Aufwärtstrend bestätigen",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel reist nach dem 3:0 gegen Kaiserslautern und dem 5:2 im DFB-Pokal gegen Köln zum Karlsruher SC. Bei den Badenern ist Kapitän Marvin Wanitzek mit drei Toren und sechs Vorlagen der wichtigste Akteur."
+   }
+  ]
+ },
+ {
+  "id": "1c4a53cee4",
+  "schluessel": "st. pauli|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli",
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "St. Pauli gegen Hertha BSC",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JLS1maUR3Uk03czI5Y1UwY3BwT3ljTzZwcUIxSXR6N2dyeDlDYmhZRW1sT3pjUWw2YmZ1dDZHMzA0aEVHQzBHQXZPNWpJNHRXNjR6WldnZTNoUTltbzlEbmt1b1ctcXYxQWxJQmdQZUJ0QTg?oc=5",
+    "aid": "21f1fc7d8c",
+    "titel": "St. Pauli gegen Hertha BSC",
+    "quelle": "Fussball Europa",
+    "beschr": " St. Pauli gegen Hertha BSC &nbsp;&nbsp; Fussball Europa ",
+    "zeit": "2026-12-18T12:01"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWEJtbk9YLXdCOVlXSEpLdHNQOG4xZmo4QjFQZnVGaXVoMkdVaktpY3pFTGlPSXFlUmhUbWZrbFlTMkJBSndnYU9LSEFTVXJ1cFpkRUVuYmZTYVZ0dHRhX1BxajMzMEQxTE90RGhCX0gwVmxVRTBxTkJuYkRjTlZWUkFlV1BRVC1nY29sYmlHQTJaTnhiT08yYUQ5RXpCdDJOOFBJSTF3?oc=5",
+    "aid": "5efcca55de",
+    "titel": "FC St. Pauli - Hertha BSC",
+    "quelle": "Eurosport",
+    "beschr": " FC St. Pauli - Hertha BSC &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-19T00:05"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "0f4d2ee560",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Wolfsburg - DSC Arminia Bielefeld",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORU5jRE0xNXk1NnBjdzR0X2ZBQXVBcmdRdG16ZUt0RlZDTlBwUUQ5NHM1QlJqUDFyWHVMTTJ0ZG1VVHF0TUVGT2I4Y1ZIRk11N3hBRVdzOE9jYUJzX0RySkVIengzektSVlRPWk80MkpxLW45YzFuMDVBRHFndVFvNE9rR2F4SHNpRUpyOUktMm41bHd4azJfcFZDS0Y1OWVVSUN3cFdzUGhmdElkLW5tRXliQWdFOEk?oc=5",
+    "aid": "557c1ca7ad",
+    "titel": "VfL Wolfsburg - DSC Arminia Bielefeld",
+    "quelle": "Eurosport",
+    "beschr": " VfL Wolfsburg - DSC Arminia Bielefeld &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-19T00:05"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "652b585677",
+    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
+   }
+  ]
+ },
+ {
+  "id": "e0e46ddc8c",
+  "schluessel": "bochum|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum",
+   "Magdeburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Bochum - 1. FC Magdeburg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2c0WlR4RDJ5eG5ZaUlBUEgtb0NiRFJTMkxaRVhTWE1zS1JvajBEd2NuNHlOazJPTWg2SEZSbkRzQXJrUHp5aV9ycURNeWxDc2lMem9rUWc1Mm45OFlNNTQ2aVdXUHl0U044Sm1lV3EyaTF0Y3kxbVoxdFh1Y04wOGhPem9PX0hqQTRWNjlLN3hCd0t1eS0wS1hNcm1fMWRkcDhhZ2p4dmZXQQ?oc=5",
+    "aid": "7a2878d39e",
+    "titel": "VfL Bochum - 1. FC Magdeburg",
+    "quelle": "Eurosport",
+    "beschr": " VfL Bochum - 1. FC Magdeburg &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-19T00:05"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "9609a11548",
+    "titel": "Kwarteng trifft mit Magdeburg erstmals auf Ex-Club Bochum",
+    "datum": "15.12.",
+    "stufe": "sonstiges",
+    "summary": "Moritz-Broni Kwarteng trifft mit Magdeburg am Samstagabend erstmals auf seinen Ex-Club Bochum. Mit 74 Minuten hätte er in Magdeburg mehr gespielt als in seiner gesamten VfL-Zeit."
+   }
+  ]
+ },
+ {
+  "id": "f3c4a83d4e",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim",
+   "Braunschweig"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Heidenheim – Braunschweig Tipp, KI-Prognose & Quoten | 20.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFdObjN6UUkzOHB2Z1FvdWRqYUtSakgtdjJuY0dvb1JuRU9MMW05SkR3d0lUeEJmYkx5eExSZmpxMmhGSzE0RjZtTEs5c2xVbEVIWnFiZWRqanl5eWNMbFNDc3hBd3I3MTRySmFxYnVsN1pfcGxTYXFmcWFiZFZRcTB5WGI0Tnk1VXd5NUhXd3ozUmlxUklKYm1qYloxV3NQMk02NXRUYXk?oc=5",
+    "aid": "7407f1d1b4",
+    "titel": "Heidenheim – Braunschweig Tipp, KI-Prognose & Quoten | 20.12.2026",
+    "quelle": "Wettfreunde",
+    "beschr": " Heidenheim – Braunschweig Tipp, KI-Prognose & Quoten | 20.12.2026 &nbsp;&nbsp; Wettfreunde ",
+    "zeit": "2026-12-19T05:02"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "01a839f5d9",
+  "schluessel": "hannover|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover",
+   "Kaiserslautern"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hannover – Kaiserslautern Tipp, KI Prognose & Quoten | 20.12.2026",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlZ4YzVzRDR5c2Q5dXFiWHc1Yks0M0dsLXBFZWNlcXowN3lpNkhxb19CcElqTDZSSzM1NFZJc2V2UVdoWkJDdXkzMjVIMUMtTUFrdEVPcEZKSHBGV252TnhSUGp3NU8xWHNtZ1hrMU1HQ1FLcUtjX0tKeEpaaUJ3V3RpMmJKWEhfYkQzeGpqNHVBQVRwSE85YS1oZTFPV0VmWEh5UWw2TFE?oc=5",
+    "aid": "48977843ae",
+    "titel": "Hannover – Kaiserslautern Tipp, KI Prognose & Quoten | 20.12.2026",
+    "quelle": "Wettfreunde",
+    "beschr": " Hannover – Kaiserslautern Tipp, KI Prognose & Quoten | 20.12.2026 &nbsp;&nbsp; Wettfreunde ",
+    "zeit": "2026-12-19T04:57"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "4046164a57",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Cottbus stoppt Kieler Serie - Wirbel um Cigerci",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOThqYXhNeThQdlRDeHVRLW9uN3Y3YzVVVWxBaG9vb09iSUxXamZ0bE9LemtZU2lUaC12V25yQlpGYjNueGc4UmthWHBCRmlUN0ktTmhobXJyZXYzMldlSzVtcnRlU0FQWlVGUGY2d2ZyTE9qaUl6SVpVWExLMW1FU2hpUE1aY0NISi0xTkhSZkMweHJEYmFUdHV5c1VLcXp5SWNWRQ?oc=5",
+    "aid": "be9e0cba7a",
+    "titel": "Cottbus stoppt Kieler Serie - Wirbel um Cigerci",
+    "quelle": "SPORT1",
+    "beschr": " Cottbus stoppt Kieler Serie - Wirbel um Cigerci &nbsp;&nbsp; SPORT1 ",
+    "zeit": "2026-12-18T20:27"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "9f7c24a0e2",
+    "titel": "Cottbus: Wollitz kündigt Umbruch im Winter an",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Claus-Dieter Wollitz kündigt nach der 0:3-Niederlage in Dresden einen möglichen Umbruch im Winter an. Der Klub will personell reagieren, um die Klasse zu halten."
+   }
+  ]
+ },
+ {
+  "id": "a49780c57f",
+  "schluessel": "bielefeld|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVBVaXFjUFNJUGFnWVlpXzcxdlRidUpPekVyb1VZbzZXOUpzZEZYeWN5aE9UVWlUTnl1RktINEtfN2VHaE5KSC1ZME44ajVXRGV3U2p5VWZ4QVZwNEUzMUhyVloxQjVMOWp0bkpaaW12eGExQWU2MnhSWDdyOGxxNmlZckpfdGwzaU5aYzVHXzdJZkFFcG5kSEJ3bFI?oc=5",
+    "aid": "b957234bf5",
+    "titel": "Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27",
+    "quelle": "kicker.ch",
+    "beschr": " Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fußball-Vereine Freundschaftsspiele 2026/27 &nbsp;&nbsp; kicker.ch ",
+    "zeit": "2026-12-18T11:59"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "aa2e88158f",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg",
+   "Bielefeld"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "▶️ VfL Wolfsburg vs Arminia Bielefeld Livestream, Tipp » Wie du das Spiel/Video sehen kannst - 19 Dez",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFo3UEhqY1BUeFEtT1VKUjNVTjhfMlAxWWhsSkFpUWkxeV9fd2ZsZzcwWUJMZFI2ZHp0MUMzaHl4UEhmcERsLS1KWWFYazh0S2pCR0Y5N0dDTU50NkdBTk5wcUpaYmVzQVhPcC1MRFZZekk0eVIwa0h3SXlhdjFKNXpuZno2OFdaRDBSSVRR?oc=5",
+    "aid": "2ce4e2d19e",
+    "titel": "▶️ VfL Wolfsburg vs Arminia Bielefeld Livestream, Tipp » Wie du das Spiel/Video sehen kannst - 19 Dez",
+    "quelle": "FootballPredictions.NET",
+    "beschr": " ▶️ VfL Wolfsburg vs Arminia Bielefeld Livestream, Tipp » Wie du das Spiel/Video sehen kannst - 19 Dez &nbsp;&nbsp; FootballPredictions.NET ",
+    "zeit": "2026-12-19T01:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "652b585677",
+    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
+   }
+  ]
+ },
+ {
+  "id": "5c8aa9eccc",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Alte Feindschaft, neue Eskalation? Das waren die größten KSC-Dynamo-Fan-Eklats der vergangenen 20 Jahre",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUzdwejliV1pHUC1JbXZBaG9tdFc2ZGc5c1B0NTRUdHZIa0Z4aFpxR0pOT0pRdldUandBZlJPemF2SVhpUmM1aUVHN3hLcmdNNjd0b0dtb3RNVWkwQlpQSHd2RUI4eDJuQlVRdjBCZmJyYk8yVUpyOHpIbTE1UjhINHBpdjNFZGxqWHZxY1BwaGVsd3hLVFI4M1RwZVZqcl9TRE1nYXFBVkhGNGpwTXU2SUVrWWlxWnEzUTU2Mlh5ZGluZw?oc=5",
+    "aid": "d17bc50b7d",
+    "titel": "Alte Feindschaft, neue Eskalation? Das waren die größten KSC-Dynamo-Fan-Eklats der vergangenen 20 Jahre",
+    "quelle": "ka-news",
+    "beschr": " Alte Feindschaft, neue Eskalation? Das waren die größten KSC-Dynamo-Fan-Eklats der vergangenen 20 Jahre &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-19T05:02"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "cabe482637",
+  "schluessel": "karlsruhe|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe",
+   "Dresden"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "KSC vor Jahresabschluss: Der Trainer, die Gerüchte und Dresden",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVBzVy1iTzU0UUdZNDVubjhKamM3cDFzR09Ec2swWEJNNXNRTE5xSFNTVDQxZmk2eE93RktsbEZ0RjBOdl9KM0ZlTkFrZmFHYmF1QjdFMlJXRVVOTGt3NDVGM0xKem45WnZjckFfVnZTa212MXc3c2w0SGRfUVJqMjhRMWhkbHpVZVM2d1NSMGg1UWJSQ2tFLVVCc1VkSzNkVHN0RWp3?oc=5",
+    "aid": "47b7ca856d",
+    "titel": "KSC vor Jahresabschluss: Der Trainer, die Gerüchte und Dresden",
+    "quelle": "Baden TV",
+    "beschr": " KSC vor Jahresabschluss: Der Trainer, die Gerüchte und Dresden &nbsp;&nbsp; Baden TV ",
+    "zeit": "2026-12-18T13:21"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "9f7c027e5e",
+    "titel": "Héliton beim KSC: Eyüpspor zeigt Interesse am Innenverteidiger",
+    "datum": "13.12.",
+    "stufe": "geruecht",
+    "summary": "Eyüpspor interessiert sich laut dem Journalisten Reşat Can Özbudak für KSC-Innenverteidiger Héliton. Der Brasilianer kam erst am Deadline Day, stand aber nur in vier Spielen auf dem Platz."
+   },
+   {
+    "id": "4bab6841bb",
+    "titel": "KSC an Lepenant dran: Physis und Gehalt bremsen den Transfer",
+    "datum": "12.12.",
+    "stufe": "geruecht",
+    "summary": "Der Karlsruher SC zeigt Interesse an Nantes-Mittelfeldspieler Johann Lepenant, der im Winter gehen darf. Sein körperliches Profil und die Gehaltsforderung von nahe 80.000 Euro monatlich erschweren den Deal."
+   },
+   {
+    "id": "d794f9f408",
+    "titel": "KSC hat Stuttgarts Abwehrtalent Maximilian Herwerth im Visier",
+    "datum": "09.12.",
+    "stufe": "geruecht",
+    "summary": "Der Tabellenletzte Karlsruher SC hat Stuttgarts Abwehrtalent Maximilian Herwerth im Blick, der eine Vertragsverlängerung abgelehnt hat. Im Winter wäre eine Ablöse im sechsstelligen Bereich fällig, im Sommer könnte er ablösefrei wechseln."
+   }
+  ]
+ },
+ {
+  "id": "23d641fcf9",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Energie Cottbus gegen Kiel: Später Elfmeter erlöst den FCE - Wollitz erklärt das Cigerci-Aus",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc3BfSnpvSDU4ZkJMV1hqU2J6Q09TeVlmMmhwVGFnTUVwZXJfRHFBb3J2VFpYT29MSVdmSUREeGpKa21OWm9lWVd3NFU4aUVvSk5uR3FwRU1tVGh5WV93VTh5dmthZTNtUmk0bXlXSTZlajRyNjlfZ2xpMDZCTldsNV9NOHdGODZYb1FDUkRUM1dxWXJOZnRCQ2tNRlpkN3IwSUQ2dFR2clNKdm5DUjUxak5TUVBkTmlDX3BiWVB0bGVUUktjV2RhU2dRX29ocDdNMUNvQnUzLUh3cEkzQmNubg?oc=5",
+    "aid": "aa8b3cace8",
+    "titel": "Energie Cottbus gegen Kiel: Später Elfmeter erlöst den FCE - Wollitz erklärt das Cigerci-Aus",
+    "quelle": "Lausitzer Rundschau",
+    "beschr": " Energie Cottbus gegen Kiel: Später Elfmeter erlöst den FCE - Wollitz erklärt das Cigerci-Aus &nbsp;&nbsp; Lausitzer Rundschau ",
+    "zeit": "2026-12-18T20:34"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "9f7c24a0e2",
+    "titel": "Cottbus: Wollitz kündigt Umbruch im Winter an",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Claus-Dieter Wollitz kündigt nach der 0:3-Niederlage in Dresden einen möglichen Umbruch im Winter an. Der Klub will personell reagieren, um die Klasse zu halten."
+   },
+   {
+    "id": "4cf21d57cc",
+    "titel": "Wollitz schließt Rückzug als Cottbus-Trainer im Winter nicht aus",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Claus-Dieter Wollitz schließt einen Rückzug schon im Winter nicht aus, wenn dies dem Klassenerhalt hilft. Laut „Bild“ wäre ein Wechsel auf den Posten des Sportdirektors geplant."
+   }
+  ]
+ },
+ {
+  "id": "b1be9cc46f",
+  "schluessel": "braunschweig|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "Braunschweig",
+  "klubs": [
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Eintracht Braunschweig - SC Paderborn 07 Kader & Aufstellungen: 2. Bundesliga Fußball",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2FuSVRkVk5Ebk5RQjRiNVZlZVlpSjZpVlFRRkc5Q1BhUG9EekloU0hCQTN1Z3lUWmdRWkdCLTRwNi1WZlBUckE0aWQ1N2dDQzVPME5XakNON29IWnoyamYyOERjTUVjenZycDZBdmQ0cU9oNlNwX1RCNnA3eUNkejlhZ1NRUzlfQ0hCc3pmdkFZVWRGaTNXUGoxYlBUdEp0QWU3enluR0dGak5ubUhjUHZQNkxvTnZZQlBDSGt0N1l5c2hpVEpaaQ?oc=5",
+    "aid": "b34747b46b",
+    "titel": "Eintracht Braunschweig - SC Paderborn 07 Kader & Aufstellungen: 2. Bundesliga Fußball",
+    "quelle": "Eurosport",
+    "beschr": " Eintracht Braunschweig - SC Paderborn 07 Kader & Aufstellungen: 2. Bundesliga Fußball &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-18T17:33"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "e6d009001e",
+  "schluessel": "heidenheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Heidenheim",
+  "klubs": [
+   "Heidenheim",
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "1. FC Heidenheim - Eintracht Braunschweig",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRUFxcWpXUDRRenZ2WXVSS3Y2aGdLZ3RlMHNhcE1vLVh3WXZhREVmdGZOQmY0WWRxd0xieTMxV2lXbkY0cHNKWFVMRWhXNWx1NXAwOE0weWUyWExMS3N0al9hLWhuTDFHd1AzcXB3VGZyQUY3Tm1kcktkaDZnSmE2cGcwekVVS2lXenJTc0lSSHZBUm5KUjFOcnBuTXk2VHVMM2duallrQU1DRm5PQi1za0l5bXBIYUVh?oc=5",
+    "aid": "8b556b4fb8",
+    "titel": "1. FC Heidenheim - Eintracht Braunschweig",
+    "quelle": "Eurosport",
+    "beschr": " 1. FC Heidenheim - Eintracht Braunschweig &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-18T16:56"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "7f6c79d988",
+    "titel": "Bochum gegen Heidenheim: Serie trifft auf Auswärtsschwäche",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Bochum empfängt am Sonntag um 13:30 Uhr Heidenheim und geht mit zwölf Punkten aus fünf Spielen in die Partie. Der FCH ist auswärts mit vier Punkten schwach."
+   }
+  ]
+ },
+ {
+  "id": "32305d390e",
+  "schluessel": "braunschweig|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Braunschweig",
+  "klubs": [
+   "Braunschweig",
+   "Frankfurt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "FC Viktoria 1889 Berlin - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEROdUU5Tjc2NXlVWHZNal9LeWItUDdVeGlfZ1QtaFdzNWZTb3FScnJlaWJtWHR4UkxsYWNpX3l4aGpsWTRfRHRGOXNTUC1XamlrNEVONHNhSmhnRVVacUkzcjhRakFYd0E0ODJPN2t6cWdvRFRJS0UtOTBKZl9PUXdrV1lrUjREa190RFljMGJqQ0JUSURlR2VuQTVDMWtocnBUM3ZRazVuSzBLS0thMFkycjJIR0ZrY1Z3QWN3aVo3NmZ3cVE?oc=5",
+    "aid": "d0b68e37ac",
+    "titel": "FC Viktoria 1889 Berlin - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates",
+    "quelle": "Eurosport",
+    "beschr": " FC Viktoria 1889 Berlin - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-18T11:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "f774b72ee5",
+    "titel": "Kobald überzeugt in Braunschweigs Dreierkette, doch der KSC bleibt harmlos",
+    "datum": "17.12.",
+    "stufe": "sonstiges",
+    "summary": "Karlsruhes Christoph Kobald stand in Braunschweig nach drei Spielen auf der Bank wieder in der Dreierkette. Er überzeugte mit starken Zweikampfwerten, sein Einsatz blieb aber unbelohnt."
+   },
+   {
+    "id": "d3b784bd04",
+    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
+    "datum": "13.12.",
+    "stufe": "sonstiges",
+    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
+   }
+  ]
+ },
+ {
+  "id": "9ba097bdd3",
+  "schluessel": "furth|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Fürth",
+  "klubs": [
+   "Fürth",
+   "St. Pauli"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SpVgg Greuther Fürth - FC St. Pauli Statistiken: Fußball Ergebnisse & Infos",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUG5Gc2I4M3JzNmJtMzRBNEo3M3ZTNGdIQ2pTT295Vno0Q0NURnBhUjlBQ1pmVk5zSVZCMUdhcEd2UnIwbFJvQW5RaUpnQXBSajZ6S0dLcDhVd0E5VnZhVVRjalVWTTh1SmV2UUZFV0poNHljUlZoaURFZVFNTjJLV0pwUERvc19VUFV0WV9nOTZQRUhFNm1NdGZEMl9iZUlYUEVPNHNxMjkyLWxwWTUwUGRmX0t6Y2ticHc?oc=5",
+    "aid": "9e53704be2",
+    "titel": "SpVgg Greuther Fürth - FC St. Pauli Statistiken: Fußball Ergebnisse & Infos",
+    "quelle": "Eurosport",
+    "beschr": " SpVgg Greuther Fürth - FC St. Pauli Statistiken: Fußball Ergebnisse & Infos &nbsp;&nbsp; Eurosport ",
+    "zeit": "2026-12-18T16:42"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": []
+ },
+ {
+  "id": "2f42e605ca",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Energie Cottbus gegen Kiel live: Hartes Ringen auf dem Platz, Stimmung auf den Rängen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeEYzd1pvajBiX0xFckxtOTNyY2RlUElwVDVsMkt1Vk1WR1VYV1pVWTZ3WFpOWkk1ajRSRVp0ZzFrcUo3Q0xKWnhJRFd6VmRZLXR3MEtrRndZWHR2b0gyVW42dm9RNHVFeV9faHFhcW1CU3I0ZU1oaFU4T3IyZzZDbHlORXRnUXBrYmJKQzRWUk9HMUYyNFZOYXA0TVMwRTRGbVotaTlsbHBrOHdITzFITDNEUzVmUlN3eUUxci1vQ3BRaTVPX1RQeldNbUJkM1k3Zmg4VkQzR2dfTEtHNkhiNlBEcEQzQQ?oc=5",
+    "aid": "c6a116d13c",
+    "titel": "Energie Cottbus gegen Kiel live: Hartes Ringen auf dem Platz, Stimmung auf den Rängen",
+    "quelle": "TAG24",
+    "beschr": " Energie Cottbus gegen Kiel live: Hartes Ringen auf dem Platz, Stimmung auf den Rängen &nbsp;&nbsp; TAG24 ",
+    "zeit": "2026-12-18T20:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "3e2a52381d",
+    "titel": "Dynamo Dresden rechnet im Derby gegen Cottbus mit Stille im K-Block",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamo Dresden rechnet im Derby gegen Cottbus am Samstag mit fehlendem Support aus dem K-Block nach der Polizei-Razzia gegen die Ultras. Vermeij, Straudi und Gonther äußern sich zur erwarteten Stille."
+   }
+  ]
+ },
+ {
+  "id": "e663cfbd1a",
+  "schluessel": "cottbus|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Cottbus",
+  "klubs": [
+   "Cottbus"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Cottbus stoppt Kieler Siegesserie - Cigerci vor dem Aus",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjBXOUhxSTlDZDFVT2J5MHdoelp6Y1lPZG1YYXRZQWJzZmN6LWdrdEFqYU9fS0RiQkJZR2U1Y0hFQzA0RHVUTFp2RXc0YWVjTkpNTmNsS0RYSG1IN191QVJJMW1yOXNXVU1Fb2FuNWwycFJGQ0JpR1lHMFpfYlhQX0pnRkhQY3RJWERsQXRlb2FUODhpNks4RGJvaEEtZGh0cUdQc2FPb2FqR1Vodndr?oc=5",
+    "aid": "0a00218d4b",
+    "titel": "Cottbus stoppt Kieler Siegesserie - Cigerci vor dem Aus",
+    "quelle": "Vodafone live",
+    "beschr": " Cottbus stoppt Kieler Siegesserie - Cigerci vor dem Aus &nbsp;&nbsp; Vodafone live ",
+    "zeit": "2026-12-18T20:36"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "4cf21d57cc",
+    "titel": "Wollitz schließt Rückzug als Cottbus-Trainer im Winter nicht aus",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus-Trainer Claus-Dieter Wollitz schließt einen Rückzug schon im Winter nicht aus, wenn dies dem Klassenerhalt hilft. Laut „Bild“ wäre ein Wechsel auf den Posten des Sportdirektors geplant."
+   }
+  ]
+ },
+ {
+  "id": "329afa345a",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Der KSC mit Scholl im Abstiegskampf: „Wollen zeigen, dass wir es besser können als zuletzt“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamxtN3g2TGZoTEhjc2NzVDZjaE9XUEpfVmlSSGQtZHJ4WFRvZFYwQnVkNW5LdV9xeHM4aHFwakhsYVpRZzJsYm1RRlhGa2JlSFRkZzA1ZUd1ZHVNSzFiUHRXVGJJT0txeW14cjRrcVRaMWJkWk4wY0VUd2FtbDE3eW1pTHBjMV9DTmpmajdabzA1andy?oc=5",
+    "aid": "5ebcbb806d",
+    "titel": "Der KSC mit Scholl im Abstiegskampf: „Wollen zeigen, dass wir es besser können als zuletzt“",
+    "quelle": "Badische Neueste Nachrichten",
+    "beschr": " Der KSC mit Scholl im Abstiegskampf: „Wollen zeigen, dass wir es besser können als zuletzt“ &nbsp;&nbsp; Badische Neueste Nachrichten ",
+    "zeit": "2026-12-18T15:35"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "e4d27cb7fa",
+  "schluessel": "osnabruck|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Osnabrück",
+  "klubs": [
+   "Osnabrück",
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Osnabrücks Trainer Schultz: \"Gerechtes Ergebnis\" in Nürnberg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZVBkbk5najFtbUtENml1cjlQMENUVUpuQ3Jtd1BUYTdLU1JzTkNhdjQwTFRWTllxT2huU1dXS19QNFBwVUtxLWR6azFjU056bmNCMktCRkdoQUxsRksyWVdnZ2R5NVB4dXk1Xy03OExZQ0NvSEk5Y1N4ZmRsX3N0ZmFoVHg2dEZOQWVNZC01dVZJcHhpcU9BbWg3VTljMjhVY2NxQnF0MkwzRnc2TjhaQmxTZ2F4NWh2?oc=5",
+    "aid": "03b8518c6f",
+    "titel": "Osnabrücks Trainer Schultz: \"Gerechtes Ergebnis\" in Nürnberg",
+    "quelle": "NDR.de",
+    "beschr": " Osnabrücks Trainer Schultz: \"Gerechtes Ergebnis\" in Nürnberg &nbsp;&nbsp; NDR.de ",
+    "zeit": "2026-12-18T20:56"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "1f1a3b9f74",
+    "titel": "Bakatukanda wartet in Osnabrück weiter auf seinen ersten Einsatz",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Der vom 1. FC Köln ausgeliehene Elias Bakatukanda wartet beim VfL Osnabrück weiter auf seinen ersten Pflichtspieleinsatz. Im Winter könnte die Leihe vorzeitig enden, Köln hat Personalsorgen in der Innenverteidigung."
+   },
+   {
+    "id": "812e51e5af",
+    "titel": "Osnabrücks Wensing feiert Zweitliga-Debüt in Cottbus",
+    "datum": "08.12.",
+    "stufe": "sonstiges",
+    "summary": "Jonathan Wensing hat beim 1:2 des VfL Osnabrück in Cottbus sein Zweitliga-Debüt gegeben und kam in der 73. Minute für Bjarke Jacobsen. Am Sonntag gegen St. Pauli könnte er sein Heimdebüt feiern."
+   },
+   {
+    "id": "aa3cda99a1",
+    "titel": "Cottbus gegen Osnabrück: Kellerduell mit zwei sieglosen Teams",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Cottbus empfängt am Freitag um 18.30 Uhr Osnabrück zum Kellerduell der 2. Bundesliga. Energie wartet seit acht Spielen auf einen Sieg, der VfL traf in vier Ligaspielen nicht."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "83fc04fc23",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg",
+   "Osnabrück"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "\"Haben uns das anders vorgestellt\" - Stimmen zu Nürnberg gegen Osnabrück",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNHpHNnRsTTJzY01tMHRDbHczelViaUsyb0xMck83ODZMYUhXU0UwVF9fa1hBcEZnYmNxZ1kyc1U1eWdTYUtiWUFRUTZHaW1hSzRXUktiREhOQ2JSQlNBWXV2eGZsOURVSk5wOUt6WUgtc2REcnRUN1NDMEtNUS1XenpkdGQ1TGo4Rk53empyaE5lRWhEWGZHQ0F4ejYyMU53SmdzTnh6TTFnXzEzazFaNUU2NzJnN1pZRjFpUnZRcHo?oc=5",
+    "aid": "1b9354df5e",
+    "titel": "\"Haben uns das anders vorgestellt\" - Stimmen zu Nürnberg gegen Osnabrück",
+    "quelle": "Sky.de",
+    "beschr": " \"Haben uns das anders vorgestellt\" - Stimmen zu Nürnberg gegen Osnabrück &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-12-18T21:50"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-19T06:01",
+  "archiv": [
+   {
+    "id": "7eb284fae5",
+    "titel": "Klose sieht in Bochums Pokal-Belastung keinen Vorteil für Nürnberg",
+    "datum": "04.12.",
+    "stufe": "sonstiges",
+    "summary": "Nürnbergs Trainer Miroslav Klose sieht in Bochums Pokalbelastung nach dem 1:2 gegen Augsburg keinen klaren Vorteil. Der FCN hat vor dem Heimspiel am Samstag zwei Niederlagen in Folge zu verkraften."
+   }
+  ],
   "versuche": 1
  }
 ]
