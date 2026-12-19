@@ -1,0 +1,215 @@
+2026-12-19 09:01:38,387 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-19 09:01:38,388 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-19 09:01:38,388 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-19 09:01:38,388 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-19 09:01:38,388 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-19 09:01:47,005 INFO 💶 Budget: dieser Lauf 0.131 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-19 09:01:47,031 INFO URL-Cache geladen: 20864 bekannte URLs (letzte 30 Tage)
+2026-12-19 09:01:47,032 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-19 09:01:47,032 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-19 09:01:47,358 INFO S2 blacklist: Wer überträgt VfL Bochum gegen 1. FC Magdeburg heute live im
+2026-12-19 09:01:47,359 INFO Feed: https://www.sport.de/rss/news/
+2026-12-19 09:01:47,701 INFO Feed: https://www.11freunde.de/feed
+2026-12-19 09:01:48,747 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:49,393 INFO S2 blacklist: Hier läuft Bochum vs. Magdeburg heute live im Free-TV
+2026-12-19 09:01:49,396 INFO S2 kein BL-Klub im Titel: Bundesliga: FC Bayern macht gegen Werder Schritt aus dem Tie
+2026-12-19 09:01:49,398 INFO S2 blacklist: FC St. Pauli gegen Hertha BSC heute live im TV und Stream: H
+2026-12-19 09:01:49,404 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-19 09:01:49,404 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-19 09:01:49,404 INFO S3 keyword miss: 2. Bundesliga 26/27: Alle Infos zum Spielplan und zu den Tei
+2026-12-19 09:01:49,405 INFO S2 kein BL-Klub im Titel: "Ballert sich aus dem Keller": Als der FC Schalke 04 nach ei
+2026-12-19 09:01:49,409 INFO S2 blacklist: Wer überträgt VfL Bochum gegen 1. FC Magdeburg heute live im
+2026-12-19 09:01:49,410 INFO S2 kein BL-Klub im Titel: RB Leipzig unter Demichelis: Viele Tore, aber 41 Gegentreffe
+2026-12-19 09:01:49,415 INFO S2 blacklist: Hannover 96 gegen 1. FC Kaiserslautern live im TV und Stream
+2026-12-19 09:01:49,417 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:49,644 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:49,981 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:50,396 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:50,717 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:51,198 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:51,408 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:51,731 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:52,096 INFO S2 blacklist: Bochum gegen Magdeburg heute live im TV: NITRO zeigt das Spi
+2026-12-19 09:01:52,097 INFO S2 blacklist: Fußball heute live im TV kostenlos: Bochum gegen Magdeburg b
+2026-12-19 09:01:52,101 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:52,473 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:52,765 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:53,116 INFO S2 blacklist: KSC-Spieler nach dem Spiel gegen Dynamo Dresden bewerten
+2026-12-19 09:01:53,128 INFO S3 keyword miss: Torjäger hofft auf ersten Titel als Trainer
+2026-12-19 09:01:53,128 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:53,455 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:53,747 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:54,129 INFO S2 blacklist: FC St. Pauli gegen Hertha BSC heute live im TV und Stream: H
+2026-12-19 09:01:54,133 INFO S3 keyword miss: MillernTon-Adventskalender 2026 – Tür 19
+2026-12-19 09:01:54,133 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:54,451 INFO S2 blacklist: Dzeko-Verbot bei 96: Hannover holt im Winter lieber drei No-
+2026-12-19 09:01:54,454 INFO S3 keyword miss: FC Internazionale Milano v Club Brugge KV – UEFA Champions L
+2026-12-19 09:01:54,457 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:54,937 INFO S3 keyword miss: Piet Scobel: Alter, Größe, Statistik & Profil
+2026-12-19 09:01:54,938 INFO S3 keyword miss: Jan Reichert: Alter, Größe, Statistik & Profil
+2026-12-19 09:01:54,940 INFO S3 keyword miss: Mohamed Zoma: Alter, Größe, Statistik & Profil
+2026-12-19 09:01:54,940 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:55,388 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:55,718 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:56,023 INFO S2 kein BL-Klub im Titel: Rot-Weiss Essen: Koschinat verrät seine zwei RWE-Highlights 
+2026-12-19 09:01:56,023 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:56,336 INFO S3 keyword miss: Robin Fabinski: Alter, Größe, Statistik & Profil
+2026-12-19 09:01:56,336 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:56,631 INFO S2 blacklist: VfL Bochum - 1. FC Magdeburg Mehr Videos: Fußball Live-Updat
+2026-12-19 09:01:56,632 INFO S2 kein BL-Klub im Titel: Fußball heute im TV: So sind Sie live mit dabei! Mit BVB, Fr
+2026-12-19 09:01:56,633 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:56,975 INFO S3 keyword miss: U-19-DFB-Nachwuchsliga (Vorrunde) 2026/27, 4. Spieltag
+2026-12-19 09:01:56,975 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 09:01:57,324 INFO S2 blacklist: Frauen-Bundesliga: Wolfsburg meistert Aufgabe in Freiburg so
+2026-12-19 09:01:57,326 INFO S3 keyword miss: Wollitz zur Causa Cigerci: "Willkommen im richtigen Profifuß
+2026-12-19 09:01:57,328 INFO S3 keyword miss: 50+1 bleibt – doch zwei Klubs zittern um Sonderrechte
+2026-12-19 09:01:57,329 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-19 09:01:57,368 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-19 09:01:57,414 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-19 09:01:57,555 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-19 09:01:57,693 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-19 09:01:57,830 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-19 09:01:57,870 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-19 09:01:58,004 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-19 09:01:58,141 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-19 09:01:58,282 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-19 09:01:58,424 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-19 09:01:58,566 INFO Eingelesen: 50 Schlagzeilen nach den Gratis-Filtern
+2026-12-19 09:01:58,626 INFO S5: 47 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 38 warten
+2026-12-19 09:03:37,011 INFO S6 aussortiert (prio_1): Wer zeigt FC St. Pauli vs. Hertha BSC heute live? Übertragung im TV un
+2026-12-19 09:03:37,011 INFO S6 aussortiert (doppelt): Cigerci-Knall in Cottbus
+2026-12-19 09:03:37,011 INFO S6 aussortiert (prio_0): KSC-Fans können planen: Das sind die nächsten Spieltage bis Februar 20
+2026-12-19 09:03:37,012 INFO S6 aussortiert (prio_1): VfL Wolfsburg - DSC Arminia Bielefeld im Live-Stream und TV: Der DSC A
+2026-12-19 09:03:37,012 INFO S6 aussortiert (prio_0): Hannover vs. Kaiserslautern Tipp, KI Prognose & Quoten 20.12.2026 – 2.
+2026-12-19 09:03:37,012 INFO S6 aussortiert (prio_0): Heidenheim gegen Braunschweig – Tipp, Prognose & Quoten am 20.12.2026 
+2026-12-19 09:03:37,013 INFO S6 aussortiert (prio_1): Hier läuft KSC gegen Dynamo Dresden heute live
+2026-12-19 09:03:37,013 INFO S6 aussortiert (prio_0): Mit Bayern gegen Bremen: Die Sportschau am Freitag in voller Länge
+2026-12-19 09:03:37,013 INFO S6 aussortiert (prio_1): Karlsruher SC - SG Dynamo Dresden im Live-Stream und TV: Kellerkind Ka
+2026-12-19 09:03:37,014 INFO S6 aussortiert (prio_1): FC St. Pauli - Hertha BSC im Live-Stream und TV: St. Pauli steht heute
+2026-12-19 09:03:37,014 INFO S6 aussortiert (doppelt): 2. Fußball-Bundesliga - Joker Fernández bewahrt 1. FC Nürnberg vor Ple
+2026-12-19 09:03:37,014 INFO S6 aussortiert (prio_0): Magdeburg: 24. Pape-Cup
+2026-12-19 09:03:37,014 INFO S6 aussortiert (prio_1): Magdeburgs Sportcampus: Das sind die Zukunftspläne für Stadion und FCM
+2026-12-19 09:03:37,015 INFO S6 aussortiert (prio_0): Dreimal sonntags: Spieltage 19 – 22 terminiert
+2026-12-19 09:03:37,015 INFO S6 aussortiert (doppelt): Energie Cottbus - Holstein Kiel, 18.12.2026: Aufstellungen & Startelf
+2026-12-19 09:03:37,015 INFO S6 aussortiert (prio_1): 16. Spieltag: VfL Wolfsburg - Arminia Bielefeld - VfL Wolfsburg - Fóru
+2026-12-19 09:03:37,015 INFO S6 aussortiert (prio_1): 16. Spieltag: Karlsruher SC - SG Dynamo Dresden - SG Dynamo Dresden - 
+2026-12-19 09:03:37,015 INFO S6 aussortiert (prio_0): Dynamo in Karlsruhe live: So bitter lief das letzte Spiel der SGD im W
+2026-12-19 09:03:37,016 INFO S6 aussortiert (prio_0): Karlsruher SC - Dynamo Dresden Wett Tipp & Quoten 19.12.2026
+2026-12-19 09:03:37,016 INFO S6 aussortiert (prio_1): KSC gegen Dresden: Heute Sperrungen und Alkoholverbot beim Hochrisikos
+2026-12-19 09:03:37,016 INFO S6 aussortiert (prio_1): Dresden: Nena und Co. begeistern beim Adventskonzert
+2026-12-19 09:03:37,016 INFO S6 aussortiert (prio_1): FC Heidenheim informiert über Fanregeln zum Heimspiel
+2026-12-19 09:03:37,017 INFO S6 aussortiert (prio_0): Braunschweig: Bad Gliesmarode soll 2029 wieder öffnen – doch einiges w
+2026-12-19 09:03:37,017 INFO S6 aussortiert (prio_1): (+) Kommentar: Darum können sich St. Paulis Fans auf die Rückrunde fre
+2026-12-19 09:03:37,017 INFO S6 aussortiert (prio_0): Eishockey: Hannover Scorpions sind wieder Derbysieger
+2026-12-19 09:03:37,017 INFO S6 aussortiert (prio_0): Hannover Marathon 2027: Petros plant Überraschung und Mayer greift an
+2026-12-19 09:03:37,018 INFO S6 aussortiert (prio_1): 16. Spieltag: FC St. Pauli - Hertha BSC - Hertha BSC - Fórum | Página 
+2026-12-19 09:03:37,018 INFO S6 aussortiert (prio_0): 30 Jahre Mauerfall: Hertha BSC x DB
+2026-12-19 09:03:37,018 INFO S6 aussortiert (prio_1): KSC gegen Dynamo: Das letzte Spiel des Jahres - so ist die Stimmung vo
+2026-12-19 09:03:37,018 INFO S6 aussortiert (prio_0): ⚽ SpVgg Greuther Fürth - Fußball - Kader 2027/2028
+2026-12-19 09:03:37,018 INFO S6 aussortiert (doppelt): Energie Cottbus: Wirbel um Cigerci, Sieg gegen Kiel
+2026-12-19 09:03:37,019 INFO S6 aussortiert (prio_0): Karlsruhe vs. Dresden Tipp, Quoten, News & Prognose | 19.12.2026
+2026-12-19 09:03:37,019 INFO S6 aussortiert (doppelt): Fußball 2. Bundesliga: Nürnberg gegen Osnabrück - Aufstellung - 16. Sp
+2026-12-19 09:03:37,020 INFO S6 aussortiert (doppelt): Nürnberg rettet einen Punkt, Butler trifft für Cottbus zum Sieg – die 
+2026-12-19 09:03:37,022 INFO S6 aussortiert (prio_0): Wolfsburg vs. Bielefeld Tipp, KI Prognose & Quoten 19.12.2026 – 2. Bun
+2026-12-19 09:03:37,022 INFO S6 aussortiert (prio_0): St. Pauli vs. Hertha Tipp, KI Prognose & Quoten 19.12.2026 - 2. Bundes
+2026-12-19 09:03:37,023 INFO S6 aussortiert (prio_0): Spielstatistik | 1. FC Nürnberg - VfL Osnabrück | 16. Spieltag | 2. Bu
+2026-12-19 09:03:37,023 INFO S6 aussortiert (doppelt): Nürnberg erneut sieglos: Kyereh-Ersatz Opitz glänzt bei Osnabrück – En
+2026-12-19 09:03:37,023 INFO S6 aussortiert (doppelt): Nächster Dämpfer für Kloses Nürnberger – Cottbus stoppt Kieler Höhenfl
+2026-12-19 09:03:37,023 INFO S6 aussortiert (doppelt): 2. Bundesliga: Miroslav Klose und Nürnberg patzen erneut – Energie Cot
+2026-12-19 09:03:37,024 INFO S6 aussortiert (prio_1): Karlsruher SC - Dynamo Dresden
+2026-12-19 09:03:37,024 INFO S6 aussortiert (prio_1): St. Pauli gegen Hertha BSC
+2026-12-19 09:03:37,024 INFO S6 aussortiert (prio_1): VfL Wolfsburg - DSC Arminia Bielefeld
+2026-12-19 09:03:37,025 INFO S6 aussortiert (prio_1): VfL Bochum - 1. FC Magdeburg
+2026-12-19 09:03:37,025 INFO S6 aussortiert (prio_0): Heidenheim – Braunschweig Tipp, KI-Prognose & Quoten | 20.12.2026
+2026-12-19 09:03:37,025 INFO S6 aussortiert (prio_0): Hannover – Kaiserslautern Tipp, KI Prognose & Quoten | 20.12.2026
+2026-12-19 09:03:37,025 INFO S6 aussortiert (doppelt): Cottbus stoppt Kieler Serie - Wirbel um Cigerci
+2026-12-19 09:03:37,025 INFO S6 aussortiert (prio_0): Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fußball-Verei
+2026-12-19 09:03:37,026 INFO S6 aussortiert (prio_1): ▶️ VfL Wolfsburg vs Arminia Bielefeld Livestream, Tipp » Wie du das Sp
+2026-12-19 09:03:37,026 INFO S6 aussortiert (prio_0): Alte Feindschaft, neue Eskalation? Das waren die größten KSC-Dynamo-Fa
+2026-12-19 09:03:37,026 INFO S6 aussortiert (doppelt): Energie Cottbus gegen Kiel: Später Elfmeter erlöst den FCE - Wollitz e
+2026-12-19 09:03:37,026 INFO S6 aussortiert (prio_0): Eintracht Braunschweig - SC Paderborn 07 Kader & Aufstellungen: 2. Bun
+2026-12-19 09:03:37,027 INFO S6 aussortiert (prio_1): 1. FC Heidenheim - Eintracht Braunschweig
+2026-12-19 09:03:37,027 INFO S6 aussortiert (prio_0): FC Viktoria 1889 Berlin - Eintracht Braunschweig | Weitere Spiele: Fuß
+2026-12-19 09:03:37,027 INFO S6 aussortiert (prio_0): SpVgg Greuther Fürth - FC St. Pauli Statistiken: Fußball Ergebnisse & 
+2026-12-19 09:03:37,027 INFO S6 aussortiert (doppelt): Energie Cottbus gegen Kiel live: Hartes Ringen auf dem Platz, Stimmung
+2026-12-19 09:03:37,028 INFO S6 aussortiert (doppelt): Cottbus stoppt Kieler Siegesserie - Cigerci vor dem Aus
+2026-12-19 09:03:39,099 INFO S6.5 schon berichtet (Straudi warnt Dynamo vor KSC: „Messer zwische): Dynamo in Karlsruhe live: Sperre droht! Dieser Spieler der S
+2026-12-19 09:03:39,871 INFO S7 kein Volltext (likely_paywall): Bochum gegen Magdeburg Aufstellung: So spielen VfL und FCM i
+2026-12-19 09:03:40,097 INFO S7 Ersatzquellen für "Bochum gegen Magdeburg Aufstellung: So spielen VfL": 0 passende Treffer
+2026-12-19 09:03:40,097 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Bochum gegen Magdeburg Aufstellung: So spielen VfL und FCM i
+2026-12-19 09:03:40,342 INFO S7 Ersatzquellen für "Wollitz begründet Cigerci-Suspendierung: "Ob er no": 0 passende Treffer
+2026-12-19 09:03:40,342 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Wollitz begründet Cigerci-Suspendierung: "Ob er nochmal für 
+2026-12-19 09:03:40,526 INFO S7 Ersatzquellen für "LIVE! FCN und Osnabrück mit je zwei Wechseln - Wol": 0 passende Treffer
+2026-12-19 09:03:40,526 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): LIVE! FCN und Osnabrück mit je zwei Wechseln - Wollitz lässt
+2026-12-19 09:03:40,883 INFO S7 Ersatzquellen für "Kania verlässt Bielefeld | Transfer": 0 passende Treffer
+2026-12-19 09:03:40,883 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Kania verlässt Bielefeld | Transfer
+2026-12-19 09:03:41,503 INFO S7 kein Volltext (too_short_55_words): Opitz im Interview nach #FCNOSN
+2026-12-19 09:03:41,699 INFO S7 Ersatzquellen für "Opitz im Interview nach #FCNOSN": 0 passende Treffer
+2026-12-19 09:03:41,699 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Opitz im Interview nach #FCNOSN
+2026-12-19 09:03:42,682 INFO S7 kein Volltext (too_short_71_words): 2. Bundesliga: Karlsruher SC empfängt Dynamo Dresden zum Jah
+2026-12-19 09:03:42,949 INFO S7 Ersatzquellen für "2. Bundesliga: Karlsruher SC empfängt Dynamo Dresd": 0 passende Treffer
+2026-12-19 09:03:42,949 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 2. Bundesliga: Karlsruher SC empfängt Dynamo Dresden zum Jah
+2026-12-19 09:03:55,392 INFO S7 kein Volltext (fetch_failed_ReadTimeout): SV Darmstadt vs. Greuther Fürth: voraussichtliche Aufstellun
+2026-12-19 09:03:55,640 INFO S7 Ersatzquellen für "SV Darmstadt vs. Greuther Fürth: voraussichtliche ": 0 passende Treffer
+2026-12-19 09:03:55,640 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): SV Darmstadt vs. Greuther Fürth: voraussichtliche Aufstellun
+2026-12-19 09:04:07,842 INFO S7 kein Volltext (fetch_failed_ReadTimeout): Hannover 96 vs. 1. FC Kaiserslautern: voraussichtliche Aufst
+2026-12-19 09:04:08,095 INFO S7 Ersatzquellen für "Hannover 96 vs. 1. FC Kaiserslautern: voraussichtl": 1 passende Treffer
+2026-12-19 09:04:09,053 INFO S7 Ersatzquelle liefert Text (130 Wörter, 1 Quellen): Hannover 96 vs. 1. FC Kaiserslautern: voraussichtliche Aufst
+2026-12-19 09:04:10,326 INFO S6.5 schon berichtet (Kaiserslautern in Hannover: Mehrere Fragezeic): Hannover 96 vs. 1. FC Kaiserslautern: voraussichtliche Aufst
+2026-12-19 09:04:12,070 INFO S6.5 schon berichtet (Straudi warnt Dynamo vor KSC: „Messer zwische): Schlusslicht als Stolperfalle? Auf Dynamo wartet beim KSC da
+2026-12-19 09:04:15,795 INFO S6.5 schon berichtet (St. Pauli bangt vor Hertha um Kapitän David N): Dezember-Delle oder krönender Abschluss für Hertha? "Von mir
+2026-12-19 09:04:16,767 INFO S7 kein Volltext (likely_paywall): Fußball heute 2. Liga: Wolfsburg gegen Bielefeld, Aufstellun
+2026-12-19 09:04:17,038 INFO S7 Ersatzquellen für "Fußball heute 2. Liga: Wolfsburg gegen Bielefeld, ": 2 passende Treffer
+2026-12-19 09:04:17,993 INFO S7 kein Volltext (likely_paywall): Fußball heute 2. Liga: Karlsruhe gegen Dresden, Aufstellunge
+2026-12-19 09:04:18,727 INFO S7 kein Volltext (likely_paywall): Fußball heute 2. Liga: St. Pauli gegen Hertha, Aufstellungen
+2026-12-19 09:04:18,728 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fußball heute 2. Liga: Wolfsburg gegen Bielefeld, Aufstellun
+2026-12-19 09:04:21,207 INFO S6.5 schon berichtet (Darmstadt vor Fürth: Kohfeldt wünscht sich 19): Von Personal bis Schiri – die Facts vor dem Fürth-Spiel
+2026-12-19 09:04:21,789 INFO S7 kein Volltext (likely_paywall): Fußball heute 2. Liga: Karlsruhe gegen Dresden, Aufstellunge
+2026-12-19 09:04:22,213 INFO S7 Ersatzquellen für "Fußball heute 2. Liga: Karlsruhe gegen Dresden, Au": 0 passende Treffer
+2026-12-19 09:04:22,213 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fußball heute 2. Liga: Karlsruhe gegen Dresden, Aufstellunge
+2026-12-19 09:04:25,078 INFO S7 schreiben (Prio 2, 1 Quellen): Angriffswut und ein "Psychopath": Blamierter 1. FC Magdeburg
+2026-12-19 09:04:35,606 INFO   Kandidat: Magdeburg nach 1:6-Fehlstart auf Platz zwei: Sander lässt de
+2026-12-19 09:04:36,159 INFO S7 kein Volltext (likely_paywall): Fußball heute 2. Liga: St. Pauli gegen Hertha, Aufstellungen
+2026-12-19 09:04:36,417 INFO S7 Ersatzquellen für "Fußball heute 2. Liga: St. Pauli gegen Hertha, Auf": 2 passende Treffer
+2026-12-19 09:04:37,196 INFO S7 kein Volltext (likely_paywall): Fußball heute 2. Liga: Karlsruhe gegen Dresden, Aufstellunge
+2026-12-19 09:04:37,736 INFO S7 kein Volltext (likely_paywall): Fußball heute 2. Liga: Wolfsburg gegen Bielefeld, Aufstellun
+2026-12-19 09:04:37,737 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fußball heute 2. Liga: St. Pauli gegen Hertha, Aufstellungen
+2026-12-19 09:04:38,311 INFO S7 kein Volltext (too_short_34_words): FC St. Pauli: Warum Branimir Hrgota auch ohne Tore einer der
+2026-12-19 09:04:38,508 INFO S7 Ersatzquellen für "FC St. Pauli: Warum Branimir Hrgota auch ohne Tore": 0 passende Treffer
+2026-12-19 09:04:38,508 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): FC St. Pauli: Warum Branimir Hrgota auch ohne Tore einer der
+2026-12-19 09:04:39,448 INFO S7 kein Volltext (too_short_79_words): FCM-Legende Tyll vor Bochum-Kracher: "Wolfsburg-Spiel als Ma
+2026-12-19 09:04:39,618 INFO S7 Ersatzquellen für "FCM-Legende Tyll vor Bochum-Kracher: "Wolfsburg-Sp": 0 passende Treffer
+2026-12-19 09:04:39,618 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): FCM-Legende Tyll vor Bochum-Kracher: "Wolfsburg-Spiel als Ma
+2026-12-19 09:04:39,970 INFO S7 kein Volltext (too_short_15_words): "Haben uns das anders vorgestellt" - Stimmen zu Nürnberg geg
+2026-12-19 09:04:40,171 INFO S7 Ersatzquellen für ""Haben uns das anders vorgestellt" - Stimmen zu Nü": 0 passende Treffer
+2026-12-19 09:04:40,171 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Haben uns das anders vorgestellt" - Stimmen zu Nürnberg geg
+2026-12-19 09:04:41,147 INFO S7 kein Volltext (too_short_24_words): Osnabrücks Trainer Schultz: "Gerechtes Ergebnis" in Nürnberg
+2026-12-19 09:04:41,350 INFO S7 Ersatzquellen für "Osnabrücks Trainer Schultz: "Gerechtes Ergebnis" i": 0 passende Treffer
+2026-12-19 09:04:41,350 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Osnabrücks Trainer Schultz: "Gerechtes Ergebnis" in Nürnberg
+2026-12-19 09:04:41,585 INFO S7 Ersatzquellen für "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei": 0 passende Treffer
+2026-12-19 09:04:41,585 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha no
+2026-12-19 09:04:42,145 INFO S7 kein Volltext (too_short_31_words): VfL Bochum: Das denkt Rösler über die Kwarteng-Rückkehr – we
+2026-12-19 09:04:42,359 INFO S7 Ersatzquellen für "VfL Bochum: Das denkt Rösler über die Kwarteng-Rüc": 0 passende Treffer
+2026-12-19 09:04:42,359 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): VfL Bochum: Das denkt Rösler über die Kwarteng-Rückkehr – we
+2026-12-19 09:04:42,591 INFO S7 kein Volltext (too_short_15_words): 2. Bundesliga: Simon Terodde über Hertha BSC, Magdeburg und 
+2026-12-19 09:04:42,823 INFO S7 Ersatzquellen für "2. Bundesliga: Simon Terodde über Hertha BSC, Magd": 0 passende Treffer
+2026-12-19 09:04:42,823 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 2. Bundesliga: Simon Terodde über Hertha BSC, Magdeburg und 
+2026-12-19 09:04:45,728 INFO S7 kein Volltext (too_short_45_words): Der KSC mit Scholl im Abstiegskampf: „Wir wollen zeigen, das
+2026-12-19 09:04:45,943 INFO S7 Ersatzquellen für "Der KSC mit Scholl im Abstiegskampf: „Wir wollen z": 0 passende Treffer
+2026-12-19 09:04:45,943 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Der KSC mit Scholl im Abstiegskampf: „Wir wollen zeigen, das
+2026-12-19 09:04:46,812 INFO S7 kein Volltext (too_short_45_words): Der KSC mit Scholl im Abstiegskampf: „Wollen zeigen, dass wi
+2026-12-19 09:04:47,038 INFO S7 Ersatzquellen für "Der KSC mit Scholl im Abstiegskampf: „Wollen zeige": 0 passende Treffer
+2026-12-19 09:04:47,038 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Der KSC mit Scholl im Abstiegskampf: „Wollen zeigen, dass wi
+2026-12-19 09:04:47,264 INFO S7 Ersatzquellen für "Sanwald und Schmidt rufen in Heidenheim den Existe": 0 passende Treffer
+2026-12-19 09:04:47,264 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Sanwald und Schmidt rufen in Heidenheim den Existenzkampf au
+2026-12-19 09:04:49,573 INFO S6.5 schon berichtet (Straudi warnt Dynamo vor KSC: „Messer zwische): KSC vor Jahresabschluss: Der Trainer, die Gerüchte und Dresd
+2026-12-19 09:04:51,706 INFO S6.5 schon berichtet (Kaiserslautern in Hannover: Mehrere Fragezeic): 2. Fußball-Bundesliga: 96 will gegen Kaiserslautern Revanche
+2026-12-19 09:04:51,710 INFO S9.5 FinalCheck: 1/1 durch
+2026-12-19 09:04:52,815 INFO Veröffentlicht: Magdeburg nach 1:6-Fehlstart auf Platz zwei: Sander lässt de
+2026-12-19 09:04:52,827 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-19 09:04:52,835 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.131 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 8× 0.000 $, schreiben (abo) 1× 0.000 $
+2026-12-19 09:04:52,835 INFO 🎫 Abo-Verbrauch: 22,649 Tokens rein (davon Cache gelesen 0), 15,765 raus, API-Gegenwert 0.17 $ | konferenz 1×: 6,165/13,636, dublette 8×: 9,136/511, schreiben 1×: 7,348/1,618
+2026-12-19 09:04:52,854 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-19 09:04:52,854 INFO URL-Cache gespeichert: 20862 URLs
+2026-12-19 09:04:52,854 INFO === Fertig. 1 neue Artikel. feed.json: 452 ===
+2026-12-19 09:04:52,855 INFO Stats: {"ts": "20261219_0901", "ingested": 81, "s2_pre_filter": 19, "s3_relevance": 11, "s4_dedup_early": 0, "gesammelt": 50, "geschichten_neu": 47, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 57, "s7_geschrieben": 1, "s7_verworfen": 7, "s5_fulltext_fail": 20, "s8_qa_rejected": 0, "published": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.1311, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 8, "usd": 0.0}, "schreiben (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 6155, "cache_lesen": 0, "aus": 13636, "api_wert_usd": 0.0805}, "dublette": {"aufrufe": 8, "ein": 16, "cache_schreiben": 9120, "cache_lesen": 0, "aus": 511, "api_wert_usd": 0.0416}, "schreiben": {"aufrufe": 1, "ein": 2, "cache_schreiben": 7346, "cache_lesen": 0, "aus": 1618, "api_wert_usd": 0.0456}}}}
