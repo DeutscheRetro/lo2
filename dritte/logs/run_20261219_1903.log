@@ -1,0 +1,267 @@
+2026-12-19 19:03:31,679 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-19 19:03:31,679 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-19 19:03:31,679 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-19 19:03:31,679 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-19 19:03:31,679 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-19 19:03:41,703 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-19 19:03:41,713 INFO URL-Cache geladen: 9988 bekannte URLs (letzte 30 Tage)
+2026-12-19 19:03:41,713 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-19 19:03:41,713 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-19 19:03:41,783 INFO S1 Medienseite ohne Artikeltext: "Verstehen uns blind": Köster bewertet seinen Doppelpack
+2026-12-19 19:03:41,791 INFO Feed: https://www.sport.de/rss/news/
+2026-12-19 19:03:41,824 INFO Feed: https://www.11freunde.de/feed
+2026-12-19 19:03:43,060 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:43,640 INFO S2 Liveticker übersprungen: Liveticker | SV Meppen - FC Ingolstadt 04 0:2 | 18. Spieltag
+2026-12-19 19:03:43,642 INFO S2 Liveticker übersprungen: 3:2 | Paderborn - Augsburg | Bundesliga-Liveticker
+2026-12-19 19:03:43,643 INFO S2 Liveticker übersprungen: Liveticker | Hansa Rostock - Preußen Münster 0:1 | 18. Spiel
+2026-12-19 19:03:43,645 INFO S2 Liveticker übersprungen: Liveticker | MSV Duisburg - Alemannia Aachen 3:3 | 18. Spiel
+2026-12-19 19:03:43,648 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-19 19:03:43,648 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-19 19:03:43,648 INFO S3 keyword miss: „Amateurhaft“ – Bitters Ärger, fehlende Topspielsiege und ei
+2026-12-19 19:03:43,651 INFO S2 Liveticker übersprungen: Liveticker | TSG Hoffenheim II - SV Wehen Wiesbaden 1:0 | 18
+2026-12-19 19:03:43,654 INFO S2 blacklist: Übertragung der 3. Liga 26/27: Welche Spiele laufen im Free-
+2026-12-19 19:03:43,656 INFO S3 keyword miss: Treffen zweier Traditionsklubs wird zum Drittliga-Duell der 
+2026-12-19 19:03:43,658 INFO S3 keyword miss: "Verstehen uns blind": Köster bewertet seinen Doppelpack | 3
+2026-12-19 19:03:43,674 INFO S2 blacklist: SC Verl vs. TSV Havelse: Wo läuft das Spiel live im TV und L
+2026-12-19 19:03:43,677 INFO S3 keyword miss: 3. Liga live! Der absolute Wahnsinn im Wedaustadion
+2026-12-19 19:03:43,678 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:43,991 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:44,325 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:44,722 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:45,032 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:45,417 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:45,773 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:46,050 INFO S2 Liveticker übersprungen: Liveticker MSV Duisburg - Alemannia Aachen 3:3 | 18. Spielta
+2026-12-19 19:03:46,052 INFO S2 Liveticker übersprungen: Liveticker - MSV Duisburg : Alemannia Aachen
+2026-12-19 19:03:46,053 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:46,337 INFO S2 Liveticker übersprungen: Liveticker
+2026-12-19 19:03:46,338 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:46,653 INFO S3 keyword miss: Viel Arbeit für Arabi: Wer soll im Winter gehen? Wer bleibt?
+2026-12-19 19:03:46,655 INFO S3 keyword miss: Schwache Bilanz unter Langeneke: Trainerwechsel-Dilemma – Ob
+2026-12-19 19:03:46,657 INFO S3 keyword miss: Weniger Behördengänge für Menschen ab 70: „Hat Hauch von Alt
+2026-12-19 19:03:46,657 INFO S2 blacklist: Oberliga: Derby-Wahnsinn vor großer Kulisse! KFC Uerdingen b
+2026-12-19 19:03:46,658 INFO S3 keyword miss: TOTO Sportkabine im TV Programm: 21.12. - 18:30 - Franken Fe
+2026-12-19 19:03:46,659 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:46,963 INFO S2 Liveticker übersprungen: Liveticker - SSV Jahn Regensburg : SC Fortuna Köln
+2026-12-19 19:03:46,965 INFO S3 keyword miss: Seymour Fünger: Alter, Größe, Statistik & Profil
+2026-12-19 19:03:46,965 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:47,256 INFO S2 kein BL-Klub im Titel: Mahlsdorf festigt die Tabellenführung – Hertha Zehlendorf bl
+2026-12-19 19:03:47,256 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:47,529 INFO S3 keyword miss: Sebastian Stolze: Alter, Größe, Statistik & Profil
+2026-12-19 19:03:47,529 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:47,814 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:48,102 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:48,441 INFO S2 kein BL-Klub im Titel: Hamburger Analyst: Warum der HSV diese zwei Transfers brauch
+2026-12-19 19:03:48,443 INFO S2 blacklist: Oberliga: Tolba entscheidet Partie, SpVg Schonnebeck weiter 
+2026-12-19 19:03:48,443 INFO S2 blacklist: Oberliga: WSV geht in Ratingen leer aus – jetzt droht der Ab
+2026-12-19 19:03:48,443 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:48,740 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:49,001 INFO S2 blacklist: Handball-EM 2026: Mehr Pro als Contra: Was für EM-Gold der D
+2026-12-19 19:03:49,001 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:49,282 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:49,645 INFO S3 keyword miss: Favour Okeke: Alter, Größe, Statistik & Profil
+2026-12-19 19:03:49,646 INFO S3 keyword miss: Julian Rieckmann: Alter, Größe, Statistik & Profil
+2026-12-19 19:03:49,648 INFO S3 keyword miss: Claudio Kammerknecht: Alter, Größe, Statistik & Profil
+2026-12-19 19:03:49,649 INFO S3 keyword miss: Owono Darnell Keumo: Alter, Größe, Statistik & Profil
+2026-12-19 19:03:49,649 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:49,959 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:50,213 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:50,507 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:50,776 INFO S2 blacklist: Doppelschlag zum Sieg: Köln besiegt Stuttgart | Highlights F
+2026-12-19 19:03:50,777 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:51,070 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-19 19:03:51,389 INFO S3 keyword miss: Auch Trainer Nummer vier in 2026 hört auf – FC Forstern muss
+2026-12-19 19:03:51,390 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-19 19:03:51,641 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-19 19:03:52,028 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-19 19:03:52,235 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-19 19:03:52,426 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-19 19:03:52,620 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-19 19:03:52,814 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-19 19:03:53,011 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-19 19:03:53,317 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-19 19:03:53,639 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-19 19:03:53,838 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-19 19:03:54,032 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-19 19:03:54,232 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-19 19:03:54,605 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-19 19:03:54,803 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-19 19:03:55,097 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-19 19:03:55,348 INFO Eingelesen: 92 Schlagzeilen nach den Gratis-Filtern
+2026-12-19 19:03:55,412 INFO S5 Randthema: Hansa Rostock vor Weihnachten gnadenlos ausgepfiffen
+2026-12-19 19:03:55,413 INFO S5: 63 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 27 warten
+2026-12-19 19:05:21,345 INFO S6 aussortiert (doppelt): SV Meppen - FC Ingolstadt 04: Ingolstadt trumpft bei Meppen auf - 3. L
+2026-12-19 19:05:21,346 INFO S6 aussortiert (doppelt): Topspiel SV Meppen vs. FC Ingolstadt 04: Meppen lässt Gäste aus Ingols
+2026-12-19 19:05:21,346 INFO S6 aussortiert (doppelt): Würzburger Kickers - SG Sonnenhof Großaspach · Highlights | 3. Liga, 1
+2026-12-19 19:05:21,346 INFO S6 aussortiert (doppelt): Aufstellung TSG 1899 Hoffenheim II - SV Wehen Wiesbaden 0:0 LIVE | 18.
+2026-12-19 19:05:21,346 INFO S6 aussortiert (doppelt): Mause trifft früh: Eiskalte Kölner verschärfen die Regensburger Lage
+2026-12-19 19:05:21,346 INFO S6 aussortiert (doppelt): SSV Jahn Regensburg - Fortuna Köln · Highlights | 3. Liga, 18. Spielta
+2026-12-19 19:05:21,346 INFO S6 aussortiert (doppelt): Sportschau 3. Liga - Münster rettet 1:0 gegen Rostock über die Zeit - 
+2026-12-19 19:05:21,347 INFO S6 aussortiert (doppelt): 3. Liga: Verfolgerduell geht an Hoffenheim, Münster klettert, Köln sie
+2026-12-19 19:05:21,347 INFO S6 aussortiert (doppelt): Kother schnürt Doppelpack: Offensiv-Showdown im Westschlager – Duisbur
+2026-12-19 19:05:21,347 INFO S6 aussortiert (doppelt): Fußball 3. Liga: Duisburg gegen Aachen - Aufstellung - 18. Spieltag - 
+2026-12-19 19:05:21,347 INFO S6 aussortiert (doppelt): Sport im Westen - Fußball 3. Liga · MSV Duisburg – Alemannia Aachen - 
+2026-12-19 19:05:21,347 INFO S6 aussortiert (doppelt): Fußball 3. Liga: Rostock gegen Pr. Münster - Aufstellung - 18. Spielta
+2026-12-19 19:05:21,347 INFO S6 aussortiert (doppelt): 3. Liga: Abwärtstrend hält an - SV Meppen verliert auch gegen Ingolsta
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): Sechs-Tore-Spektakel! Duisburg trotz Remis auf Aufstiegsplatz
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): Am Dallenberg brennt der Weihnachtsbaum: Desolate Würzburger Kickers v
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): Duisburg verspielt drei Führungen im Topspiel
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): 3. Liga - Hoffenheim II 1 - 0 Wehen Wiesbaden
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): Großaspach dreht Partie gegen Würzburger Kickers nach frühem Rückstand
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): Niederlage gegen Aufsteiger: Fortuna Köln vermiest SSV Jahn die Weihna
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): MSV Duisburg vs. Alemannia Aachen: Duisburg und Aachen in Torlaune, ab
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): TSG 1899 Hoffenheim II vs. SV Wehen Wiesbaden: Spätes Tor von Fields! 
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): Nach Führung eingebrochen: Würzburg unterliegt Großaspach im Kellerdue
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): F.C. Hansa Rostock vs. SC Preußen Münster: Drei Punkte eingefahren! Mü
+2026-12-19 19:05:21,348 INFO S6 aussortiert (doppelt): Spektakuläres 3:3 zum Jahresschluss: Alemannias wilder Ritt an der Wed
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): MSV Duisburg: Irrer Westklassiker gegen Aachen – Heimserie hält vor Sa
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): 3. Liga - MSV Duisburg 3 - 3 Alemannia Aachen
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): Der Vorbereiter Joshua Bitter ist der Spieler des MSV-Spiels gegen Aac
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): MSV Duisburg live gegen Alemannia Aachen am Sa. 19.12.
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): SV Meppen vs. FC Ingolstadt 04 - Game Highlights
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): SSV Jahn Regensburg vs. SC Fortuna Köln - Game Highlights
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): Sport im Osten - Sport im Osten: FC Hansa Rostock gegen Preußen Münste
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): Bei Hansa Rostock brennt der Weihnchtsbaum: Viermal Aluminium, nächste
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): F.C. Hansa Rostock vs. SC Preußen Münster - Game Highlights
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): Sportclub - Hansa Rostock - Preußen Münster: Das Spiel im Re-Live - hi
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): Vier Alu-Treffer und ein Moment der Schläfrigkeit: Hansa unterliegt Mü
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): #MSVAAC | Die Pressekonferenz zum Heimspiel gegen Aachen
+2026-12-19 19:05:21,349 INFO S6 aussortiert (doppelt): #MSVAAC | Die Mixedzone mit Joshua Bitter und Ben Schlicke
+2026-12-19 19:05:21,350 INFO S6 aussortiert (prio_1): Istanbul am 03.02.2027 in Essen
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): News aus dem Fußball: Top Jahresschluss: SG Sonnenhof Großaspach dreht
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): Würzburger Kickers vs. SG Sonnenhof Großaspach - Game Highlights
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): 18. Spieltag: Würzburger Kickers - SG Sonnenhof Großaspach - Würzburge
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): Fußball: Bittere Niederlage für die Kickers
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): Sport im Westen - Nachbericht 3. Liga Viktoria Köln - Waldhof Mannheim
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): Später Schock für den SV Wehen Wiesbaden in Hoffenheim
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): Fußball 3. Liga: Hoffenheim II gegen Wiesbaden - Aufstellung - 18. Spi
+2026-12-19 19:05:21,350 INFO S6 aussortiert (doppelt): Fields belohnt TSG-Reserve mit Abpfiff: Hoffenheim zieht wieder an Wie
+2026-12-19 19:05:21,350 INFO S6 aussortiert (prio_0): Wind weht wechselhaftes Wetter nach Hessen
+2026-12-19 19:05:21,350 INFO S6 aussortiert (prio_0): BBL: Würzburg Baskets wollen Niederlagenserie gegen MBC beenden
+2026-12-19 19:05:22,827 WARNING discarding data: None
+2026-12-19 19:05:22,827 INFO S7 kein Volltext (trafilatura_returned_empty): Aufstellung Würzburger Kickers - SG Sonnenhof Großaspach 1:0
+2026-12-19 19:05:26,387 INFO S7 schreiben (Prio 3, 2 Quellen): FC Würzburger Kickers vs. SG Sonnenhof Großaspach: Pollex le
+2026-12-19 19:05:34,019 INFO   Kandidat: Würzburg verliert Kellerduell 1:3 gegen Großaspach
+2026-12-19 19:05:34,227 INFO S7 Ersatzquellen für "In Unterzahl: Ingolstadt nimmt drei Punkte aus Mep": 0 passende Treffer
+2026-12-19 19:05:34,227 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): In Unterzahl: Ingolstadt nimmt drei Punkte aus Meppen mit
+2026-12-19 19:05:38,090 INFO S7 schreiben (Prio 3, 1 Quellen): Viermal Alu, aber kein Tor - Hansa Rostock unterliegt Preuße
+2026-12-19 19:05:46,960 INFO   Kandidat: Viermal Alu: Hansa Rostock verliert zum Jahresabschluss 0:1 
+2026-12-19 19:05:49,656 INFO S7 schreiben (Prio 3, 1 Quellen): Pfiffe unterm Weihnachtsbaum - Regensburg verliert Kellerdue
+2026-12-19 19:06:02,516 INFO   Kandidat: Regensburg verliert Kellerduell 1:3 gegen Fortuna Köln
+2026-12-19 19:06:05,223 INFO S7 schreiben (Prio 3, 1 Quellen): 3. Liga: Sechs Tore aber kein Sieger zwischen Duisburg und A
+2026-12-19 19:06:13,225 INFO   Kandidat: Duisburg und Aachen trennen sich in Spektakel 3:3
+2026-12-19 19:06:13,427 INFO S7 Ersatzquellen für ""Wir sind hier noch lange nicht fertig": MSV verkü": 0 passende Treffer
+2026-12-19 19:06:13,427 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Wir sind hier noch lange nicht fertig": MSV verkündet Preet
+2026-12-19 19:06:15,013 INFO S7 kein Volltext (too_short_63_words): Überraschende Änderungen in Rostock: Johansson nur auf der B
+2026-12-19 19:06:15,190 INFO S7 Ersatzquellen für "Überraschende Änderungen in Rostock: Johansson nur": 0 passende Treffer
+2026-12-19 19:06:15,190 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Überraschende Änderungen in Rostock: Johansson nur auf der B
+2026-12-19 19:06:15,545 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Ein Wechsel, Krüger zurück, Ex-Zebra bei Aache
+2026-12-19 19:06:15,757 INFO S7 Ersatzquellen für "MSV Duisburg: Ein Wechsel, Krüger zurück, Ex-Zebra": 0 passende Treffer
+2026-12-19 19:06:15,757 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): MSV Duisburg: Ein Wechsel, Krüger zurück, Ex-Zebra bei Aache
+2026-12-19 19:06:16,001 INFO S7 Ersatzquellen für "LIVE! Schlagabtausch zwischen Duisburg und Aachen ": 0 passende Treffer
+2026-12-19 19:06:16,001 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): LIVE! Schlagabtausch zwischen Duisburg und Aachen - Demirhan
+2026-12-19 19:06:16,236 WARNING discarding data: None
+2026-12-19 19:06:16,237 INFO S7 kein Volltext (trafilatura_returned_empty): Fortuna Düsseldorf verhandelt mit Excelsior Rotterdam über e
+2026-12-19 19:06:16,458 INFO S7 Ersatzquellen für "Fortuna Düsseldorf verhandelt mit Excelsior Rotter": 0 passende Treffer
+2026-12-19 19:06:16,458 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fortuna Düsseldorf verhandelt mit Excelsior Rotterdam über e
+2026-12-19 19:06:16,710 INFO S7 Ersatzquellen für "Arslan soll neuer Sport-Geschäftsführer in Mannhei": 0 passende Treffer
+2026-12-19 19:06:16,710 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Arslan soll neuer Sport-Geschäftsführer in Mannheim werden
+2026-12-19 19:06:20,367 INFO S6.5 schon berichtet (Mannheim verliert zum Jahresabschluss 0:1 bei): 3. Liga: Startelf-Comeback von Kapitän Christoph Greger krön
+2026-12-19 19:06:20,766 INFO S7 Ersatzquellen für "Brünker wuchtig, Gleiber traumhaft: Saarbrücken dr": 0 passende Treffer
+2026-12-19 19:06:20,766 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Brünker wuchtig, Gleiber traumhaft: Saarbrücken dreht gegen 
+2026-12-19 19:06:22,710 INFO S7 kein Volltext (seite_zu_alt): Fußball 3. Liga: Vikt. Köln gegen SV Waldhof - Aufstellung -
+2026-12-19 19:06:22,965 INFO S7 Ersatzquellen für "Fußball 3. Liga: Vikt. Köln gegen SV Waldhof - Auf": 0 passende Treffer
+2026-12-19 19:06:22,965 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Fußball 3. Liga: Vikt. Köln gegen SV Waldhof - Aufstellung -
+2026-12-19 19:06:23,251 WARNING discarding data: None
+2026-12-19 19:06:23,252 INFO S7 kein Volltext (trafilatura_returned_empty): Viktoria Köln - Waldhof Mannheim, 18.12.2026: Aufstellungen 
+2026-12-19 19:06:23,495 INFO S7 Ersatzquellen für "Viktoria Köln - Waldhof Mannheim, 18.12.2026: Aufs": 0 passende Treffer
+2026-12-19 19:06:23,495 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Viktoria Köln - Waldhof Mannheim, 18.12.2026: Aufstellungen 
+2026-12-19 19:06:23,886 INFO S7 Ersatzquellen für "Preußen Münster gegen FC Gütersloh im Datenverglei": 0 passende Treffer
+2026-12-19 19:06:23,886 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Preußen Münster gegen FC Gütersloh im Datenvergleich | 5. Sp
+2026-12-19 19:06:35,039 INFO S7 kein Volltext (too_short_24_words): Mit Pfiffen in die Pause: Fans, Spieler und Trainer – beim S
+2026-12-19 19:06:35,236 INFO S7 Ersatzquellen für "Mit Pfiffen in die Pause: Fans, Spieler und Traine": 0 passende Treffer
+2026-12-19 19:06:35,236 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Mit Pfiffen in die Pause: Fans, Spieler und Trainer – beim S
+2026-12-19 19:06:37,428 INFO S6.5 schon berichtet (Viermal Alu: Hansa Rostock verliert zum Jahre): Hansa-Haussegen hängt schief! Fans pfeifen ihr Team aus, Spo
+2026-12-19 19:06:37,630 INFO S7 Ersatzquellen für ""Wir laufen auf der Felge": Duisburg schwinden zum": 0 passende Treffer
+2026-12-19 19:06:37,630 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): "Wir laufen auf der Felge": Duisburg schwinden zum Jahresend
+2026-12-19 19:06:39,300 INFO S7 kein Volltext (too_short_20_words): Hansa-Keeper Klewin: "Sind alle maximal bedient"
+2026-12-19 19:06:39,486 INFO S7 Ersatzquellen für "Hansa-Keeper Klewin: "Sind alle maximal bedient"": 0 passende Treffer
+2026-12-19 19:06:39,486 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hansa-Keeper Klewin: "Sind alle maximal bedient"
+2026-12-19 19:06:44,954 INFO S6.5 schon berichtet (Fortuna gegen RWE: Egouli rückt für Bornschei): Rot-Weiss Essen: Chance für RWE nach Spektakel zwischen MSV 
+2026-12-19 19:06:45,162 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Hirsch drückt Fortuna gegen RWE die Daumen – "
+2026-12-19 19:06:45,359 INFO S7 Ersatzquellen für "MSV Duisburg: Hirsch drückt Fortuna gegen RWE die ": 0 passende Treffer
+2026-12-19 19:06:45,359 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): MSV Duisburg: Hirsch drückt Fortuna gegen RWE die Daumen – "
+2026-12-19 19:06:45,571 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Ein Wechsel, Krüger zurück, Ex-Zebra bei Aache
+2026-12-19 19:06:45,786 INFO S7 Ersatzquellen für "MSV Duisburg: Ein Wechsel, Krüger zurück, Ex-Zebra": 1 passende Treffer
+2026-12-19 19:06:45,829 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Ein Wechsel, Krüger zurück, Ex-Zebra bei Aache
+2026-12-19 19:06:45,829 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): MSV Duisburg: Ein Wechsel, Krüger zurück, Ex-Zebra bei Aache
+2026-12-19 19:06:46,266 INFO S7 kein Volltext (too_short_40_words): Rot-Weiss Essen: Cottbus-Knall um Tolcay Cigerci: Was das fü
+2026-12-19 19:06:46,490 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Cottbus-Knall um Tolcay Cigerci: ": 0 passende Treffer
+2026-12-19 19:06:46,490 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Rot-Weiss Essen: Cottbus-Knall um Tolcay Cigerci: Was das fü
+2026-12-19 19:06:47,640 INFO S7 kein Volltext (low_unique_content_ratio): F.C. Hansa Rostock: Ausgangslage und News vor SC Preußen Mün
+2026-12-19 19:06:47,854 INFO S7 Ersatzquellen für "F.C. Hansa Rostock: Ausgangslage und News vor SC P": 0 passende Treffer
+2026-12-19 19:06:47,854 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): F.C. Hansa Rostock: Ausgangslage und News vor SC Preußen Mün
+2026-12-19 19:06:49,040 INFO S7 kein Volltext (low_unique_content_ratio): FC Würzburger Kickers: Neue Aufgabe gegen SG Sonnenhof Großa
+2026-12-19 19:06:49,264 INFO S7 Ersatzquellen für "FC Würzburger Kickers: Neue Aufgabe gegen SG Sonne": 0 passende Treffer
+2026-12-19 19:06:49,264 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): FC Würzburger Kickers: Neue Aufgabe gegen SG Sonnenhof Großa
+2026-12-19 19:06:50,462 INFO S7 kein Volltext (low_unique_content_ratio): SSV Jahn Regensburg: Was Fans vor dem Duell mit SC Fortuna K
+2026-12-19 19:06:50,661 INFO S7 Ersatzquellen für "SSV Jahn Regensburg: Was Fans vor dem Duell mit SC": 0 passende Treffer
+2026-12-19 19:06:50,661 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SSV Jahn Regensburg: Was Fans vor dem Duell mit SC Fortuna K
+2026-12-19 19:06:51,829 INFO S7 kein Volltext (low_unique_content_ratio): SV Wehen Wiesbaden: So ist die Ausgangslage vor TSG 1899 Hof
+2026-12-19 19:06:52,066 INFO S7 Ersatzquellen für "SV Wehen Wiesbaden: So ist die Ausgangslage vor TS": 0 passende Treffer
+2026-12-19 19:06:52,066 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SV Wehen Wiesbaden: So ist die Ausgangslage vor TSG 1899 Hof
+2026-12-19 19:06:53,244 INFO S7 kein Volltext (low_unique_content_ratio): SC Preußen Münster: Neue Aufgabe gegen die Ostseestädter am 
+2026-12-19 19:06:53,443 INFO S7 Ersatzquellen für "SC Preußen Münster: Neue Aufgabe gegen die Ostsees": 0 passende Treffer
+2026-12-19 19:06:53,443 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SC Preußen Münster: Neue Aufgabe gegen die Ostseestädter am 
+2026-12-19 19:06:54,608 INFO S7 kein Volltext (low_unique_content_ratio): SV Meppen: Vor dem Duell gegen die Nullvierer - Die Lage für
+2026-12-19 19:06:54,807 INFO S7 Ersatzquellen für "SV Meppen: Vor dem Duell gegen die Nullvierer - Di": 0 passende Treffer
+2026-12-19 19:06:54,807 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SV Meppen: Vor dem Duell gegen die Nullvierer - Die Lage für
+2026-12-19 19:06:55,984 INFO S7 kein Volltext (low_unique_content_ratio): TSG 1899 Hoffenheim II: Neue Aufgabe gegen die Wiesbadner am
+2026-12-19 19:06:56,206 INFO S7 Ersatzquellen für "TSG 1899 Hoffenheim II: Neue Aufgabe gegen die Wie": 0 passende Treffer
+2026-12-19 19:06:56,206 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): TSG 1899 Hoffenheim II: Neue Aufgabe gegen die Wiesbadner am
+2026-12-19 19:06:57,670 INFO S7 kein Volltext (low_unique_content_ratio): Alemannia Aachen: Was Fans vor dem Duell mit MSV Duisburg wi
+2026-12-19 19:06:57,876 INFO S7 Ersatzquellen für "Alemannia Aachen: Was Fans vor dem Duell mit MSV D": 1 passende Treffer
+2026-12-19 19:06:58,710 INFO S7 kein Volltext (low_unique_content_ratio): SSV Jahn Regensburg: Was Fans vor dem Duell mit SC Fortuna K
+2026-12-19 19:06:58,710 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Alemannia Aachen: Was Fans vor dem Duell mit MSV Duisburg wi
+2026-12-19 19:06:58,978 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-19 19:06:59,193 INFO S7 Ersatzquellen für "MSV Duisburg: Ausgangslage und News vor Alemannia ": 0 passende Treffer
+2026-12-19 19:06:59,193 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): MSV Duisburg: Ausgangslage und News vor Alemannia Aachen am 
+2026-12-19 19:07:00,374 INFO S7 kein Volltext (low_unique_content_ratio): SG Sonnenhof Großaspach: So ist die Ausgangslage vor FC Würz
+2026-12-19 19:07:00,602 INFO S7 Ersatzquellen für "SG Sonnenhof Großaspach: So ist die Ausgangslage v": 0 passende Treffer
+2026-12-19 19:07:00,602 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SG Sonnenhof Großaspach: So ist die Ausgangslage vor FC Würz
+2026-12-19 19:07:01,793 INFO S7 kein Volltext (low_unique_content_ratio): SC Fortuna Köln: Vor dem Duell gegen die Regensburger - Die 
+2026-12-19 19:07:02,050 INFO S7 Ersatzquellen für "SC Fortuna Köln: Vor dem Duell gegen die Regensbur": 0 passende Treffer
+2026-12-19 19:07:02,050 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SC Fortuna Köln: Vor dem Duell gegen die Regensburger - Die 
+2026-12-19 19:07:03,214 INFO S7 kein Volltext (low_unique_content_ratio): FC Ingolstadt 04: Was Fans vor dem Duell mit SV Meppen wisse
+2026-12-19 19:07:03,629 INFO S7 Ersatzquellen für "FC Ingolstadt 04: Was Fans vor dem Duell mit SV Me": 0 passende Treffer
+2026-12-19 19:07:03,629 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): FC Ingolstadt 04: Was Fans vor dem Duell mit SV Meppen wisse
+2026-12-19 19:07:03,863 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-19 19:07:04,104 INFO S7 Ersatzquellen für "Fortuna Düsseldorf: Statt Aufstiegskampf droht der": 0 passende Treffer
+2026-12-19 19:07:04,104 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Fortuna Düsseldorf: Statt Aufstiegskampf droht der Absturz –
+2026-12-19 19:07:05,149 INFO S7 kein Volltext (too_short_41_words): „Auf keinen Fall ohne Punkte nach Hause fahren“: SV Meppen r
+2026-12-19 19:07:05,345 INFO S7 Ersatzquellen für "„Auf keinen Fall ohne Punkte nach Hause fahren“: S": 0 passende Treffer
+2026-12-19 19:07:05,345 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Auf keinen Fall ohne Punkte nach Hause fahren“: SV Meppen r
+2026-12-19 19:07:07,112 INFO S7 kein Volltext (too_short_39_words): Fortuna Düsseldorf: Transfer von Bundesliga-Stürmer wird kon
+2026-12-19 19:07:07,327 INFO S7 Ersatzquellen für "Fortuna Düsseldorf: Transfer von Bundesliga-Stürme": 0 passende Treffer
+2026-12-19 19:07:07,328 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Fortuna Düsseldorf: Transfer von Bundesliga-Stürmer wird kon
+2026-12-19 19:07:08,832 INFO S7 kein Volltext (too_short_39_words): SV Meppen will 2026 mit einem leidenschaftlichen Auftritt ge
+2026-12-19 19:07:09,038 INFO S7 Ersatzquellen für "SV Meppen will 2026 mit einem leidenschaftlichen A": 0 passende Treffer
+2026-12-19 19:07:09,038 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): SV Meppen will 2026 mit einem leidenschaftlichen Auftritt ge
+2026-12-19 19:07:10,382 INFO S7 kein Volltext (too_short_59_words): SV Waldhof Mannheim: Was beim Gespräch zwischen Zuber und Be
+2026-12-19 19:07:10,645 INFO S7 Ersatzquellen für "SV Waldhof Mannheim: Was beim Gespräch zwischen Zu": 0 passende Treffer
+2026-12-19 19:07:10,645 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Waldhof Mannheim: Was beim Gespräch zwischen Zuber und Be
+2026-12-19 19:07:10,885 INFO S7 kein Volltext (too_short_8_words): Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fuß
+2026-12-19 19:07:11,064 INFO S7 Ersatzquellen für "Spielinfo | Arminia Bielefeld - Hansa Rostock : | ": 0 passende Treffer
+2026-12-19 19:07:11,064 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Spielinfo | Arminia Bielefeld - Hansa Rostock : | KW01 | Fuß
+2026-12-19 19:07:11,067 INFO FinalCheck SKIP: rostock/{'amir shapourzadeh', 'andré breitenreiter', 'philipp klewin'} stage=spielbericht bereits in Archiv
+2026-12-19 19:07:11,068 INFO S9.5 FinalCheck: 3/4 durch
+2026-12-19 19:07:11,719 INFO Veröffentlicht: Würzburg verliert Kellerduell 1:3 gegen Großaspach
+2026-12-19 19:07:11,760 INFO Veröffentlicht: Regensburg verliert Kellerduell 1:3 gegen Fortuna Köln
+2026-12-19 19:07:11,802 INFO Veröffentlicht: Duisburg und Aachen trennen sich in Spektakel 3:3
+2026-12-19 19:07:11,805 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-19 19:07:11,808 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 8× 0.000 $, schreiben (abo) 4× 0.000 $
+2026-12-19 19:07:11,808 INFO 🎫 Abo-Verbrauch: 50,097 Tokens rein (davon Cache gelesen 4,278), 17,976 raus, API-Gegenwert 0.29 $ | konferenz 1×: 6,403/12,230, dublette 8×: 10,920/391, schreiben 4×: 32,774/5,355
+2026-12-19 19:07:11,814 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-19 19:07:11,814 INFO URL-Cache gespeichert: 10136 URLs
+2026-12-19 19:07:11,814 INFO === Fertig. 3 neue Artikel. feed.json: 220 ===
+2026-12-19 19:07:11,814 INFO Stats: {"ts": "20261219_1903", "ingested": 147, "s2_pre_filter": 29, "s3_relevance": 15, "s4_dedup_early": 0, "gesammelt": 92, "geschichten_neu": 63, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 48, "s7_geschrieben": 4, "s7_verworfen": 3, "s5_fulltext_fail": 35, "s8_qa_rejected": 1, "published": 3, "s5_randthema": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 8, "usd": 0.0}, "schreiben (abo)": {"anzahl": 4, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 6393, "cache_lesen": 0, "aus": 12230, "api_wert_usd": 0.0739}, "dublette": {"aufrufe": 8, "ein": 16, "cache_schreiben": 10904, "cache_lesen": 0, "aus": 391, "api_wert_usd": 0.0476}, "schreiben": {"aufrufe": 4, "ein": 8, "cache_schreiben": 28488, "cache_lesen": 4278, "aus": 5355, "api_wert_usd": 0.168}}}}
