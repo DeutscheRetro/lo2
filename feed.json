@@ -1,5 +1,87 @@
 [
   {
+    "id": "aff3c7436a",
+    "titel": "Riedel entscheidet Spektakel: Dresden schlägt den KSC 4:3",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "19.12.2026 15:05",
+    "wappen_url": "logos/dresden.png",
+    "vereine": [
+      "Dresden",
+      "Karlsruhe"
+    ],
+    "anriss": "Dynamo Dresden hat das Spiel beim Karlsruher SC am 16. Spieltag der 2. Bundesliga mit 4:3 (2:1) gewonnen. Aaron Riedel erzielte in der 87. Minute den Siegtreffer. Der KSC holte zuvor einen 1:3-Rückstand auf und bleibt Tabellenletzter. Die Gäste gingen früh in Führung. Vincent Vermeij",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Dresden",
+    "pfad": "artikel/riedel-entscheidet-spektakel-dresden-schlaegt-den-ksc-4-3-aff3c7436a.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "1f0bdc71d1",
+    "titel": "Wolfsburg scheitert an Bielefelds Defensive und holt nur 1:1",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "19.12.2026 15:05",
+    "wappen_url": "logos/wolfsburg.png",
+    "vereine": [
+      "Bielefeld",
+      "Wolfsburg"
+    ],
+    "anriss": "Der VfL Wolfsburg ist am 16. Spieltag der 2. Bundesliga nicht über ein 1:1 gegen Arminia Bielefeld hinausgekommen. Vor 23.000 Zuschauern in der Volkswagen Arena verpassten die Gastgeber damit die Chance, näher an das Spitzenduo heranzurücken. Für Bielefeld war es das vierte Remis in Folge.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Wolfsburg",
+    "pfad": "artikel/wolfsburg-scheitert-an-bielefelds-defensive-und-holt-nur-1-1-1f0bdc71d1.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "6814fe8296",
+    "titel": "Hertha entzaubert St. Pauli: 4:1 am Millerntor",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "19.12.2026 15:05",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha",
+      "St. Pauli"
+    ],
+    "anriss": "Tabellenführer Hertha BSC hat am 16. Spieltag der 2. Bundesliga beim FC St. Pauli mit 4:1 (2:0) gewonnen. Die Berliner von Trainer Stefan Leitl bauten ihre Serie auf nunmehr 16 Spiele ohne Niederlage aus und führen die Tabelle mit 42 Punkten an. Früh gerieten die",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-entzaubert-st-pauli-4-1-am-millerntor-6814fe8296.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "6be6116fab",
     "titel": "Hertha-Profi Pedersen lobt Union-Trainer Thorup: „Ein Top-Trainer“",
     "kategorie": "interview",
