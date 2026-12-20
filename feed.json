@@ -1,5 +1,127 @@
 [
   {
+    "id": "6422fdbb3a",
+    "titel": "Osnabrück: Kommt Sebastian Klaas aus Paderborn zurück?",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "20.12.2026 12:05",
+    "wappen_url": "logos/osnabrueck.png",
+    "vereine": [
+      "Osnabrück"
+    ],
+    "anriss": "Der VfL Osnabrück könnte im Winter einen alten Bekannten zurückholen. Mittelfeldspieler Sebastian Klaas vom SC Paderborn gilt an der Bremer Brücke als möglicher Rückkehrer für das zentrale Mittelfeld. Der 28-Jährige spielte von 2013 bis 2022 für den VfL und steht nun nach viereinhalb Jahren in",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Osnabrück",
+    "pfad": "artikel/osnabrueck-kommt-sebastian-klaas-aus-paderborn-zurueck-6422fdbb3a.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Klaas ein guter Deal für den VfL Osnabrück?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "eaf970bf1c",
+    "titel": "Magdeburg gewinnt in Bochum 3:2 und stellt Rekord ein",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "20.12.2026 12:04",
+    "wappen_url": "logos/magdeburg.png",
+    "vereine": [
+      "Bochum",
+      "Magdeburg"
+    ],
+    "anriss": "Der 1. FC Magdeburg hat das Jahr mit einem 3:2 (0:0) beim VfL Bochum beendet. Joker Felipe Chávez erzielte das 2:1 und in der 86. Minute den Siegtreffer. Damit blieb die Mannschaft von Trainer Petrik Sander im achten Ligaspiel in Serie ungeschlagen und stellte den",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Magdeburg",
+    "pfad": "artikel/magdeburg-gewinnt-in-bochum-3-2-und-stellt-rekord-ein-eaf970bf1c.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "1a82ba1dcb",
+    "titel": "Gechter will Saison bei Hertha beenden und fehlt gegen Nürnberg",
+    "kategorie": "interview",
+    "badge": "Interview",
+    "badge_bg": "#1976d2",
+    "badge_fg": "#fff",
+    "datum": "20.12.2026 12:04",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha",
+      "Nürnberg"
+    ],
+    "anriss": "Herthas Innenverteidiger Linus Gechter plant keinen Winterwechsel. Auf die Frage, ob er in der Rückrunde noch das Hertha-Trikot trägt, antwortete er nach dem 4:1-Sieg bei St. Pauli: „Ja, auf jeden Fall.“ Im Spiel sah er zudem die 5. Gelbe Karte und fehlt am 16. Januar",
+    "spielerstatus": [
+      {
+        "spieler": "Gechter",
+        "klub": "Hertha",
+        "status": "faellt_aus",
+        "grund": "Gelbsperre nach 5. Gelber Karte"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/gechter-will-saison-bei-hertha-beenden-und-fehlt-gegen-nuernberg-1a82ba1dcb.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre eine Verlängerung mit Gechter ein guter Deal für Hertha?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "3db037431f",
+    "titel": "Magdeburg mischt im Rennen um Lustenaus Seydou Diarra mit",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "20.12.2026 12:04",
+    "wappen_url": "logos/magdeburg.png",
+    "vereine": [
+      "Magdeburg"
+    ],
+    "anriss": "Der 1. FC Magdeburg interessiert sich für Seydou Diarra vom österreichischen Bundesliga-Aufsteiger SC Austria Lustenau. Nach exklusiven Informationen von Sky und dem ntv-Transfer-Ticker ist der Zweitligist an dem 22 Jahre alten Malier dran. Der Flügelspieler hat bereits vier Angebote aus drei Ländern vorliegen. Rapid Wien",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Magdeburg",
+    "pfad": "artikel/magdeburg-mischt-im-rennen-um-lustenaus-seydou-diarra-mit-3db037431f.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Diarra ein guter Deal für Magdeburg?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "8c78771341",
     "titel": "Nürnberg hofft auf Zoma-Comeback zum Auftakt bei Hertha",
     "kategorie": "verletzung",
@@ -67,7 +189,7 @@
   },
   {
     "id": "c431e6c2d0",
-    "titel": "Hertha: Nilsson nach Operation am 2. Januar zurück im Training",
+    "titel": "Hertha: Nilsson nach Sprunggelenk-OP ab 2. Januar wohl wieder im Training",
     "kategorie": "verletzung",
     "badge": "Verletzung",
     "badge_bg": "#e53935",
@@ -106,7 +228,7 @@
       "Fürth",
       "Wolfsburg"
     ],
-    "anriss": "Die SpVgg Greuther Fürth steht in der 2. Bundesliga erstmals in dieser Saison auf einem direkten Abstiegsplatz. Nach der 0:2-Niederlage gegen den VfL Wolfsburg am Sonntag stürzte das Kleeblatt ab. Trainer Heiko Vogel sieht die Ursache vor allem in eigenen Fehlern. „Das war wieder Eigenverschulden",
+    "anriss": "Die SpVgg Greuther Fürth steht in der 2. Bundesliga erstmals in dieser Saison auf einem direkten Abstiegsplatz. Ausschlaggebend war die 0:2-Niederlage gegen den VfL Wolfsburg am Sonntag. Trainer Heiko Vogel sieht die Ursache vor allem in eigenen Fehlern. „Das war wieder Eigenverschulden wie so häufig",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Fürth",
@@ -127,7 +249,7 @@
     "vereine": [
       "Hertha"
     ],
-    "anriss": "Herthas Trainer Stefan Leitl spricht sich nach dem 4:1 beim FC St. Pauli für Wintertransfers aus. Trotz 42 Punkten und Platz eins sieht er Handlungsbedarf. Sportdirektor Benjamin Weber hatte zuvor erklärt, dass Hertha wohl eher nicht mehr auf dem Transfermarkt tätig wird. Auf der Pressekonferenz",
+    "anriss": "Herthas Trainer Stefan Leitl spricht sich nach dem 4:1 beim FC St. Pauli für Wintertransfers aus. Trotz 42 Punkten und Platz eins sieht er Handlungsbedarf. Sportdirektor Benjamin Weber hatte dagegen erklärt, dass Hertha wohl eher nicht mehr auf dem Transfermarkt tätig wird. Auf der Pressekonferenz",
     "spielerstatus": [],
     "formation": "",
     "hauptklub": "Hertha",
