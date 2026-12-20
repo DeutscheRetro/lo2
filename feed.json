@@ -1,5 +1,109 @@
 [
   {
+    "id": "134ef5fdb7",
+    "titel": "Fürth: Meyer vermeidet klares Bekenntnis zu Trainer Vogel",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "20.12.2026 18:06",
+    "wappen_url": "logos/fuerth.png",
+    "vereine": [
+      "Darmstadt",
+      "Fürth"
+    ],
+    "anriss": "Nach der 0:2-Niederlage beim SV Darmstadt 98 hat Fürths Sportgeschäftsführer Daniel Meyer ein klares Bekenntnis zu Trainer Heiko Vogel vermieden. Im Sky-Interview sagte Meyer, man werde sich nun zusammensetzen und die Lage analysieren. Es war die dritte Niederlage der SpVgg Greuther Fürth in Folge. „Grundsätzlich",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Fürth",
+    "pfad": "artikel/fuerth-meyer-vermeidet-klares-bekenntnis-zu-trainer-vogel-134ef5fdb7.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "9a17b84653",
+    "titel": "Darmstadt schlägt Fürth 2:0, Kleeblatt bleibt auf Rang 17",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "20.12.2026 18:05",
+    "wappen_url": "logos/darmstadt.png",
+    "vereine": [
+      "Darmstadt",
+      "Fürth"
+    ],
+    "anriss": "Der SV Darmstadt 98 hat am 16. Spieltag der 2. Bundesliga die SpVgg Greuther Fürth mit 2:0 besiegt. Die Tore im Merck-Stadion am Böllenfalltor erzielten am Sonntagnachmittag Milan Smit und Marco Richter. Darmstadts Trainer Florian Kohfeldt schickte Torhüter Marcel Schuhen sowie Patric Pfeiffer, Raoul Petretta",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Darmstadt",
+    "pfad": "artikel/darmstadt-schlaegt-fuerth-2-0-und-springt-auf-rang-12-9a17b84653.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "0d8a6260f1",
+    "titel": "Heidenheim dreht Spiel gegen Braunschweig und siegt 3:2",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "20.12.2026 18:04",
+    "wappen_url": "logos/heidenheim.png",
+    "vereine": [
+      "Braunschweig",
+      "Heidenheim"
+    ],
+    "anriss": "Der 1. FC Heidenheim hat am 16. Spieltag der 2. Bundesliga Eintracht Braunschweig mit 3:2 (1:1) bezwungen. Nach dem Rückstand durch Kevin Ehlers drehten Paul Hennrich und Jan Schöppner die Partie. Marcel Costly legte das 3:1 nach. Schon nach neun Sekunden parierte Braunschweigs Torhüter Ron-Thorben",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Heidenheim",
+    "pfad": "artikel/heidenheim-dreht-spiel-gegen-braunschweig-und-siegt-3-2-0d8a6260f1.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "spiel",
+      "frage": "Wie war das Spiel?",
+      "antworten": [
+        "🔥 Spektakel",
+        "😐 Geht so",
+        "😴 Schlafmittel"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "acfaf94cc6",
+    "titel": "Bochum vertagt Entscheidung über Trainer Rösler ins neue Jahr",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "20.12.2026 18:04",
+    "wappen_url": "logos/bochum.png",
+    "vereine": [
+      "Bochum",
+      "Magdeburg"
+    ],
+    "anriss": "Der VfL Bochum trifft in der Trainerfrage vor der Winterpause keine Entscheidung mehr. Der Vertrag von Chefcoach Uwe Rösler läuft am Saisonende aus, Gespräche über eine Verlängerung werden laut BILD auch in der Winterpause nicht wieder aufgenommen. Simon Zoller, Leiter Lizenzbereich beim VfL, bestätigte das",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Bochum",
+    "pfad": "artikel/bochum-vertagt-entscheidung-ueber-trainer-roesler-ins-neue-jahr-acfaf94cc6.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "862b9913e7",
     "titel": "Darmstadt gegen Fürth: Kohfeldt hat fast alle Stammkräfte zurück",
     "kategorie": "aufstellung",
@@ -12,7 +116,7 @@
       "Darmstadt",
       "Fürth"
     ],
-    "anriss": "Darmstadt 98 kann im letzten Spiel des Jahres gegen die SpVgg Greuther Fürth erstmals seit Wochen auf fast die komplette Stammbesetzung zurückgreifen. Stürmer Smit ist nach seiner Gelbsperre wieder dabei, auch Weißhaupt und Bader haben wieder voll trainiert. „Wir brauchen alle, wir müssen alle da",
+    "anriss": "Darmstadt kann im letzten Spiel des Jahres gegen Greuther Fürth erstmals seit Wochen auf fast die komplette Stammbesetzung zurückgreifen. Stürmer Smit ist nach seiner Gelbsperre wieder dabei, auch Weißhaupt und Bader haben wieder voll trainiert. „Wir brauchen alle, wir müssen alle da sein am Sonntag“,",
     "spielerstatus": [
       {
         "spieler": "Smit",
@@ -54,7 +158,7 @@
   },
   {
     "id": "6dcf9dfc88",
-    "titel": "Hannover 96 wechselt gegen Kaiserslautern fünfmal, Lieberknecht zweimal",
+    "titel": "Hannover 96 mit fünf Änderungen gegen Kaiserslautern, FCK mit zwei",
     "kategorie": "aufstellung",
     "badge": "Aufstellung",
     "badge_bg": "#2e7d32",
@@ -66,7 +170,7 @@
       "Hannover",
       "Kaiserslautern"
     ],
-    "anriss": "Hannover 96 empfängt am Sonntag um 13:30 Uhr den 1. FC Kaiserslautern zum letzten Zweitligaspiel des Jahres. Trainer Sandro Wagner nimmt nach dem 0:4 bei Holstein Kiel fünf Änderungen in der Startelf vor. Neu in der Mannschaft der Hannoveraner stehen Virgil Ghita, Jean Hugonet, Noah",
+    "anriss": "Hannover 96 empfängt am Sonntag, 20. Dezember, um 13:30 Uhr den 1. FC Kaiserslautern zum letzten Zweitligaspiel des Jahres. Trainer Sandro Wagner nimmt nach dem 0:4 bei Holstein Kiel fünf Änderungen in der Startelf vor. Laut einem Bericht von Bulinews rücken bei den Hannoveranern Virgil",
     "spielerstatus": [
       {
         "spieler": "Ghita",
