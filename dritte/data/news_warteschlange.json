@@ -1,50 +1,5 @@
 [
  {
-  "id": "fbf201cef5",
-  "schluessel": "ingolstadt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Ingolstadt",
-  "klubs": [
-   "Ingolstadt",
-   "Meppen"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "In Unterzahl: Ingolstadt nimmt drei Punkte aus Meppen mit",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/meppen-gegen-ingolstadt-2026-liga-5233389/spielbericht#omrss",
-    "aid": "65fd89fcac",
-    "titel": "In Unterzahl: Ingolstadt nimmt drei Punkte aus Meppen mit",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Der FC Ingolstadt siegt am späten Samstagnachmittag beim SV Meppen und überwintert in der oberen Tabellenhälfte. Mann des Spiels war Obed Ugondu.",
-    "zeit": "2026-12-19T18:46"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-19T19:03",
-  "archiv": [
-   {
-    "id": "be80900b37",
-    "titel": "Ingolstadt: Präsident Peter Jackwerth legt Amt vorzeitig nieder",
-    "datum": "16.12.",
-    "stufe": "sonstiges",
-    "summary": "FCI-Präsident Peter Jackwerth will sein Amt aus persönlichen und gesundheitlichen Gründen vorzeitig niederlegen. Wann und wie die Nachfolge geregelt wird, ist offen."
-   },
-   {
-    "id": "4a1596c701",
-    "titel": "Fortuna Köln will bei Ingolstadt die Wende schaffen",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Fortuna Köln tritt als Tabellen-19. mit dem schwächsten Angriff der Liga beim FC Ingolstadt an. Beide Teams holten aus den letzten fünf Spielen nur einen Sieg."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "887438566f",
   "schluessel": "duisburg|sonstiges",
   "person": "",
@@ -89,57 +44,6 @@
   "versuche": 2
  },
  {
-  "id": "7d97bdc2b8",
-  "schluessel": "saarbrucken|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Saarbrücken",
-  "klubs": [
-   "Saarbrücken"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Brünker wuchtig, Gleiber traumhaft: Saarbrücken dreht gegen die Kickers das Spiel",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOel9WMVRsM1RHeTMyNEg4Y2V0Z2VDV08waEg2SmtJUVFoU1JBbXNqdGZHbmlUSGU2bFo4aFREdGRWSEg0UjlYdS02aTZjVFM4eWlHdWJNU3NhTWFVRko2S2xjZHFpcFFPT3lDUVBOY3dwcnpwRVdOWUlndDNYTW5hRm8tMEl4QQ?oc=5",
-    "aid": "ce042112c9",
-    "titel": "Brünker wuchtig, Gleiber traumhaft: Saarbrücken dreht gegen die Kickers das Spiel",
-    "quelle": "Kicker",
-    "beschr": " Brünker wuchtig, Gleiber traumhaft: Saarbrücken dreht gegen die Kickers das Spiel &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-19T03:31"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-19T19:03",
-  "archiv": [
-   {
-    "id": "18be8cdace",
-    "titel": "Stuttgart II will Negativtrend gegen Saarbrücken stoppen",
-    "datum": "17.12.",
-    "stufe": "sonstiges",
-    "summary": "Stuttgart II trifft nach drei Spielen ohne Sieg und der siebten Saisonniederlage in Wiesbaden auf den Tabellensechsten Saarbrücken. Der FCS hat 26 Punkte und 37 Tore auf dem Konto."
-   },
-   {
-    "id": "b96ef2d0e7",
-    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
-   },
-   {
-    "id": "1fa67c4ef9",
-    "titel": "DFB bestätigt Saarbrücken die wirtschaftliche Leistungsfähigkeit",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Der DFB hat dem 1. FC Saarbrücken die wirtschaftliche Leistungsfähigkeit für die Saison 2026/2027 in vollem Umfang bestätigt. Vorstandssprecher Tobias Abel sieht den Verein auf einem positiven Weg."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "fccd1982eb",
   "schluessel": "duisburg|sonstiges",
   "person": "",
@@ -173,50 +77,6 @@
     "datum": "07.12.",
     "stufe": "sonstiges",
     "summary": "Duisburgs Spieler geben sich vor dem Derby gegen Rot-Weiss Essen offensiv selbstbewusst. Trotz Essens sechs Spielen ohne Gegentor wollen sie ihre Tore machen."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "b799052678",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fortuna Düsseldorf verhandelt mit Excelsior Rotterdam über einen Wechsel von Jordi Paulina",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPamhmZUZOc3JoSy05TlJmNFd4bUIyZnR4WDZReEZLZ0thcEtCVHMzdDZmU3p4MHdLeDlkdXlETXNZdld6ZXFibGo4UnI4dUY1YUE5RnExU0o2cjV6b05SSlRydFQ1cV9zUkhPa0lialRmTFJOS0txN0VCV2kwV1Rvb2VXd2UtOHlHeGItNWkwRjA5akJzQzhUYXp4RmZzTDZxY1ZqUXdiQWpsVmlkVk5yek9Bby1yc0pWRGFtcXBJOUhZUlk1SThMStIBzgFBVV95cUxQaHpmeHR5MGdfeHAxYmliS2ZVYXp4M3QzQ1ZGUmFsREFhYjVTdndTOHJmZ293bU5mZlcxQzdUQXUtV0JoS09RZThvZkNRVERIWlcyY3BHSnhaLVBQSE92Si0tVVNMNXQ5Zlh5WnpXakdlck0wYXluVEEwaHpMMHh2bkdMNDlIZXNaZTI3MnRub05LV24xNXZCZEVoanJsaVJ5cWxsQjRMY0NaRGFDWVlaVks1WjMxcF9XSmpjVWNhdHdFOWhSaDY3QjRiem9UUQ?oc=5",
-    "aid": "413c1d39f3",
-    "titel": "Fortuna Düsseldorf verhandelt mit Excelsior Rotterdam über einen Wechsel von Jordi Paulina",
-    "quelle": "Tribuna.com",
-    "beschr": " Fortuna Düsseldorf verhandelt mit Excelsior Rotterdam über einen Wechsel von Jordi Paulina &nbsp;&nbsp; Tribuna.com ",
-    "zeit": "2026-12-19T11:14"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-19T19:03",
-  "archiv": [
-   {
-    "id": "d3b50a76e1",
-    "titel": "Düsseldorf: Finanzvorstand Staade legt Spar-Konzept vor, Jobs in Gefahr",
-    "datum": "18.12.",
-    "stufe": "sonstiges",
-    "summary": "Düsseldorfs Finanzvorstand Michael Staade hat dem Aufsichtsrat ein Spar-Konzept mit möglichen Einsparungen bei Personal und Organisation vorgelegt. Es sind keine Beschlüsse, sondern Vorschläge für den Fall, dass Fortuna nicht aufsteigt."
-   },
-   {
-    "id": "3fb2ccb162",
-    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
    }
   ],
   "versuche": 2
@@ -351,6 +211,14 @@
     "quelle": "kicker 3. Liga News",
     "beschr": "Jahn Regensburg überwintert nach dem 1:3 gegen Fortuna Köln nur knapp über dem Strich. Zu den sportlichen Sorgen kommt der Ausfall von Lukas Mühl.",
     "zeit": "2026-12-19T20:42"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmVYUmN1UEZjNUQ0bldoZ18wX1BjQ04zTXZMTXc1cEdpS05RNDRWZW9YUDZ2S1Azd3ZDa08wNjU4eU5mcFBsXzhIUUFELUdpbmdUOGFwU09ha2gxb3A4WDluQW4wYlVKR2laUExBWmd3cG1WZmpBa3E4SF8xNUpxRVpSb01fdnF3SndlUk9vSUM5RlpiTnllQWxycG9NSjB5QUJmckNGNmo?oc=5",
+    "aid": "94342d5467",
+    "titel": "Doppelter Bruch im Lendenwirbelbereich: Regensburgs Mühl fällt aus",
+    "quelle": "https://www.kicker.ch/",
+    "beschr": " Doppelter Bruch im Lendenwirbelbereich: Regensburgs Mühl fällt aus &nbsp;&nbsp; https://www.kicker.ch/ ",
+    "zeit": "2026-12-19T20:42"
    }
   ],
   "archiv_status": "update",
@@ -366,7 +234,7 @@
     "summary": "Regensburgs Abwehrmann Lukas Mühl musste das Training wegen Rückenproblemen abbrechen und ist fraglich für das Heimspiel gegen Fortuna Köln. Trainer Sascha Hildmann hofft auf einen Einsatz am Samstag."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "62a801a9ba",
@@ -563,7 +431,7 @@
     "summary": "Regensburg muss im letzten Spiel des Jahres gegen Fortuna Köln auf fünf Spieler verzichten. Seibold und Mühl sind fraglich."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "8c449b1f85",
@@ -725,7 +593,7 @@
     "summary": "Hansa Rostock gewinnt am 16. Spieltag 2:1 bei Fortuna Köln und beendet eine Serie von drei Auswärtsniederlagen. Dirkner und Pfanne treffen vor der Pause, Torwart Klewin hält den Sieg fest."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a1ab73c14e",
@@ -1040,6 +908,445 @@
     "summary": "Havelse trifft am Samstag als Tabellenletzter mit zehn Punkten auf Hoffenheim II. Der TSV verlor die letzten vier Spiele, die TSG hat 25 Punkte."
    }
   ],
+  "versuche": 1
+ },
+ {
+  "id": "051b23330e",
+  "schluessel": "saarbrucken|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Saarbrücken",
+  "klubs": [
+   "Saarbrücken"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "LIVE! Lee-Doppelpack: Saarbrücken führt und lässt nicht viel zu",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/vfb-ii-gegen-saarbruecken-2026-liga-5233388/spielbericht#omrss",
+    "aid": "07ce35de67",
+    "titel": "LIVE! Lee-Doppelpack: Saarbrücken führt und lässt nicht viel zu",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "Der VfB Stuttgart II empfängt am letzten Spieltag des Kalenderjahres den 1. FC Saarbrücken. Mit einem Sieg würden die Stuttgarter bis auf einen Punkt an den FCS heranrücken. Doch eine Heimmacht ist der VfB in dieser Saison nicht wirklich. Und genauso läuft das Spiel bisher auch.",
+    "zeit": "2026-12-20T14:56"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [
+   {
+    "id": "b96ef2d0e7",
+    "titel": "Würzburg will in Saarbrücken die Defensivprobleme abstellen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Würzburg gastiert am Samstag um 14:00 Uhr in Saarbrücken und will nach der neunten Saisonniederlage die Defensive stabilisieren. Der FCS ist mit 34 Toren offensivstark und steht auf Rang acht."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "3dec855dc8",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Waldhof Mannheim installiert Arslan als Sport-Geschäftsführer",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/waldhof-mannheim-installiert-arslan-als-sport-geschaeftsfuehrer-1282507/artikel#omrss",
+    "aid": "a9e2a72abd",
+    "titel": "Waldhof Mannheim installiert Arslan als Sport-Geschäftsführer",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "Es hat sich zuletzt bereits abgezeichnet, nun ist es offiziell: Ex-Profi Tolgay Arslan kehrt aus Japan zurück und wird neuer Sport-Geschäftsführer beim Drittligisten Waldhof Mannheim.",
+    "zeit": "2026-12-20T10:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [
+   {
+    "id": "5f15533f09",
+    "titel": "Mannheim will gegen Regensburg den Abwärtstrend stoppen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Waldhof Mannheim will gegen den SSV Jahn Regensburg nach drei Spielen ohne Sieg die Wende schaffen. Beide Teams liegen in der Tabelle nur zwei Punkte auseinander."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "a1b33e35b9",
+  "schluessel": "wurzburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Würzburg",
+  "klubs": [
+   "Würzburg",
+   "Großaspach"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hinten katastrophal, vorne unterirdisch: Die Noten der Würzburger Kickers gegen Sonnenhof Großaspach",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbXBKcmcxNVg2MmJfckl4dE80Q3A2RThpc1EtV3pDRGFxX3J5SU42dWVuTVdmcHpCUko4N2E3WEpndGlEM3FDV1FORGxIUWFZcVZzLW5kVE55Mk5LanJhVmtQZkNFc1IxUng2MTYyMDZPNHV3Qld2QTkwTlhlTXpxbEt4dDNpbUFub05FelBUREEzQmtIMlNpNVV0dFZ5LXhDSnoxQnR5LWRoVGt4c1hZTnFSZkxZX3lRSDZyTVROSWQ4ejVHSUp1a3Vfd0JoSDdBaTFDRENfYmp4RE9zY184OHlKSkNVakVPWFlicEUxNFFDLUVhbmRjQURn?oc=5",
+    "aid": "02c09717a0",
+    "titel": "Hinten katastrophal, vorne unterirdisch: Die Noten der Würzburger Kickers gegen Sonnenhof Großaspach",
+    "quelle": "Main-Post",
+    "beschr": " Hinten katastrophal, vorne unterirdisch: Die Noten der Würzburger Kickers gegen Sonnenhof Großaspach &nbsp;&nbsp; Main-Post ",
+    "zeit": "2026-12-19T18:51"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "daf0929564",
+  "schluessel": "aachen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Aachen",
+  "klubs": [
+   "Aachen",
+   "RW Essen",
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Alemannia Aachen: Riemann, Schroers, Aufstiegskonkurrenz um RWE und MSV – Azzouzi wird deutlich",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTW5WanBNTGg0OUJpWHVyTGdRcVAyc3YzV2J3amliWTA2ZjRXVnZVWkVhSm5HbW5TN3NaU2poX2xBNWlRZldGbzcycWlSQ3JDLVdZZi1LUVdTYXJJRy03aUFDMVZpV2ZjZGRuR3pkVzJ0WmpGTUF1UDRyeWZrbUdtNnFUWTI5dkxMMGthRy1LcVdjVGJCcjVNdjdiX0RzaVpCQTVfc3Q4b09EMjVfMW41eHJfMDYwTERIWU5tSFV6dlVaZkV6WEMwYld3YjJxWGRNdXY4MUMtd2VIU1U?oc=5",
+    "aid": "1c702a5471",
+    "titel": "Alemannia Aachen: Riemann, Schroers, Aufstiegskonkurrenz um RWE und MSV – Azzouzi wird deutlich",
+    "quelle": "RevierSport online",
+    "beschr": " Alemannia Aachen: Riemann, Schroers, Aufstiegskonkurrenz um RWE und MSV – Azzouzi wird deutlich &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-20T07:37"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": []
+ },
+ {
+  "id": "ebd985656c",
+  "schluessel": "meppen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Meppen",
+  "klubs": [
+   "Meppen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Thorben Deters vom SV Meppen: „So kannst und wirst du keine Spiele gewinnen“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTFIdmxsS3lrQ0NEdC1FR1VXTjlIV3RiemFURTZVRU01WENRc3FGaXFtanN6SFNlczhsRTJma2UtLVdjOVRaNUJkR2QyUXJLU1dfWGo2QlktQ2Nqd2FUaXdxVE5Wa2VxYUNMS25yNVJ0cjZwX1c5bGhLc0s0NTdpOXVTX3V3X3VweDNOcUNLNGpWbGFid0xaQ3NBSUJFLW9rellWaEJn?oc=5",
+    "aid": "e47aeb66e2",
+    "titel": "Thorben Deters vom SV Meppen: „So kannst und wirst du keine Spiele gewinnen“",
+    "quelle": "noz.de",
+    "beschr": " Thorben Deters vom SV Meppen: „So kannst und wirst du keine Spiele gewinnen“ &nbsp;&nbsp; noz.de ",
+    "zeit": "2026-12-20T06:30"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [
+   {
+    "id": "8b9df83081",
+    "titel": "Meppen gastiert am Samstag bei Preußen Münster",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Meppen gastiert am Samstag um 16.30 Uhr beim SC Preußen Münster. Meppen ist Tabellen 13., Münster 15., und holte zuletzt aus fünf Spielen einen Sieg."
+   },
+   {
+    "id": "e8788c9134",
+    "titel": "Deters vor Wiedersehen mit Münster: „Geht um drei Punkte“",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Meppens Kapitän Thorben Deters trifft am Samstag erstmals auf seinen Ex-Klub Münster. Er erwartet ein Duell auf Augenhöhe und lobt den neuen Preußen-Trainer Kieran Schulze-Marmeling."
+   }
+  ]
+ },
+ {
+  "id": "2e147957b6",
+  "schluessel": "rw essen|kader",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "kader",
+  "klasse": "kader",
+  "titel": "Rot-Weiss Essen: Starker Kader, kaum Baustellen: Wird es ein ruhiger RWE-Winter?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEJHc2FHZVVHd0xOYlZBb05nM0g2SDBuWUNfRlo1R005SUZDU0Z0UWswenFFUFJCTjhxOUo0MU9BRWJiaWYydHNoeVlpeklxVkdnR3lHZWZJNmluOXFaOWtiM240TXUwdXI3bm1oTlFHVHA3RERzSkRZNlJ6Mmd6NF9ycTRhN0lNYXZ4UmhPM0NoLW1nWjZzNF9Jd0NaUVljT29KdWpLY05oaERqWVRabWgwTnpta0lBNXhOdFVwM2xiY3Vh?oc=5",
+    "aid": "cc65a7d8b2",
+    "titel": "Rot-Weiss Essen: Starker Kader, kaum Baustellen: Wird es ein ruhiger RWE-Winter?",
+    "quelle": "RevierSport online",
+    "beschr": " Rot-Weiss Essen: Starker Kader, kaum Baustellen: Wird es ein ruhiger RWE-Winter? &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-20T10:20"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "16ffa3abdd",
+  "schluessel": "rostock|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Rostock",
+  "klubs": [
+   "Rostock"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hansa Rostock enttäuscht vorm Fest: Breitenreiter „fragt sich, was man wem getan hat“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQU2FiRVF6dkhLekxEZmRIZmdscXZKeW9TZnFQZFZ1YnlhbWZtSkFydE12b3Y0Qld4OHlPb0RvQkRLLXBjYkgxTnhHYlVnZC1JQUpFSXFIN3Jocm9CWk1rNWU2cEU3VmN3QXlqdUFuRmltamQyRHJMbHAzeW5LRTlEWUdoVW42OVBFWE94Nkk1VmI2Ul9lNkEzaUR6Rmlpb3RreTVzYkZwZW83bUNkUzRWbi1VaHFnc1NnOTdnQ1NiMmUwbFNfY0puUkFIWTJNcHY2OUNFQlF1N2VfZTFmRmdjQ1JfRTVfa2hSZDRmYXl0VmzSAYwCQVVfeXFMTUw3eDZYY3h4OE9qb2tiUW1XaFV0dWNlRFNFeWNJOUJsOVgzTkRZU3JTTU93MDdTeTJDbFNiNllLblFIZXdGWjAxUUxKNlo3VmZORmJlZUZvVWRJUjhTQzJpcEhTS0NzcnRpSDFZXzBLcmJGSmE2S0lHWmhUWWpkbkdZMDNqUmFNVmZ2QmR1SWpURU8xeDR1Zjd0SEFpeFh6RHR1SV81M3c4N2Jwd0lDVFNjd2tpSlNwNEFOVVFENXM5bWMtOFgtMkJaSTltT0JkX3NoSm83OEo0LTRZVUFVbWxuTGIxaWNLWXhCbmZHVmxtQWJQY2FvaUw0R1pYb3oteU1pbWQ0c0Z5dm1IWQ?oc=5",
+    "aid": "941c3baa62",
+    "titel": "Hansa Rostock enttäuscht vorm Fest: Breitenreiter „fragt sich, was man wem getan hat“",
+    "quelle": "Ostsee Zeitung",
+    "beschr": " Hansa Rostock enttäuscht vorm Fest: Breitenreiter „fragt sich, was man wem getan hat“ &nbsp;&nbsp; Ostsee Zeitung ",
+    "zeit": "2026-12-20T14:16"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [
+   {
+    "id": "16766580ae",
+    "titel": "Hansa Rostock empfängt formschwachen SC Verl",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Hansa Rostock trifft als Sechster mit 25 Punkten und zwei Siegen in Folge auf den SC Verl. Der Gast steht mit 16 Punkten auf Rang 17 und holte auswärts erst sechs Zähler."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "fe7515abab",
+  "schluessel": "munster|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Sieben Punkte aus drei Spielen: Schulze-Marmeling haucht Preußen Münster neues Leben ein",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWS1SdkFLQkx1eVo1QzZQWk1GUVVDS01nV0I3a2pJLTd5Mm5IYl9TRUZzNXRFaG9yUVItRmFPbjNPOGtJemJ2U3R0MGJSMEZaQ3FvLVYzS3FEckxPVXY5Q1RhVlRsaXJUVWN0anFJYmpJckVxNGl3RkVMYnRmemh3OXdrY2M3ZFgtOThXVFNJQ0lpS1ZLWlhjWk8yRUx1MDl2X05RS2FLc3pCUmQ4TU53cTZKaG5iR0dLM0VsQ3hTQzhQS29ReDRTdFQ1YXYxM1NjZkdiVFJtTzVfdlZzSmxHMmw5UXlZcTVyaGUzcFJNTkZDTFU?oc=5",
+    "aid": "930a15721f",
+    "titel": "Sieben Punkte aus drei Spielen: Schulze-Marmeling haucht Preußen Münster neues Leben ein",
+    "quelle": "Die Glocke",
+    "beschr": " Sieben Punkte aus drei Spielen: Schulze-Marmeling haucht Preußen Münster neues Leben ein &nbsp;&nbsp; Die Glocke ",
+    "zeit": "2026-12-20T08:44"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [
+   {
+    "id": "101eafb957",
+    "titel": "Ogrinc vor Rostock gegen Münster: Wiedersehen mit alter Liebe",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Hansa-Teammanager Alexander Ogrinc, früher Torwart bei Preußen Münster, freut sich vor dem Duell am Samstag auf das Wiedersehen. Er blickt auf seine Zeit in Münster und die schwierige Hinrunde beider Teams."
+   },
+   {
+    "id": "8b9df83081",
+    "titel": "Meppen gastiert am Samstag bei Preußen Münster",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Meppen gastiert am Samstag um 16.30 Uhr beim SC Preußen Münster. Meppen ist Tabellen 13., Münster 15., und holte zuletzt aus fünf Spielen einen Sieg."
+   },
+   {
+    "id": "e8788c9134",
+    "titel": "Deters vor Wiedersehen mit Münster: „Geht um drei Punkte“",
+    "datum": "09.12.",
+    "stufe": "sonstiges",
+    "summary": "Meppens Kapitän Thorben Deters trifft am Samstag erstmals auf seinen Ex-Klub Münster. Er erwartet ein Duell auf Augenhöhe und lobt den neuen Preußen-Trainer Kieran Schulze-Marmeling."
+   }
+  ]
+ },
+ {
+  "id": "b0cfe421ba",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV Duisburg: Zukunftspläne, Lizenz-Unterlagen, Stadion-Sanierung - das sagt Michael Preetz",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdzhnSXl2akJEV2xYRElMbDNCVXVRVVl3dG1MLW9ad3dLME5LQ0xvek1IY2hzX002aFpZLXlmNjhOVjRGdHNzbkhNLUZzUHpDckxNaEtiTmtQbTZRdzltMmREUmx1eWRrZlJkaUF6MXJ2bkhxRHhXbkJESmFUZFpjd24yUVgtSVRqVldEODRNMUl4OTFyb1U0V3A1OFE3MFc0MENMekZXZEFvM2xqNHAyTWlaLTRMSmVzbEVuTDltYVl4OS1SY21vcWFfWW5HZDRuWFRqUkxFMA?oc=5",
+    "aid": "286b26b363",
+    "titel": "MSV Duisburg: Zukunftspläne, Lizenz-Unterlagen, Stadion-Sanierung - das sagt Michael Preetz",
+    "quelle": "RevierSport online",
+    "beschr": " MSV Duisburg: Zukunftspläne, Lizenz-Unterlagen, Stadion-Sanierung - das sagt Michael Preetz &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-20T11:37"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "a444eaff1e",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV-Geschäftsführer Michael Preetz mahnt: „Müssen wachsam bleiben“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb2JmSjNVbkZoQXJEcGRaTVUtampVaVJaOXZyNmJpdzl4UnpQRmkzMWJ5MTBNUVY1RnU0NVlhNkhpaFdkR1oyS3l5N0loY25nbjFoTmhyX3FhSG53bWw5RFQtWmRraUE4bUFXczU4WWJkVExwNXVXcHhrQ2lKWE00R24xdTlTcE9scmNVV1hTakVKekMyWFo1RlRyTWZMc0ZVeHBkdnZscndMYzBVb2pzOHBZMTZVUFhBSXdDamhqN1JJUUJ2?oc=5",
+    "aid": "f0e07871c5",
+    "titel": "MSV-Geschäftsführer Michael Preetz mahnt: „Müssen wachsam bleiben“",
+    "quelle": "NRZ",
+    "beschr": " MSV-Geschäftsführer Michael Preetz mahnt: „Müssen wachsam bleiben“ &nbsp;&nbsp; NRZ ",
+    "zeit": "2026-12-20T14:39"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "6021609b7f",
+  "schluessel": "wurzburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Würzburg",
+  "klubs": [
+   "Würzburg",
+   "Großaspach"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Nach Führung eingebrochen: Würzburg unterliegt Großaspach im Kellerduell",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV3Q1MGN5MnFGT0FuYTFVNDUyRzdER2lWQWEyRndhMUlGekVoMVRTaHd5Y3BmdTB5TUt1YVg5ZlE4TTFUd0VmX0VYaS1ZMk5UU0hrdFIzMG1mWWNJODRhd0w0cVY1eEYtcWx4RFdVNDJ1N1BaYTZJOXlUYnJtMDJUQVB5Tk4?oc=5",
+    "aid": "3508f3b195",
+    "titel": "Nach Führung eingebrochen: Würzburg unterliegt Großaspach im Kellerduell",
+    "quelle": "kicker.ch",
+    "beschr": " Nach Führung eingebrochen: Würzburg unterliegt Großaspach im Kellerduell &nbsp;&nbsp; kicker.ch ",
+    "zeit": "2026-12-20T05:49"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "855518670f",
+  "schluessel": "meppen|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Meppen",
+  "klubs": [
+   "Meppen"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "SV-Meppen-Coach über mögliche Wintertransfers: „Da kann mit Sicherheit auch ein Qualitätsspieler helfen“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeW01eFJjcmhBcmNNZXExSmFENXdjbDZGTUJXQnhwajh6czhBUmJvdTN6dmFXV0REelpjYy1EWjByVXFfeXNuU3o4ejFDOFFyODJSU0lIZFNVUUZIMUhBTVNoUjFzbVlFN2laTHRqOHJkTXFfSkNCeVRlRHJsREZaNnRfclAtNkZlLVB1d2s4cEkzNGRod1VPSk16a0ozQQ?oc=5",
+    "aid": "6553d6707d",
+    "titel": "SV-Meppen-Coach über mögliche Wintertransfers: „Da kann mit Sicherheit auch ein Qualitätsspieler helfen“",
+    "quelle": "noz.de",
+    "beschr": " SV-Meppen-Coach über mögliche Wintertransfers: „Da kann mit Sicherheit auch ein Qualitätsspieler helfen“ &nbsp;&nbsp; noz.de ",
+    "zeit": "2026-12-20T11:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "02134c14e0",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SV Waldhof Mannheim: Was Tolgay Arslan bei den Buwe zum Volltreffer machen könnte",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa1JicUVDSmNCMmRLQlM0M3NYeDlKbm1uZEVTUndMUXZNc3Z0bUdsRmF6NjlmOW9mVFprdEIxQUhJQXBkbjdOeWlXLWl5X3RIcmNUQmdmT2FFdWQtMkpKQVpaQ1hvWHlrbGlYelpjSTkyYWw2RUNXZnFRcTVrMzBTYXFEcE90VENwQmZBTXJOYW1PYWc5aHBLWV9STmNWVHhBTi1VNFhaLVFwVWQ3OW9TallhMmhzYlU1bzBCZkMtQjBsdjFOU1VRbUY4UEx3MGhNZmQ4M0U1UW4yNDJENU1taWl3?oc=5",
+    "aid": "295effc9d1",
+    "titel": "SV Waldhof Mannheim: Was Tolgay Arslan bei den Buwe zum Volltreffer machen könnte",
+    "quelle": "Rhein-Neckar-Zeitung",
+    "beschr": " SV Waldhof Mannheim: Was Tolgay Arslan bei den Buwe zum Volltreffer machen könnte &nbsp;&nbsp; Rhein-Neckar-Zeitung ",
+    "zeit": "2026-12-20T10:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-20T14:59",
+  "archiv": [],
   "versuche": 1
  }
 ]
