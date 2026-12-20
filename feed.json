@@ -1,5 +1,99 @@
 [
   {
+    "id": "8c78771341",
+    "titel": "Nürnberg hofft auf Zoma-Comeback zum Auftakt bei Hertha",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "20.12.2026 09:04",
+    "wappen_url": "logos/nuernberg.png",
+    "vereine": [
+      "Hertha",
+      "Nürnberg",
+      "Osnabrück"
+    ],
+    "anriss": "Der 1. FC Nürnberg hofft in der Winterpause auf die Rückkehr von Torjäger Mohamed Ali Zoma. Der an der Schulter verletzte Angreifer könnte beim Rückrundenauftakt am 16. Januar bei Tabellenführer Hertha BSC wieder zur Verfügung stehen. Trainer Miroslav Klose will sich aber nicht festlegen. „Ich",
+    "spielerstatus": [
+      {
+        "spieler": "Zoma",
+        "klub": "Nürnberg",
+        "status": "fraglich",
+        "grund": "Comeback nach Schulter-OP, Einsatz bei Hertha offen"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Nürnberg",
+    "pfad": "artikel/nuernberg-hofft-auf-zoma-comeback-zum-auftakt-bei-hertha-8c78771341.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "3c0dd08918",
+    "titel": "Hertha ohne Gechter: Gelbsperre im Topspiel gegen Nürnberg",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "20.12.2026 09:03",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha",
+      "Nürnberg",
+      "St. Pauli"
+    ],
+    "anriss": "Herthas Innenverteidiger Linus Gechter fehlt im Topspiel gegen den 1. FC Nürnberg. Der 22-Jährige sah im Spiel gegen den FC St. Pauli nach 34 Minuten seine fünfte Gelbe Karte der Saison und ist deshalb für eine Partie gesperrt. Nürnberg gastiert am 16. Januar 2027 im",
+    "spielerstatus": [
+      {
+        "spieler": "Gechter",
+        "klub": "Hertha",
+        "status": "faellt_aus",
+        "grund": "Gelbsperre nach fünfter Gelber Karte"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-ohne-gechter-gelbsperre-im-topspiel-gegen-nuernberg-3c0dd08918.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "c431e6c2d0",
+    "titel": "Hertha: Nilsson nach Operation am 2. Januar zurück im Training",
+    "kategorie": "verletzung",
+    "badge": "Verletzung",
+    "badge_bg": "#e53935",
+    "badge_fg": "#fff",
+    "datum": "20.12.2026 09:03",
+    "wappen_url": "logos/hertha.png",
+    "vereine": [
+      "Hertha",
+      "St. Pauli"
+    ],
+    "anriss": "Herthas Stürmer Gustaf Nilsson soll am 2. Januar wieder ins Mannschaftstraining einsteigen. Das sagte Sportdirektor Benjamin Weber nach dem 4:1-Sieg beim FC St. Pauli. Der Schwede wurde am Freitag erfolgreich am Sprunggelenk operiert. Nilsson hatte sich im Spiel bei Hannover 96 (3:3) verletzt und musste",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Hertha",
+    "pfad": "artikel/hertha-nilsson-nach-operation-am-2-januar-zurueck-im-training-c431e6c2d0.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "reaktion",
+      "frage": "",
+      "antworten": [
+        "💚 Gute Besserung"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "e166d68249",
     "titel": "Fürth rutscht auf Abstiegsplatz: Patzer hinten, Ideenlosigkeit vorne",
     "kategorie": "analyse",
