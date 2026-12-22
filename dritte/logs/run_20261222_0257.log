@@ -1,0 +1,110 @@
+2026-12-22 02:57:19,092 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-22 02:57:19,092 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-22 02:57:19,092 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-22 02:57:19,092 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-22 02:57:19,092 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-22 02:57:29,226 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-22 02:57:29,236 INFO URL-Cache geladen: 10393 bekannte URLs (letzte 30 Tage)
+2026-12-22 02:57:29,236 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-22 02:57:29,236 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-22 02:57:29,272 INFO Feed: https://www.sport.de/rss/news/
+2026-12-22 02:57:29,397 INFO Feed: https://www.11freunde.de/feed
+2026-12-22 02:57:30,009 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:57:35,575 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:57:43,283 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:57:49,913 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:57:55,894 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:02,047 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:11,631 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:17,340 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:27,038 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:34,460 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:40,845 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:49,127 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:58:54,381 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:01,032 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:10,696 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:19,394 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:27,197 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:32,760 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:39,541 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:46,530 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 02:59:54,189 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 03:00:03,015 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 03:00:08,224 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 03:00:13,762 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 03:00:19,578 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 03:00:25,365 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 03:00:34,213 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-22 03:00:34,407 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-22 03:00:34,743 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-22 03:00:34,869 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-22 03:00:34,993 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-22 03:00:35,115 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-22 03:00:35,141 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-22 03:00:35,263 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-22 03:00:35,489 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-22 03:00:35,695 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-22 03:00:36,031 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-22 03:00:36,152 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-22 03:00:36,274 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-22 03:00:36,404 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-22 03:00:36,640 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-22 03:00:36,765 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-22 03:00:37,032 INFO Eingelesen: 0 Schlagzeilen nach den Gratis-Filtern
+2026-12-22 03:00:37,042 INFO S5: 0 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 43 warten
+2026-12-22 03:00:45,514 INFO Google-News-Link nicht auflösbar: HTTP 503, keine Signatur
+2026-12-22 03:00:53,919 INFO Google-News-Link nicht auflösbar: HTTP 503, keine Signatur
+2026-12-22 03:01:02,719 INFO S7 Ersatzquellen für "Weihnachtssegen hängt schief beim SSV Jahn – Viele": 0 passende Treffer
+2026-12-22 03:01:02,720 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Weihnachtssegen hängt schief beim SSV Jahn – Viele Trainerka
+2026-12-22 03:01:09,740 INFO Google-News-Link nicht auflösbar: HTTP 503, keine Signatur
+2026-12-22 03:01:09,741 WARNING Google-News-Links in diesem Lauf nicht auflösbar – nur direkte Quellen
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Waldhof Mannheim: Trainerentscheidung offenbar gefallen – eh
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Fortuna Düsseldorf vor Entscheidung in Trainerfrage
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): "Neue Idee und Energie reinbringen": Lanig über das Hildmann
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Fields belohnt TSG-Reserve: Hoffenheim zieht an Wehen Wiesba
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hansa Rostock: Nächster Personal-Knall! Jetzt muss auch der 
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Trotz Schnee und Verschiebung: Viktoria siegt gegen Hoffenhe
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 3. Liga - Viktoria Köln 1 - 0 Waldhof Mannheim
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 3. Liga - MSV Duisburg 3 - 3 Alemannia Aachen
+2026-12-22 03:01:09,741 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hansa Rostock: Leihe von Torhüter Jantunen abgebrochen - Rüc
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Doppelpack Schleusener: Essens Siegesserie reißt in Düsseldo
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Nach Führung eingebrochen: Würzburg unterliegt Großaspach im
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fortuna Köln atmet auf: Wirtz setzt in Bochum den späten Sti
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): TSG Hoffenheim II – Wehen Wiesbaden (Highlights)
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Würzburger Kickers – Sonnenhof Großaspach (Highlights)
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Mit Video: In Unterzahl: Ingolstadt nimmt drei Punkte aus Me
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Einwurf-Assist und Alu-Fest: Münster gewinnt knapp in Rostoc
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Volley aus 25 Metern: Fortuna Köln belohnt sich gegen Regens
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Mause trifft früh: Eiskalte Kölner verschärfen die Regensbur
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Vier Alu-Treffer und ein Moment der Schläfrigkeit: Hansa unt
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Heimniederlage gegen Ingolstadt - Rückschlag für Waldhof Man
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Großer Machtkampf" bei Fortuna Düsseldorf ausgebrochen
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Fortuna Köln: Trio aussortiert, auch ein Aufstiegsheld muss 
+2026-12-22 03:01:09,742 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Rot-Weiss Essen: Vier Auswärts-Kracher in der Rückrunde – RW
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Meppen holt aus fünf Spielen nur einen Punkt: „Keine Kraf
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Großes Südkorea-Interesse an Rios Alonso – 
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Waldhof Mannheim: Ist auch Kai Herdling wieder ein Kandid
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): F.C. Hansa Rostock zieht die Reißleine: Aufstieg abgehakt? |
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hammer-Rückkehr zu Fortuna Düsseldorf? Plötzlich wird eine T
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Arabi: "Fortuna ist im Moment ein fragiler Verein ohne Konti
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): RWE hat kein Interesse an Cigerci: Auf welcher Position etwa
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Kaum ein RWE-Profi erreicht in Düsseldorf N
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Bestnote für Fortunas Matchwinner, dafür aber drei Vieren – 
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hansa-Haussegen hängt schief! Fans pfeifen ihr Team aus, Spo
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Wir betreiben da zwei- oder dreimal Ball-Watching": Havelse
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Für den Umbruch insgesamt ganz ordentlich": Saarbrückens Co
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Pressekonferenz nach Düsseldorf | #immeRWEiter #nurderrwe
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fortuna Düsseldorf: RWE-Schreck Schleusener verrät, was er v
+2026-12-22 03:01:09,743 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Sietan ist sich sicher – "Dann gewinnen wir
+2026-12-22 03:01:09,744 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hansa-Haussegen hängt schief! Fans pfeifen ihr Team aus, Spo
+2026-12-22 03:01:09,744 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Düsseldorf gegen Essen: Überwintert RWE auf Platz zwei?
+2026-12-22 03:01:09,744 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): TSG Hoffenheim II vs. SVWW - Pressekonferenz nach dem Spiel 
+2026-12-22 03:01:09,744 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Frust bei Hansa Rostock: Sportdirektor Shapourzadeh rechnet 
+2026-12-22 03:01:09,745 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-22 03:01:09,750 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-22 03:01:09,753 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | 
+2026-12-22 03:01:09,759 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-22 03:01:09,759 INFO URL-Cache gespeichert: 10393 URLs
+2026-12-22 03:01:09,759 INFO === Fertig. 0 neue Artikel. feed.json: 235 ===
+2026-12-22 03:01:09,759 INFO Stats: {"ts": "20261222_0257", "ingested": 0, "s2_pre_filter": 0, "s3_relevance": 0, "s4_dedup_early": 0, "gesammelt": 0, "geschichten_neu": 0, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 0, "s7_geschrieben": 0, "s7_verworfen": 0, "s5_fulltext_fail": 43, "s8_qa_rejected": 0, "published": 0, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {}, "guthaben_leer": false, "abo": true, "abo_tokens": {}}}
