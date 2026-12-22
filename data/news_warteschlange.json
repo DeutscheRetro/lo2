@@ -1,49 +1,5 @@
 [
  {
-  "id": "2b184ecdc1",
-  "schluessel": "wolfsburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Wolfsburg holt Oermann auf Leihbasis aus Leverkusen",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/wolfsburg-holt-oermann-auf-leihbasis-aus-leverkusen-1281621/artikel#omrss",
-    "aid": "49b11de0ce",
-    "titel": "Wolfsburg holt Oermann auf Leihbasis aus Leverkusen",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Bei der Mission Wiederaufstieg sieht der VfL Wolfsburg weiter Handlungsbedarf: Abwehrspieler Tim Oermann soll den Wölfen in der Rückserie dabei helfen, in die Bundesliga zurückzukehren.",
-    "zeit": "2026-12-22T10:02"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-22T12:02",
-  "archiv": [
-   {
-    "id": "9f95d48bdf",
-    "titel": "Wolfsburg hält an Trainer Tobias Strobl fest",
-    "datum": "21.12.",
-    "stufe": "sonstiges",
-    "summary": "Der VfL Wolfsburg hält trotz verfehlter Erwartungen an Trainer Tobias Strobl fest. Sportgeschäftsführer Dieter Hecking lehnt eine Trainerdiskussion ab und lobt das Verhältnis zur Mannschaft."
-   },
-   {
-    "id": "652b585677",
-    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
-    "datum": "16.12.",
-    "stufe": "sonstiges",
-    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "915c599be4",
   "schluessel": "hertha|transfer",
   "person": "",
@@ -191,63 +147,6 @@
   "versuche": 2
  },
  {
-  "id": "3761deb8a1",
-  "schluessel": "heidenheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Heidenheim",
-  "klubs": [
-   "Heidenheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Heidenheim klärt Schmidt-Nachfolge erst im neuen Jahr",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/heidenheim-klaert-schmidt-nachfolge-erst-im-neuen-jahr-1283619/artikel#omrss",
-    "aid": "c0a6f04050",
-    "titel": "Heidenheim klärt Schmidt-Nachfolge erst im neuen Jahr",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Beim 1. FC Heidenheim wird in den kommenden Wochen noch kein Nachfolger von Langzeit-Trainer Schmidt bekanntgegeben werden. Eine andere Personalfrage soll dagegen schnell geklärt werden.",
-    "zeit": "2026-12-22T14:05"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "e33763bf18",
-  "schluessel": "karlsruhe|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe",
-   "Darmstadt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "300 Fans in Karlsruhe festgehalten: Darmstadt hinterfragt Polizeieinsatz",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/300-fans-in-karlsruhe-festgehalten-darmstadt-hinterfragt-polizeieinsatz-1283585/artikel#omrss",
-    "aid": "c1b6314c7f",
-    "titel": "300 Fans in Karlsruhe festgehalten: Darmstadt hinterfragt Polizeieinsatz",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Mitte Oktober durften rund 300 Fans das Auswärtsspiel ihres SV Darmstadt 98 beim Karlsruher SC nicht besuchen. Gut zwei Monate später hinterfragen die Lilien, ob der damalige Polizeieinsatz in dieser Form nötig gewesen wäre. Zudem vermissen sie Gesprächsbereitschaft.",
-    "zeit": "2026-12-22T13:35"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
   "id": "70964462a4",
   "schluessel": "hertha|sonstiges",
   "person": "",
@@ -270,8 +169,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 3,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -288,7 +187,8 @@
     "stufe": "sonstiges",
     "summary": "Darmstadts Trainer Florian Kohfeldt nennt Spitzenreiter Hertha vor dem Spiel am Samstag klarer Favorit und lobt Stefan Leitl. Hertha hat 38 Punkte und 13 Zähler Vorsprung auf Platz drei."
    }
-  ]
+  ],
+  "versuche": 1
  },
  {
   "id": "f16ae6cb65",
@@ -314,8 +214,8 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": []
  },
@@ -342,8 +242,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -378,8 +278,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "u",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -388,77 +288,6 @@
     "datum": "20.12.",
     "stufe": "sonstiges",
     "summary": "Herthas Trainer Stefan Leitl empfiehlt trotz Tabellenführung und 42 Punkten Wintertransfers. Sportdirektor Benjamin Weber hatte neue Zugänge zuvor eher ausgeschlossen."
-   }
-  ]
- },
- {
-  "id": "2cd929f365",
-  "schluessel": "bayern|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "2. Fußball-Bundesliga - Klose über Ausfälle: „Schon sehr wehgetan“ - Bayern - SZ.de",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLXVaYzgzcFotVmtoellUNG1EOFNaXzRZYkhQemVpNWdwNmFHUFhEOHRRY1NUNjkzY3F2UzlrRURFRlRNLTVWekVZak9jNG5PakZVLUs0bVVJano1bHpXSFdiOUpfS0ZaekQ5X3RhV2hxTlk2aHZ2TXZCcFBjelVCWktIbmd0VTdqSkpWZlp0dGtDdGJ4SVpnMW43eTdBVkF6TVlFbTY3Z081QkdkMTIwNTdIbjMtNjJweFp6b24tWHNSa3VhVk1SUEMtNHNzN0RUX3lwVF9qOFduRHh2WkxMN0JB?oc=5",
-    "aid": "65d2782013",
-    "titel": "2. Fußball-Bundesliga - Klose über Ausfälle: „Schon sehr wehgetan“ - Bayern - SZ.de",
-    "quelle": "SZ.de",
-    "beschr": " 2. Fußball-Bundesliga - Klose über Ausfälle: „Schon sehr wehgetan“ - Bayern - SZ.de &nbsp;&nbsp; SZ.de ",
-    "zeit": "2026-12-22T13:38"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "8b1f8efb4a",
-  "schluessel": "braunschweig|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig"
-  ],
-  "stufe": "vollzogen",
-  "klasse": "transfer",
-  "titel": "Offiziell: Braunschweig löst Vertrag auf",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmwyTDFZVmlHZ21kZFFGZmtkUS05eU0xLVJQZUVld3dRWU9lM01hb1hOSER3ajdjNHZWWG9NYktjUkhMY2ZETDJ2czgxMmdiYXVRYmEweTQ2Qm5FSlQ2NE1ubmRveUZjTF85eWhxTmJIbHQ4T3dYMHR0TlBtUW5vbFdzVHlGaDJaU1FZdldWbEc3YS1hZDh2LS1rSQ?oc=5",
-    "aid": "556061f06c",
-    "titel": "Offiziell: Braunschweig löst Vertrag auf",
-    "quelle": "Fussball Transfers",
-    "beschr": " Offiziell: Braunschweig löst Vertrag auf &nbsp;&nbsp; Fussball Transfers ",
-    "zeit": "2026-12-22T12:08"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "c62d91d177",
-    "titel": "Braunschweig löst Vertrag mit Sanoussy Ba vorzeitig auf",
-    "datum": "21.12.",
-    "stufe": "vollzogen",
-    "summary": "Eintracht Braunschweig hat den Vertrag mit Rechtsverteidiger Sanoussy Ba vorzeitig aufgelöst. Der 22-Jährige blieb in dieser Saison ohne Einsatz."
-   },
-   {
-    "id": "21f054f55b",
-    "titel": "Braunschweig: Freiburg soll Rückkaufoption für Yann Sturm besitzen",
-    "datum": "17.12.",
-    "stufe": "geruecht",
-    "summary": "Der SC Freiburg soll sich laut „Braunschweiger Zeitung“ eine Rückkaufoption für Yann Sturm gesichert haben. Die Ablöse läge im unteren bis mittleren siebenstelligen Bereich."
    }
   ]
  },
@@ -486,8 +315,8 @@
    }
   ],
   "archiv_status": "update",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "u",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -536,8 +365,8 @@
    }
   ],
   "archiv_status": "update",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -579,8 +408,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -589,149 +418,6 @@
     "datum": "21.12.",
     "stufe": "sonstiges",
     "summary": "Der KSC überwintert nach der Niederlage gegen Dresden als Tabellenletzter mit zwölf Punkten. Sportchef Mario Eggimann will über die Zukunft von Trainer Maximilian Senft beraten und dementiert eine Verpflichtung von Horst Steffen."
-   }
-  ]
- },
- {
-  "id": "636e282388",
-  "schluessel": "karlsruhe|trainer",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "trainer_neu",
-  "klasse": "trainer",
-  "titel": "Der KSC und die Frage: Bleibt Senft oder kommt ein neuer Trainer?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWVdpcjhELUxQTkhER2gyeGtZblBrUGF3WjJoSm5oWlJpekUwdGVERXNJUjlqX3ZpQTN2QmU2cEVXaFN4dGxsUmhoY0NnYTU4bDdXUzBoSTNYRTUtYlluOExTUFVueXNucEFjU1B0MDFqNXZ3ZjhObGcwMEo4ZzRvQklOSDFJTFZmZzVxaVU0RFpDb2ZieWF4QlJyMWRYV2M?oc=5",
-    "aid": "8f05dc99d6",
-    "titel": "Der KSC und die Frage: Bleibt Senft oder kommt ein neuer Trainer?",
-    "quelle": "SWR",
-    "beschr": " Der KSC und die Frage: Bleibt Senft oder kommt ein neuer Trainer? &nbsp;&nbsp; SWR ",
-    "zeit": "2026-12-22T12:33"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "89414e94ef",
-    "titel": "Karlsruhe: Senft unter Druck, Gespräche mit Kwasniok",
-    "datum": "14.12.",
-    "stufe": "trainer_kandidat",
-    "summary": "Karlsruhe ist nach der 2:4-Niederlage in Braunschweig Tabellenletzter der 2. Bundesliga. Laut „kicker“ spricht der KSC bereits mit Lukas Kwasniok, Trainer Maximilian Senft hat eine Jobgarantie bis zur Winterpause."
-   }
-  ]
- },
- {
-  "id": "34f0d5cd5c",
-  "schluessel": "heidenheim|trainer",
-  "person": "",
-  "spieler": [],
-  "klub": "Heidenheim",
-  "klubs": [
-   "Heidenheim"
-  ],
-  "stufe": "trainer_kandidat",
-  "klasse": "trainer",
-  "titel": "Trainerfrage bei Heidenheim: Entscheidung wohl erst ab Februar",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHh0bU9GMUJzTDV3QkhSTFBkY3l0NmVvU1lvaF85RHllb1FwMzhyNDhUU1RWaGhkbTl3a2xBTFI3OE5jRE9KTFlmdGlSSVU3VHJWTlJreWF0UHB5Y25JbEdDZy12VmsxcUlna3BTSi01LUJaRnluM3paaTktS0hXcDQ5YkttZ3RPcEFZYlhNWWV5SV9PcFV1U1ZvdHcxREtqM2dGMzdkU2liYVN2ckRqWnplOA?oc=5",
-    "aid": "788f924c6d",
-    "titel": "Trainerfrage bei Heidenheim: Entscheidung wohl erst ab Februar",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " Trainerfrage bei Heidenheim: Entscheidung wohl erst ab Februar &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-12-22T14:10"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "586c123cad",
-    "titel": "Heidenheim sucht Schmidt-Nachfolger: Sanwald nennt Anforderungen",
-    "datum": "10.12.",
-    "stufe": "trainer_kandidat",
-    "summary": "Heidenheims Vorstandschef Holger Sanwald nennt die Kriterien für die Nachfolge von Trainer Frank Schmidt, der den FCH im Sommer verlässt. Gesucht wird kein Abziehbild, sondern eine Persönlichkeit mit überzeugendem Konzept."
-   }
-  ]
- },
- {
-  "id": "86d9648a30",
-  "schluessel": "heidenheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Heidenheim",
-  "klubs": [
-   "Heidenheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Niklas Dorsch und Eren Dinkci sagen dem 1. FC Heidenheim noch mal Tschüss",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYkp6NlhCZ1pPZ291M0l6NGJVNEl1N1NJS3ZObDlocG5yR19KUS1XbFJFQk42U2lwQmVCS1R0bFZnNlA1NVVWRmgwdmhrNV9OcjBjaFVLXzFkdjlvT2xMZjhnQm9ZNlJBZEVoTlhSLUNVeFVud2RPT00xTGUyOGxmNjJZR0wyOTA1?oc=5",
-    "aid": "9c520cff58",
-    "titel": "Niklas Dorsch und Eren Dinkci sagen dem 1. FC Heidenheim noch mal Tschüss",
-    "quelle": "Heidenheimer Zeitung",
-    "beschr": " Niklas Dorsch und Eren Dinkci sagen dem 1. FC Heidenheim noch mal Tschüss &nbsp;&nbsp; Heidenheimer Zeitung ",
-    "zeit": "2026-12-22T13:33"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "444ac493a5",
-  "schluessel": "magdeburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Magdeburg",
-  "klubs": [
-   "Magdeburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "1. FC Magdeburg: Fans kämpfen gegen AfD-Sparpolitik - und träumen vom Bundesliga-Aufstieg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0lUNDNjQTNsWlFrSzZsWHRUZkJwejZtRlhtNklBNW4yNHc5MDVqUHBubHlKRmhJMzd6TWl5Z3Q1WUNoVlE2WmlhbW1VTjc1M3ZfeDRGX2xiTDcxcWVuY1JURG1kTlVHeXk3OW5qTTUwX2pKeDRmZGxUcUJGeWUxakw4N2JmbHpnaFJlVkFMUU9DZTBPYXM2b01B0gGaAUFVX3lxTE5ULUwxaFphZ1hxeWp4RkFIQzBwb19PYTAwM3RlRkp4Yk4xZnBTNnkyZkNvMUc5ajExMzRGTG5mdXRELUpja2xGblZHQjJsbVBMMDJiTk9Kb0xNN2xKaG9vaTZpNndwUnIxNGxLb19Dd0tuMUdsazFKbkJsZXFyWHNiYmhCVV9Bd2JXUUQ5WHdBeno4RmZDU0RtUHc?oc=5",
-    "aid": "2d62478945",
-    "titel": "1. FC Magdeburg: Fans kämpfen gegen AfD-Sparpolitik - und träumen vom Bundesliga-Aufstieg",
-    "quelle": "DW.com",
-    "beschr": " 1. FC Magdeburg: Fans kämpfen gegen AfD-Sparpolitik - und träumen vom Bundesliga-Aufstieg &nbsp;&nbsp; DW.com ",
-    "zeit": "2026-12-22T14:12"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "8da280bc4c",
-    "titel": "Magdeburgs Müller erklärt den Aufschwung und beißt auf die Zähne",
-    "datum": "15.12.",
-    "stufe": "sonstiges",
-    "summary": "Magdeburgs Abwehrspieler Tobias Müller erklärt den Aufschwung des Tabellenzweiten mit gewachsener Defensivstabilität. Trotz Wadenproblemen geht er fest von seinem Einsatz am Samstag in Bochum aus."
-   },
-   {
-    "id": "2e104c17de",
-    "titel": "Franz traut Magdeburg den Aufstieg zu: „Warum soll der FCM nicht aufsteigen?“",
-    "datum": "11.12.",
-    "stufe": "sonstiges",
-    "summary": "Ex-FCM-Profi Maik Franz hält den Bundesliga-Aufstieg des 1. FC Magdeburg für realistisch. Er lobt die geschlossene Mannschaft, die Defensive und den 3:0-Sieg in Wolfsburg."
    }
   ]
  },
@@ -758,8 +444,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -794,178 +480,11 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 3,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "549a900bdc",
-  "schluessel": "heidenheim|kader",
-  "person": "",
-  "spieler": [],
-  "klub": "Heidenheim",
-  "klubs": [
-   "Heidenheim"
-  ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "FC Heidenheim startet mit kurzem Winterfahrplan ins neue Jahr",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEF5Y0dDdDMxMmMwVGVrdkp5aElMMVhZMG0tOFAxRC1TSFZRaGJ3MEVnZW9EMTFZQ3pnNGxMblk3VXZadzE1YTNjcFpQUmhzczZYZFl2bDdnc1BUc0lXUG1qb3l3WFk1eGxkc2hOY1p0MjFjb3FZS2liYUVBSG9BUEw5dTZTcFNZUVZ3M0VYaGROYVo4V0VSbzE4TEV6UV9way1JSVFNbkYzcWJMMHBSY2dQWQ?oc=5",
-    "aid": "eed35bffc7",
-    "titel": "FC Heidenheim startet mit kurzem Winterfahrplan ins neue Jahr",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " FC Heidenheim startet mit kurzem Winterfahrplan ins neue Jahr &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-12-22T14:31"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "c2e5e65888",
-  "schluessel": "bayern|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bayern: Klose über Ausfälle: \"Schon sehr wehgetan\"",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDh0WWZ5TzRyTFZpak9ISFFBYnNVS0tOVFdhcDMydERHb2htVWZkZkdjc0ZuX3dLclptd1JKUXpudC15cUdMM0RWWUFBbG5qaU9xMUhfbjhDM09VajhIRkJJRXYwWGduS3JkQ2xoT2xqWGNHa21OV3VGQnBTb0YtXzcwemgyeW9rS2stdG5QS3ctUnN5enhuTGRtaw?oc=5",
-    "aid": "2316e418cc",
-    "titel": "Bayern: Klose über Ausfälle: \"Schon sehr wehgetan\"",
-    "quelle": "n-tv.de",
-    "beschr": " Bayern: Klose über Ausfälle: \"Schon sehr wehgetan\" &nbsp;&nbsp; n-tv.de ",
-    "zeit": "2026-12-22T13:39"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "3aedd6a547",
-  "schluessel": "nurnberg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Nürnberg",
-  "klubs": [
-   "Nürnberg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Was der 1. FC Nürnberg in seiner Winterpause plant",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNemYzTGFFcGJCbFNLYTZXRFRVY2d0czdNYmExVjQwemVJN0kyWUxrVnRuRHN0WDd1RUdBWjNCckdBOFdVaWd3WEphNHg3NFNCOXJWcjFQNjBlSzBManJSVW9mSVE4Q1ZvU1dwOHQxM2hLT1RMR2g1ZXVrWEdMUHBoNVBTTUxEclViYkFxOHpjbVJCWHFmRm5vWGtWWVpfeTRBRUVYdFZwZw?oc=5",
-    "aid": "c2ef4a3450",
-    "titel": "Was der 1. FC Nürnberg in seiner Winterpause plant",
-    "quelle": "Regensburger Nachrichten",
-    "beschr": " Was der 1. FC Nürnberg in seiner Winterpause plant &nbsp;&nbsp; Regensburger Nachrichten ",
-    "zeit": "2026-12-21T15:10"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "913152b7be",
-  "schluessel": "nurnberg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Nürnberg",
-  "klubs": [
-   "Nürnberg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Tomas Galasek | 1. FC Nürnberg | Liga-Pokal | 2007 | Spielerprofil",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TeGsweEFHajYxcEVkUlNMc21XbnllU21MRFhheTJwdG9MakV4eGFETGZQRkEwdk5peEtxdHJicVhiYnVDUFB1Tjgyb3ZDemw1ZzF6MFNockVuZlVteU9sUGlXazhjMjN6aXZzeWRvWV81MnJ0Zml6eHhrZTk0eGs?oc=5",
-    "aid": "993d66c6b1",
-    "titel": "Tomas Galasek | 1. FC Nürnberg | Liga-Pokal | 2007 | Spielerprofil",
-    "quelle": "kicker.ch",
-    "beschr": " Tomas Galasek | 1. FC Nürnberg | Liga-Pokal | 2007 | Spielerprofil &nbsp;&nbsp; kicker.ch ",
-    "zeit": "2026-12-21T17:54"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "1a4b37c2eb",
-  "schluessel": "nurnberg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Nürnberg",
-  "klubs": [
-   "Nürnberg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Adventssingen im Max-Morlock-Stadion wird Teil von Primetime-Show",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQME5QcXVjLTJZc3FLclR2clJVTGdsMjRJWFpWTDNnRDVCdTFGZUstSV9uOFh0a1dNUTVHbm8zb0hoOFo2c0lpZml6Uy1NU0dDT3IxY1pUUXJ4aHZjUFBQZ0VoRlNZb05TTE1RbFFlWTRYVU1pME5mV0hYYjBPY2dHS1RGeHBGS1FncHo2akRQRlBsLUpLalNzSk95RUg4OFNhLUpjcUVGYUQxcFYzMjVFQ2w3WDQ1bHJOT1JuZkV5c1BmQ2lpODRyZWZnZEJJcnlQVGF6RA?oc=5",
-    "aid": "4ea545bbef",
-    "titel": "Adventssingen im Max-Morlock-Stadion wird Teil von Primetime-Show",
-    "quelle": "t-online – Nürnberg",
-    "beschr": " Adventssingen im Max-Morlock-Stadion wird Teil von Primetime-Show &nbsp;&nbsp; t-online – Nürnberg ",
-    "zeit": "2026-12-21T18:51"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "0e131816c0",
-  "schluessel": "frankfurt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Frankfurt",
-  "klubs": [
-   "Frankfurt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Timmo Hardung muss bei Eintracht gehen: Bischof als Nachfolger",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQ1bWJuWG9MSF9OUEhDREtQVkt0NVJDLU56WlozSUZhN1JxMk80UDdoSlpUZWZpSjRHTWVxbEl6cE9BZklEa1BhWEhIZ3Y1aDJMR25JOERQVXVGZTJpOFRRVllraTI5NUhOX1o1cUozb08yeXFsQ1dvdWQ2TFVYMU1XSDV4OVpjUzVSRFdyc3BXQ2hsRHlnaHhpSWxKdEt0eFE?oc=5",
-    "aid": "8b652e06ea",
-    "titel": "Timmo Hardung muss bei Eintracht gehen: Bischof als Nachfolger",
-    "quelle": "Tu Futbolero",
-    "beschr": " Timmo Hardung muss bei Eintracht gehen: Bischof als Nachfolger &nbsp;&nbsp; Tu Futbolero ",
-    "zeit": "2026-12-22T12:26"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
+  "archiv": [],
+  "versuche": 1
  },
  {
   "id": "03f38760b6",
@@ -990,8 +509,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -1009,34 +528,6 @@
     "summary": "FCK-Trainer Torsten Lieberknecht sieht trotz Gerüchten um Kunze, Ritter und Prtajin keine Unruhe im Kader. Vor dem Spiel in Bielefeld fehlt Alex Murphy gesperrt, Semih Sahin ist angeschlagen."
    }
   ]
- },
- {
-  "id": "1a5dcbc354",
-  "schluessel": "bielefeld|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bielefeld",
-  "klubs": [
-   "Bielefeld"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Arminia-Torjäger Grodowski bricht seinen Auswärtsbann – und vermeidet ein klares Bekenntnis",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSDhpYVVmX3hzOFljYm1hc3diM2UtMzRiTUFGS2VvN21DZ0xZZDBtLVNCZ2Y4aFZEM1J6YUtVZFk2OEUyTW83SlNBZVNjSEswSmFOenZWYTlQeEN0amN3Z0pLQVJaOVRac2g2c2hac3JCZ2l0RGU3eXNkN0RaUThVUkIyX1NPNmdDc25ybWNOR0ZsQlg1TjBvUXJiRGpnOXBmMnpueVlka3RONndHMVhHUUN2SXplQ2dOb0VyaDlvMTJVSmh1dWY0ZTVKYWNlQ1pVeFRtcUgxOWJYcktJMDRKN1hnaU56WWZPeFpuNVZjd2VhR3p6RVE?oc=5",
-    "aid": "6431c589de",
-    "titel": "Arminia-Torjäger Grodowski bricht seinen Auswärtsbann – und vermeidet ein klares Bekenntnis",
-    "quelle": "Neue Westfälische",
-    "beschr": " Arminia-Torjäger Grodowski bricht seinen Auswärtsbann – und vermeidet ein klares Bekenntnis &nbsp;&nbsp; Neue Westfälische ",
-    "zeit": "2026-12-22T13:26"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
  },
  {
   "id": "fcb4039463",
@@ -1062,8 +553,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 3,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -1087,278 +578,8 @@
     "stufe": "sonstiges",
     "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
    }
-  ]
- },
- {
-  "id": "94aeba0572",
-  "schluessel": "braunschweig|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig",
-   "Frankfurt"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hallescher FC - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVNRaUowSUN2eEhhVzdabHoxeTRTekhpNzJ4UU84ckp5ZVk3QXRwOGc3REJadl9iTzM3akhJTGJ0NEZjakJFZXdfXzc1OFBZM3V0REphSGJnb0o1elNNWFlsR0hvWTU4bUtMcHY5M1ZfUklWbjZoWWFmYlNTMUVCOWxxWnpza2g4V2JnOFloc2pmeXhpRzJWUWR5b1FseU54RUJDeDhpN1hGU0FMTDREZDFoeTZvbzJP?oc=5",
-    "aid": "f976c56e54",
-    "titel": "Hallescher FC - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates",
-    "quelle": "Eurosport",
-    "beschr": " Hallescher FC - Eintracht Braunschweig | Weitere Spiele: Fußball Live-Updates &nbsp;&nbsp; Eurosport ",
-    "zeit": "2026-12-22T08:18"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "d3b784bd04",
-    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
-    "datum": "13.12.",
-    "stufe": "sonstiges",
-    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
-   }
-  ]
- },
- {
-  "id": "667e382f5d",
-  "schluessel": "braunschweig|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig",
-   "Frankfurt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Abwehrspieler Sanoussy Ba verlässt Eintracht Braunschweig",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbTd2eGV2bk05bE5Cd3JveGwtMXFLTzQ1Wkt2dWxiM1hiUXpVYWlXS0pMRXNHclRjemJRZ3dPMVByOVZObi1XNUUtRzU1bF9ERVBjNEVpTU9PSnhSalRIYTVQQzFKbHc4T1hta1BqRjNTdE9sdWpCM0d0SEJYLVhKSVJiV1psblJFX0pHSld6bWRJRXZ6WERfc1VraXhwcnBqMG1uSXhGemxPRWk1?oc=5",
-    "aid": "2332c757cc",
-    "titel": "Abwehrspieler Sanoussy Ba verlässt Eintracht Braunschweig",
-    "quelle": "Nordsee-Zeitung",
-    "beschr": " Abwehrspieler Sanoussy Ba verlässt Eintracht Braunschweig &nbsp;&nbsp; Nordsee-Zeitung ",
-    "zeit": "2026-12-21T15:15"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "f774b72ee5",
-    "titel": "Kobald überzeugt in Braunschweigs Dreierkette, doch der KSC bleibt harmlos",
-    "datum": "17.12.",
-    "stufe": "sonstiges",
-    "summary": "Karlsruhes Christoph Kobald stand in Braunschweig nach drei Spielen auf der Bank wieder in der Dreierkette. Er überzeugte mit starken Zweikampfwerten, sein Einsatz blieb aber unbelohnt."
-   },
-   {
-    "id": "d3b784bd04",
-    "titel": "Braunschweig stellt Sportchef Kessel auf eigenen Wunsch frei",
-    "datum": "13.12.",
-    "stufe": "sonstiges",
-    "summary": "Eintracht Braunschweig hat Geschäftsführer Sport Benjamin Kessel auf dessen Wunsch mit sofortiger Wirkung freigestellt. Dennis Kruppke und Philipp Schmidt übernehmen die operative Verantwortung für die Wintertransferperiode."
-   }
-  ]
- },
- {
-  "id": "b708570f65",
-  "schluessel": "bielefeld|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Bielefeld",
-  "klubs": [
-   "Bielefeld"
-  ],
-  "stufe": "verletzung",
-  "klasse": "verletzung",
-  "titel": "Feldspieler im Tor und schnell drei Verletzte: Trotzdem verteidigt Arminia Vechelde den Titel",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUmx3M2FTWDFGVmxQTFhtZ2pCcHJjNXBFMldldnhGc1drZzhEVHY1SWxTZFY3WHlJNmc1bmhuYnQwYkVRQmFORklWOEVJNHVMV0hISlRHU2JjLW00dVp0WklubWttUnl6emlsNHpmY2F5RF9SRHR0dWg4WjVyZWJvMnFBdXFGbUthanlfRlJVVUI1NURVUEFpUkk1cmhmOWFjRHhZVi1jTkZxMzZGOW0zclBtSHRCSGpBa3dOZFdQTm1YVXJnc0JRVXZyejg4cEJLY2tQRGlqeENZNERmdmpab0JVU09faDBjSmg5OERoQmtjc2hfN2xjb2MwQQ?oc=5",
-    "aid": "34a4fcb8bd",
-    "titel": "Feldspieler im Tor und schnell drei Verletzte: Trotzdem verteidigt Arminia Vechelde den Titel",
-    "quelle": "PAZ - Peiner Allgemeine Zeitung",
-    "beschr": " Feldspieler im Tor und schnell drei Verletzte: Trotzdem verteidigt Arminia Vechelde den Titel &nbsp;&nbsp; PAZ - Peiner Allgemeine Zeitung ",
-    "zeit": "2026-12-21T18:06"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "3f740c37e5",
-  "schluessel": "st. pauli|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "St. Pauli",
-  "klubs": [
-   "St. Pauli"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Böller-Explosion im St. Pauli-Stadion: Ein Geschädigter berichtet",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ004Um1nN21YNzdoQXo0TFBFQVVIT0FSX01jSkJTcmU5M3Jva2pIZ21UVmlIenVkQ19Eb3VHY1JIdzQ2ZWFXZVhyanE2a2FYbHZYSlZoM1JaQ1Q0cXNKbDF5R0pmcDM2Vi1TVXFOamoybWVxY2Rqd1ZoSkFpeEN6TU5CTEJGeURhSy1WMTZFT1FDMVhFRFZhWUlsYzl3MVIwekFFYXNSM1lCb0pnM3dnNmw2a0lGdFZCOFh1SVlkcXRPdmFvYUhlVg?oc=5",
-    "aid": "88440ff0f9",
-    "titel": "Böller-Explosion im St. Pauli-Stadion: Ein Geschädigter berichtet",
-    "quelle": "MOPO",
-    "beschr": " Böller-Explosion im St. Pauli-Stadion: Ein Geschädigter berichtet &nbsp;&nbsp; MOPO ",
-    "zeit": "2026-12-22T14:06"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "97987e0133",
-  "schluessel": "st. pauli|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "St. Pauli",
-  "klubs": [
-   "St. Pauli"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Nach Siegmund-Wahl: So positionierten sich St. Paulis Fans gegen die AfD",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2VTRWJ0UmF6S2ZRWFM5TUdGM2ZSRGM0WmRJaEtHemJ1WUFwNEtSWUZfUm1CQjFYN1drMWxXamdFcmsxNDJOSHdBOTNFMUpKdVJxRXNfeXNnVnkwWFpBd2VXXy13R1VzNHF6MENqdmpQMmZvLVRDQ2dGaXdGRjdWQUp5Y1YyaHpYbG42Z0pfZk1jVS1RemRNNXRaMXpVdjJnZjBMTUdZYTBYVFVCWXd4SzlB?oc=5",
-    "aid": "72fe965472",
-    "titel": "Nach Siegmund-Wahl: So positionierten sich St. Paulis Fans gegen die AfD",
-    "quelle": "StPauli24",
-    "beschr": " Nach Siegmund-Wahl: So positionierten sich St. Paulis Fans gegen die AfD &nbsp;&nbsp; StPauli24 ",
-    "zeit": "2026-12-22T14:00"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "ebe644e3d9",
-  "schluessel": "hertha|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hat Hertha BSC den neuen Maza an der Angel?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSHd0R1htcHF1VFRqUkgtOTU5eFlxYmsxZUpNMEFwMHFHa1ljYmJZSlA2UktleUtoNkVOaUVWTVRWR01wUFY2aVA5ZU5aQzdJbGc4Zy1FaW1ERzFiVVZKSHNuQzlDdEhQQjhDWXQxVFJJdlBzTFdOZ01wanJwYnJTUUNIQ2RpcmR1UGpwc09QWEJoY3d3TDB6cUptVTdnYVlyYl90LQ?oc=5",
-    "aid": "f3794698ff",
-    "titel": "Hat Hertha BSC den neuen Maza an der Angel?",
-    "quelle": "Sport Bild",
-    "beschr": " Hat Hertha BSC den neuen Maza an der Angel? &nbsp;&nbsp; Sport Bild ",
-    "zeit": "2026-12-22T14:35"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "37c8f88730",
-  "schluessel": "hertha|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hertha BSC: Zittern um Adewumi: Leihgabe redet über Zukunft im Sommer!",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVjNvRVVBMllMWVZ3UVZfaloxVmdtcm5nazhjZGtyZDdERnRJaV9KSWd5V0NoNWI2MnJZQ3B6akhtdEdSRlZNUm5YWV92SVl6SXM5Nm0tR0p0S3FOMXlvQjRoTl8tNjdQOVFPYnBMaXRmQ19OdHpDT1JSS2dQWGxLMW5Ebmt1MTctRXFaVkVWYUE4VDhoaHlJd3Z6dkpGU3RWcGZzODVTWXRxbEQ3WEgzQkJ1eXFRWkJaRGFEWS1Rb2UwcWh4ajR3?oc=5",
-    "aid": "1c84919979",
-    "titel": "Hertha BSC: Zittern um Adewumi: Leihgabe redet über Zukunft im Sommer!",
-    "quelle": "Sport Bild",
-    "beschr": " Hertha BSC: Zittern um Adewumi: Leihgabe redet über Zukunft im Sommer! &nbsp;&nbsp; Sport Bild ",
-    "zeit": "2026-12-22T14:45"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "3939719b19",
-    "titel": "Hertha: Adewumi schweigt zur Zukunft und genießt die Gegenwart",
-    "datum": "22.12.",
-    "stufe": "sonstiges",
-    "summary": "Herthas Leihspieler Oluwaseun Adewumi trifft beim 4:1 bei St. Pauli zum siebten Mal in dieser Saison. Über seine Zukunft über den Sommer hinaus sagt er, darauf habe er keinen Einfluss."
-   },
-   {
-    "id": "9ce319553f",
-    "titel": "Leitl will Hertha im Winter verstärken, Weber bremst",
-    "datum": "20.12.",
-    "stufe": "sonstiges",
-    "summary": "Herthas Trainer Stefan Leitl empfiehlt trotz Tabellenführung und 42 Punkten Wintertransfers. Sportdirektor Benjamin Weber hatte neue Zugänge zuvor eher ausgeschlossen."
-   },
-   {
-    "id": "622c57a272",
-    "titel": "Hertha: Leitl stärkt Gersbeck nach Patzer in Hannover den Rücken",
-    "datum": "10.12.",
-    "stufe": "sonstiges",
-    "summary": "Hertha-Trainer Stefan Leitl lobt Torwart Marius Gersbeck für dessen Selbstkritik nach dem 3:3 bei Hannover 96. Gersbeck hatte in dieser Woche bis Ende Juni 2028 verlängert."
-   }
-  ]
- },
- {
-  "id": "c1e9e1ef99",
-  "schluessel": "osnabruck|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Osnabrück",
-  "klubs": [
-   "Osnabrück"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "VfL Osnabrück",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR1N3TE1IenBrVDRQVVpaSktuMHVxX2RMRldBTVM0N2FLSDFPMzN0a1BQbmw0QVJOaVZ1RnRhdmFha0RlUmRTODJJNG5tU25lZjdvUTJkVWVBSF9hTHhzSTVhWW95SVVBWE9hQXBzUDdvYnR5Y3JZMV9NbGJiSTYyakE2c0tzNWYtTkluNXpB?oc=5",
-    "aid": "198e323fdc",
-    "titel": "VfL Osnabrück",
-    "quelle": "Ligaportal",
-    "beschr": " VfL Osnabrück &nbsp;&nbsp; Ligaportal ",
-    "zeit": "2026-12-22T10:52"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
+  "versuche": 1
  },
  {
   "id": "10396dfe23",
@@ -1383,36 +604,8 @@
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "5d3bfcfc0f",
-  "schluessel": "hertha|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hertha",
-  "klubs": [
-   "Hertha"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Gechter bleibt bei Hertha, Leipzig jagt BVB-Ziel Mazurek",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wRUJ4enNQaGtxUk4wY2hPUmhlWW9rbl9aUG51cUlpSlJnUWVDNEk1Q3U5d1dYZkl3U0UzS3ZrOHdLeGFvZDlBWmVCS2FoaEM4R29ZSmJtYjg5djM4ZkdVSVZFWEVvVk5KdWFXLXd1T1E2N2lfX1lPRG5R?oc=5",
-    "aid": "8c9244fa13",
-    "titel": "Gechter bleibt bei Hertha, Leipzig jagt BVB-Ziel Mazurek",
-    "quelle": "Internet Wetten",
-    "beschr": " Gechter bleibt bei Hertha, Leipzig jagt BVB-Ziel Mazurek &nbsp;&nbsp; Internet Wetten ",
-    "zeit": "2026-12-22T09:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": []
  },
@@ -1440,8 +633,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -1483,8 +676,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -1511,106 +704,6 @@
   ]
  },
  {
-  "id": "258bf06e7f",
-  "schluessel": "hannover|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Sperrungen, Staus und stockender Verkehr bei Hannover – alle aktuellen Verkehrsmeldungen auf einen Blick",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOTdsNWEtQ0puVm00X1J6X2x0aExPWEF1d01SSGhUVnp5S0lyVTNYOC1ObGJXN0VwN2M5eVo1SzA5eHZnazIySnczM2NoSDRVaXFQNl8taHR1VDkzY3kxRFBCbGx4aWpsb2lmTURGTkRhQmVuamRaZnhjQk5EZEJRanQ2YVpHVXdRMFhhdTFOa3FmWXV0a1l2czNvYlNpTTZ1UVphMGEzN3BjSms1SzZBTlp0YTZWRlNmZjVVQXoyaUZ4QTVlMm9kRG9nZEdMbXdKc2F4eUdudGh5RVppQUE?oc=5",
-    "aid": "f3b09bee33",
-    "titel": "Sperrungen, Staus und stockender Verkehr bei Hannover – alle aktuellen Verkehrsmeldungen auf einen Blick",
-    "quelle": "HAZ",
-    "beschr": " Sperrungen, Staus und stockender Verkehr bei Hannover – alle aktuellen Verkehrsmeldungen auf einen Blick &nbsp;&nbsp; HAZ ",
-    "zeit": "2026-12-22T01:36"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
- },
- {
-  "id": "fec0b5fde8",
-  "schluessel": "darmstadt|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Darmstadt",
-  "klubs": [
-   "Darmstadt"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Darmstadt 98: Cedric Teuchert im Anflug",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UX2RlQmMwZnZIbS00VE9WUkdHWkxOcXF0VTBLV3lVUEQ3Ql9QR1c5SUhhamdqWnNQSFdGOWprYThRVl9UQ0FPYXl5TkpCWDN0dERYNTZEMFd3bEF0eXFfcnhUWnBOZUhXc2ROY19TcW5UZw?oc=5",
-    "aid": "62e1ca6db8",
-    "titel": "Darmstadt 98: Cedric Teuchert im Anflug",
-    "quelle": "Liga-Zwei.de",
-    "beschr": " Darmstadt 98: Cedric Teuchert im Anflug &nbsp;&nbsp; Liga-Zwei.de ",
-    "zeit": "2026-12-22T14:45"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "72db8eacb9",
-    "titel": "Darmstadt will im Winter im Angriff nachlegen",
-    "datum": "17.12.",
-    "stufe": "sonstiges",
-    "summary": "Darmstadts Kaderplaner Paul Fernie kündigt an, im Winter personell im Angriff nachzulegen. Die Lilien stellen mit 14 Toren den schwächsten Angriff der Liga."
-   }
-  ]
- },
- {
-  "id": "df3c7d9570",
-  "schluessel": "karlsruhe|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bild: Ex-Karlsruher Christian Eichner vor Übernahme in Basel",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnalA1bjMwN2o4TmhtVV8tZVZDWHRPejRiNU8zbUltTkZKdjl6UHNZald5bDBnNVpjRFJ3Y3Q4UElHNV9TRV9XWUR5Tm42dk9SSnVLUTV6QQ?oc=5",
-    "aid": "e3b4831a3b",
-    "titel": "Bild: Ex-Karlsruher Christian Eichner vor Übernahme in Basel",
-    "quelle": "懂球帝",
-    "beschr": " Bild: Ex-Karlsruher Christian Eichner vor Übernahme in Basel &nbsp;&nbsp; 懂球帝 ",
-    "zeit": "2026-12-22T12:27"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "706ecb0698",
-    "titel": "KSC-Trainer Senft vor Braunschweig-Spiel unter Druck",
-    "datum": "08.12.",
-    "stufe": "sonstiges",
-    "summary": "Der Karlsruher SC ist nach der Niederlage in Kiel Tabellenletzter. Geschäftsführer Mario Eggimann stellt sich vor Trainer Maximilian Senft, der am Samstag in Braunschweig auf der Bank sitzen soll."
-   }
-  ]
- },
- {
   "id": "8a67d73c5e",
   "schluessel": "karlsruhe|transfer",
   "person": "",
@@ -1633,8 +726,8 @@
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
+  "prio": 2,
+  "status": "n",
   "erstmals": "2026-12-22T15:02",
   "archiv": [
    {
@@ -1661,7 +754,205 @@
   ]
  },
  {
-  "id": "6d2806e098",
+  "id": "b78a2b8d35",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha",
+   "Stuttgart"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Wildert Hertha BSC beim VfB Stuttgart?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlo0VWhXWjlNeUxjN3BHOTB5dHRGaGwwWnNaY3ZYWFRnc0tuLVFzc0ZuRWZNUkxlZEw3VGYwR1I1alFXR3VYeTBreHYyZWNDZVZNV2lWX1VUMWF6WGlvMTFRX3d6Tktlc1VCSjhPVzExckI4OVNQa0pCX1ltTk1vRQ?oc=5",
+    "aid": "4b33f29aff",
+    "titel": "Wildert Hertha BSC beim VfB Stuttgart?",
+    "quelle": "Sport.de",
+    "beschr": " Wildert Hertha BSC beim VfB Stuttgart? &nbsp;&nbsp; Sport.de ",
+    "zeit": "2026-12-22T16:03"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-22T18:02",
+  "archiv": [
+   {
+    "id": "9ce319553f",
+    "titel": "Leitl will Hertha im Winter verstärken, Weber bremst",
+    "datum": "20.12.",
+    "stufe": "sonstiges",
+    "summary": "Herthas Trainer Stefan Leitl empfiehlt trotz Tabellenführung und 42 Punkten Wintertransfers. Sportdirektor Benjamin Weber hatte neue Zugänge zuvor eher ausgeschlossen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "5ed14c67f9",
+  "schluessel": "frankfurt|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Frankfurt",
+  "klubs": [
+   "Frankfurt"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Transfergerüchte um den Transferplaner: Wechselt Michael Bischof vom Club nach Frankfurt?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSzBzdHVwN2xJY3BjUEV3c2ItU3UwUHZERW9YSlY1Y1lGa2JoWWYySVlBeGR6TFlvRDZ0VGhjX2NQSGhMWlNJUkh2NXlJTVctY0p6TU9fUDd5ZXRDX0wtRkw0cUNwYnowcVBjM2dMdVQ0TEVWcjRnRUk0a0JQbjZGMWkxM040WXpqYVBBVUk5c1ZodVh3YmhjN2w0QUlHRzhYUWtoTDZsckpWR3l4dW8yaldJQy0tbDA1dExVZTJGOUliU1VMZnFXYUhsVUJxMnFwVnZGVzhhbVhrZw?oc=5",
+    "aid": "e7bfc93f96",
+    "titel": "Transfergerüchte um den Transferplaner: Wechselt Michael Bischof vom Club nach Frankfurt?",
+    "quelle": "NN.de",
+    "beschr": " Transfergerüchte um den Transferplaner: Wechselt Michael Bischof vom Club nach Frankfurt? &nbsp;&nbsp; NN.de ",
+    "zeit": "2026-12-22T16:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-22T18:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "e5e8f50fef",
+  "schluessel": "bielefeld|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Arminia-Sportchef Mutzel über Transfers: „Kein Druck, handeln zu müssen“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaW1uUnl1XzZ0VUxlRm9yRTRxal9FRlc3aVE0cmZWd0tiWktVeFh1UGk4cFpxQkU1YjFmcjg3QjR0OEV3eEJSUUFDUlZwYUIzU09YUmk1bFVTcGZndF9aV2tYMGRwdk93MGoyeTYzdV8wOE56NGJyS2w2dXlXaEZURWoya1B1ZnFkYThvY1FabDRrSGwzZHhtbDBCVnpvRmQxQ0RVMnR3SzJDMEJ6YjhuOVM3cmg4YnlvMTM0SGswb2xiR2pMV090WHViODNBZVVOMlZ4c1M4N2U0dw?oc=5",
+    "aid": "ed8e4757ae",
+    "titel": "Arminia-Sportchef Mutzel über Transfers: „Kein Druck, handeln zu müssen“",
+    "quelle": "Neue Westfälische",
+    "beschr": " Arminia-Sportchef Mutzel über Transfers: „Kein Druck, handeln zu müssen“ &nbsp;&nbsp; Neue Westfälische ",
+    "zeit": "2026-12-22T13:30"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-22T18:02",
+  "archiv": [
+   {
+    "id": "40e9f802e6",
+    "titel": "Bielefeld ohne Schalke-Anfrage für Grodowski, Platz zehn zur Pause",
+    "datum": "21.12.",
+    "stufe": "geruecht",
+    "summary": "Bielefeld liegt für Torjäger Jonny Grodowski keine Anfrage von Schalke 04 vor. Die Arminia geht nach dem 1:1 in Wolfsburg als Zehnter mit 21 Punkten in die Weihnachtspause."
+   },
+   {
+    "id": "08ed78a76e",
+    "titel": "Schalke hat Bielefelds Torjäger Joel Grodowski weiter auf dem Zettel",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Schalke 04 hat Bielefelds besten Torschützen Joel Grodowski laut „Bild“ weiter auf der Scoutingliste. Eine neue Anfrage beim DSC gab es bisher nicht."
+   }
+  ]
+ },
+ {
+  "id": "8ffca7fd5d",
+  "schluessel": "bielefeld|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Bielefeld",
+  "klubs": [
+   "Bielefeld"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "(k+) Arminias Transferpläne: Ein fehlendes Bekenntnis und eine Handvoll Abgangskandidaten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2RGRkd0enJiekhROWtobGFxZkFnS2pBRjEzcjlROVcxLThaZE4yaGZmS0l6SmJCLWZhNVc1TlJwdGYzVkhONVJaT2Rhd3E1Q1NvYTJRNTd5dmtXZFRJaG1RVTVmRGpMTmNkWkVZY3BJYUt3TUtXX3RCYVlMU2pDVE9PNUVNNmZfZlQyQVU4VUdjZVREYkN2NFQwbkUyUnpLUVZPTFBXMVpwaFNFVWVKY2FHSG1OMUJzRk9hYkg5MA?oc=5",
+    "aid": "696565d3bf",
+    "titel": "(k+) Arminias Transferpläne: Ein fehlendes Bekenntnis und eine Handvoll Abgangskandidaten",
+    "quelle": "Kicker",
+    "beschr": " (k+) Arminias Transferpläne: Ein fehlendes Bekenntnis und eine Handvoll Abgangskandidaten &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-22T14:57"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-22T18:02",
+  "archiv": [
+   {
+    "id": "40e9f802e6",
+    "titel": "Bielefeld ohne Schalke-Anfrage für Grodowski, Platz zehn zur Pause",
+    "datum": "21.12.",
+    "stufe": "geruecht",
+    "summary": "Bielefeld liegt für Torjäger Jonny Grodowski keine Anfrage von Schalke 04 vor. Die Arminia geht nach dem 1:1 in Wolfsburg als Zehnter mit 21 Punkten in die Weihnachtspause."
+   },
+   {
+    "id": "08ed78a76e",
+    "titel": "Schalke hat Bielefelds Torjäger Joel Grodowski weiter auf dem Zettel",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Schalke 04 hat Bielefelds besten Torschützen Joel Grodowski laut „Bild“ weiter auf der Scoutingliste. Eine neue Anfrage beim DSC gab es bisher nicht."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "5e14785b6c",
+  "schluessel": "darmstadt|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Darmstadt",
+  "klubs": [
+   "Darmstadt"
+  ],
+  "stufe": "vollzogen",
+  "klasse": "transfer",
+  "titel": "Teuchert zum Medizincheck bei Darmstadt 98 – Sechster vereinsloser Neuzugang in vier Jahren",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb1V3Y1hVRkNpamhXSTliUU50bnZjVXZjSFVhSE1SWF84cWktSGo1cWc2ZlB2YVB6RGxBOG14elNEd1cyM3FqcnZyMU91T2xBU1A1Ulhja1BleW5JY2xxaGcxU2JvU1pVMXlCczVpVExKMmdJU1lHQTNnNWZ0dUp0TFpMUUJzS3pFSTQ5dDQ0bkVueWZQTUxXeVdST1UzcU14Y3FTSzdWQThkYUVyR1JhMmpveGY2UEIzaHNTUGxCcVdQWWxDNFQtd1N3UGVmUndO?oc=5",
+    "aid": "62ed05998f",
+    "titel": "Teuchert zum Medizincheck bei Darmstadt 98 – Sechster vereinsloser Neuzugang in vier Jahren",
+    "quelle": "Transfermarkt",
+    "beschr": " Teuchert zum Medizincheck bei Darmstadt 98 – Sechster vereinsloser Neuzugang in vier Jahren &nbsp;&nbsp; Transfermarkt ",
+    "zeit": "2026-12-22T15:28"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-22T18:02",
+  "archiv": [
+   {
+    "id": "9fcbc62398",
+    "titel": "Darmstadt löst Vertrag mit Meldin Dreskovic auf",
+    "datum": "21.12.",
+    "stufe": "vollzogen",
+    "summary": "Darmstadt 98 und Innenverteidiger Meldin Dreskovic lösen den Vertrag vorzeitig auf. Der 28-Jährige, der unter Florian Kohfeldt in dieser Saison nie im Spieltagskader stand, kann ablösefrei wechseln."
+   },
+   {
+    "id": "f109b0fc08",
+    "titel": "Darmstadt: Vier Profis vor dem Abschied, Verstärkung hinter der Spitze",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Darmstadt könnte im Winter Grayson Dettoni, Meldin Dreskovic, Manolo Merx und Yosuke Furukawa abgeben. Sportchef Paul Fernie sucht zudem Verstärkung hinter der Spitze und sieht finanziellen Spielraum."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "6f9a6c4b60",
   "schluessel": "bayern|sonstiges",
   "person": "",
   "spieler": [],
@@ -1671,54 +962,76 @@
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Vierter FCB-Trainer des Jahres: Mit Christian Eichner soll alles klar sein",
+  "titel": "Bayern bei Premier-League-Star in der Pole-Position",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOFlYR3JCSkMxc1ZhQWFQY2doT1RDb0hySkpTc1hCX2hweWlmRjJXQkpvVUlCakxpUllnREhXTTJtVkJMUERKaTEzeThaNXltNjZmRVF0c1VpUGZNdGhDd2M5Sk5wTW1LSTBDOWx0WXROaENFejgzYUhkclBTS1Rab0ZJZzAwYzRXR3ZOZC1ad0M1WGlmMmlNNkpCR0pld1VCSDdMaWN2WTZhZw?oc=5",
-    "aid": "9f220e736d",
-    "titel": "Vierter FCB-Trainer des Jahres: Mit Christian Eichner soll alles klar sein",
-    "quelle": "Watson",
-    "beschr": " Vierter FCB-Trainer des Jahres: Mit Christian Eichner soll alles klar sein &nbsp;&nbsp; Watson ",
-    "zeit": "2026-12-22T10:26"
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjVBc1p6VWw1MEpNWU5neS1FWF9tWXFEdHRmaUNNemt2alhUQjRLS2RrWlhvSERoU2VjNEowc3hYTFJkb3RJbVEyWkdZZUNWc2U3SzZaajlQTzJBQUxMbnpfbXpGZy0zVER1NkdHbWs2bXdLMF9PV2c4YnRBajVaNA?oc=5",
+    "aid": "8c588878f7",
+    "titel": "Bayern bei Premier-League-Star in der Pole-Position",
+    "quelle": "fussballdaten.de",
+    "beschr": " Bayern bei Premier-League-Star in der Pole-Position &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-22T12:37"
    }
   ],
   "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-22T18:02",
   "archiv": []
  },
  {
-  "id": "b07860c821",
-  "schluessel": "hertha|kader",
+  "id": "740a2e3ecc",
+  "schluessel": "wolfsburg|transfer",
   "person": "",
   "spieler": [],
-  "klub": "Hertha",
+  "klub": "Wolfsburg",
   "klubs": [
-   "Hertha",
-   "Bochum"
+   "Wolfsburg"
   ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "Hertha BSC startet Ticketverkauf für Heimspiel gegen Bochum",
+  "stufe": "vollzogen",
+  "klasse": "transfer",
+  "titel": "Offiziell: Wolfsburg leiht Leverkusens 23-jährigen Verteidiger Tim Oermann aus",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEFzUmlETGRndmJibDlwT3J2d2dLb2J3RnExT3pMTE5aZURmU1NlcFVTVnpKTWppRzZMQXRCd2dmOTRyODVNSS1sZE9xcEJlU1ZQRFVxLU9ob3lfc3hvRlRRV0trbU81am53TjFEVlpPQkVhb2dVbE5vTW1DTm80QVpKaGtMYTlwT0lJb05TQ2lFU0Vwbl9BNTItSjhrWjVMZEtUY3Y3ek9ETFc4UUxfa1Z3?oc=5",
-    "aid": "6c5110e641",
-    "titel": "Hertha BSC startet Ticketverkauf für Heimspiel gegen Bochum",
-    "quelle": "Wochenblatt Reporter",
-    "beschr": " Hertha BSC startet Ticketverkauf für Heimspiel gegen Bochum &nbsp;&nbsp; Wochenblatt Reporter ",
-    "zeit": "2026-12-22T10:59"
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuTHlpdjFPZVlQa1pmOGVlY0djR0NUNDFzR1VScVFGd1Y4RXFib1VuYjlqVEEwY2QxT1l3Q1BuTk11SHZvQ2V3cXRCWnpuWnJhRVJUbkpNSQ?oc=5",
+    "aid": "088db957a6",
+    "titel": "Offiziell: Wolfsburg leiht Leverkusens 23-jährigen Verteidiger Tim Oermann aus",
+    "quelle": "懂球帝",
+    "beschr": " Offiziell: Wolfsburg leiht Leverkusens 23-jährigen Verteidiger Tim Oermann aus &nbsp;&nbsp; 懂球帝 ",
+    "zeit": "2026-12-22T10:14"
    }
   ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": []
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-22T18:02",
+  "archiv": [
+   {
+    "id": "757afbbbe3",
+    "titel": "Wolfsburg plant Leihe von Jonas Adjetey im Winter",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Wolfsburg will Innenverteidiger Jonas Adjetey im Winter zunächst verleihen. Interesse gibt es aus Frankreich, Belgien, England und der Türkei, Tim Oermann soll als Ersatz bereitstehen."
+   },
+   {
+    "id": "d0fd47e891",
+    "titel": "Wolfsburg vor Leihe von Leverkusens Tim Oermann",
+    "datum": "15.12.",
+    "stufe": "einigung",
+    "summary": "Wolfsburg steht laut „kicker“ kurz vor der Leihe von Leverkusens Verteidiger Tim Oermann. Offen sind nur noch letzte Vertragsmodalitäten wie eine Kaufoption oder Kaufpflicht."
+   },
+   {
+    "id": "f3b029aee8",
+    "titel": "Wolfsburg: Maehle nur bei ungewöhnlich hohem Angebot zu haben",
+    "datum": "15.12.",
+    "stufe": "geruecht",
+    "summary": "Wolfsburg will Joakim Maehle im Winter laut Medienberichten nur bei einem ungewöhnlich hohen Angebot abgeben. Olympiakos Piräus soll Interesse haben, der Vertrag läuft im Sommer aus."
+   }
+  ],
+  "versuche": 1
  },
  {
-  "id": "b8e3569152",
+  "id": "ba41179416",
   "schluessel": "wolfsburg|sonstiges",
   "person": "",
   "spieler": [],
@@ -1728,21 +1041,21 @@
   ],
   "stufe": "sonstiges",
   "klasse": "sonstiges",
-  "titel": "Oermann joins VfL Wolfsburg on loan",
+  "titel": "VfL Wolfsburg: Stephan Lerch über die Rückrunden-Ziele",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHZ5OGlJWEJFR0lLQXB3eU44TndYQ2paWkFVTzBOdllrX3MtN0RJVnNmY2w5OWc0aDNlcnpfdElXcVUtNmtoSTlUbTlQREpsc3NFSGo5N2FiWm56OUFhdmdHQUEyZGRyQW5Qd1d3SF9PMTZKeG9FTEVzYmNhUzZERkdWZ3puU005MGZ1czBRRXJJVFRHVU5YbkE3UlVPLUE?oc=5",
-    "aid": "e67afa1432",
-    "titel": "Oermann joins VfL Wolfsburg on loan",
-    "quelle": "Bayer 04 Leverkusen Fußball GmbH",
-    "beschr": " Oermann joins VfL Wolfsburg on loan &nbsp;&nbsp; Bayer 04 Leverkusen Fußball GmbH ",
-    "zeit": "2026-12-22T10:29"
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGR1TE55aWdvTmh3YkZhMzRockphT0F4WFBqSWhFSjQ5VkdxamRlOVAyNmtHUGN6OTZrUjFYMEJTSnhBMnEwSGZ6NzVodFY4b2poWTdGMm9aRGdzODBhdEFBbmkyRWJpaWlRSWVRUGdtX2pGc2FFQk1qRVlhUnE5aUZDcWhVc0E4TWhkMHJIUEJXTFZJeTlLTGp6REZiREFqZzdwTDRDWmI4d0s2SEZvMGxWLVlXbU81alNxbHdaYnVOWmdnZDMwVm1Sck1LYWVoM0E?oc=5",
+    "aid": "43a926b317",
+    "titel": "VfL Wolfsburg: Stephan Lerch über die Rückrunden-Ziele",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " VfL Wolfsburg: Stephan Lerch über die Rückrunden-Ziele &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-22T16:33"
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-22T18:02",
   "archiv": [
    {
     "id": "9f95d48bdf",
@@ -1765,135 +1078,7 @@
     "stufe": "sonstiges",
     "summary": "Wolfsburgs Trainer Tobias Strobl steht nach dem 0:3 gegen Magdeburg und sechs Punkten Rückstand auf Rang zwei unter Druck. Vor dem Spiel in Fürth hat ihm die Klubführung das Vertrauen ausgesprochen."
    }
-  ]
- },
- {
-  "id": "7e8a43c7ff",
-  "schluessel": "wolfsburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Fix! Ex-Sturm-Kicker wechselt leihweise nach Wolfsburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHo5Q0swaWRNN1dKM0w1Zk8wU09IQ0N6UkllbkgxWlphdGdTalZTUm1iV2VidFkweldjMXBWN3hxb2VjNkIweXZQZmp5cTJMRThGMW1Dcm5mVEloaHVkVWlmSlZqb2QtYUJJY3hjbm1KaWY4dlJ0YmtRSXllZG54a1VYeFZteDU3cjdsOW1mNEt5enpXVmJSS1I4QVEtNmhlbGRfSGtPWVRuYmFpcTNrYklYUU9ZYlBTc01fa0wwLVNrRE9MMDc2d040Q0c?oc=5",
-    "aid": "e740888c55",
-    "titel": "Fix! Ex-Sturm-Kicker wechselt leihweise nach Wolfsburg",
-    "quelle": "LAOLA1",
-    "beschr": " Fix! Ex-Sturm-Kicker wechselt leihweise nach Wolfsburg &nbsp;&nbsp; LAOLA1 ",
-    "zeit": "2026-12-22T12:27"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "652b585677",
-    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
-    "datum": "16.12.",
-    "stufe": "sonstiges",
-    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
-   }
-  ]
- },
- {
-  "id": "d58dbf28f6",
-  "schluessel": "wolfsburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bayer Leverkusen verleiht Tim Oermann an den VfL Wolfsburg",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVzNMb2trUUpTNVFZQzRQdUxzN0s0VVlIRWxEMFFtNGRTT2lRME9xM1JfNUQ1MVIyZ1NuSDZNZkZfRGNDdkFwRV94NnZkaVhyeFNYNTFoUFRpMnR0MTRfejB5SGpGaXI1dlR4UWdyYkM0ZnpOcmthRlA1dGlIRW9PRmZ5NTIwS2J3bE9qX3oySGY5LXlKcWpyWW43MFZXZEN4SlF2UEJDSVgyTS1Rc053c0dRRXhZYk0?oc=5",
-    "aid": "785c5a5b28",
-    "titel": "Bayer Leverkusen verleiht Tim Oermann an den VfL Wolfsburg",
-    "quelle": "KarloBag.eu",
-    "beschr": " Bayer Leverkusen verleiht Tim Oermann an den VfL Wolfsburg &nbsp;&nbsp; KarloBag.eu ",
-    "zeit": "2026-12-22T12:50"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "9f95d48bdf",
-    "titel": "Wolfsburg hält an Trainer Tobias Strobl fest",
-    "datum": "21.12.",
-    "stufe": "sonstiges",
-    "summary": "Der VfL Wolfsburg hält trotz verfehlter Erwartungen an Trainer Tobias Strobl fest. Sportgeschäftsführer Dieter Hecking lehnt eine Trainerdiskussion ab und lobt das Verhältnis zur Mannschaft."
-   },
-   {
-    "id": "652b585677",
-    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
-    "datum": "16.12.",
-    "stufe": "sonstiges",
-    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
-   }
-  ]
- },
- {
-  "id": "1d89b58bd3",
-  "schluessel": "wolfsburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "So viele Trainerwechsel: Wolfsburg setzt weiter auf Strobl",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGE3LTJPQlJLRXNGeGROVGFpNWc3Y2pzajJ6MW9aTDFzdWQ5WkFQRTBTaWd0bm9OSng1YlRyUTBxNW1WQnBoeFRUOEczRUdDX1NQcEd1YVFta0ljSWdsc2RhUUhiWGVmcFdqWnUwdlRnTTA1WkRzYjBxVkFrcVFJNlo5VVROWGx4WkVyT0haMS1FcFhQOUtqM0lNTV9GM1pkTFZ2RjI2LU1GeDZh?oc=5",
-    "aid": "1907acc20a",
-    "titel": "So viele Trainerwechsel: Wolfsburg setzt weiter auf Strobl",
-    "quelle": "Aachener Zeitung",
-    "beschr": " So viele Trainerwechsel: Wolfsburg setzt weiter auf Strobl &nbsp;&nbsp; Aachener Zeitung ",
-    "zeit": "2026-12-21T20:19"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-22T15:02",
-  "archiv": [
-   {
-    "id": "9f95d48bdf",
-    "titel": "Wolfsburg hält an Trainer Tobias Strobl fest",
-    "datum": "21.12.",
-    "stufe": "sonstiges",
-    "summary": "Der VfL Wolfsburg hält trotz verfehlter Erwartungen an Trainer Tobias Strobl fest. Sportgeschäftsführer Dieter Hecking lehnt eine Trainerdiskussion ab und lobt das Verhältnis zur Mannschaft."
-   },
-   {
-    "id": "652b585677",
-    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
-    "datum": "16.12.",
-    "stufe": "sonstiges",
-    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
-   },
-   {
-    "id": "01d0b90ba6",
-    "titel": "Wolfsburgs Strobl unter Druck: „Erste Mal in dieser Situation“",
-    "datum": "12.12.",
-    "stufe": "sonstiges",
-    "summary": "Wolfsburgs Trainer Tobias Strobl steht nach dem 0:3 gegen Magdeburg und sechs Punkten Rückstand auf Rang zwei unter Druck. Vor dem Spiel in Fürth hat ihm die Klubführung das Vertrauen ausgesprochen."
-   }
-  ]
+  "versuche": 1
  }
 ]
