@@ -1,0 +1,250 @@
+2026-12-22 21:01:33,262 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-22 21:01:33,263 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-22 21:01:33,263 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-22 21:01:33,263 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-22 21:01:33,263 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-22 21:01:38,997 INFO 💶 Budget: dieser Lauf 0.125 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-22 21:01:39,013 INFO URL-Cache geladen: 21429 bekannte URLs (letzte 30 Tage)
+2026-12-22 21:01:39,014 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-22 21:01:39,014 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-22 21:01:39,278 INFO Feed: https://www.sport.de/rss/news/
+2026-12-22 21:01:39,799 INFO Feed: https://www.11freunde.de/feed
+2026-12-22 21:01:40,730 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:41,914 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-22 21:01:41,914 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-22 21:01:41,914 INFO S3 keyword miss: Wertvollste Zweitliga-Spieler & -Klubs: Džodić holt Zoma ein
+2026-12-22 21:01:41,916 INFO S2 kein BL-Klub im Titel: Offiziell: Erster Winter-Abgang beim FC Schalke 04 perfekt
+2026-12-22 21:01:41,917 INFO S3 keyword miss: Mauricio Pochettino bei Man United schon wieder vor dem Aus?
+2026-12-22 21:01:41,918 INFO S3 keyword miss: Freiburg: Günstiger Matanović-Ersatz aus Kroatien?
+2026-12-22 21:01:41,918 INFO S2 kein BL-Klub im Titel: Hitzige Debatte: Rote Karte für BVB-Star unberechtigt?
+2026-12-22 21:01:41,920 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:42,452 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:42,974 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:43,433 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:43,881 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:44,524 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:44,892 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:45,252 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:45,604 INFO S2 kein BL-Klub im Titel: Winter-Abgang beim FC Bayern wohl beschlossen
+2026-12-22 21:01:45,605 INFO S2 kein BL-Klub im Titel: FC Bayern News: David Santos Daiber soll im Januar verliehen
+2026-12-22 21:01:45,606 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:46,091 INFO S2 kein BL-Klub im Titel: Jonathan Tah verliert beim FC Bayern seinen Stammplatz
+2026-12-22 21:01:46,091 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:46,696 INFO S3 keyword miss: Neuer macht weiteren Schritt zum Comeback
+2026-12-22 21:01:46,696 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:47,029 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:47,408 INFO S2 blacklist: Marvin Pourie wechselt zu Westfalia Rhynern in die Regionall
+2026-12-22 21:01:47,410 INFO S3 keyword miss: Yannick Herkommer aus Lindach erhält A+-Trainerlizenz – was 
+2026-12-22 21:01:47,411 INFO S3 keyword miss: Zwei Hallenturnier-Siege an nur einem Tag: TSV Bildung Peine
+2026-12-22 21:01:47,412 INFO S3 keyword miss: Türkischer Pokal: Konyaspor empfängt Ümraniyespor zum fünfte
+2026-12-22 21:01:47,412 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:47,755 INFO S3 keyword miss: Weihnachtssingen im Stadion
+2026-12-22 21:01:47,761 INFO S3 keyword miss: Landzahnarzt-Stipendium in Brandenburg startet zum Sommersem
+2026-12-22 21:01:47,761 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:48,171 INFO S3 keyword miss: „Kein Geheimnis“: Wie Rapp über Winter-Transfers denkt – wel
+2026-12-22 21:01:48,172 INFO S3 keyword miss: Transfer Update - alle Wechsel & Gerüchte im Überblick
+2026-12-22 21:01:48,174 INFO S3 keyword miss: Presseschau: So berichten Medien über Stanislawskis Trainer-
+2026-12-22 21:01:48,175 INFO S3 keyword miss: Hallenturnier: Warum Sinan Brüning für den SV Atlas Delmenho
+2026-12-22 21:01:48,176 INFO S3 keyword miss: Offiziell: Nach nur einem halben Jahr – Tasmania trennt sich
+2026-12-22 21:01:48,178 INFO S3 keyword miss: 30-Jähriger stirbt bei Unfall auf B431
+2026-12-22 21:01:48,178 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:48,568 INFO S3 keyword miss: Der Platzwart: Jöllenbeck, Bramlage und der schwarze Bildsch
+2026-12-22 21:01:48,569 INFO S3 keyword miss: William-Kokolo-Nacional -
+2026-12-22 21:01:48,571 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:48,830 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:49,173 INFO S3 keyword miss: Nationalmannschaft: Tränen-Geständnis von Jürgen Klopp
+2026-12-22 21:01:49,174 INFO S2 blacklist: Handball: THW Kiel gegen Frisch auf Göppingen live sehen und
+2026-12-22 21:01:49,174 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:49,605 INFO S2 blacklist: Marvin Wanitzek [10] - Karlsruher SC - Forum | Seite 216
+2026-12-22 21:01:49,606 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:50,068 INFO S3 keyword miss: Folge 77: O du fröhliche…
+2026-12-22 21:01:50,068 INFO S2 kein BL-Klub im Titel: FC Schalke 04 vermeldet ersten Winter-Transfer
+2026-12-22 21:01:50,070 INFO S3 keyword miss: Ausgespäht am Telefon: Abzock-Anrufer münzen ihre Masche auf
+2026-12-22 21:01:50,070 INFO S2 kein BL-Klub im Titel: News zu den Stuttgarter Kickers: Emmanuel Elekwa wird mit de
+2026-12-22 21:01:50,071 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:50,522 INFO S3 keyword miss: Im Winter: Ex-Bremer Schmidt will in die Bundesliga
+2026-12-22 21:01:50,523 INFO S2 kein BL-Klub im Titel: Adeyemi zu günstig verkauft? Jetzt spricht BVB-Boss Ricken
+2026-12-22 21:01:50,523 INFO S2 kein BL-Klub im Titel: Trotz Ricken-Aussagen: Schlägt der BVB im Winter bei diesem 
+2026-12-22 21:01:50,524 INFO S2 kein BL-Klub im Titel: Insider überzeugt: Olise wird den FC Bayern verlassen
+2026-12-22 21:01:50,524 INFO S2 kein BL-Klub im Titel: Monster-Sperre für BVB-Star: So lange fehlen Anton und Ryers
+2026-12-22 21:01:50,525 INFO S2 kein BL-Klub im Titel: SC Freiburg: Änderungen bei Geschäftsstelle und Fanshops
+2026-12-22 21:01:50,525 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:50,955 INFO S3 keyword miss: „Tödliche Generalprobe“ als Liveerlebnis im Zauberkasten
+2026-12-22 21:01:50,957 INFO S3 keyword miss: DFB droht nächster Talent-Verlust: Klopp muss um Bundesliga-
+2026-12-22 21:01:50,960 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:51,360 INFO S3 keyword miss: Spiele ganz ohne Zuschauer: Wie steht es eigentlich um die "
+2026-12-22 21:01:51,360 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-22 21:01:51,781 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-22 21:01:51,834 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-22 21:01:51,889 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-22 21:01:52,036 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-22 21:01:52,185 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-22 21:01:52,456 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-22 21:01:52,504 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-22 21:01:52,650 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-22 21:01:52,829 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-22 21:01:52,975 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-22 21:01:53,119 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-22 21:01:53,265 INFO Eingelesen: 34 Schlagzeilen nach den Gratis-Filtern
+2026-12-22 21:01:53,290 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Torjäger in Italien heiß begehrt – Kiel-Boss spricht Machtwort
+2026-12-22 21:01:53,291 INFO S5 Randthema: Bettenburg und Ente: So feiern Spieler des VfL Bochum Weihnachten in i
+2026-12-22 21:01:53,291 INFO S5 Randthema: Live-Podcast: Ex-Trainer und ehemalige Arminia-Torwarte zum Talk im Bi
+2026-12-22 21:01:53,292 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Kiel hält Phil Harres im Januar, Zec steht vor Abschied
+2026-12-22 21:01:53,292 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: THW Kiel verlängert Vertrag: Harald Reinkind bleibt ein weiteres Jahr 
+2026-12-22 21:01:53,292 INFO S5 Randthema: Weihnachtssingen im Eintracht-Stadion in Braunschweig
+2026-12-22 21:01:53,293 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: SV Todesfelde droht Kunstharz-Verbot in der Amtssporthalle – SVT-Handb
+2026-12-22 21:01:53,293 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Vertrag bis 2028: Darum verlängert der THW Kiel noch einmal mit Harald
+2026-12-22 21:01:53,293 INFO S5: 25 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 26 warten
+2026-12-22 21:03:05,231 INFO S6 aussortiert (doppelt): Teuchert steht vor Wechsel nach Darmstadt
+2026-12-22 21:03:05,231 INFO S6 aussortiert (prio_0): Bayern-Legende Lahm enthüllt: Zu diesem Verein wäre er fast gewechselt
+2026-12-22 21:03:05,231 INFO S6 aussortiert (prio_0): 1. FC Nürnberg gegen Energie Cottbus im Datenvergleich | KW01 | Fußbal
+2026-12-22 21:03:05,231 INFO S6 aussortiert (prio_0): Für Dual-Use-Technologien: FAU und Bundeswehr-Uni wollen zusammenarbei
+2026-12-22 21:03:05,231 INFO S6 aussortiert (prio_0): Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen 
+2026-12-22 21:03:05,231 INFO S6 aussortiert (prio_0): Four Colours heißt die neue CD des Philharmonischen Orchesters Cottbus
+2026-12-22 21:03:05,231 INFO S6 aussortiert (prio_0): Lausitz Kreativ & Inklusiv ist als Ausstellung in Cottbus zu sehen
+2026-12-22 21:03:05,231 INFO S6 aussortiert (prio_0): Zelle 79 in Cottbus: Nach Serie von Angriffen - Polizei hat Tatverdäch
+2026-12-22 21:03:05,232 INFO S6 aussortiert (doppelt): Hoffenheims Moerstedt vor Leihe zu Hertha
+2026-12-22 21:03:05,232 INFO S6 aussortiert (prio_1): Niedersachsen: Selbst im Hospiz schlägt Michaels Herz für Hannover 96 
+2026-12-22 21:03:05,232 INFO S6 aussortiert (doppelt): Hertha BSC verhandelt über eine Leihe von Hoffenheims Stürmer Max Mors
+2026-12-22 21:03:05,232 INFO S6 aussortiert (doppelt): Hertha wirbt um Moerstedt
+2026-12-22 21:03:05,232 INFO S6 aussortiert (doppelt): Cedric Teuchert wohl bei Darmstadt 98: Medizincheck am Mittwoch
+2026-12-22 21:03:05,232 INFO S6 aussortiert (prio_0): Lumiere Santo · Angriff
+2026-12-22 21:03:05,232 INFO S6 aussortiert (prio_0): Schwache Saison, Abstiegsgefahr: Bochumer Basketballer holen einen alt
+2026-12-22 21:03:05,232 INFO S6 aussortiert (doppelt): Wolfsburg leiht Innenverteidiger Tim Oermann von Bayer Leverkusen mit 
+2026-12-22 21:03:05,232 INFO S6 aussortiert (prio_0): „Brückengeflüster inside“: Das war das Halbjahr mit dem VfL Osnabrück
+2026-12-22 21:03:09,496 INFO S6.5 schon berichtet (Darmstadt schlägt Fürth 2:0 und springt auf R): Gänsehaut am „Bölle“: Marco Richter beendet lange Torflaute 
+2026-12-22 21:03:12,490 INFO S7 kein Volltext (too_short_33_words): Eichner mit Bajramovic zum FC Basel: Was der KSC nach einer 
+2026-12-22 21:03:12,777 INFO S7 Ersatzquellen für "Eichner mit Bajramovic zum FC Basel: Was der KSC n": 0 passende Treffer
+2026-12-22 21:03:12,777 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Eichner mit Bajramovic zum FC Basel: Was der KSC nach einer 
+2026-12-22 21:03:13,289 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:13,289 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:13,289 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:13,290 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:13,290 ERROR empty HTML tree: None
+2026-12-22 21:03:13,290 WARNING discarding data: None
+2026-12-22 21:03:13,290 INFO S7 kein Volltext (trafilatura_returned_empty): Teuchert zum Medizincheck bei Darmstadt 98 – Sechster verein
+2026-12-22 21:03:13,640 INFO S7 Ersatzquellen für "Teuchert zum Medizincheck bei Darmstadt 98 – Sechs": 0 passende Treffer
+2026-12-22 21:03:13,640 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Teuchert zum Medizincheck bei Darmstadt 98 – Sechster verein
+2026-12-22 21:03:14,586 INFO S7 kein Volltext (too_short_75_words): Sportdirektor Jaekel verrät, wann der FCM Bayern-Juwel Chave
+2026-12-22 21:03:14,849 INFO S7 Ersatzquellen für "Sportdirektor Jaekel verrät, wann der FCM Bayern-J": 0 passende Treffer
+2026-12-22 21:03:14,849 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Sportdirektor Jaekel verrät, wann der FCM Bayern-Juwel Chave
+2026-12-22 21:03:15,115 INFO S7 Ersatzquellen für "Hoffenheims Moerstedt vor Leihe zu Hertha": 0 passende Treffer
+2026-12-22 21:03:15,116 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hoffenheims Moerstedt vor Leihe zu Hertha
+2026-12-22 21:03:16,026 INFO S7 kein Volltext (too_short_8_words): Nur 13 Einsätze: Eintracht Braunschweig trennt sich von Sano
+2026-12-22 21:03:16,383 INFO S7 Ersatzquellen für "Nur 13 Einsätze: Eintracht Braunschweig trennt sic": 0 passende Treffer
+2026-12-22 21:03:16,383 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Nur 13 Einsätze: Eintracht Braunschweig trennt sich von Sano
+2026-12-22 21:03:17,968 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-22 21:03:17,969 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-22 21:03:17,969 ERROR empty HTML tree: None
+2026-12-22 21:03:17,969 WARNING discarding data: None
+2026-12-22 21:03:17,969 INFO S7 kein Volltext (trafilatura_returned_empty): Offiziell: Wolfsburg leiht Leverkusens 23-jährigen Verteidig
+2026-12-22 21:03:18,347 INFO S7 Ersatzquellen für "Offiziell: Wolfsburg leiht Leverkusens 23-jährigen": 0 passende Treffer
+2026-12-22 21:03:18,347 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Offiziell: Wolfsburg leiht Leverkusens 23-jährigen Verteidig
+2026-12-22 21:03:19,014 INFO S7 Ersatzquellen für "(k+) Wolfsburgs Transferpläne: Tempo für die Defen": 1 passende Treffer
+2026-12-22 21:03:19,492 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:19,492 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:19,493 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:19,493 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:19,493 ERROR empty HTML tree: None
+2026-12-22 21:03:19,493 WARNING discarding data: None
+2026-12-22 21:03:19,493 INFO S7 kein Volltext (trafilatura_returned_empty): (k+) Wolfsburgs Transferpläne: Tempo für die Defensive - und
+2026-12-22 21:03:19,493 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): (k+) Wolfsburgs Transferpläne: Tempo für die Defensive - und
+2026-12-22 21:03:22,182 INFO S6.5 schon berichtet (Cottbus: Kabinen-Krach vor der Suspendierung ): Kabinen-Krach bei Cottbus? Neue Details in der Causa Cigerci
+2026-12-22 21:03:22,441 INFO S7 Ersatzquellen für "Braunschweiger Winter-Transfers? Hoffmann will "st": 0 passende Treffer
+2026-12-22 21:03:22,441 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Braunschweiger Winter-Transfers? Hoffmann will "stabiles Ger
+2026-12-22 21:03:25,645 INFO S6.5 schon berichtet (Hertha treibt Verpflichtung von VfB-Talent Mo): Hertha BSC will „neuen Maza“ vom VfB Stuttgart
+2026-12-22 21:03:26,088 INFO S7 kein Volltext (too_short_8_words): VfL Wolfsburg: Stephan Lerch über die Rückrunden-Ziele
+2026-12-22 21:03:26,377 INFO S7 Ersatzquellen für "VfL Wolfsburg: Stephan Lerch über die Rückrunden-Z": 0 passende Treffer
+2026-12-22 21:03:26,377 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Wolfsburg: Stephan Lerch über die Rückrunden-Ziele
+2026-12-22 21:03:27,261 WARNING discarding data: None
+2026-12-22 21:03:27,261 INFO S7 kein Volltext (trafilatura_returned_empty): Wildert Hertha BSC beim VfB Stuttgart?
+2026-12-22 21:03:27,578 INFO S7 Ersatzquellen für "Wildert Hertha BSC beim VfB Stuttgart?": 0 passende Treffer
+2026-12-22 21:03:27,579 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Wildert Hertha BSC beim VfB Stuttgart?
+2026-12-22 21:03:28,203 INFO S7 kein Volltext (too_short_31_words): Transfergerüchte um den Transferplaner: Wechselt Michael Bis
+2026-12-22 21:03:28,522 INFO S7 Ersatzquellen für "Transfergerüchte um den Transferplaner: Wechselt M": 0 passende Treffer
+2026-12-22 21:03:28,522 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Transfergerüchte um den Transferplaner: Wechselt Michael Bis
+2026-12-22 21:03:29,137 INFO S7 Ersatzquellen für "(k+) Arminias Transferpläne: Ein fehlendes Bekennt": 1 passende Treffer
+2026-12-22 21:03:29,506 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:29,506 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:29,506 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:29,506 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:29,506 ERROR empty HTML tree: None
+2026-12-22 21:03:29,506 WARNING discarding data: None
+2026-12-22 21:03:29,507 INFO S7 kein Volltext (trafilatura_returned_empty): (k+) Arminias Transferpläne: Ein fehlendes Bekenntnis und ei
+2026-12-22 21:03:29,507 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): (k+) Arminias Transferpläne: Ein fehlendes Bekenntnis und ei
+2026-12-22 21:03:30,016 WARNING discarding data: None
+2026-12-22 21:03:30,016 INFO S7 kein Volltext (trafilatura_returned_empty): "Die sind eigentlich schon aufgestiegen": Michael Oenning tr
+2026-12-22 21:03:30,299 INFO S7 Ersatzquellen für ""Die sind eigentlich schon aufgestiegen": Michael ": 0 passende Treffer
+2026-12-22 21:03:30,300 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): "Die sind eigentlich schon aufgestiegen": Michael Oenning tr
+2026-12-22 21:03:32,843 INFO S6.5 schon berichtet (Dresden: Okpala-Leihe könnte im Winter vorzei): Dynamo Dresden: Warum ein Sommer-Neuzugang schon wieder gehe
+2026-12-22 21:03:34,946 INFO S7 schreiben (Prio 2, 1 Quellen): Hannover 96: Stoppen die Top-Talente den Sturm-Alarm?
+2026-12-22 21:03:46,205 INFO   Kandidat: Hannover 96 sucht Stürmer: Kein Tor der Mittelstürmer in der
+2026-12-22 21:03:48,654 INFO S7 schreiben (Prio 2, 1 Quellen): Arminia-Sportchef Mutzel über Transfers: „Kein Druck, handel
+2026-12-22 21:03:51,386 INFO S7 verworfen (zu_wenig_stoff): Arminia-Sportchef Mutzel über Transfers: „Kein Druck, handel
+2026-12-22 21:03:53,746 INFO S7 schreiben (Prio 2, 1 Quellen): Einer wird immer besser, ein anderer sucht verzweifelt seine
+2026-12-22 21:03:56,458 INFO S7 verworfen (zu_wenig_stoff): Einer wird immer besser, ein anderer sucht verzweifelt seine
+2026-12-22 21:03:57,475 INFO S7 kein Volltext (too_short_8_words): Hannover 96 im Transfer-Duell mit Hertha BSC: Schnappt Stefa
+2026-12-22 21:03:57,753 INFO S7 Ersatzquellen für "Hannover 96 im Transfer-Duell mit Hertha BSC: Schn": 0 passende Treffer
+2026-12-22 21:03:57,753 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hannover 96 im Transfer-Duell mit Hertha BSC: Schnappt Stefa
+2026-12-22 21:03:58,456 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:58,456 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:58,456 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:58,456 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:58,456 ERROR empty HTML tree: None
+2026-12-22 21:03:58,456 WARNING discarding data: None
+2026-12-22 21:03:58,457 INFO S7 kein Volltext (trafilatura_returned_empty): „Sky“: Hertha BSC bemüht sich um Moerstedt – Fünf weitere Kl
+2026-12-22 21:03:58,705 INFO S7 Ersatzquellen für "„Sky“: Hertha BSC bemüht sich um Moerstedt – Fünf ": 1 passende Treffer
+2026-12-22 21:03:59,149 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:59,149 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:59,149 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:03:59,149 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:03:59,149 ERROR empty HTML tree: None
+2026-12-22 21:03:59,149 WARNING discarding data: None
+2026-12-22 21:03:59,150 INFO S7 kein Volltext (trafilatura_returned_empty): „Sky“: Hertha BSC bemüht sich um Moerstedt – Fünf weitere Kl
+2026-12-22 21:03:59,150 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): „Sky“: Hertha BSC bemüht sich um Moerstedt – Fünf weitere Kl
+2026-12-22 21:04:01,885 INFO S6.5 schon berichtet (KSC überwintert auf Platz 18: Senfts Zukunft ): Tabellenletzter der 2. Liga: KSC in der Krise - Die Zukunft 
+2026-12-22 21:04:04,285 INFO S7 schreiben (Prio 2, 1 Quellen): Wiedersehen in Basel? Gerüchte um KSC-Weggefährten Eichner u
+2026-12-22 21:04:09,022 INFO S7 verworfen (nicht_relevant): Wiedersehen in Basel? Gerüchte um KSC-Weggefährten Eichner u
+2026-12-22 21:04:09,945 INFO S7 schreiben (Prio 2, 1 Quellen): Bayern bei Premier-League-Star in der Pole-Position
+2026-12-22 21:04:12,689 INFO S7 verworfen (nicht_relevant): Bayern bei Premier-League-Star in der Pole-Position
+2026-12-22 21:04:13,181 WARNING discarding data: None
+2026-12-22 21:04:13,182 INFO S7 kein Volltext (trafilatura_returned_empty): Talente-Duo vor Wechsel zu Hertha BSC? TSG-Stürmer und Talen
+2026-12-22 21:04:13,446 INFO S7 Ersatzquellen für "Talente-Duo vor Wechsel zu Hertha BSC? TSG-Stürmer": 0 passende Treffer
+2026-12-22 21:04:13,446 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Talente-Duo vor Wechsel zu Hertha BSC? TSG-Stürmer und Talen
+2026-12-22 21:04:15,815 INFO S7 schreiben (Prio 2, 1 Quellen): Gerücht um Ex-FCM-Trainer: Zieht es Markus Fiedler zurück in
+2026-12-22 21:04:21,886 INFO   Kandidat: Ex-FCM-Trainer Fiedler Kandidat bei Heilbronn-Freiberg
+2026-12-22 21:04:28,207 INFO S7 schreiben (Prio 2, 1 Quellen): 2. Bundesliga: VAR-Irrsinn in Hannover, Senft vor dem Aus – 
+2026-12-22 21:04:30,766 INFO S7 verworfen (nicht_relevant): 2. Bundesliga: VAR-Irrsinn in Hannover, Senft vor dem Aus – 
+2026-12-22 21:04:31,387 INFO S7 kein Volltext (too_short_15_words): KSC im Abstiegschaos: Trainerfrage ungelöst, auch Eggimann g
+2026-12-22 21:04:31,627 INFO S7 Ersatzquellen für "KSC im Abstiegschaos: Trainerfrage ungelöst, auch ": 0 passende Treffer
+2026-12-22 21:04:31,627 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): KSC im Abstiegschaos: Trainerfrage ungelöst, auch Eggimann g
+2026-12-22 21:04:33,051 INFO S7 kein Volltext (too_short_34_words): Eintracht Braunschweig: Was sich Torwart Hoffmann bei den Wi
+2026-12-22 21:04:33,394 INFO S7 Ersatzquellen für "Eintracht Braunschweig: Was sich Torwart Hoffmann ": 0 passende Treffer
+2026-12-22 21:04:33,394 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Eintracht Braunschweig: Was sich Torwart Hoffmann bei den Wi
+2026-12-22 21:04:33,841 INFO S7 kein Volltext (too_short_15_words): Hertha BSC arbeitet an Transfer von Max Moerstedt: Hoffenhei
+2026-12-22 21:04:34,211 INFO S7 Ersatzquellen für "Hertha BSC arbeitet an Transfer von Max Moerstedt:": 0 passende Treffer
+2026-12-22 21:04:34,211 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hertha BSC arbeitet an Transfer von Max Moerstedt: Hoffenhei
+2026-12-22 21:04:35,178 INFO S7 kein Volltext (too_short_33_words): Die Rückkehr des besten Mittelfelds der Liga? Was dem 1. FC 
+2026-12-22 21:04:35,483 INFO S7 Ersatzquellen für "Die Rückkehr des besten Mittelfelds der Liga? Was ": 0 passende Treffer
+2026-12-22 21:04:35,483 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Die Rückkehr des besten Mittelfelds der Liga? Was dem 1. FC 
+2026-12-22 21:04:35,848 INFO S7 Ersatzquellen für "Kohfeldts überraschendes Fazit: "Sensationelles ge": 0 passende Treffer
+2026-12-22 21:04:35,848 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Kohfeldts überraschendes Fazit: "Sensationelles geleistet"
+2026-12-22 21:04:36,338 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:04:36,338 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:04:36,339 ERROR lxml parsing failed: Document is empty
+2026-12-22 21:04:36,339 ERROR lxml parser bytestring Document is empty
+2026-12-22 21:04:36,339 ERROR empty HTML tree: None
+2026-12-22 21:04:36,339 WARNING discarding data: None
+2026-12-22 21:04:36,339 INFO S7 kein Volltext (trafilatura_returned_empty): Gechter: Klares Bekenntnis zu Hertha
+2026-12-22 21:04:36,600 INFO S7 Ersatzquellen für "Gechter: Klares Bekenntnis zu Hertha": 0 passende Treffer
+2026-12-22 21:04:36,600 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Gechter: Klares Bekenntnis zu Hertha
+2026-12-22 21:04:36,606 INFO S9.5 FinalCheck: 2/2 durch
+2026-12-22 21:04:37,220 INFO Veröffentlicht: Hannover 96 sucht Stürmer: Kein Tor der Mittelstürmer in der
+2026-12-22 21:04:37,269 INFO Veröffentlicht: Ex-FCM-Trainer Fiedler Kandidat bei Heilbronn-Freiberg
+2026-12-22 21:04:37,277 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-22 21:04:37,281 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.125 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 13× 0.000 $, schreiben (abo) 7× 0.000 $
+2026-12-22 21:04:37,281 INFO 🎫 Abo-Verbrauch: 65,011 Tokens rein (davon Cache gelesen 8,364), 14,453 raus, API-Gegenwert 0.32 $ | konferenz 1×: 3,366/9,272, dublette 13×: 15,341/729, schreiben 7×: 46,304/4,452
+2026-12-22 21:04:37,291 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-22 21:04:37,291 INFO URL-Cache gespeichert: 21451 URLs
+2026-12-22 21:04:37,291 INFO === Fertig. 2 neue Artikel. feed.json: 497 ===
+2026-12-22 21:04:37,291 INFO Stats: {"ts": "20261222_2101", "ingested": 75, "s2_pre_filter": 16, "s3_relevance": 24, "s4_dedup_early": 0, "gesammelt": 34, "geschichten_neu": 25, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 17, "s7_geschrieben": 7, "s7_verworfen": 10, "s5_fulltext_fail": 22, "s8_qa_rejected": 0, "published": 2, "s5_ohne_bezug": 5, "s5_randthema": 3, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.125, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 13, "usd": 0.0}, "schreiben (abo)": {"anzahl": 7, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 3366, "cache_schreiben": 0, "cache_lesen": 0, "aus": 9272, "api_wert_usd": 0.0497}, "dublette": {"aufrufe": 13, "ein": 26, "cache_schreiben": 15315, "cache_lesen": 0, "aus": 729, "api_wert_usd": 0.0686}, "schreiben": {"aufrufe": 7, "ein": 14, "cache_schreiben": 37926, "cache_lesen": 8364, "aus": 4452, "api_wert_usd": 0.1972}}}}
