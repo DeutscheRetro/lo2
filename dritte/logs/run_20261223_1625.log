@@ -1,0 +1,318 @@
+2026-12-23 16:25:14,598 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-23 16:25:14,599 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-23 16:25:14,599 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-23 16:25:14,599 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-23 16:25:14,599 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-23 16:25:22,010 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-23 16:25:22,022 INFO URL-Cache geladen: 10365 bekannte URLs (letzte 30 Tage)
+2026-12-23 16:25:22,022 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-23 16:25:22,022 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-23 16:25:22,217 INFO Feed: https://www.sport.de/rss/news/
+2026-12-23 16:25:22,907 INFO Feed: https://www.11freunde.de/feed
+2026-12-23 16:25:24,040 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-23 16:25:24,041 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-23 16:25:24,041 INFO S3 keyword miss: Best of 2026: Das waren die schönsten Trikots der Weltmeiste
+2026-12-23 16:25:24,042 INFO S3 keyword miss: Best of 2026 - Pep Guardiolas emotionale Kabinenansprache: „
+2026-12-23 16:25:24,042 INFO S2 kein BL-Klub im Titel: Proteste, AfD, Dynamo Dresden: Da brennt der Baum – die 11FR
+2026-12-23 16:25:24,043 INFO S2 kein BL-Klub im Titel: Karlsruher SC: Thorsten Fink soll Tabellenletzten nach Trenn
+2026-12-23 16:25:24,044 INFO S3 keyword miss: „Auf dem Geschenkemarkt cleverer agieren“: Fußballfloskeln a
+2026-12-23 16:25:24,045 INFO S3 keyword miss: Jonathan Tah über DFB-Auswahl: Kritik an Politik und offene 
+2026-12-23 16:25:24,046 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:24,803 INFO S3 keyword miss: 3. Liga: Spieltage 21 bis 24 zeitgenau angesetzt
+2026-12-23 16:25:24,804 INFO S2 kein BL-Klub im Titel: 1860 München rüstet weiter auf: Finnischer Hüne aus der 3. L
+2026-12-23 16:25:24,805 INFO S3 keyword miss: Ein finnischer Hüne für die Defensive – Maljojoki kommt vom 
+2026-12-23 16:25:24,808 INFO S3 keyword miss: Best of 3. Liga: Die 9 schönsten Treffer - und eine Doppel-M
+2026-12-23 16:25:24,809 INFO S2 blacklist: „Liga wäre für uns aktuell nicht stemmbar“ – das sagen OWL-K
+2026-12-23 16:25:24,810 INFO S3 keyword miss: Viktoria-Trainer Marian Wilhelm: "Das kann man nicht kaufen"
+2026-12-23 16:25:24,813 INFO S3 keyword miss: Rot-Weiß-Boss Franz Gerber: Das würde der Aufstieg in die 3.
+2026-12-23 16:25:24,816 INFO S3 keyword miss: 3. Liga: Das Männer-Zahlenspiel #17 der Woche
+2026-12-23 16:25:24,817 INFO S3 keyword miss: Hallenreparatur nötig: Gelnhausen muss Heimspiele in 3. Hand
+2026-12-23 16:25:24,819 INFO S3 keyword miss: „Überragend gekämpft”: MTV Großenheidorn schließt das Jahr u
+2026-12-23 16:25:24,822 INFO S3 keyword miss: Wenn der Computer richtig liegt: So sieht die Abschlusstabel
+2026-12-23 16:25:24,826 INFO S3 keyword miss: 3. Liga: Die Spieltage 21 bis 24 sind terminiert
+2026-12-23 16:25:24,828 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:25,238 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:25,651 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:26,082 INFO S3 keyword miss: Stürmer heiß begehrt – zuletzt gab es auch Bayern-Gerüchte
+2026-12-23 16:25:26,083 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:26,410 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:26,866 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:27,222 INFO S3 keyword miss: Jetzt abstimmen: Die "Elf der bisherigen Saison"
+2026-12-23 16:25:27,224 INFO S3 keyword miss: Drittligist lässt fast alle Erst- und alle Zweitliga-Spiele 
+2026-12-23 16:25:27,225 INFO S3 keyword miss: 145 Geflüchtete aus der Ukraine kamen im September ins Saarl
+2026-12-23 16:25:27,227 INFO S3 keyword miss: Autoaufbruch am Bahnhof: E-Scooter aus Peugeot gestohlen
+2026-12-23 16:25:27,228 INFO S3 keyword miss: Ergebnisse Bundesliga Tischtennis 2026/2027
+2026-12-23 16:25:27,230 INFO S3 keyword miss: Hürzelers Lobeshymne auf Vuskovic: "Mentalität eines Champio
+2026-12-23 16:25:27,230 INFO S2 blacklist: Preußen bisher nur zweimal im Free-TV – was dahinter steckt
+2026-12-23 16:25:27,231 INFO S2 kein BL-Klub im Titel: "Beide wollen den FC Bayern": Hainer spricht über NBA Europe
+2026-12-23 16:25:27,232 INFO S3 keyword miss: Unfallflucht auf Parkplatz: Grauer Seat beschädigt
+2026-12-23 16:25:27,233 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:27,551 INFO S3 keyword miss: Schalke-Leihgabe schlägt voll ein: S04 reibt sich die Hände
+2026-12-23 16:25:27,554 INFO S3 keyword miss: Neuer Vertrag für Mittelfeldtalent: Nguefack ist ein wichtig
+2026-12-23 16:25:27,556 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:27,856 INFO S3 keyword miss: Verstärkung für das Abwehrzentrum
+2026-12-23 16:25:27,857 INFO S2 kein BL-Klub im Titel: TSV 1860 München stellt einen Ex-Burghauser als zweiten Wint
+2026-12-23 16:25:27,858 INFO S3 keyword miss: Offiziell: Fast 30 Jahre nach seinem Abschied – Fink zurück 
+2026-12-23 16:25:27,859 INFO S2 kein BL-Klub im Titel: 'Das Transfergerücht ist korrekt': Schlägt der TSV 1860 in d
+2026-12-23 16:25:27,859 INFO S2 kein BL-Klub im Titel: Karlsruher SC: Thorsten Fink offiziell neuer KSC-Trainer - N
+2026-12-23 16:25:27,862 INFO S3 keyword miss: Fink vor Engagement beim KSC – Deutschland-Rückkehr nach Sta
+2026-12-23 16:25:27,863 INFO S3 keyword miss: Neuer KSC-Trainer bestätigt: Fink folgt auf Senft
+2026-12-23 16:25:27,863 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:28,378 INFO S3 keyword miss: Borgerding-Nachfolger gefunden: Neuer Fortuna-Aufsichtsrat s
+2026-12-23 16:25:28,380 INFO S3 keyword miss: Neue Prioritäten nach Machtkampf: Fortuna muss Transfer-Rück
+2026-12-23 16:25:28,382 INFO S3 keyword miss: Hannover-Talent im Fokus: Alle Fortuna-Gerüchte um Zu- und A
+2026-12-23 16:25:28,384 INFO S3 keyword miss: Fragezeichen hinter Routiniers: Wer soll gehen, wer bleibt? 
+2026-12-23 16:25:28,385 INFO S3 keyword miss: Finanzielle Mittel kein Problem: Interne und externe Kandida
+2026-12-23 16:25:28,390 INFO S3 keyword miss: Solingen-Wald: Nach 500 Spielen ist Schluss – Routinier über
+2026-12-23 16:25:28,396 INFO S3 keyword miss: Fünf Prominente aus NRW, die uns 2026 verlassen haben
+2026-12-23 16:25:28,396 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:28,790 INFO S3 keyword miss: Köln ruft Bakatukanda aus Osnabrück zurück
+2026-12-23 16:25:28,791 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:29,095 INFO S3 keyword miss: Anker Wismar verabschiedet mit Niederlage in Winterpause - O
+2026-12-23 16:25:29,097 INFO S3 keyword miss: Superstar nimmt an öffentlichen Lauf kurz vor Weihnachten te
+2026-12-23 16:25:29,099 INFO S3 keyword miss: IM-MV: Sonderpreis "Sport statt Gewalt": Sechs Jahre Auszeic
+2026-12-23 16:25:29,102 INFO S3 keyword miss: „Früher habe ich Basketball gehasst“ – Fan gibt 3000 Euro fü
+2026-12-23 16:25:29,107 INFO S3 keyword miss: „Nord bei Nordwest“-Schauspieler Hinnerk Schönemann nimmt Ab
+2026-12-23 16:25:29,109 INFO S3 keyword miss: MV-Karte zur Klinikreform: Welche Behandlungen und OPs ihr K
+2026-12-23 16:25:29,109 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:29,538 INFO S3 keyword miss: Der Winterfahrplan 2026/27 unserer SG ist da
+2026-12-23 16:25:29,540 INFO S3 keyword miss: Vier Zusagen, ein Abgang: Der 1. FC Bad Kötzting treibt die 
+2026-12-23 16:25:29,542 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:29,853 INFO S2 blacklist: RWO-Aufstiegsheld Daniel Embers übernimmt Traineramt bei Arm
+2026-12-23 16:25:29,855 INFO S3 keyword miss: Keine Tageskasse – letzte Tickets für das große Finale nur n
+2026-12-23 16:25:29,856 INFO S2 kein BL-Klub im Titel: Saison 2023/2024 - VfL Wolfsburg
+2026-12-23 16:25:29,856 INFO S2 blacklist: Spielinfo | SV Meppen - Rot-Weiß Oberhausen : | KW01 | Fußba
+2026-12-23 16:25:29,858 INFO S3 keyword miss: Hinrundenbilanz zufriedenstellend: SSV-Damen nehmen Aufstieg
+2026-12-23 16:25:29,859 INFO S2 kein BL-Klub im Titel: ran Fußball - Dusel für BVB-Star: Ryerson riskiert längere S
+2026-12-23 16:25:29,860 INFO S3 keyword miss: Jonas Albenas: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-12-23 16:25:29,861 INFO S3 keyword miss: Höchster Sieg Bundesliga: 12:0 und die Rekorde
+2026-12-23 16:25:29,862 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:30,164 INFO S3 keyword miss: Feldkamps Kindheitstraum geht in Erfüllung
+2026-12-23 16:25:30,166 INFO S3 keyword miss: Warendorfer SU zieht überraschend als Gruppensieger in die E
+2026-12-23 16:25:30,168 INFO S3 keyword miss: Ex-Bayern-Juwel sichert sich Stammplatz bei Erstligist – FCB
+2026-12-23 16:25:30,169 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:30,493 INFO S3 keyword miss: Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein
+2026-12-23 16:25:30,497 INFO S3 keyword miss: Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein
+2026-12-23 16:25:30,498 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:30,805 INFO S3 keyword miss: Doppelter Wintertransfer für die Hammer SpVg Ehemalige Zwill
+2026-12-23 16:25:30,807 INFO S3 keyword miss: Regionalliga: Einst Champions League, eigentlich schon im Ru
+2026-12-23 16:25:30,807 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:31,094 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:31,426 INFO S3 keyword miss: Budenzauber Emsland 2027
+2026-12-23 16:25:31,429 INFO S3 keyword miss: Dem Spitzenreiter auf den Fersen und die beste Torschützin H
+2026-12-23 16:25:31,430 INFO S2 kein BL-Klub im Titel: Vier Tests, drei Revierduelle: VfL Bochum trifft in der Wint
+2026-12-23 16:25:31,430 INFO S2 kein BL-Klub im Titel: Das sind Arminia Bielefelds Gewinner und Verlierer des erste
+2026-12-23 16:25:31,431 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:31,752 INFO S3 keyword miss: Messerüberfall auf Supermarkt: Kassiererin bedroht – Täter f
+2026-12-23 16:25:31,753 INFO S2 kein BL-Klub im Titel: Der SC Paderborn diskutiert einen Leihabbruch
+2026-12-23 16:25:31,754 INFO S3 keyword miss: 1.600 Kuscheltiere fliegen aufs Eis – und helfen Kindern im 
+2026-12-23 16:25:31,756 INFO S3 keyword miss: Jonas Albenas: Leistungsdaten & Statistik aller Saisons
+2026-12-23 16:25:31,757 INFO S3 keyword miss: Jonas Albenas: Saison-Stats 3. Liga 2023/24 im Ligavergleich
+2026-12-23 16:25:31,759 INFO S3 keyword miss: Motorradfahrer stürzt beim Ausweichen vor Smart-Fahrerin
+2026-12-23 16:25:31,762 INFO S3 keyword miss: Supercopa (Spanien) heute | Spielplan & Ergebnisse | Finale 
+2026-12-23 16:25:31,763 INFO S2 blacklist: André Calisir | Armenien | UEFA Nations League | 2018/19 | S
+2026-12-23 16:25:31,763 INFO S2 kein BL-Klub im Titel: Eintracht Braunschweig löst Vertrag mit Sanoussy Ba vorzeiti
+2026-12-23 16:25:31,764 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:32,081 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:32,339 INFO S3 keyword miss: Drittliga-Coach gibt Trainern des FSV Stadeln Einblicke in s
+2026-12-23 16:25:32,339 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:32,629 INFO S3 keyword miss: KSC trennt sich von Trainer Senft - Fink übernimmt
+2026-12-23 16:25:32,629 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:32,911 INFO S3 keyword miss: Seider assistiert, Postava hält: Red Wings gewinnen Traditio
+2026-12-23 16:25:32,911 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:33,219 INFO S2 kein BL-Klub im Titel: Gladbach sucht verzweifelt Verstärkung – dabei liegt die Lös
+2026-12-23 16:25:33,221 INFO S3 keyword miss: Argentinien: Tod von Diego Maradona: Zehn, neun und acht Jah
+2026-12-23 16:25:33,222 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-23 16:25:33,545 INFO S3 keyword miss: Nach Regionalliga-Reform: Buchbach und Wacker Burghausen dro
+2026-12-23 16:25:33,545 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-23 16:25:33,807 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-23 16:25:33,971 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-23 16:25:34,154 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-23 16:25:34,319 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-23 16:25:34,487 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-23 16:25:34,649 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-23 16:25:34,927 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-23 16:25:35,090 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-23 16:25:35,361 INFO S3 keyword miss: Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein
+2026-12-23 16:25:35,362 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-23 16:25:35,780 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-23 16:25:36,050 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-23 16:25:36,384 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-23 16:25:36,764 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-23 16:25:37,079 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-23 16:25:37,506 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-23 16:25:37,775 INFO Eingelesen: 73 Schlagzeilen nach den Gratis-Filtern
+2026-12-23 16:25:37,825 INFO S5 schon berichtet (Jahn Regensburg trennt sich von Trainer Sasch): 3. Liga: Jahn Regensburg trennt sich von Trainer Hildmann
+2026-12-23 16:25:37,827 INFO S5 Randthema: Wie haben sich die Zebras spielerisch unter Hirsch entwickelt? - Halbj
+2026-12-23 16:25:37,827 INFO S5 Randthema: Wildpark, Eishalle, Museen in Düsseldorf: Die Öffnungszeiten zwischen 
+2026-12-23 16:25:37,828 INFO S5 Fan-Wahl/Nachwuchs: Hansa Rostock: Wer ist Spieler des Monats Dezember? Jetzt abstimmen un
+2026-12-23 16:25:37,828 INFO S5 schon berichtet (Hansa Rostock stellt Sportchef Amir Shapourza): Hansa Rostock: Niederlage, Absage, Entlassung – frustrierte 
+2026-12-23 16:25:37,829 INFO S5 Randthema: Rostocker Weihnachtsmarkt ist vorbei: Diese Buden bleiben aber noch bi
+2026-12-23 16:25:37,830 INFO S5: 66 neue Geschichten, 2 schon berichtet, 0 zu wartenden Geschichten ergänzt, 5 warten
+2026-12-23 16:27:57,065 INFO S6 aussortiert (prio_0): Nächsten Termine in der 3. Liga sind fix: Alemannia spielt dreimal sam
+2026-12-23 16:27:57,066 INFO S6 aussortiert (doppelt): 3. Liga: Entscheidung ist gefallen – mit diesem Trainer geht Fortuna K
+2026-12-23 16:27:57,066 INFO S6 aussortiert (doppelt): Fortuna Köln macht Metaxas zum Cheftrainer
+2026-12-23 16:27:57,066 INFO S6 aussortiert (prio_0): Eine Statistik als Weckruf: Wo der MSV gleichauf mit Arsenal liegt – u
+2026-12-23 16:27:57,066 INFO S6 aussortiert (doppelt): 3. Liga: SV Wehen Wiesbaden verzichtet auf Winter-Trainingslager
+2026-12-23 16:27:57,066 INFO S6 aussortiert (prio_0): Schiri-Ärger bei Hansa Rostock: Das sagt die Rafati-Statistik
+2026-12-23 16:27:57,066 INFO S6 aussortiert (doppelt): 3. Liga: So erklärt Fortuna Köln die Trainer-Entscheidung
+2026-12-23 16:27:57,067 INFO S6 aussortiert (prio_0): Wilde Auswirkungen mit Fortuna-Besonderheit: Das wäre die Drittliga-Ta
+2026-12-23 16:27:57,067 INFO S6 aussortiert (prio_0): Regionalliga: 1860 München verpflichtet Verteidiger aus Ingolstadt
+2026-12-23 16:27:57,067 INFO S6 aussortiert (prio_0): Alemannia im DFB-Pokal, Eilendorf in der Mittelrheinliga: Wenn jetzt S
+2026-12-23 16:27:57,067 INFO S6 aussortiert (doppelt): Lee führt 1. FC Saarbrücken in Stuttgart zum Sieg
+2026-12-23 16:27:57,067 INFO S6 aussortiert (prio_0): Saarlands 70. Geburtstag: Gottesdienst aus Saarbrücken live im SR
+2026-12-23 16:27:57,067 INFO S6 aussortiert (prio_1): (k+) Aachens Ex-Chef Celik im Interview: "Es gab Tage, an denen ich im
+2026-12-23 16:27:57,068 INFO S6 aussortiert (prio_1): Alemannia packt die Koffer: Zeugwarte bereiten Trainingslager vor
+2026-12-23 16:27:57,068 INFO S6 aussortiert (prio_0): Spielinfo | VfL Vichttal - Fortuna Köln : | 4. Spieltag | Landespokal 
+2026-12-23 16:27:57,068 INFO S6 aussortiert (prio_0): Spielinfo | FC Augsburg - FC Ingolstadt 04 : | KW01 | Fußball-Vereine 
+2026-12-23 16:27:57,068 INFO S6 aussortiert (doppelt): 1860 verpflichtet Ingolstadts Maljojoki
+2026-12-23 16:27:57,068 INFO S6 aussortiert (prio_1): „Vandalz“ sammeln gigantische Summe für den guten Zweck: So wünscht ma
+2026-12-23 16:27:57,068 INFO S6 aussortiert (prio_1): Rot-Weiss Essen: Große Euphorie nach starkem Halbjahr – RWE-Anhang rei
+2026-12-23 16:27:57,068 INFO S6 aussortiert (prio_0): Mehr Raum für Hilfe für Suchterkrankte: Drogenhilfe Düsseldorf erweite
+2026-12-23 16:27:57,069 INFO S6 aussortiert (prio_0): Düsseldorfer EG kündigt Retro-Spieltag an – und Hilfe für den SC Riess
+2026-12-23 16:27:57,069 INFO S6 aussortiert (prio_0): Rot-Weiss Essen: RWE-Marktwert-Update: Zwei große Gewinner im Koschina
+2026-12-23 16:27:57,069 INFO S6 aussortiert (prio_0): Traditionsreicher Düsseldorfer Fußballclub: Fan des VfL Benrath trifft
+2026-12-23 16:27:57,069 INFO S6 aussortiert (prio_0): Nach drei Jahren Umbau: „Piet‘s Fish“ in der Düsseldorfer Altstadt hat
+2026-12-23 16:27:57,069 INFO S6 aussortiert (doppelt): Fortuna setzt weiter auf Iraklis Metaxas, S.C. Fortuna Köln e.V., Stor
+2026-12-23 16:27:57,069 INFO S6 aussortiert (doppelt): Metaxas bleibt Coach von Fortuna Köln
+2026-12-23 16:27:57,069 INFO S6 aussortiert (prio_0): Packend bis zum Schluss: Rostock Seawolves verpassen Sensation bei Ari
+2026-12-23 16:27:57,070 INFO S6 aussortiert (prio_0): Südstadtklinik in Rostock verliert Schlaganfall-Station: „Können wir a
+2026-12-23 16:27:57,070 INFO S6 aussortiert (prio_0): Rostock: Lübecker Straße bis Anfang 2027 halbseitig gesperrt – Reparat
+2026-12-23 16:27:57,070 INFO S6 aussortiert (prio_0): Rostock: Fielmann-Chef über 35 Jahre Kröpi – „Es fehlt die Vielfalt“
+2026-12-23 16:27:57,070 INFO S6 aussortiert (prio_0): Sparks & Visions
+2026-12-23 16:27:57,070 INFO S6 aussortiert (prio_0): Mitreißend – Neujahrskonzert
+2026-12-23 16:27:57,070 INFO S6 aussortiert (prio_1): #MSVereint | Stadtpokal: Zebras freuen sich auf die Duisburg-Auswahl
+2026-12-23 16:27:57,070 INFO S6 aussortiert (prio_0): 1. FC Bocholt: Zwei Ex-Profis des MSV Duisburg können im Winter gehen 
+2026-12-23 16:27:57,071 INFO S6 aussortiert (prio_0): MS: Weitere Preußen-Spieltermine
+2026-12-23 16:27:57,071 INFO S6 aussortiert (doppelt): Rot-Weiss Essen: Entscheidung um Jaka Cuber Potocnik – jahrelanger Tra
+2026-12-23 16:27:57,071 INFO S6 aussortiert (prio_0): Neue Spuren bei Ausgrabungen am Kattenturm in Essen
+2026-12-23 16:27:57,071 INFO S6 aussortiert (prio_1): So hilft Rot-Weiss Essen dem SV Kray: RWE-Stühle mit Unterschriften we
+2026-12-23 16:27:57,071 INFO S6 aussortiert (prio_1): Fans des SC Verl beschenken Senioren bei einer Spendenaktion
+2026-12-23 16:27:57,071 INFO S6 aussortiert (prio_0): Kracher zum Start! SV Meppen testet gegen Traditionsklub RWO
+2026-12-23 16:27:57,072 INFO S6 aussortiert (prio_0): Gaudino wird Turnierpate beim TVL U12-Masters Lampertheim
+2026-12-23 16:27:57,072 INFO S6 aussortiert (prio_0): Adler Mannheim vor „Spiel der leuchtenden Herzen“
+2026-12-23 16:27:57,933 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:27:57,933 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:27:57,933 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:27:57,933 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:27:57,933 ERROR empty HTML tree: None
+2026-12-23 16:27:57,933 WARNING discarding data: None
+2026-12-23 16:27:57,934 INFO S7 kein Volltext (trafilatura_returned_empty): Fields belohnt TSG-Reserve: Hoffenheim zieht an Wehen Wiesba
+2026-12-23 16:27:58,171 INFO S7 Ersatzquellen für "Fields belohnt TSG-Reserve mit Abpfiff: Hoffenheim": 0 passende Treffer
+2026-12-23 16:27:58,171 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Fields belohnt TSG-Reserve mit Abpfiff: Hoffenheim zieht wie
+2026-12-23 16:27:58,404 INFO S7 Ersatzquellen für ""Klare Handschrift": Metaxas steigt bei Fortuna Kö": 0 passende Treffer
+2026-12-23 16:27:58,404 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): "Klare Handschrift": Metaxas steigt bei Fortuna Köln zum Che
+2026-12-23 16:27:59,180 INFO S7 kein Volltext (too_short_49_words): Jetzt schon klar!: Dieser Profi spielt nie wieder für Saarbr
+2026-12-23 16:27:59,472 INFO S7 Ersatzquellen für "Jetzt schon klar!: Dieser Profi spielt nie wieder ": 0 passende Treffer
+2026-12-23 16:27:59,473 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Jetzt schon klar!: Dieser Profi spielt nie wieder für Saarbr
+2026-12-23 16:27:59,827 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-23 16:28:00,093 INFO S7 Ersatzquellen für "Transfermarkt-Update 3. Liga: Demirhan steigt um 1": 0 passende Treffer
+2026-12-23 16:28:00,093 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Transfermarkt-Update 3. Liga: Demirhan steigt um 125.000 € u
+2026-12-23 16:28:01,500 INFO S7 schreiben (Prio 3, 1 Quellen): Wechsel zu 1860 München: Maljojoki verlässt die Schanzer
+2026-12-23 16:28:07,870 INFO   Kandidat: Maljojoki verlässt Ingolstadt und wechselt zu 1860 München
+2026-12-23 16:28:12,858 INFO S6.5 schon berichtet (Lee-Doppelpack: Saarbrücken siegt 2:0 bei Stu): Aus einer berühmten Fußballerfamilie: Seung-Joon Lee lässt S
+2026-12-23 16:28:13,503 INFO S7 kein Volltext (too_short_75_words): 1. FC Köln: Justiz beendet Transferstreit um Potocnik - Stür
+2026-12-23 16:28:13,767 INFO S7 Ersatzquellen für "1. FC Köln: Justiz beendet Transferstreit um Potoc": 0 passende Treffer
+2026-12-23 16:28:13,767 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 1. FC Köln: Justiz beendet Transferstreit um Potocnik - Stür
+2026-12-23 16:28:14,097 INFO S7 kein Volltext (too_short_75_words): Fortuna Düsseldorf: Trainerfrage offenbar geklärt – Arabi mu
+2026-12-23 16:28:14,371 INFO S7 Ersatzquellen für "Fortuna Düsseldorf: Trainerfrage offenbar geklärt ": 0 passende Treffer
+2026-12-23 16:28:14,371 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fortuna Düsseldorf: Trainerfrage offenbar geklärt – Arabi mu
+2026-12-23 16:28:14,642 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:28:14,642 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:28:14,643 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:28:14,643 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:28:14,643 ERROR empty HTML tree: None
+2026-12-23 16:28:14,643 WARNING discarding data: None
+2026-12-23 16:28:14,644 INFO S7 kein Volltext (trafilatura_returned_empty): Sonnenhof Großaspach gnadenlos effizient gegen VfB II
+2026-12-23 16:28:14,862 INFO S7 Ersatzquellen für "Sonnenhof Großaspach gnadenlos effizient gegen VfB": 0 passende Treffer
+2026-12-23 16:28:14,862 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Sonnenhof Großaspach gnadenlos effizient gegen VfB II
+2026-12-23 16:28:15,180 INFO S7 kein Volltext (too_short_75_words): Viktoria Köln: 15-Tore-Mann David Otto spricht über Wechsel 
+2026-12-23 16:28:15,427 INFO S7 Ersatzquellen für "Viktoria Köln: 15-Tore-Mann David Otto spricht übe": 0 passende Treffer
+2026-12-23 16:28:15,427 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Viktoria Köln: 15-Tore-Mann David Otto spricht über Wechsel 
+2026-12-23 16:28:15,717 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:28:15,717 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:28:15,717 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:28:15,717 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:28:15,717 ERROR empty HTML tree: None
+2026-12-23 16:28:15,717 WARNING discarding data: None
+2026-12-23 16:28:15,718 INFO S7 kein Volltext (trafilatura_returned_empty): iktoria Köln überrennt auch Würzburg
+2026-12-23 16:28:15,986 INFO S7 Ersatzquellen für "iktoria Köln überrennt auch Würzburg": 0 passende Treffer
+2026-12-23 16:28:15,986 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): iktoria Köln überrennt auch Würzburg
+2026-12-23 16:28:16,510 INFO S7 Ersatzquellen für "Mit Video: Nach Führung eingebrochen: Würzburg unt": 0 passende Treffer
+2026-12-23 16:28:16,510 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Mit Video: Nach Führung eingebrochen: Würzburg unterliegt Gr
+2026-12-23 16:28:16,791 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: Diese Transferkandidaten könnten ins Beutesche
+2026-12-23 16:28:17,057 INFO S7 Ersatzquellen für "MSV Duisburg: Diese Transferkandidaten könnten ins": 0 passende Treffer
+2026-12-23 16:28:17,057 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): MSV Duisburg: Diese Transferkandidaten könnten ins Beutesche
+2026-12-23 16:28:19,142 INFO S7 schreiben (Prio 2, 1 Quellen): MSV Duisburg: Wird Tolcay Cigerci ein Thema?
+2026-12-23 16:28:26,578 INFO   Kandidat: MSV Duisburg: Tolcay Cigerci von Energie Cottbus ein Thema?
+2026-12-23 16:28:29,440 INFO S7 schreiben (Prio 2, 1 Quellen): Der F.C. Hansa Rostock und die Entfremdung?!
+2026-12-23 16:28:40,360 INFO   Kandidat: Hansa Rostock: Kapitän Pfanne spricht von Entfremdung zu den
+2026-12-23 16:28:41,009 INFO S7 kein Volltext (too_short_36_words): Der Taktikfuchs im Streifendienst: Diese Note erhält das Tea
+2026-12-23 16:28:41,245 INFO S7 Ersatzquellen für "Der Taktikfuchs im Streifendienst: Diese Note erhä": 0 passende Treffer
+2026-12-23 16:28:41,245 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Der Taktikfuchs im Streifendienst: Diese Note erhält das Tea
+2026-12-23 16:28:41,808 INFO S7 kein Volltext (too_short_36_words): MSV-Boss Dirk Broska blickt voraus: „Für mich wäre es die Hö
+2026-12-23 16:28:42,072 INFO S7 Ersatzquellen für "MSV-Boss Dirk Broska blickt voraus: „Für mich wäre": 0 passende Treffer
+2026-12-23 16:28:42,073 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): MSV-Boss Dirk Broska blickt voraus: „Für mich wäre es die Hö
+2026-12-23 16:28:44,831 INFO S7 schreiben (Prio 2, 1 Quellen): SV Waldhof: Fahrplan mit Herdling, Bierschenk vor Abschied?
+2026-12-23 16:28:47,655 INFO S7 verworfen (zu_wenig_stoff): SV Waldhof: Fahrplan mit Herdling, Bierschenk vor Abschied?
+2026-12-23 16:28:50,695 INFO S6.5 schon berichtet (Maljojoki verlässt Ingolstadt und wechselt zu): In Burghausen gereift, in Ingolstadt zum Profi geworden – je
+2026-12-23 16:28:51,391 INFO S7 kein Volltext (too_short_37_words): Mögliche RWE-Abgänge: Zwei Spieler sind unzufrieden, nur ein
+2026-12-23 16:28:51,638 INFO S7 Ersatzquellen für "Mögliche RWE-Abgänge: Zwei Spieler sind unzufriede": 0 passende Treffer
+2026-12-23 16:28:51,639 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Mögliche RWE-Abgänge: Zwei Spieler sind unzufrieden, nur ein
+2026-12-23 16:28:52,635 INFO S7 kein Volltext (too_short_35_words): SV-Meppen-Sportchef Smith über Winterzugänge: „Wir schauen u
+2026-12-23 16:28:52,902 INFO S7 Ersatzquellen für "SV-Meppen-Sportchef Smith über Winterzugänge: „Wir": 0 passende Treffer
+2026-12-23 16:28:52,902 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): SV-Meppen-Sportchef Smith über Winterzugänge: „Wir schauen u
+2026-12-23 16:28:53,644 INFO S7 kein Volltext (too_short_36_words): Wie das Meppener Eigengewächs Henrik Wittrock sein Drittliga
+2026-12-23 16:28:53,893 INFO S7 Ersatzquellen für "Wie das Meppener Eigengewächs Henrik Wittrock sein": 0 passende Treffer
+2026-12-23 16:28:53,893 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Wie das Meppener Eigengewächs Henrik Wittrock sein Drittliga
+2026-12-23 16:28:55,668 INFO S7 kein Volltext (too_short_51_words): SV Waldhof Mannheim: Wie Gerhard Zuber aufs Abstellgleis ger
+2026-12-23 16:28:55,930 INFO S7 Ersatzquellen für "SV Waldhof Mannheim: Wie Gerhard Zuber aufs Abstel": 0 passende Treffer
+2026-12-23 16:28:55,930 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): SV Waldhof Mannheim: Wie Gerhard Zuber aufs Abstellgleis ger
+2026-12-23 16:28:57,379 INFO S7 kein Volltext (too_short_51_words): Mit 28 Punkten in die Winterpause: Das sind die Gründe für d
+2026-12-23 16:28:57,722 INFO S7 Ersatzquellen für "Mit 28 Punkten in die Winterpause: Das sind die Gr": 0 passende Treffer
+2026-12-23 16:28:57,722 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Mit 28 Punkten in die Winterpause: Das sind die Gründe für d
+2026-12-23 16:28:58,257 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:28:58,257 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:28:58,258 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:28:58,258 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:28:58,258 ERROR empty HTML tree: None
+2026-12-23 16:28:58,258 WARNING discarding data: None
+2026-12-23 16:28:58,258 INFO S7 kein Volltext (trafilatura_returned_empty): Schroers braucht nur zwei Minuten: Aachen schlägt Mannheim
+2026-12-23 16:28:58,522 INFO S7 Ersatzquellen für "Schroers braucht nur zwei Minuten: Aachen schlägt ": 0 passende Treffer
+2026-12-23 16:28:58,523 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Schroers braucht nur zwei Minuten: Aachen schlägt Mannheim
+2026-12-23 16:29:03,726 INFO S7 schreiben (Prio 2, 1 Quellen): Neun Punkte Unterschied: Meppen und Ingolstadt gehen mit geg
+2026-12-23 16:29:13,139 INFO   Kandidat: Ingolstadt siegt in Meppen und setzt sich neun Punkte ab
+2026-12-23 16:29:13,828 INFO S7 kein Volltext (too_short_37_words): Rot-Weiss Essen: RWE vor dem Transferwinter: Zwei Wackelkand
+2026-12-23 16:29:14,062 INFO S7 Ersatzquellen für "Rot-Weiss Essen: RWE vor dem Transferwinter: Zwei ": 0 passende Treffer
+2026-12-23 16:29:14,063 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: RWE vor dem Transferwinter: Zwei Wackelkand
+2026-12-23 16:29:14,718 INFO S7 kein Volltext (too_short_36_words): SC Spelle-Venhaus: Trainer Henry Hupe wechselt im Sommer nac
+2026-12-23 16:29:14,999 INFO S7 Ersatzquellen für "SC Spelle-Venhaus: Trainer Henry Hupe wechselt im ": 0 passende Treffer
+2026-12-23 16:29:14,999 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): SC Spelle-Venhaus: Trainer Henry Hupe wechselt im Sommer nac
+2026-12-23 16:29:15,489 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:29:15,490 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:29:15,490 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:29:15,490 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:29:15,490 ERROR empty HTML tree: None
+2026-12-23 16:29:15,490 WARNING discarding data: None
+2026-12-23 16:29:15,491 INFO S7 kein Volltext (trafilatura_returned_empty): Der Preis des Erfolgs: Viktoria Köln zwischen Zweitliga-Trau
+2026-12-23 16:29:15,744 INFO S7 Ersatzquellen für "Der Preis des Erfolgs: Viktoria Köln zwischen Zwei": 1 passende Treffer
+2026-12-23 16:29:16,288 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:29:16,288 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:29:16,288 ERROR lxml parsing failed: Document is empty
+2026-12-23 16:29:16,288 ERROR lxml parser bytestring Document is empty
+2026-12-23 16:29:16,288 ERROR empty HTML tree: None
+2026-12-23 16:29:16,288 WARNING discarding data: None
+2026-12-23 16:29:16,289 INFO S7 kein Volltext (trafilatura_returned_empty): Der Preis des Erfolgs: Viktoria Köln zwischen Zweitliga-Trau
+2026-12-23 16:29:16,289 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Der Preis des Erfolgs: Viktoria Köln zwischen Zweitliga-Trau
+2026-12-23 16:29:16,292 INFO S9.5 FinalCheck: 4/4 durch
+2026-12-23 16:29:17,101 INFO Veröffentlicht: Maljojoki verlässt Ingolstadt und wechselt zu 1860 München
+2026-12-23 16:29:17,159 INFO Veröffentlicht: MSV Duisburg: Tolcay Cigerci von Energie Cottbus ein Thema?
+2026-12-23 16:29:17,216 INFO Veröffentlicht: Hansa Rostock: Kapitän Pfanne spricht von Entfremdung zu den
+2026-12-23 16:29:17,274 INFO Veröffentlicht: Ingolstadt siegt in Meppen und setzt sich neun Punkte ab
+2026-12-23 16:29:17,280 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-23 16:29:17,283 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, schreiben (abo) 5× 0.000 $, dublette (abo) 7× 0.000 $
+2026-12-23 16:29:17,283 INFO 🎫 Abo-Verbrauch: 48,482 Tokens rein (davon Cache gelesen 5,704), 25,265 raus, API-Gegenwert 0.32 $ | konferenz 1×: 5,077/19,385, schreiben 5×: 34,446/5,718, dublette 7×: 8,959/162
+2026-12-23 16:29:17,291 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-23 16:29:17,291 INFO URL-Cache gespeichert: 10536 URLs
+2026-12-23 16:29:17,291 INFO === Fertig. 4 neue Artikel. feed.json: 242 ===
+2026-12-23 16:29:17,291 INFO Stats: {"ts": "20261223_1625", "ingested": 171, "s2_pre_filter": 22, "s3_relevance": 69, "s4_dedup_early": 0, "gesammelt": 73, "geschichten_neu": 66, "s5_archiv_doppelt": 2, "s5_zusammengefuehrt": 0, "s6_aussortiert": 42, "s7_geschrieben": 5, "s7_verworfen": 3, "s5_fulltext_fail": 22, "s8_qa_rejected": 0, "published": 4, "s5_randthema": 4, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "schreiben (abo)": {"anzahl": 5, "usd": 0.0}, "dublette (abo)": {"anzahl": 7, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 5067, "cache_lesen": 0, "aus": 19385, "api_wert_usd": 0.1071}, "schreiben": {"aufrufe": 5, "ein": 10, "cache_schreiben": 28732, "cache_lesen": 5704, "aus": 5718, "api_wert_usd": 0.1727}, "dublette": {"aufrufe": 7, "ein": 14, "cache_schreiben": 8945, "cache_lesen": 0, "aus": 162, "api_wert_usd": 0.0374}}}}
