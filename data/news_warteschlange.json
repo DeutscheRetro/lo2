@@ -48,7 +48,7 @@
     "summary": "Wolfsburg steht laut „kicker“ kurz vor der Leihe von Leverkusens Verteidiger Tim Oermann. Offen sind nur noch letzte Vertragsmodalitäten wie eine Kaufoption oder Kaufpflicht."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "6cdca7013e",
@@ -92,7 +92,7 @@
     "summary": "Sportchef Andreas Bornemann verteidigt die Bundesliga Talent Series, an der St. Pauli mit zwei Siegen und einer Niederlage teilnahm. Trainer Marcel Rapp hatte zuvor erklärt, für den Klub bestehe kein Mehrwert."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "c3c3928074",
@@ -130,7 +130,7 @@
     "summary": "Herthas Mads Pedersen lobt seinen früheren Augsburger Trainer Jess Thorup, der inzwischen Union Berlin betreut, als Top-Trainer und super Mensch. Hertha spielt als Spitzenreiter am Samstag beim FC St. Pauli."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "44c4c51811",
@@ -167,7 +167,7 @@
     "summary": "Bochum vertagt die Entscheidung über eine Vertragsverlängerung mit Trainer Uwe Rösler ins neue Jahr. Zunächst soll der Re-Start mit den Spielen in Kiel, bei Hertha und gegen Braunschweig abgewartet werden."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "dc6aff1d06",
@@ -196,7 +196,7 @@
   "status": "n",
   "erstmals": "2026-12-23T09:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "6da70219a0",
@@ -245,6 +245,101 @@
     "datum": "17.12.",
     "stufe": "geruecht",
     "summary": "Darmstadt könnte im Winter Grayson Dettoni, Meldin Dreskovic, Manolo Merx und Yosuke Furukawa abgeben. Sportchef Paul Fernie sucht zudem Verstärkung hinter der Spitze und sieht finanziellen Spielraum."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "eecb9756f8",
+  "schluessel": "st. pauli|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "rueckkehr",
+  "klasse": "verletzung",
+  "titel": "(+) St. Pauli-Idol Stani erklärt sein Trainer-Comeback",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWhUbTBNRy1WeXh4MG4zUGZOelJ2U1BQNmtLX0U0WVJsSU5UQlNKdmtOWlc3OXZILXVHeG5IMzd0N1gyT0VQX2RqWHRfWU8zUTZHMXRkUzFjeG1jSUZrNFB2UW1iaEhHWDc3SUR5QVJGcDlZemdMZ21SYno1NGdGU0lJX3JNQUxNdVhmX2ZwdjFvQkZkXzlnQW1NUk05amZZQ1ZrMmxhZkMzUEF3LUM4TmZXVzVNNndQMDkwNWRB?oc=5",
+    "aid": "4452b6d96f",
+    "titel": "(+) St. Pauli-Idol Stani erklärt sein Trainer-Comeback",
+    "quelle": "MOPO",
+    "beschr": " (+) St. Pauli-Idol Stani erklärt sein Trainer-Comeback &nbsp;&nbsp; MOPO ",
+    "zeit": "2026-12-23T08:41"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-23T12:02",
+  "archiv": [
+   {
+    "id": "6a17632856",
+    "titel": "St. Pauli: Nemeth fehlt in Braunschweig gelbgesperrt",
+    "datum": "21.12.",
+    "stufe": "ausfall",
+    "summary": "St. Paulis Kapitän David Nemeth fehlt nach seiner fünften Gelben Karte beim 1:4 gegen Hertha BSC im Auftaktspiel in Braunschweig am 16. Januar. Er hatte in dieser Saison keine Zweitliga-Minute verpasst."
+   },
+   {
+    "id": "b1ceedbea0",
+    "titel": "St. Pauli bangt vor Hertha um Kapitän David Nemeth",
+    "datum": "16.12.",
+    "stufe": "fraglich",
+    "summary": "St. Paulis Kapitän David Nemeth fehlte am Mittwoch krank im Training, sein Einsatz gegen Hertha BSC ist ungewiss. Auch Eric Smith, der zuletzt zwei Spiele verpasste, trainierte nur individuell."
+   },
+   {
+    "id": "460b359ead",
+    "titel": "St. Pauli: Pyrka nach Roter Karte für zwei Spiele gesperrt",
+    "datum": "15.12.",
+    "stufe": "ausfall",
+    "summary": "St. Paulis Arkadiusz Pyrka ist nach seiner Roten Karte beim 0:0 in Osnabrück für zwei Meisterschaftsspiele gesperrt. Er fehlt gegen Hertha und zum Rückrundenauftakt in Braunschweig am 16. Januar."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "094f1ac8a5",
+  "schluessel": "hannover|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hannover",
+  "klubs": [
+   "Hannover"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hannover 96: Das erste Interview! Der neue Boss Gabor Ruhr spricht Klartext",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhpczFZWnlGbEVUN1h6b0Y2U2NqYjFoSERET2tUWjFmSldZcDduWTBsMFRCM3U2UFVGTEppeFhaSXh2cm1NZjJzWEhtWm13WmZLN1dXTGpCUWlzN2NGRmY1bHdrQXVCU1BvU0hwWm5QcVlDb3R5dGRNb0JSbWUwc1NiLXBlUDRQbEF2Z0pqWHhQUUNUM0Z5OUpzY0VtaTFFa0EtYXY1eGZXMEw0TDg0OXlqcGtqdnBhVl9lRVpmN0ZnbzJYdG5IQ0ZpYlU5dw?oc=5",
+    "aid": "80dc567a60",
+    "titel": "Hannover 96: Das erste Interview! Der neue Boss Gabor Ruhr spricht Klartext",
+    "quelle": "BILD",
+    "beschr": " Hannover 96: Das erste Interview! Der neue Boss Gabor Ruhr spricht Klartext &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-23T06:30"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-23T12:02",
+  "archiv": [
+   {
+    "id": "571c9db050",
+    "titel": "Kiel mit Rückenwind unter Kniat gegen formstarke Hannoveraner",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Holstein Kiel empfängt am Sonnabend Hannover 96 und geht mit drei Pflichtspielsiegen unter Trainer Mitch Kniat in die Partie. Hannover muss weiter auf den verletzten Benedikt Pichler verzichten."
+   },
+   {
+    "id": "622c57a272",
+    "titel": "Hertha: Leitl stärkt Gersbeck nach Patzer in Hannover den Rücken",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Hertha-Trainer Stefan Leitl lobt Torwart Marius Gersbeck für dessen Selbstkritik nach dem 3:3 bei Hannover 96. Gersbeck hatte in dieser Woche bis Ende Juni 2028 verlängert."
    }
   ],
   "versuche": 1
