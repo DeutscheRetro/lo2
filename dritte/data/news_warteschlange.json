@@ -1,63 +1,5 @@
 [
  {
-  "id": "371ffc6766",
-  "schluessel": "regensburg|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Regensburg",
-  "klubs": [
-   "Regensburg"
-  ],
-  "stufe": "vollzogen",
-  "klasse": "transfer",
-  "titel": "Vereinslos seit Sommer: Bell Bell unterschreibt in Regensburg",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/vereinslos-seit-sommer-bell-bell-unterschreibt-in-regensburg-1283919/artikel#omrss",
-    "aid": "057c69ef82",
-    "titel": "Vereinslos seit Sommer: Bell Bell unterschreibt in Regensburg",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Zuletzt war Leon Bell Bell vereinslos, nun hat der Außenverteidiger eine neue Herausforderung gefunden. Er wechselt zum SSV Jahn Regensburg und soll dort eine Stammkraft ersetzen.",
-    "zeit": "2026-12-23T17:33"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-23T20:46",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "6fc4d958ce",
-  "schluessel": "regensburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Regensburg",
-  "klubs": [
-   "Regensburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Sportdirektor im Interview: So sieht Schmalhofers Plan für den SSV Jahn aus",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYnZ2T2FhaHNNVWNORlMtVGFoTThwOVU4bkhrZWsxUklQQTJQSHVoZ3FXWmFDNG5sTFdnRC1SRXFmSGlHMTE4dnlYRkItb2NmbVQ5WnQ4allZNkhwU3JCSjFrVlg2dmR1U1JFQVdkTEpVWmZZU21rcmJ4LTNXdFotLXVDc01lX3JMdGhpcHVKWF9jaG1iUG9mMWFzdWtVMkJydUZ5Ujg2cnU5ZDNfSGZfeXNZTWtfMnlpNXBqd2tHaGxEOFJ1SWt0ZzkyUlVDYi1WZ3lpXzhWVFE?oc=5",
-    "aid": "6288c7f0c1",
-    "titel": "Sportdirektor im Interview: So sieht Schmalhofers Plan für den SSV Jahn aus",
-    "quelle": "Mittelbayerische Zeitung",
-    "beschr": " Sportdirektor im Interview: So sieht Schmalhofers Plan für den SSV Jahn aus &nbsp;&nbsp; Mittelbayerische Zeitung ",
-    "zeit": "2026-12-23T18:03"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-23T20:46",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "21806bb19f",
   "schluessel": "regensburg|transfer",
   "person": "",
@@ -84,6 +26,766 @@
   "status": "n",
   "erstmals": "2026-12-24T00:55",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "655f7a02d1",
+  "schluessel": "dusseldorf|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Düsseldorf",
+  "klubs": [
+   "Düsseldorf"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "3. Liga: Bild: Fortuna Düsseldorf stellt Arabi und Fabian kalt – Duo verweigert Rücktritt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmWUxPalpIdTRkaHo4U3pHQmRJY0U4WjZ4SXVYa1ptd2JjSXhsMGdjcE5GRFZqMDh1MUVfMHR4MWNEOFdlT1l6YUZibzQ1YWZuWUhNaXVqcw?oc=5",
+    "aid": "a9ef86253d",
+    "titel": "3. Liga: Bild: Fortuna Düsseldorf stellt Arabi und Fabian kalt – Duo verweigert Rücktritt",
+    "quelle": "懂球帝",
+    "beschr": " 3. Liga: Bild: Fortuna Düsseldorf stellt Arabi und Fabian kalt – Duo verweigert Rücktritt &nbsp;&nbsp; 懂球帝 ",
+    "zeit": "2026-12-24T05:14"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "a5e34ac3e3",
+    "titel": "Fortuna Düsseldorf vor dem Derby gegen Essen unter Druck",
+    "datum": "13.12.",
+    "stufe": "sonstiges",
+    "summary": "Fortuna Düsseldorf verlor 0:1 bei Spitzenreiter Viktoria Köln und holte seit dem Trainerwechsel nur sechs Punkte aus sieben Spielen. Das Derby gegen Essen hat Endspiel-Charakter, nicht nur für Trainer Langeneke."
+   },
+   {
+    "id": "815578aef7",
+    "titel": "Düsseldorf: Streit um Trainer Langeneke droht im Aufsichtsrat",
+    "datum": "13.12.",
+    "stufe": "sonstiges",
+    "summary": "Vor dem Spiel gegen Essen treffen Fortunas Sportchefs den Sportausschuss des Aufsichtsrats zur Trainerfrage. Ausschussleiter Michael Rensing will Jens Langeneke dauerhaft behalten, ein Kompetenzstreit droht."
+   },
+   {
+    "id": "3fb2ccb162",
+    "titel": "Viktoria Köln empfängt Düsseldorf: Spitzenreiter gegen ernüchterte Fortuna",
+    "datum": "11.12.",
+    "stufe": "sonstiges",
+    "summary": "Spitzenreiter Viktoria Köln empfängt am Freitag um 19 Uhr Fortuna Düsseldorf und geht mit 50 Toren und 14 Spielen ohne Niederlage in die Partie. Düsseldorf liegt auf Rang zwölf, Trainer Jens Langeneke hat den Aufstieg abgehakt."
+   }
+  ],
   "versuche": 1
+ },
+ {
+  "id": "14c55645bd",
+  "schluessel": "havelse|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Havelse",
+  "klubs": [
+   "Havelse"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Besonderheit bei Fortuna: Mit wilden Auswirkungen – das wäre die Drittliga-Tabelle im Falle eines Havelse-Rückzugs",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQXzZQRW5mVEJrRXRQM19qOWxRaGhOWWdvWXV0YS1vdkpaUU9nWWdZMEVZaGRYUmlKNmJYUUJYNzlhT1hoV1dyNmZCQjh1XzB5eWEzaTFPVjRBUmdFWEdlN2F6VFp5Vk5DLXBnaldINXZ0S2ZFVDlMYkdjbG5ZNHFsNWM3N0NRYTdYeU9xY2UwdU9RSF80SmFRU0dvajExeWJROXBwZ28tdzFxdXFmbWxPSUhzenprcUJzMWRJcGpmSDdkVVh3RkNqTFl6V0hndw?oc=5",
+    "aid": "be9de9ac9a",
+    "titel": "Besonderheit bei Fortuna: Mit wilden Auswirkungen – das wäre die Drittliga-Tabelle im Falle eines Havelse-Rückzugs",
+    "quelle": "RP Online",
+    "beschr": " Besonderheit bei Fortuna: Mit wilden Auswirkungen – das wäre die Drittliga-Tabelle im Falle eines Havelse-Rückzugs &nbsp;&nbsp; RP Online ",
+    "zeit": "2026-12-21T09:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
+ },
+ {
+  "id": "6c0280d8ac",
+  "schluessel": "saarbrucken|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Saarbrücken",
+  "klubs": [
+   "Saarbrücken"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Spieler des Spiels 1. FC Saarbrücken | Sturm | 38. Spieltag | Regionalliga West/Südwest (1994-2000) 1995/96",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONnNSVkM2bGhQT0RBemhmeVJBelRHek5IaGQ0ZXZSb0thYWRsQXRIcXV0SmZDdXhyeEh3V29VU0dOMUV3d3BRLW1jcEY1RXAyTkFrdnlfYXljc3ZxYkpMNkFJYjV2VHdFRkQwVnVWNEZNa2pCZVUwSkhJQTZ6dnlTSEdlOHJCQlZOdG9UQlVjQ1MxVTZ5UWRDdFBndVh0czhpVWNBTjdOWGNrcmtfeC13?oc=5",
+    "aid": "0374c64899",
+    "titel": "Spieler des Spiels 1. FC Saarbrücken | Sturm | 38. Spieltag | Regionalliga West/Südwest (1994-2000) 1995/96",
+    "quelle": "kicker.ch",
+    "beschr": " Spieler des Spiels 1. FC Saarbrücken | Sturm | 38. Spieltag | Regionalliga West/Südwest (1994-2000) 1995/96 &nbsp;&nbsp; kicker.ch ",
+    "zeit": "2026-12-24T01:31"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
+ },
+ {
+  "id": "6e82bc43e1",
+  "schluessel": "ingolstadt|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Ingolstadt",
+  "klubs": [
+   "Ingolstadt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Highlights von Fischtown Pinguins - ERC Ingolstadt | Eishockey - Highlights by MagentaSport | Video",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXZKeEtQSmxrOWJfbTJVWFlreXlhQU93ZUJPOU5NZUxxU3MyWU9aUWMydjJrWlgwbFF3X1BmN1JRR3hEenlSVWRRbU52aVBCdHV4ZlR5ZWU5R3I0cGVDOWkybC1hN2VQbW9KY0tzNG9qZEYxekZJdkhmbzZBSEthcFdzc2N4eU5YZ0FwOQ?oc=5",
+    "aid": "382ed86581",
+    "titel": "Highlights von Fischtown Pinguins - ERC Ingolstadt | Eishockey - Highlights by MagentaSport | Video",
+    "quelle": "Kicker",
+    "beschr": " Highlights von Fischtown Pinguins - ERC Ingolstadt | Eishockey - Highlights by MagentaSport | Video &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-23T23:45"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
+ },
+ {
+  "id": "74f6d73c2f",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen",
+   "Düsseldorf"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Appell nach Pyro-Ärger in Düsseldorf – „mehr anfeuern, weniger abfeuern!“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYlFUUHV5Q3FVcV9ieXJ5ZWFfYW85aTNXUFRwUGdGY2JlNHRMMnQzT2JWXzdnazZYcnVlNkpxNXpQRVdnV0RKbXcxbWdpeTNIMTNIcjBRQVRfSkRLdXE0MUI1MjdTWktMd2ZJSlF6aXNLN0RuUnI5ZkpGMkt1NzN0N0NOWnh3eGE3Q1hLUGFySzFpYmdCNEJDLXNST2tFbWFTMjN3Q0d0c2lWYjlocVJGSVVLdzhnRmhGeEhhb0JZWjZjUFE4OVJSRERiYmhYeEdHTHc?oc=5",
+    "aid": "d03cffb56a",
+    "titel": "Rot-Weiss Essen: Appell nach Pyro-Ärger in Düsseldorf – „mehr anfeuern, weniger abfeuern!“",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: Appell nach Pyro-Ärger in Düsseldorf – „mehr anfeuern, weniger abfeuern!“ &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-24T15:24"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "a5e34ac3e3",
+    "titel": "Fortuna Düsseldorf vor dem Derby gegen Essen unter Druck",
+    "datum": "13.12.",
+    "stufe": "sonstiges",
+    "summary": "Fortuna Düsseldorf verlor 0:1 bei Spitzenreiter Viktoria Köln und holte seit dem Trainerwechsel nur sechs Punkte aus sieben Spielen. Das Derby gegen Essen hat Endspiel-Charakter, nicht nur für Trainer Langeneke."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "de97ebd8dc",
+  "schluessel": "rostock|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Rostock",
+  "klubs": [
+   "Rostock"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Winter-Update bei Marktwerten für Hansa Rostock: 16 Spieler erhalten eine Abwertung",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSmFMcXBxdzJka0h5eTlZaFR4cDM2RktfMWpEdmFnbWNiTmI4LXdlLVBsVklIbUJwQll3c1BOYVVZaWFNLUt2b0ZQU2dYZVVWaGx0ZTZ4ajRfelJsblJJOW9ZYjJ0NHZZdW9HUzcwLVBjaDFOQVNGaHVzcHBpUmxzRUdzYndBQXMxM3BhVll3cDh1Rm1EN2hZZHZrbnBhZDEzQ3pFUTZhd2g2VUZXU0RQUFF0M1IzS3A4bVhDaGYwUzFheXNXTngtbXFadndDWmtXY0VHTnRkNWtPN3FKcEpIUk52dGlwNVgzWGxoTzhpbGotd9IBjgJBVV95cUxOQVd4V1FTMWsyTE5mWHR5c3QtTlpySXZwWVRIQkxNSkNpNE5SREI5ZmZpTVE0TFp6d2xGM3RXd1FxaTJTX0ltSWc0cEZBdGdrVU5NMmhZdXNqSGdmdnFfYW9TRHpyWjAyZ2ZVaUR4QmpxLUxFUXl5TzVpbVZEV1E5LWNFRUtIQlZCMExiYmEtMzcwV2JGTjI2N3ZLcFN4RlgxWGdkYlF2dUY2dDFTUFJkRDJGZ3VFMHJReDBnWEJOZWVGWE9IUmx1V0xCMENxWHVqMkFTY1Z6aGI2Y2VxLXFJRzNObDJ4VmVHT2dKbXlNNElnZUpPNERaQnBucXkxVUE3eWExTGR4c28xcXJSbHc?oc=5",
+    "aid": "a488e220fd",
+    "titel": "Winter-Update bei Marktwerten für Hansa Rostock: 16 Spieler erhalten eine Abwertung",
+    "quelle": "Ostsee Zeitung",
+    "beschr": " Winter-Update bei Marktwerten für Hansa Rostock: 16 Spieler erhalten eine Abwertung &nbsp;&nbsp; Ostsee Zeitung ",
+    "zeit": "2026-12-24T14:16"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "7d108149a2",
+    "titel": "Hansa Rostock: Kapitän Pfanne spricht von Entfremdung zu den Fans",
+    "datum": "23.12.",
+    "stufe": "sonstiges",
+    "summary": "Hansa-Kapitän Franz Pfanne beklagt nach der Niederlage gegen Münster eine Entfremdung von den Fans. Ein Fan-Kommentar kritisiert Personalentscheidungen und warnt nach nur einem Punkt aus zwei Heimspielen vor dem Abstieg."
+   },
+   {
+    "id": "9d1557814e",
+    "titel": "Hansa Rostock in der Krise: Breitenreiter und Shapourzadeh in der Kritik",
+    "datum": "20.12.",
+    "stufe": "sonstiges",
+    "summary": "Hansa Rostock liegt nach der Niederlage gegen Münster 13 Punkte hinter einem direkten Aufstiegsplatz. Trainer André Breitenreiter und Sportdirektor Amir Shapourzadeh stehen in der Kritik der Fans."
+   },
+   {
+    "id": "101eafb957",
+    "titel": "Ogrinc vor Rostock gegen Münster: Wiedersehen mit alter Liebe",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Hansa-Teammanager Alexander Ogrinc, früher Torwart bei Preußen Münster, freut sich vor dem Duell am Samstag auf das Wiedersehen. Er blickt auf seine Zeit in Münster und die schwierige Hinrunde beider Teams."
+   }
+  ]
+ },
+ {
+  "id": "9c0b3869f2",
+  "schluessel": "rostock|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Rostock",
+  "klubs": [
+   "Rostock"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Baustellen in Rostock am 24.12.2026: Hier gibt es Sperrungen und Bauarbeiten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOV8tWVF6WUJpRVVlZnlXWnpLeVdtY0RWWmJkZzNDZjFWd212QVZIQnFGY2pOcHRfMzNDcUVQRGV4dUhmMVF2aEV4MUJISDVuMVZCN0xVbEVhdFpab1BDWkpCUzlMTGl5MW5faG15aTlicUNqbUNJZzBzWUVWOXd4TXlWSF8xY2FmRExRUktFMmlDVE51R0ZwMldRR3FIYVJ0djlMbzc4THdQOWY4bnc2OHZUUkxvNzBSelA3SlVIVS04dWRhMUVOa3NINFBsOVozRHdhTXM4Si1ZSnpFUlZCaXRQX0ZOM3E00gGEAkFVX3lxTE1NUFZYNVZkWElMLVhGNXdyZXVja3IxVWhXbFpMWURzeS1rMG13U01NRGExUmU0Wk1qbW1raXRHNHhXX2VWeGtTUFllNXZENUJqRVdCMmstSUEzOGtxeVVJTnZCdVJZeFdrRXVQLWNQNVhiYmsyakJ2bjJ5LW5SaU9UaXhMZDhCUlNnWUc0MjR1Q1RiSlNEbkVtWnZIQnE4bTROQ2JfdHpCUWNIRk9rSXV1bXdHZTRMZlhDLU1KYmFtMW5IWGNYWkZueHBQYk9GY3oyWGVvNEdYM0lvZmFLTUZ3eHJHem1QQ2M0ZG9OdlVpVjlhRWdLbUg5YkkyQTN4OVRSMkVz?oc=5",
+    "aid": "0f30cad529",
+    "titel": "Baustellen in Rostock am 24.12.2026: Hier gibt es Sperrungen und Bauarbeiten",
+    "quelle": "Ostsee Zeitung",
+    "beschr": " Baustellen in Rostock am 24.12.2026: Hier gibt es Sperrungen und Bauarbeiten &nbsp;&nbsp; Ostsee Zeitung ",
+    "zeit": "2026-12-24T04:02"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "9d1557814e",
+    "titel": "Hansa Rostock in der Krise: Breitenreiter und Shapourzadeh in der Kritik",
+    "datum": "20.12.",
+    "stufe": "sonstiges",
+    "summary": "Hansa Rostock liegt nach der Niederlage gegen Münster 13 Punkte hinter einem direkten Aufstiegsplatz. Trainer André Breitenreiter und Sportdirektor Amir Shapourzadeh stehen in der Kritik der Fans."
+   },
+   {
+    "id": "101eafb957",
+    "titel": "Ogrinc vor Rostock gegen Münster: Wiedersehen mit alter Liebe",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Hansa-Teammanager Alexander Ogrinc, früher Torwart bei Preußen Münster, freut sich vor dem Duell am Samstag auf das Wiedersehen. Er blickt auf seine Zeit in Münster und die schwierige Hinrunde beider Teams."
+   }
+  ]
+ },
+ {
+  "id": "a20d0290f8",
+  "schluessel": "regensburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Regensburg",
+  "klubs": [
+   "Regensburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Regensburger Brauerei Kneitinger spendet für Demenzkranke",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaTJ3d3l0T3VfLXdNbVhqTnVLT19OZWlodHhWQVJZSVV2Z2tMYmZMZzBuOXU4b2JSWEJOM3MwZl9Ba1hGYWxZc2VXajQtMmRBWFFjRFc5cHZvdHJWY1RjdHktM1BERlhFb0ZDcXRETDBOM2VOQk1nc2tfQlVlUlRSYThhVTBjZ1dmR2dQc2dtUUNRWFFfbURhQQ?oc=5",
+    "aid": "2543fb5778",
+    "titel": "Regensburger Brauerei Kneitinger spendet für Demenzkranke",
+    "quelle": "Radio Charivari",
+    "beschr": " Regensburger Brauerei Kneitinger spendet für Demenzkranke &nbsp;&nbsp; Radio Charivari ",
+    "zeit": "2026-12-24T10:49"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "5eb5fe1d8d",
+    "titel": "Fortuna Köln will bei Regensburg die Negativserie stoppen",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Fortuna Köln will bei Jahn Regensburg nach drei Niederlagen in Folge wieder punkten. Die Fortuna stellt mit 14 Toren die schwächste Offensive der 3. Liga."
+   },
+   {
+    "id": "5f15533f09",
+    "titel": "Mannheim will gegen Regensburg den Abwärtstrend stoppen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Waldhof Mannheim will gegen den SSV Jahn Regensburg nach drei Spielen ohne Sieg die Wende schaffen. Beide Teams liegen in der Tabelle nur zwei Punkte auseinander."
+   }
+  ]
+ },
+ {
+  "id": "40e223c97a",
+  "schluessel": "regensburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Regensburg",
+  "klubs": [
+   "Regensburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Regensburger Transportunternehmer für Sozialabgaben-Betrug verurteilt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJ4QWl6WW9Hem4wN29iVERkdXk4TU5OT2t0T0xCMTM2X3BYVEVWMW90cjE2VGRickFlSXExU1o2eERYZUl6Wk9yeUx5NG03cWd2SzVtX2U0LV8tN3pKOXdmNUxpZm1fZWFOYkotMV9uZHVlTTNrWXI1V2tzelA2ZGJCeVNfQ2NsZXFOSldXR1cwOURiU0V1LTBINXJTWEpjbkwwZkw4R2M?oc=5",
+    "aid": "1c41462c05",
+    "titel": "Regensburger Transportunternehmer für Sozialabgaben-Betrug verurteilt",
+    "quelle": "Radio Charivari",
+    "beschr": " Regensburger Transportunternehmer für Sozialabgaben-Betrug verurteilt &nbsp;&nbsp; Radio Charivari ",
+    "zeit": "2026-12-24T10:52"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
+ },
+ {
+  "id": "7d2067487f",
+  "schluessel": "rw essen|trainer",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "trainer_neu",
+  "klasse": "trainer",
+  "titel": "Landesliga: Neues Kapitel für Ex-RWE-Profi – Wiegel wird Trainer bei diesem Klub",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMjhab0p4WUhpWkhLTTlmSWh4ZXZDQm9mMS1lVGEtOHJNQUl1M28zRlotNjcxTi1yTFhHaXNjYkFVaHV3eWlTWWpPVjhDREFPeWRxZjZwSXpWeEs2TDBvX0lNRXgzRjloU1JWMjF6enFOdmgtdGJOSXZaXzY0ZHhKTmZZZXgwdkRiR2pheGM1ZkRBMWtYM3lfVGtRTjlyZWVKa2tqM2pFNnlmMXRHc2I3RjZHRlZFMW84Ti1hY2o3dG9CWmhXYXhrZnZDVmN6YU9ZVU1SQkhhaw?oc=5",
+    "aid": "1bafe61063",
+    "titel": "Landesliga: Neues Kapitel für Ex-RWE-Profi – Wiegel wird Trainer bei diesem Klub",
+    "quelle": "RevierSport online",
+    "beschr": " Landesliga: Neues Kapitel für Ex-RWE-Profi – Wiegel wird Trainer bei diesem Klub &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-24T14:36"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
+ },
+ {
+  "id": "45c273d56a",
+  "schluessel": "duisburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "232 Jahre alte Mühle wird verkauft: Wahrzeichen in Duisburg sucht neuen Besitzer",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBJbDh3Y1B1QlRvM3lULUlBeVNfZHRMbnBleGlrc3BmQ2JnMzRSUEE0TnY2ZUNYa1dveGJPSFI0SFdydw?oc=5",
+    "aid": "f177bbf8f9",
+    "titel": "232 Jahre alte Mühle wird verkauft: Wahrzeichen in Duisburg sucht neuen Besitzer",
+    "quelle": "WAZ",
+    "beschr": " 232 Jahre alte Mühle wird verkauft: Wahrzeichen in Duisburg sucht neuen Besitzer &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-24T09:06"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "063c203e2c",
+    "titel": "Aachen will beim MSV Duisburg den Abstand verkürzen",
+    "datum": "18.12.",
+    "stufe": "sonstiges",
+    "summary": "Alemannia Aachen gastiert am Samstag zum Jahresabschluss beim MSV Duisburg und kann mit einem Sieg den Abstand von sechs Punkten verkürzen. Das Team von Mersad Selimbegovic hat sieben der letzten acht Ligaspiele gewonnen."
+   }
+  ]
+ },
+ {
+  "id": "288e3653e8",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Hintergründe zum RWE-Untergang in Cottbus – warum Koschinat wegen Wollitz wütete",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWTdwOHJ6NDZIaERhS1JQNjVEUjQyNUVJdy1WWl82RHJTTV94UTdaaFF4RUh1NmQ1cDhRSlNRbkVCV2NXVGJRY0ppMEtmZktOQk11Tm4zOHJka1BHVUZfbklXMHNGX0VXQVBNZ1hIYlQwTTJ2bzBiNmFMWlo0OXlEZkpJM3ZuYjJuUHpuQkJHTkNJWktzWXNOeUxjQ3FwM2ZUT0JPQlMya2hUcEpaUk53RjNzQnUzNVFsNFlTb3JidENMZUhuWDVMelZqNEp6UWhSLUJleGFSeWFfVm8?oc=5",
+    "aid": "61abff953e",
+    "titel": "Rot-Weiss Essen: Hintergründe zum RWE-Untergang in Cottbus – warum Koschinat wegen Wollitz wütete",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: Hintergründe zum RWE-Untergang in Cottbus – warum Koschinat wegen Wollitz wütete &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-24T11:24"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "684ece1759",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Zwei Spieler machen große Sprünge, drei Neuzugänge verlieren deutlich an Wert",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSGdDa3JmQlM5N0dSNExsY20wQ0F2LUt1bXhXVFRsdi0ycFEyMjVGNTFHNk5UcS1MdnBIb0JNSHU1bERWd1p2MHhLMHBpY1R4OGRUWVgzT0p1TmJ4bHVhRzJDNUg5dC0tM2FqZEZrUjQzdHBWMlI0UUFFMlNaRTNaeXZQYVVMX3NleUNCdjl2UzhISWY1eGttajJXeHFBc2JTQk9hYVp1Z1hiQlNlNTNwRmNuWWt4UGxaT3k5VkhjbU5FMVN1WFRIQ1l5bkxQclFfSkJoRHRXV2VOVktvLXJB?oc=5",
+    "aid": "194be51685",
+    "titel": "Rot-Weiss Essen: Zwei Spieler machen große Sprünge, drei Neuzugänge verlieren deutlich an Wert",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: Zwei Spieler machen große Sprünge, drei Neuzugänge verlieren deutlich an Wert &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-24T14:29"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
+ },
+ {
+  "id": "6d26c15cad",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "17-Jähriger in Essen erstochen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNVU0Z0g1QjA5ZVhGY1pxaFJHNGhHUHNqaDhXMDExY3ZGQXIwSFFiekkyMnpmeFVpX0FwLWRpbkh6RlNGR0F6cTFmdlRTU1hBMzVmN0xYNU5yQndwR1FmaHhDUFQwS2FwWmJxaUxlOUcxVXRQQmhQR1J3d2o2UQ?oc=5",
+    "aid": "880e960898",
+    "titel": "17-Jähriger in Essen erstochen",
+    "quelle": "Radio Essen",
+    "beschr": " 17-Jähriger in Essen erstochen &nbsp;&nbsp; Radio Essen ",
+    "zeit": "2026-12-24T13:27"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
+ },
+ {
+  "id": "7d34e8282a",
+  "schluessel": "meppen|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Meppen",
+  "klubs": [
+   "Meppen"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "SV Meppen: Sportchef Smith über Wintertransfers, Richard Meier und Jonathan Wensing",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU3Rmc0o0Y0RKT1RIV1dJUkpCb1dRa1djREhnQmt5WWFNU3RvU2M2SHcwdEFyYlNWRmxydHBQUXcyNThqTmx5R3htdjRZeGtMdzN2Qm1xdE00MnBrWTItQklla0d0emY5WEozamw3X2haLXhTU0VZVlo3dmt5bFVrc1ZRaTJGb1B4eWg5bkpocjVCZlk5VFVxd0FqdnFPM2Vfazd3QjBITHZtMlBHUFRXbQ?oc=5",
+    "aid": "017e5d8827",
+    "titel": "SV Meppen: Sportchef Smith über Wintertransfers, Richard Meier und Jonathan Wensing",
+    "quelle": "noz.de",
+    "beschr": " SV Meppen: Sportchef Smith über Wintertransfers, Richard Meier und Jonathan Wensing &nbsp;&nbsp; noz.de ",
+    "zeit": "2026-12-24T07:00"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "94012b11d7",
+  "schluessel": "meppen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Meppen",
+  "klubs": [
+   "Meppen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "„Schmach vergessen machen“: Max Kremer möchte mit dem SV Meppen beim Budenzauber angreifen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkY1bHc2QmRxR20yc25FOWZuVHU0U1FONDhWdEZxLTdXWDg3ZXdZOUZpTk4yZ1p6Yk9wbTNPU0J3dkNmT1B0dU9MOWNGeHlfM2dqdnFsOEJQUktrU1RQTWVqWHhqZG1heUNobHNGbXc2U2hpYl9yellQcDhNRlhyT2hZUVN5M3otYXlHNjRTOEh3ekxaTmZpUnJXRjFpYl9nX21aVHFNQ2xwelBZVE00VkY0aw?oc=5",
+    "aid": "c8fa757cf0",
+    "titel": "„Schmach vergessen machen“: Max Kremer möchte mit dem SV Meppen beim Budenzauber angreifen",
+    "quelle": "noz.de",
+    "beschr": " „Schmach vergessen machen“: Max Kremer möchte mit dem SV Meppen beim Budenzauber angreifen &nbsp;&nbsp; noz.de ",
+    "zeit": "2026-12-24T12:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "8b9df83081",
+    "titel": "Meppen gastiert am Samstag bei Preußen Münster",
+    "datum": "12.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Meppen gastiert am Samstag um 16.30 Uhr beim SC Preußen Münster. Meppen ist Tabellen 13., Münster 15., und holte zuletzt aus fünf Spielen einen Sieg."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "d3a2c89165",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "SV Waldhof Mannheim: So geht Fußball unter Kai Herdling - Sport aus der Region - Nachrichten und Aktuelles",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2p0aWJZZTNrc1dsaTZxbGEyRWl0WmZNdG44MkxCVG1EWUpBdjFZSFJtWklUY1NScWU2empybGhkTWVjU1JERUljZjY1V1BKWExlLXhqZjZpNnh2RElDdzBlOEpCQnB4c2wxeTFQY3pwbVVLVUxTX2llSnN0OHg3cFlIQVVWZjV0Ui1yczV4aXRFblMtcUtJUnlYdDR5T2ozTnQ1NXBYcWRuZUwxVDBWa0JvZGs3VlpaVFFQbS1rdw?oc=5",
+    "aid": "887c1129ef",
+    "titel": "SV Waldhof Mannheim: So geht Fußball unter Kai Herdling - Sport aus der Region - Nachrichten und Aktuelles",
+    "quelle": "Rhein-Neckar-Zeitung",
+    "beschr": " SV Waldhof Mannheim: So geht Fußball unter Kai Herdling - Sport aus der Region - Nachrichten und Aktuelles &nbsp;&nbsp; Rhein-Neckar-Zeitung ",
+    "zeit": "2026-12-24T12:45"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "6143a180fa",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Graffiti an Auto in Mannheim: Polizei sucht Zeugen",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZmhwMnpadjVVM0VtRVdVWnZGdzR4X2NUVk9xTGJMTmdOcEItd3pPLVJ6OWlEZkVIV3RralpXWmM4QnNzd09kVXBjcGlxcDBsTzVRbGNyVlVfMVYyZVFBOGlqSXBNQUt6OUo5d25FdzBDTzROR2hCS3lobi0tS3VILU1jY2xjeVR1dWxGeWY2OGxaN2hvWkJjelRoZUxRVVU0RjNmM2Q0ei0ydldZV1dOZlEtQmQ?oc=5",
+    "aid": "7c4d550e06",
+    "titel": "Graffiti an Auto in Mannheim: Polizei sucht Zeugen",
+    "quelle": "Wochenblatt Reporter",
+    "beschr": " Graffiti an Auto in Mannheim: Polizei sucht Zeugen &nbsp;&nbsp; Wochenblatt Reporter ",
+    "zeit": "2026-12-24T08:07"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "7c4b19feff",
+    "titel": "Viktoria Köln empfängt Mannheim: Spitzenreiter mit Rückenwind",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Tabellenführer Viktoria Köln empfängt am Freitag den SV Waldhof Mannheim und geht mit sieben Siegen in Serie ins Spiel. Mannheim steht mit 23 Punkten im Mittelfeld und hat auswärts erst sieben Zähler geholt."
+   }
+  ]
+ },
+ {
+  "id": "34f5243939",
+  "schluessel": "mannheim|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Adler Mannheim verabschieden sich mit emotionalem Sieg nach Davos",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZFZWTzJpUkVscXgzLS1FTE9TbU9MUkhJdzdkLTRlZVFoX3Z3UWM3N20tbGdVODVaRzVrLXR0bGZtZnQwa2ZjMWUtbWRXLWdDa1k1ei1MMWZyMlVsMTI3VjY3U0E0b1pwcEIzOVJnbXpFY18ydHRydUFZbmt5VHZZc3ZQNktWUHBvSmtaWnc4RXhYZFpYc0V4ZldNUjlQaGR4TlNxZjRmdjFTWkRFRzNGRUhFOUVzSF9jZkd4LWV3ZXFPTHpVS3gtcmpncVZzMnlqcHJmV1EwUlkxZzQzRWQyQ1R5UzNBLXZUX0NGN2pzWWpMVWs?oc=5",
+    "aid": "72423b6f7d",
+    "titel": "Adler Mannheim verabschieden sich mit emotionalem Sieg nach Davos",
+    "quelle": "Mannheimer Morgen",
+    "beschr": " Adler Mannheim verabschieden sich mit emotionalem Sieg nach Davos &nbsp;&nbsp; Mannheimer Morgen ",
+    "zeit": "2026-12-24T09:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "d474224165",
+    "titel": "Mannheim verliert zum Jahresabschluss 0:1 bei Spitzenreiter Viktoria Köln",
+    "datum": "19.12.",
+    "stufe": "spielbericht",
+    "summary": "Waldhof Mannheim verliert unter Interimstrainer Arif Saric 0:1 bei Tabellenführer Viktoria Köln, ein Elfmeter von David Otto entscheidet. Nach Medienberichten soll Tolgay Arslan neuer Geschäftsführer Sport werden."
+   },
+   {
+    "id": "4b460f22b7",
+    "titel": "Boyd erlöst Waldhof: 1:0 gegen Regensburg nach Mota-Aus",
+    "datum": "13.12.",
+    "stufe": "spielbericht",
+    "summary": "Waldhof Mannheim gewinnt fünf Tage nach der Trennung von Trainer Rui Mota mit 1:0 gegen Regensburg. Terrence Boyd erzielt in der 70. Minute das Siegtor unter Interimstrainer Asif Saric."
+   }
+  ]
+ },
+ {
+  "id": "052db27cdf",
+  "schluessel": "mannheim|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Mannheim",
+  "klubs": [
+   "Mannheim"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Adler Mannheim gewinnen „Spiel der leuchtenden Herzen“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOME1IZnNUTm1lZXBaREJzRE4yWVB1UW0ydndCSHNZZDFxSHVPbDBIZTUyM3J0VDZteTNNNDVLRWpRU3kxS2ZOYzVXZTFXbF9qeE5zX1N0NlNHa2ZtdEF0ekZFSW5oWjVzZUIyRGRfMmhFNl93eFNOOTdxMmVYYm1rN0pucmFvMmE0MjFfWm5FckFkWmFGTjVZYUp6UlJVTHJMWFl1QUQ4aGxnbl8wN2lLeUQxcTFHakVQVHMzNU5vRE53YjNUdFJXU0Q1dUdlTzZxTUMzT3BKQUk0b04yeGxBVA?oc=5",
+    "aid": "e4cec27620",
+    "titel": "Adler Mannheim gewinnen „Spiel der leuchtenden Herzen“",
+    "quelle": "Mannheimer Morgen",
+    "beschr": " Adler Mannheim gewinnen „Spiel der leuchtenden Herzen“ &nbsp;&nbsp; Mannheimer Morgen ",
+    "zeit": "2026-12-23T22:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "5f15533f09",
+    "titel": "Mannheim will gegen Regensburg den Abwärtstrend stoppen",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Der SV Waldhof Mannheim will gegen den SSV Jahn Regensburg nach drei Spielen ohne Sieg die Wende schaffen. Beide Teams liegen in der Tabelle nur zwei Punkte auseinander."
+   }
+  ]
+ },
+ {
+  "id": "c4f0e436bd",
+  "schluessel": "wiesbaden|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wiesbaden",
+  "klubs": [
+   "Wiesbaden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Torhüter SV Wehen Wiesbaden II | 24. Spieltag | Regionalliga Süd (2008-2012) 2009/10",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3hBa0tDcVprd3NxQ0t1RjVCbThHcVNzZVBpOTVMYkdhZmlIaTk4MXFTMFhWREFnSjdSSWlFd1VkdEtUX0ZrVTNwQnBMaG1WSVYtT3lIbTQ5VGYxenhPOTBya3UzcWd0QzZLQ3hOel9DWDdicVhKWFdDMU96Qm1LVnNTQzNtejFwNzRONENVTTk1MnotZ3VGRmpnNjZvU1AtYjA4?oc=5",
+    "aid": "f9543c3164",
+    "titel": "Torhüter SV Wehen Wiesbaden II | 24. Spieltag | Regionalliga Süd (2008-2012) 2009/10",
+    "quelle": "kicker.ch",
+    "beschr": " Torhüter SV Wehen Wiesbaden II | 24. Spieltag | Regionalliga Süd (2008-2012) 2009/10 &nbsp;&nbsp; kicker.ch ",
+    "zeit": "2026-12-24T07:43"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": [
+   {
+    "id": "d525c7e76a",
+    "titel": "Wehen Wiesbaden verzichtet auf Trainingslager und bleibt auf dem Halberg",
+    "datum": "22.12.",
+    "stufe": "sonstiges",
+    "summary": "Wehen Wiesbaden verzichtet in der Winterpause auf ein Trainingslager und trainiert auf dem Halberg. Der Trainingsauftakt ist am 4. Januar, am 17. Januar kommt Tabellenführer Viktoria Köln."
+   }
+  ]
+ },
+ {
+  "id": "15f091d3b5",
+  "schluessel": "aachen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Aachen",
+  "klubs": [
+   "Aachen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Warum Juli ihr Leben jeden Tag ein bisschen feiert",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGtOY1FHWG9vYTdoVlAtUkVKQVc3LUkxWU5vM1czelBXOTRlWGNHZksyU1ZEdFRJWUVLUXMyMUw5Q3ZqbHBrMXBDY2pocHNWTGhNUDhqdUFPY0NKNjFvY0JUaXdldHBEZWtkV0kwNmdqTWtNZFRSa1BmeTZuSHNOQ1VXWS0yNElzQ2cwazl6LVhNN1dtVUxQYmNwbzJKbmNLMHFjOUJ5MHBhYlhVeDZ3TUFvTE9RdUNwYzNnbWp2LU56bXhw?oc=5",
+    "aid": "1fb06b8d89",
+    "titel": "Warum Juli ihr Leben jeden Tag ein bisschen feiert",
+    "quelle": "Aachener Zeitung",
+    "beschr": " Warum Juli ihr Leben jeden Tag ein bisschen feiert &nbsp;&nbsp; Aachener Zeitung ",
+    "zeit": "2026-12-24T12:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2026-12-24T16:19",
+  "archiv": []
  }
 ]
