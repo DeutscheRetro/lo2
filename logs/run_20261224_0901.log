@@ -1,0 +1,159 @@
+2026-12-24 09:01:38,088 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-24 09:01:38,088 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-24 09:01:38,088 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-24 09:01:38,088 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-24 09:01:38,088 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-24 09:01:44,861 INFO 💶 Budget: dieser Lauf 0.143 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-24 09:01:44,882 INFO URL-Cache geladen: 21696 bekannte URLs (letzte 30 Tage)
+2026-12-24 09:01:44,882 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-24 09:01:44,882 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-24 09:01:45,128 INFO Feed: https://www.sport.de/rss/news/
+2026-12-24 09:01:45,490 INFO Feed: https://www.11freunde.de/feed
+2026-12-24 09:01:46,504 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:47,228 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-24 09:01:47,228 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-24 09:01:47,228 INFO S3 keyword miss: Zweitliga-Talent zuletzt Thema in Düsseldorf – alle Fortuna-
+2026-12-24 09:01:47,232 INFO S2 kein BL-Klub im Titel: FC Schalke 04: Finn Porath wechselt in die 2. Liga
+2026-12-24 09:01:47,233 INFO S3 keyword miss: Vorschau 2. Bundesliga: Die Südwest-Klubs am 16. Spieltag
+2026-12-24 09:01:47,233 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:47,622 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:48,021 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:48,362 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:48,703 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:48,954 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:49,198 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:49,487 INFO S3 keyword miss: Daniel Wilde
+2026-12-24 09:01:49,487 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:49,798 INFO S3 keyword miss: Sander, Aufstieg, Fanprojekt: Was der FCM auf dem Wunschzett
+2026-12-24 09:01:49,799 INFO S2 kein BL-Klub im Titel: FC Bayern: 3 Spieler stehen jetzt vor Winter-Transfer
+2026-12-24 09:01:49,799 INFO S2 kein BL-Klub im Titel: Klinsmann empfahl ihn als Kane-Ersatz: So plant der FC Bayer
+2026-12-24 09:01:49,800 INFO S3 keyword miss: Joakim Mæhle: Alter, Größe, Statistik & Profil
+2026-12-24 09:01:49,802 INFO S3 keyword miss: Lee Ho-Jae: Alter, Größe, Statistik & Profil
+2026-12-24 09:01:49,803 INFO S3 keyword miss: William Mikelbrencis: Alter, Größe, Statistik & Profil
+2026-12-24 09:01:49,803 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:50,084 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:50,392 INFO S2 kein BL-Klub im Titel: Weihnachtssingen im Stadion: Wie Union Berlin die Tradition 
+2026-12-24 09:01:50,394 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:50,693 INFO S3 keyword miss: Dresdner Eislöwen siegen dramatisch im Penaltykrimi gegen Ra
+2026-12-24 09:01:50,695 INFO S2 kein BL-Klub im Titel: Einst gewann er mit dem FC Bayern die Champions League – jet
+2026-12-24 09:01:50,696 INFO S3 keyword miss: Kurz vor Weihnachten: Zweitligist wirft Trainer raus – Ex-Bu
+2026-12-24 09:01:50,697 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:50,958 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:51,290 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:51,612 INFO S3 keyword miss: Boxing Day: Hürzelers neue Liebe zum Dezember
+2026-12-24 09:01:51,614 INFO S3 keyword miss: Transferfenster Winter 2027 öffnet am 1. Januar, Schluss ist
+2026-12-24 09:01:51,615 INFO S3 keyword miss: Kento Shiogai: Alter, Größe, Statistik & Profil
+2026-12-24 09:01:51,615 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:51,929 INFO S2 kein BL-Klub im Titel: Rot-Weiss Essen: Irre Wende – Promi-Unternehmer Maschmeyer s
+2026-12-24 09:01:51,931 INFO S3 keyword miss: „Kann nicht tatenlos zusehen“: Carsten Maschmeyer gibt deuts
+2026-12-24 09:01:51,931 INFO S2 blacklist: U19 Gruppe Bamberg/Bayreuth 1 2023 - Tabelle
+2026-12-24 09:01:51,932 INFO S3 keyword miss: SuperLiga - Meisterrunde (Rumänien) heute | Spielplan & Erge
+2026-12-24 09:01:51,933 INFO S2 blacklist: Drittligist kämpft ums Überleben: "Höhle der Löwen"-Star hil
+2026-12-24 09:01:51,933 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:52,342 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:52,658 INFO S2 Liveticker übersprungen: Aktuelle Polizeimeldungen Kiel: Verbrechen, Vermisste, Einsä
+2026-12-24 09:01:52,660 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:53,086 INFO S2 blacklist: Torhüter Karlsruher SC | Regionalliga Süd (2000-2008) 2000/0
+2026-12-24 09:01:53,086 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:53,373 INFO S3 keyword miss: Zirndorfer Brücke vor dem Abriss: Jung und Obst verhandeln ü
+2026-12-24 09:01:53,375 INFO S3 keyword miss: Kurz vor dem Aus: Tierheim Roth in der Finanzkrise
+2026-12-24 09:01:53,377 INFO S3 keyword miss: Uniklinikum Erlangen dankt Mitarbeitenden für ihren Einsatz 
+2026-12-24 09:01:53,379 INFO S3 keyword miss: Schalke-Leihgabe schlägt voll ein: S04 reibt sich die Hände
+2026-12-24 09:01:53,380 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:53,701 INFO S2 blacklist: Khaly | Casa Pia AC | UEFA Nations League | 2024/25 | Spiele
+2026-12-24 09:01:53,703 INFO S3 keyword miss: Erste von drei Waffenruhen im Ukraine-Krieg beginnt
+2026-12-24 09:01:53,703 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:54,019 INFO S2 kein BL-Klub im Titel: Sportfreunde Siegen: RWO und BVB II im Visier - "Wir haben u
+2026-12-24 09:01:54,019 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:54,292 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-24 09:01:54,604 INFO S3 keyword miss: Die „Soccertalents“ des SSV Kästorf/Warmenau bringen krebskr
+2026-12-24 09:01:54,605 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-24 09:01:54,649 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-24 09:01:54,695 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-24 09:01:54,837 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-24 09:01:55,143 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-24 09:01:55,281 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-24 09:01:55,580 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-24 09:01:55,717 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-24 09:01:55,758 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-24 09:01:55,802 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-24 09:01:56,084 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-24 09:01:56,225 INFO Eingelesen: 24 Schlagzeilen nach den Gratis-Filtern
+2026-12-24 09:01:56,253 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Frühe Doppelpacks ebnen den Dynamo-Weg: Eine neue Qualität vor dem Tor
+2026-12-24 09:01:56,253 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Dynamo-Boss Gonther shoppt auf letzten Drücker: "Mir kommen die kreati
+2026-12-24 09:01:56,254 INFO S5 schon berichtet (KSC trennt sich von Senft und präsentiert Tho): KSC mit massiven Problemen: Neuer Trainer Fink muss Defensiv
+2026-12-24 09:01:56,254 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Kriegswinter in Kiel: Wie ein Vater seinen Kindern im Luftschutzkeller
+2026-12-24 09:01:56,254 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Baustellen heute in Kiel: Wo aktuell Verkehrsbehinderungen sind
+2026-12-24 09:01:56,255 INFO S5: 17 neue Geschichten, 1 schon berichtet, 0 zu wartenden Geschichten ergänzt, 9 warten
+2026-12-24 09:02:43,467 INFO S6 aussortiert (doppelt): (k+) Heidenheims Transferpläne: Hilfe, die Defensivzentrale ist nicht 
+2026-12-24 09:02:43,467 INFO S6 aussortiert (prio_1): Zwei Volltreffer beim 1. FC Heidenheim / Der 1. FC Heidenheim freut si
+2026-12-24 09:02:43,467 INFO S6 aussortiert (prio_0): 1. FC Kaiserslautern gegen FC Metz im Datenvergleich | KW01 | Fußball-
+2026-12-24 09:02:43,467 INFO S6 aussortiert (prio_0): KSC-Fans können planen: Das sind die nächsten Spieltage bis Februar 20
+2026-12-24 09:02:43,467 INFO S6 aussortiert (prio_0): PENNY DEL: München stellt Heimrekord ein, Berlin siegt in Iserlohn
+2026-12-24 09:02:43,468 INFO S6 aussortiert (prio_0): Dynamo Dresden: Robert Wagner führt DNN-Rangliste zur Winterpause an
+2026-12-24 09:02:43,468 INFO S6 aussortiert (prio_1): (+) Vor St. Pauli-Spielen setzt Rapp auf ein ungewöhnliches Ritual
+2026-12-24 09:02:43,468 INFO S6 aussortiert (prio_0): Aktuelle Verkehrslage in Hannover: Stau-Warnungen A2, A7, B3, B6 und m
+2026-12-24 09:02:43,468 INFO S6 aussortiert (prio_0): Spitznamen des Karlsruher SC – und wo sie herkommen: Ein Beiname geht 
+2026-12-24 09:02:43,468 INFO S6 aussortiert (doppelt): KSC stellt Cheftrainer Maximilian Senft frei
+2026-12-24 09:02:43,468 INFO S6 aussortiert (doppelt): Rettet Thorsten Fink den Karlsruher SC vor dem Abstieg?
+2026-12-24 09:02:43,468 INFO S6 aussortiert (prio_0): Elfmeterstatistik Spieler SpVgg Greuther Fürth | U-19-BL Süd/Südwest 2
+2026-12-24 09:02:43,468 INFO S6 aussortiert (prio_0): Herrliche Fotos, feine Anekdoten: Funny Heinemann blickt zurück auf 50
+2026-12-24 09:02:43,469 INFO S6 aussortiert (prio_0): Peter (65) aus Bochum wartet auf eine Spenderniere: „Gebe die Hoffnung
+2026-12-24 09:02:43,904 INFO S7 Ersatzquellen für "Vereinsloser Wenig kehrt nach Nürnberg zurück": 0 passende Treffer
+2026-12-24 09:02:43,904 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Vereinsloser Wenig kehrt nach Nürnberg zurück
+2026-12-24 09:02:45,795 INFO S7 kein Volltext (seite_zu_alt): Erste Pleite für Lautern: Magdeburg springt auf Platz drei
+2026-12-24 09:02:46,002 INFO S7 Ersatzquellen für "Erste Pleite für Lautern: Magdeburg springt auf Pl": 0 passende Treffer
+2026-12-24 09:02:46,002 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Erste Pleite für Lautern: Magdeburg springt auf Platz drei
+2026-12-24 09:02:48,000 INFO S7 schreiben (Prio 2, 1 Quellen): Hannover 96 verkündet Selke-Entscheidung
+2026-12-24 09:02:56,141 INFO   Kandidat: Hannover 96 winkt bei Davie Selke ab
+2026-12-24 09:02:56,818 INFO S7 kein Volltext (too_short_44_words): Bochum hat plötzlich den Ruf, besonders dynamisch zu sein – 
+2026-12-24 09:02:57,015 INFO S7 Ersatzquellen für "Bochum hat plötzlich den Ruf, besonders dynamisch ": 0 passende Treffer
+2026-12-24 09:02:57,015 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Bochum hat plötzlich den Ruf, besonders dynamisch zu sein – 
+2026-12-24 09:02:57,699 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-24 09:02:57,699 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-24 09:02:57,699 ERROR empty HTML tree: None
+2026-12-24 09:02:57,699 WARNING discarding data: None
+2026-12-24 09:02:57,700 INFO S7 kein Volltext (trafilatura_returned_empty): Viele neue Gesichter, wenig Wirkung: Warum die Neuzugänge de
+2026-12-24 09:02:57,902 INFO S7 Ersatzquellen für "Viele neue Gesichter, wenig Wirkung: Warum die Neu": 0 passende Treffer
+2026-12-24 09:02:57,902 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Viele neue Gesichter, wenig Wirkung: Warum die Neuzugänge de
+2026-12-24 09:02:58,264 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-24 09:02:58,264 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-24 09:02:58,264 ERROR empty HTML tree: None
+2026-12-24 09:02:58,264 WARNING discarding data: None
+2026-12-24 09:02:58,265 INFO S7 kein Volltext (trafilatura_returned_empty): „Unmöglich und unterirdisch!“ Wie KSC-Legende Schäfer die Kl
+2026-12-24 09:02:58,478 INFO S7 Ersatzquellen für "„Unmöglich und unterirdisch!“ Wie KSC-Legende Schä": 0 passende Treffer
+2026-12-24 09:02:58,478 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Unmöglich und unterirdisch!“ Wie KSC-Legende Schäfer die Kl
+2026-12-24 09:02:58,981 INFO S7 schreiben (Prio 2, 1 Quellen): Transfergerücht: Panagiotis Andreou zum 1. FC Kaiserslautern
+2026-12-24 09:03:05,612 INFO   Kandidat: Kaiserslautern beobachtet zyprischen Mittelfeldmann Panagiot
+2026-12-24 09:03:07,540 INFO S7 schreiben (Prio 2, 1 Quellen): Exklusiv: Wettbieten um Kölner Torwart eröffnet – Rapid, Nür
+2026-12-24 09:03:17,021 INFO   Kandidat: Wettbieten um Arne Schulz: Nürnberg und Dresden mischen mit
+2026-12-24 09:03:17,458 INFO S7 Ersatzquellen für "(k+) Magdeburgs Transferpläne: Wo es Bedarf gibt -": 1 passende Treffer
+2026-12-24 09:03:17,897 ERROR lxml parsing failed: Document is empty
+2026-12-24 09:03:17,898 ERROR lxml parser bytestring Document is empty
+2026-12-24 09:03:17,898 ERROR lxml parsing failed: Document is empty
+2026-12-24 09:03:17,898 ERROR lxml parser bytestring Document is empty
+2026-12-24 09:03:17,898 ERROR empty HTML tree: None
+2026-12-24 09:03:17,898 WARNING discarding data: None
+2026-12-24 09:03:17,899 INFO S7 kein Volltext (trafilatura_returned_empty): (k+) Magdeburgs Transferpläne: Wo es Bedarf gibt - und warum
+2026-12-24 09:03:17,899 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): (k+) Magdeburgs Transferpläne: Wo es Bedarf gibt - und warum
+2026-12-24 09:03:19,103 INFO S7 kein Volltext (too_short_52_words): Energie Cottbus: Drei Optionen - so geht es mit Tolcay Ciger
+2026-12-24 09:03:19,300 INFO S7 Ersatzquellen für "Energie Cottbus: Drei Optionen - so geht es mit To": 0 passende Treffer
+2026-12-24 09:03:19,300 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Energie Cottbus: Drei Optionen - so geht es mit Tolcay Ciger
+2026-12-24 09:03:19,707 INFO S7 kein Volltext (too_short_37_words): VfL Bochum: Kaenzig über Meyer, Transfers und die Ankündigun
+2026-12-24 09:03:19,923 INFO S7 Ersatzquellen für "VfL Bochum: Kaenzig über Meyer, Transfers und die ": 0 passende Treffer
+2026-12-24 09:03:19,923 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Bochum: Kaenzig über Meyer, Transfers und die Ankündigun
+2026-12-24 09:03:20,205 WARNING discarding data: None
+2026-12-24 09:03:20,206 INFO S7 kein Volltext (trafilatura_returned_empty): Gabor Kiraly über Herthas Dominanz: "Diese Erfolgsserie mach
+2026-12-24 09:03:20,412 INFO S7 Ersatzquellen für "Gabor Kiraly über Herthas Dominanz: "Diese Erfolgs": 0 passende Treffer
+2026-12-24 09:03:20,412 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Gabor Kiraly über Herthas Dominanz: "Diese Erfolgsserie mach
+2026-12-24 09:03:20,416 INFO S9.5 FinalCheck: 3/3 durch
+2026-12-24 09:03:21,257 INFO Veröffentlicht: Hannover 96 winkt bei Davie Selke ab
+2026-12-24 09:03:21,327 INFO Veröffentlicht: Kaiserslautern beobachtet zyprischen Mittelfeldmann Panagiot
+2026-12-24 09:03:21,396 INFO Veröffentlicht: Wettbieten um Arne Schulz: Nürnberg und Dresden mischen mit
+2026-12-24 09:03:21,407 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-24 09:03:21,411 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.143 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 2× 0.000 $, schreiben (abo) 3× 0.000 $
+2026-12-24 09:03:21,411 INFO 🎫 Abo-Verbrauch: 23,988 Tokens rein (davon Cache gelesen 2,788), 10,744 raus, API-Gegenwert 0.15 $ | konferenz 1×: 2,409/6,877, dublette 2×: 2,295/6, schreiben 3×: 19,284/3,861
+2026-12-24 09:03:21,427 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-24 09:03:21,427 INFO URL-Cache gespeichert: 21686 URLs
+2026-12-24 09:03:21,427 INFO === Fertig. 3 neue Artikel. feed.json: 508 ===
+2026-12-24 09:03:21,427 INFO Stats: {"ts": "20261224_0901", "ingested": 57, "s2_pre_filter": 12, "s3_relevance": 20, "s4_dedup_early": 0, "gesammelt": 24, "geschichten_neu": 17, "s5_archiv_doppelt": 1, "s5_zusammengefuehrt": 0, "s6_aussortiert": 14, "s7_geschrieben": 3, "s7_verworfen": 0, "s5_fulltext_fail": 9, "s8_qa_rejected": 0, "published": 3, "s5_ohne_bezug": 4, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.1429, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 2, "usd": 0.0}, "schreiben (abo)": {"anzahl": 3, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 2409, "cache_schreiben": 0, "cache_lesen": 0, "aus": 6877, "api_wert_usd": 0.0368}, "dublette": {"aufrufe": 2, "ein": 4, "cache_schreiben": 2291, "cache_lesen": 0, "aus": 6, "api_wert_usd": 0.0092}, "schreiben": {"aufrufe": 3, "ein": 6, "cache_schreiben": 16490, "cache_lesen": 2788, "aus": 3861, "api_wert_usd": 0.1048}}}}
