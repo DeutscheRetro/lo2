@@ -1,0 +1,95 @@
+2026-12-25 00:53:01,635 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-25 00:53:01,645 INFO URL-Cache geladen: 10331 bekannte URLs (letzte 30 Tage)
+2026-12-25 00:53:01,645 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-25 00:53:01,645 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-25 00:53:01,882 INFO Feed: https://www.sport.de/rss/news/
+2026-12-25 00:53:02,078 INFO Feed: https://www.11freunde.de/feed
+2026-12-25 00:53:03,314 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:03,774 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-25 00:53:03,774 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-25 00:53:03,774 INFO S3 keyword miss: 3. Fußball-Liga: Fortuna verlängert mit Trainer Langeneke bi
+2026-12-25 00:53:03,776 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:04,083 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:04,413 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:04,732 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:05,006 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:05,489 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:05,759 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:05,962 INFO S3 keyword miss: Klaus Gjasula: Alter, Größe, Statistik & Profil
+2026-12-25 00:53:05,963 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:06,190 INFO S3 keyword miss: Y. Michaelis: Statistik & Kader
+2026-12-25 00:53:06,191 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:06,458 INFO S3 keyword miss: News Update: Aktuelle Sport News im Ticker
+2026-12-25 00:53:06,459 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:06,688 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:06,918 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:07,175 INFO S2 kein BL-Klub im Titel: Transfer-Coup aus Zypern? Kaiserslautern jagt Nationalspiele
+2026-12-25 00:53:07,175 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:07,427 INFO S3 keyword miss: Sara Wendhack
+2026-12-25 00:53:07,429 INFO S3 keyword miss: Skandalöse Weihnachtsfeiern der Fußball-Profis: Kuriose Affä
+2026-12-25 00:53:07,429 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:07,646 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:07,899 INFO S2 blacklist: FC Kray: Sportchef spricht Klartext und setzt auf den Said-E
+2026-12-25 00:53:07,899 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:08,096 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:08,316 INFO S3 keyword miss: Arbnor Nuraj: Alter, Größe, Statistik & Profil
+2026-12-25 00:53:08,317 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:08,562 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:08,782 INFO S3 keyword miss: Innenminister nach Derby-Krawallen: Gespräche mit FCK
+2026-12-25 00:53:08,784 INFO S3 keyword miss: 1. Kreisklasse Westthüringen 4 2024/25 - Tabelle
+2026-12-25 00:53:08,784 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:08,988 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:09,258 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:09,490 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:09,702 INFO S2 blacklist: Wie grün sind deine Treffer: Die Tannenbaum-Formation in FC 
+2026-12-25 00:53:09,702 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:09,949 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-25 00:53:10,212 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-25 00:53:10,406 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-25 00:53:10,600 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-25 00:53:10,791 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-25 00:53:10,978 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-25 00:53:11,170 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-25 00:53:11,490 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-25 00:53:11,799 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-25 00:53:11,991 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-25 00:53:12,178 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-25 00:53:12,390 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-25 00:53:12,578 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-25 00:53:12,767 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-25 00:53:13,180 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-25 00:53:13,369 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-25 00:53:13,715 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-25 00:53:13,906 INFO Eingelesen: 6 Schlagzeilen nach den Gratis-Filtern
+2026-12-25 00:53:13,916 INFO S5: 6 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 5 warten
+2026-12-25 00:54:08,943 INFO S6 aussortiert (prio_0): Alemannia Aachen steigt in die 2. Bundesliga auf
+2026-12-25 00:54:08,943 INFO S6 aussortiert (prio_0): Spieler des Spiels Alemannia Aachen | Tor | Regionalliga West/Südwest 
+2026-12-25 00:54:08,943 INFO S6 aussortiert (prio_0): Nils Schmadtke | FC Ingolstadt 04 | 2. Bundesliga | 2008/09 | Spielerp
+2026-12-25 00:54:08,943 INFO S6 aussortiert (doppelt): Düsseldorf setzt weiter auf Langeneke
+2026-12-25 00:54:08,943 INFO S6 aussortiert (prio_0): Zuschauer SV Wehen | Regionalliga Süd (1994-2000) 1998/99
+2026-12-25 00:54:09,478 INFO S7 kein Volltext (too_short_72_words): Die Zebras im Liveblog: Nächster MSV-Gegner benennt neuen Ch
+2026-12-25 00:54:09,675 INFO S7 Ersatzquellen für "Die Zebras im Liveblog: Nächster MSV-Gegner benenn": 0 passende Treffer
+2026-12-25 00:54:09,675 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Die Zebras im Liveblog: Nächster MSV-Gegner benennt neuen Ch
+2026-12-25 00:54:10,196 INFO S7 kein Volltext (too_short_37_words): Rot-Weiss Essen: Appell nach Pyro-Ärger in Düsseldorf – „meh
+2026-12-25 00:54:10,400 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Appell nach Pyro-Ärger in Düsseld": 0 passende Treffer
+2026-12-25 00:54:10,400 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Appell nach Pyro-Ärger in Düsseldorf – „meh
+2026-12-25 00:54:11,941 INFO S7 kein Volltext (too_short_62_words): SV Waldhof Mannheim: So geht Fußball unter Kai Herdling - Sp
+2026-12-25 00:54:12,188 INFO S7 Ersatzquellen für "SV Waldhof Mannheim: So geht Fußball unter Kai Her": 0 passende Treffer
+2026-12-25 00:54:12,188 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Waldhof Mannheim: So geht Fußball unter Kai Herdling - Sp
+2026-12-25 00:54:12,870 INFO S7 kein Volltext (too_short_39_words): „Schmach vergessen machen“: Max Kremer möchte mit dem SV Mep
+2026-12-25 00:54:13,072 INFO S7 Ersatzquellen für "„Schmach vergessen machen“: Max Kremer möchte mit ": 0 passende Treffer
+2026-12-25 00:54:13,072 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): „Schmach vergessen machen“: Max Kremer möchte mit dem SV Mep
+2026-12-25 00:54:13,495 INFO S7 kein Volltext (too_short_39_words): Rot-Weiss Essen: Hintergründe zum RWE-Untergang in Cottbus –
+2026-12-25 00:54:13,713 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Hintergründe zum RWE-Untergang in": 0 passende Treffer
+2026-12-25 00:54:13,713 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Hintergründe zum RWE-Untergang in Cottbus –
+2026-12-25 00:54:14,370 INFO S7 kein Volltext (too_short_37_words): SV Meppen: Sportchef Smith über Wintertransfers, Richard Mei
+2026-12-25 00:54:14,580 INFO S7 Ersatzquellen für "SV Meppen: Sportchef Smith über Wintertransfers, R": 0 passende Treffer
+2026-12-25 00:54:14,580 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): SV Meppen: Sportchef Smith über Wintertransfers, Richard Mei
+2026-12-25 00:54:14,581 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-25 00:54:14,586 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-25 00:54:14,588 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $
+2026-12-25 00:54:14,588 INFO 🎫 Abo-Verbrauch: 1,844 Tokens rein (davon Cache gelesen 0), 7,616 raus, API-Gegenwert 0.04 $ | konferenz 1×: 1,844/7,616
+2026-12-25 00:54:14,594 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-25 00:54:14,595 INFO URL-Cache gespeichert: 10350 URLs
+2026-12-25 00:54:14,595 INFO === Fertig. 0 neue Artikel. feed.json: 249 ===
+2026-12-25 00:54:14,595 INFO Stats: {"ts": "20261225_0053", "ingested": 19, "s2_pre_filter": 3, "s3_relevance": 9, "s4_dedup_early": 0, "gesammelt": 6, "geschichten_neu": 6, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 5, "s7_geschrieben": 0, "s7_verworfen": 0, "s5_fulltext_fail": 6, "s8_qa_rejected": 0, "published": 0, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 1844, "cache_schreiben": 0, "cache_lesen": 0, "aus": 7616, "api_wert_usd": 0.0399}}}}
