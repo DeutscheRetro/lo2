@@ -1,85 +1,5 @@
 [
  {
-  "id": "be97293a62",
-  "schluessel": "nurnberg|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Nürnberg",
-  "klubs": [
-   "Nürnberg"
-  ],
-  "stufe": "geruecht",
-  "klasse": "transfer",
-  "titel": "(k+) Nürnbergs Transferpläne: Ein 20-Millionen-Euro-Mann - und Pinolas heißer Tipp",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHN3NnA0cDZ4ejhIcXU1U2hRcVNoVWNPR0Z1TXhoRHlrd0xEMzNPSEFtWldIVFFEVFNDRndYM1RXSEJQQUJvN3VIMnoxMzdCdFpyMlAxZnNaRWFpdkhVWDNybngzOFFrU1M4WGhEYkx3ZzZCR0VsU3B1cGlKX0l6V1F0QlVHVS1zaF9tUmppNm0wWUdFRTQtWVMzOFFnMVlhbHN4VC1rckJ0S281aHRLdnhCeFB6dw?oc=5",
-    "aid": "b50edb99c2",
-    "titel": "(k+) Nürnbergs Transferpläne: Ein 20-Millionen-Euro-Mann - und Pinolas heißer Tipp",
-    "quelle": "Kicker",
-    "beschr": " (k+) Nürnbergs Transferpläne: Ein 20-Millionen-Euro-Mann - und Pinolas heißer Tipp &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-23T17:58"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-23T18:02",
-  "archiv": [
-   {
-    "id": "31c2782cff",
-    "titel": "Nürnberg will Duisburgs Jan-Simon Symalla ablösefrei verpflichten",
-    "datum": "18.12.",
-    "stufe": "geruecht",
-    "summary": "Der 1. FC Nürnberg arbeitet laut Bild an der ablösefreien Verpflichtung von Duisburgs Jan-Simon Symalla. Die Gespräche mit der Spielerseite sollen weit fortgeschritten sein, Sportvorstand Dieter Frey äußerte sich nicht."
-   },
-   {
-    "id": "dbeea2bcc4",
-    "titel": "Nürnberg verliert Eigengewächs Heß: Abschied spätestens im Sommer",
-    "datum": "15.12.",
-    "stufe": "geruecht",
-    "summary": "Nürnbergs Eigengewächs Tobias Heß verlässt den Club spätestens im Sommer, eine Verlängerung kam nicht zustande. Laut Bild steht der 20-Jährige kurz vor der Unterschrift bei einem Ligakonkurrenten."
-   },
-   {
-    "id": "8137cdd825",
-    "titel": "Nürnberg einigt sich mit Ferro Carril Oeste über Obradovich",
-    "datum": "10.12.",
-    "stufe": "einigung",
-    "summary": "Der 1. FC Nürnberg hat sich laut „Bild“ mit Ferro Carril Oeste auf einen Transfer von Felipe Obradovich geeinigt. Die Ablöse beträgt rund 920.000 Euro, Medizincheck und Unterschrift stehen noch aus."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "a1a7d7698c",
-  "schluessel": "koln|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Köln",
-  "klubs": [
-   "Köln"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Köln wird Dallingas Kaufoption nicht ziehen – Bericht",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVRPSkdwOVhGeDZHeW1JbG5jZHNsekFmTGtCWmQ0bmJmSG9wTVJjRGVjcWxzdThuRnhZUkFaMUFsQ0YwMGlHbVZWNEkwcWs2NlVMVVl6SGZGM0NTRmxNMjlKd2kzNWMzYmFzY3p0cmhtLU42NElneVcwNzdRS0tQM2NGOTQ0MWNrN181cmdpMWlNVE53QlHSAZsBQVVfeXFMTXZaMDZVR3o0LXpLREYtUXg5bndqWU0zNjlsTVpFVVFWTFJpUmowMnRReHc5ZXZXeVdhbnhDWHhZTkFMU0s4WmlaMDN6OXZiRWZQdkRLU3BFSEFMeFRkQ01rUlRUX1JuOE0tMzNZUGRza1NqdnpKSlZNTzdqRlJyaUJiYk1VZEhoenhQdVY0Q0x2aDhyR1I0Q1RWX1k?oc=5",
-    "aid": "2e601262ed",
-    "titel": "Köln wird Dallingas Kaufoption nicht ziehen – Bericht",
-    "quelle": "Tribuna.com",
-    "beschr": " Köln wird Dallingas Kaufoption nicht ziehen – Bericht &nbsp;&nbsp; Tribuna.com ",
-    "zeit": "2026-12-23T15:32"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-23T18:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "e9cdab2258",
   "schluessel": "magdeburg|spiel",
   "person": "",
@@ -128,7 +48,7 @@
     "summary": "Der 1. FC Magdeburg verpasst gegen den 1. FC Nürnberg den siebten Heimsieg in Folge und spielt 1:1. Falko Michel traf in der 88. Minute, Rafael Lubach glich in der 90. Minute aus."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "a8c536c292",
@@ -165,7 +85,7 @@
     "summary": "Der 1. FC Magdeburg ist laut Sky und ntv-Transfer-Ticker am malischen Flügelspieler Seydou Diarra von Austria Lustenau interessiert. Rapid Wien, Sturm Graz, Stoke City und Sigma Olmütz haben bereits Angebote vorgelegt."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "bf1b708638",
@@ -209,7 +129,7 @@
     "summary": "Nürnbergs Trainer Miroslav Klose hat Julian Justvans Forderung nach mehr Umschaltspiel nach der 1:3-Niederlage gegen Bochum abgelehnt. Er sieht verlorene Automatismen als Grund der Probleme."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "bb8bb8c8d0",
@@ -246,6 +166,161 @@
     "summary": "Energie Cottbus hat Kapitän und Topscorer Tolcay Cigerci suspendiert. Laut TAG24 gab es nach dem Derby-Desaster in Dresden einen Kabinen-Krach, und in der Mannschaft soll es verschiedene Lager geben."
    }
   ],
+  "versuche": 2
+ },
+ {
+  "id": "1e467d4571",
+  "schluessel": "koln|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Köln",
+  "klubs": [
+   "Köln",
+   "Nürnberg",
+   "Dresden"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Exklusiv: Wettbieten um Kölner Torwart eröffnet – Rapid, Nürnberg und Dresden mischen mit",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlBwWXJrMVY1UjdyQnFSWmQwTDZLODBxR2c4LU9GYmhJZVNEclA1b0tUUnMxYWFEdWN2b3FpMkZ4Z1lwdG9OQUhvTXA5cHctY2NTT3ByX2tSbURMeEtDTXZ6WmVKbFdmak93cThidmk1TkM5c05VVjhJX00zSm1Sa3hSVW1RSGZVQy1Fb3hnTGZodkJaR204b0VMUUwydHJnbkFwUHhHMTY1aG5wU1k0em4zZHZjWTNLZXEtMkFPUng3NlVtTWRXb2NzMXJGenNDM3cwYUU5Y0ZzZVAwdFc3U2p3?oc=5",
+    "aid": "e8808cff2e",
+    "titel": "Exklusiv: Wettbieten um Kölner Torwart eröffnet – Rapid, Nürnberg und Dresden mischen mit",
+    "quelle": "n-tv.de",
+    "beschr": " Exklusiv: Wettbieten um Kölner Torwart eröffnet – Rapid, Nürnberg und Dresden mischen mit &nbsp;&nbsp; n-tv.de ",
+    "zeit": "2026-12-23T21:18"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T06:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "b897ad0922",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Gabor Kiraly über Herthas Dominanz: \"Diese Erfolgsserie macht mich natürlich stolz\"",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY2tMR3hqS196b05KUldXV3BibWVrOVRpZC1hZW9GU1pCYXZBbkRxVmVrVHBCRUpPc01zTGU0QlNzLU5jTVdhV3lGYWZqLXVoMnNrV1VFSUFfNEExRHd1WndMQmZCbVJ3UEV2SjM0bGZqT295RVJDVWc1YURwV3lORjlZVWljbVRqMG9hbnRIMmRhLWcwd2pFU2JJYW5iUTlNNUlxeER5dVB0dklmNDRhaHdiMkV4QnBabi1yYtIBwgFBVV95cUxOaW9BUVZ2Y3JGd1ltSmhPOUFsRTFJZmUwWl92Qmh0LUJ3TXlLSHVYUEU5WWNWOXJhNjFidXNvcVJiNGlsd08yRWhGdkp4QnByWE1mcmVvYXR2dFF3RWFkckpwbFZMWC1VdU1PUGUwbDdnLTItdlJtRGx3YWVpTktUX1gzUGdsY0p4T0cyRWU4aVhuYXVkUUdieWt1WmdkTDR1amdRUFlzS3dZR1Y0NW5nRmpZSGt4Qnl4eHh1TjVFamp0UQ?oc=5",
+    "aid": "9dbcd77f5c",
+    "titel": "Gabor Kiraly über Herthas Dominanz: \"Diese Erfolgsserie macht mich natürlich stolz\"",
+    "quelle": "Tribuna.com",
+    "beschr": " Gabor Kiraly über Herthas Dominanz: \"Diese Erfolgsserie macht mich natürlich stolz\" &nbsp;&nbsp; Tribuna.com ",
+    "zeit": "2026-12-23T16:32"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T06:02",
+  "archiv": [
+   {
+    "id": "622c57a272",
+    "titel": "Hertha: Leitl stärkt Gersbeck nach Patzer in Hannover den Rücken",
+    "datum": "10.12.",
+    "stufe": "sonstiges",
+    "summary": "Hertha-Trainer Stefan Leitl lobt Torwart Marius Gersbeck für dessen Selbstkritik nach dem 3:3 bei Hannover 96. Gersbeck hatte in dieser Woche bis Ende Juni 2028 verlängert."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "beec9edb7f",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "„Unmöglich und unterirdisch!“ Wie KSC-Legende Schäfer die Klub-Bosse öffentlich vorführt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczUtQ3EyMnI2aXNKa0pVVnk4Z3h2aVRUWTZTeW5qeGtLcVpXdlAxTTJXR203akEwR0lVQ3ZNdWF3Sm1jdWdCOEFoWXF6dDFBMEttMk9ybVNFaEw1LUpMdE44T2NleXBQM0VaNmFIWW5Odkl0eTlWOHVmOXVaS2RVQnFJeF9RMGllQW52ei04M2d0a0t2TExldFBEM01MU3VMT0Z0U1VmNXFTdw?oc=5",
+    "aid": "da56a7adf2",
+    "titel": "„Unmöglich und unterirdisch!“ Wie KSC-Legende Schäfer die Klub-Bosse öffentlich vorführt",
+    "quelle": "ka-news",
+    "beschr": " „Unmöglich und unterirdisch!“ Wie KSC-Legende Schäfer die Klub-Bosse öffentlich vorführt &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-24T04:06"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T06:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "9725e38a47",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Viele neue Gesichter, wenig Wirkung: Warum die Neuzugänge des KSC in der Hinrunde enttäuschten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUlrWDlmN200Nnc3SWYxS2xTQS12QmliSXg1Zl9HQ2NBNWFNdTJ0WlBzcFlHc2lmdEhMSnVuYnh1N1FIRnFrLXZ3VTVHbnY3LWlWRXlwSTB1cnNRT2JNY0lsQ2VEb05FWVNNZmJOX2RSWW5aZTZtRXROanNQZC1QTzF0SjNNQUZ0VDFSYTJibXZIdHJqTXVZTkwwaHZ3cjgxcVV5MXVvWkY5UWFFTWc?oc=5",
+    "aid": "b818f984fa",
+    "titel": "Viele neue Gesichter, wenig Wirkung: Warum die Neuzugänge des KSC in der Hinrunde enttäuschten",
+    "quelle": "ka-news",
+    "beschr": " Viele neue Gesichter, wenig Wirkung: Warum die Neuzugänge des KSC in der Hinrunde enttäuschten &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-24T05:08"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T06:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "2906249bbb",
+  "schluessel": "bochum|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "VfL Bochum: Kaenzig über Meyer, Transfers und die Ankündigung einer Revolution",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYl93MGdtbXFWdENyT0FKcnQ4X0E4V2JEM1ZUSXVDcHlEMWxZNTBxODd0TU44VFRoUWU3cjJKbDNiOVQxMjhOY1VIY2stZTVZM1piR1A3djJIb0V2ZW4tdzRvbUpuV1p4VFZxd1E1X1BQS2lQX2lLMktBZnlFQU5mUEVhUnVHNC1heGxxTVVyQWhrX1BZd09HVWJidUlCUi0yQldUNG0yWENvdkM1V0dzUjZXelNmUjltQmtGSWlOWEo4aGRnN1BSOUQ3Q3Nkb0l6T2c?oc=5",
+    "aid": "15cea00c20",
+    "titel": "VfL Bochum: Kaenzig über Meyer, Transfers und die Ankündigung einer Revolution",
+    "quelle": "WAZ",
+    "beschr": " VfL Bochum: Kaenzig über Meyer, Transfers und die Ankündigung einer Revolution &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-23T16:48"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-24T06:02",
+  "archiv": [],
   "versuche": 1
  }
 ]
