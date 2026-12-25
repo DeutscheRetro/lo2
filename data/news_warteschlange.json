@@ -1,53 +1,60 @@
 [
  {
-  "id": "3e48453392",
-  "schluessel": "darmstadt|transfer",
+  "id": "bbf3147e66",
+  "schluessel": "werder|sonstiges",
   "person": "",
   "spieler": [],
-  "klub": "Darmstadt",
+  "klub": "Werder",
   "klubs": [
-   "Darmstadt"
+   "Werder"
   ],
-  "stufe": "vollzogen",
-  "klasse": "transfer",
-  "titel": "Teuchert zum Medizincheck bei Darmstadt 98 – Sechster vereinsloser Neuzugang in vier Jahren",
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "„Die Leihe war der richtige Schritt für mich“",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWZWQU5DbHMyMk9ldjgzTVFBdVdya1N4S0dMRG9qMGZSS2k4eXlfVGp6ZVlpYlJYMDZ1NVl4VXR2a1dpUFNmUlJMa2IzcVh4NE9mTTZqLXhIc1hWOUV5RE1UaTBPNzFLZFh4LW9mSzMxZXlGdWZjOWtkX2NNYUp5Q1U5ajNaMmlfd2VCbnQ0bWNlN2ZIYmJwQU0wVFJiNEZ4U3JIeThWam9KRzh3QWVZUmo5NHBRVlRGcUxrRy1mbW8ycUctSE12QVlOZlZVazhQ?oc=5",
-    "aid": "f6652f8244",
-    "titel": "Teuchert zum Medizincheck bei Darmstadt 98 – Sechster vereinsloser Neuzugang in vier Jahren",
-    "quelle": "Transfermarkt",
-    "beschr": " Teuchert zum Medizincheck bei Darmstadt 98 – Sechster vereinsloser Neuzugang in vier Jahren &nbsp;&nbsp; Transfermarkt ",
-    "zeit": "2026-12-22T15:28"
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Va3ROb1lKNXp4Y3Y5Vk9FWWhhOGNZX0RVQTUxMm9VMHg5bWFFS1FtaWY2akJ3UnNlaWZFU2Q0T19JR2dqd3AzbzdPd2JEdFkwNFBNTklKMnF5b1JSYWlpbENUSGJyS291ZmNjZEVHWDZyYV8yZ2I2dQ?oc=5",
+    "aid": "36243e3b74",
+    "titel": "„Die Leihe war der richtige Schritt für mich“",
+    "quelle": "Werder Bremen",
+    "beschr": " „Die Leihe war der richtige Schritt für mich“ &nbsp;&nbsp; Werder Bremen ",
+    "zeit": "2026-12-25T10:02"
    }
   ],
-  "archiv_status": "update",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-25T06:01",
-  "archiv": [
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-25T12:01",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "78206f8971",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Holstein Kiel: Flattern neue Spieler ins Storchennest?",
+  "quellen": [
    {
-    "id": "62e1ca6db8",
-    "titel": "Darmstadt vor Verpflichtung von Cedric Teuchert",
-    "datum": "22.12.",
-    "stufe": "einigung",
-    "summary": "Darmstadt steht vor der ablösefreien Verpflichtung des vereinslosen Stürmers Cedric Teuchert. Nach dem Medizincheck am Mittwoch soll er einen Vertrag bis 2028 unterschreiben."
-   },
-   {
-    "id": "9fcbc62398",
-    "titel": "Darmstadt löst Vertrag mit Meldin Dreskovic auf",
-    "datum": "21.12.",
-    "stufe": "vollzogen",
-    "summary": "Darmstadt 98 und Innenverteidiger Meldin Dreskovic lösen den Vertrag vorzeitig auf. Der 28-Jährige, der unter Florian Kohfeldt in dieser Saison nie im Spieltagskader stand, kann ablösefrei wechseln."
-   },
-   {
-    "id": "f109b0fc08",
-    "titel": "Darmstadt: Vier Profis vor dem Abschied, Verstärkung hinter der Spitze",
-    "datum": "17.12.",
-    "stufe": "geruecht",
-    "summary": "Darmstadt könnte im Winter Grayson Dettoni, Meldin Dreskovic, Manolo Merx und Yosuke Furukawa abgeben. Sportchef Paul Fernie sucht zudem Verstärkung hinter der Spitze und sieht finanziellen Spielraum."
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVJpeFpRdTdIeHQtSi1tU1dYdS1hNjZkTGlueHNSSS1LX2hCeVdrVW9nTk9PMklkdjFSSEtUYTNiNjB4ZXVVd2hYXzBVZklIa1RIMGdqWUZFTExnMDVIbVBhaVc0dDBlZ2JRREhVeHh0anJJS0R4WWVGNktUZmtTM0E5RWVvZFhfdjFrM2JDTEtaUmV4MzhNUzMxNkRtUEhrSVkwek1rMmRLUW0zV2FFT3JZZU0xeU8tLTlYS2gyN2hvUdIB3gFBVV95cUxOci04bXJJeXkxZWV2czNsVy1WcmZ4MFNOWnowNjhFdjJPd2V4bGlPRzdPQWQ5blF0RGpTbDVHeVpVWDhMc3NKS3pMVDNYMk1XMVE5aEtEWlBMQWZuX2pkcjV1Y3J5MklBSVJOQy0wYVVlRTRRYkR2cGxieTRrc25YcndZQVJxSkI5clhaSlcxN3F4cHZ1aDBMejFnRUctc0lhOW1LdE1pb1lyNVpPMlVMRFdSVFpTYUhSY2JGRVdvTXBZcnVDdGtfS0NFZy0yTVA0czU0QmQ3bk1uODNWcEE?oc=5",
+    "aid": "79e95c1338",
+    "titel": "Holstein Kiel: Flattern neue Spieler ins Storchennest?",
+    "quelle": "Kieler Nachrichten",
+    "beschr": " Holstein Kiel: Flattern neue Spieler ins Storchennest? &nbsp;&nbsp; Kieler Nachrichten ",
+    "zeit": "2026-12-25T11:04"
    }
   ],
-  "versuche": 2
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-25T12:01",
+  "archiv": [],
+  "versuche": 1
  }
 ]
