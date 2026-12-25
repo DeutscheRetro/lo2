@@ -1,0 +1,98 @@
+2026-12-26 00:39:42,002 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-26 00:39:42,002 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-26 00:39:42,002 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-26 00:39:42,002 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-26 00:39:42,002 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-26 00:39:47,636 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-26 00:39:47,645 INFO URL-Cache geladen: 10227 bekannte URLs (letzte 30 Tage)
+2026-12-26 00:39:47,645 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-26 00:39:47,645 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-26 00:39:48,038 INFO Feed: https://www.sport.de/rss/news/
+2026-12-26 00:39:48,376 INFO Feed: https://www.11freunde.de/feed
+2026-12-26 00:39:49,656 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:50,278 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:50,640 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:51,026 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:51,490 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:51,824 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:52,296 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:52,605 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:52,934 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:53,225 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:53,553 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-26 00:39:53,553 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-26 00:39:53,553 INFO S3 keyword miss: Schweizer Detailhandel: Langer Anlauf, heisser Endspurt vor 
+2026-12-26 00:39:53,554 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:53,834 INFO S3 keyword miss: U-17-Sonderspielrunde JBL - Liga B, Gruppe B heute | Spielpl
+2026-12-26 00:39:53,836 INFO S3 keyword miss: Ruben Vezo | Estrela Amadora | Nationalteams Freundschaftssp
+2026-12-26 00:39:53,836 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:54,116 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:54,436 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:54,716 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:54,954 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:55,248 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:55,509 INFO S3 keyword miss: In Chicagos Tundra: Bears machen gegen die Packers die Playo
+2026-12-26 00:39:55,509 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:55,777 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:56,077 INFO S3 keyword miss: In Chicagos Tundra: Bears machen gegen die Packers die Playo
+2026-12-26 00:39:56,078 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:56,338 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:56,588 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:56,842 INFO S2 blacklist: Torjäger 1. FFC Frankfurt II | 2. Frauen-Bundesliga Süd 2014
+2026-12-26 00:39:56,842 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:57,110 INFO S3 keyword miss: Adler Group: Bauruinen belasten deutsche Großstädte
+2026-12-26 00:39:57,110 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:57,354 INFO S2 kein BL-Klub im Titel: Torjäger FC Augsburg | Regionalliga Süd (1994-2000) 1999/00
+2026-12-26 00:39:57,354 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:57,637 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 00:39:57,909 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-26 00:39:58,161 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-26 00:39:58,330 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-26 00:39:58,516 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-26 00:39:58,683 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-26 00:39:58,852 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-26 00:39:59,036 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-26 00:39:59,201 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-26 00:39:59,382 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-26 00:39:59,664 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-26 00:39:59,832 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-26 00:40:00,070 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-26 00:40:00,243 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-26 00:40:00,518 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-26 00:40:00,844 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-26 00:40:01,179 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-26 00:40:01,499 INFO Eingelesen: 11 Schlagzeilen nach den Gratis-Filtern
+2026-12-26 00:40:01,508 INFO S5 Randthema: Bischöfe erinnern an politische Deutung von Weihnachten
+2026-12-26 00:40:01,508 INFO S5: 10 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 4 warten
+2026-12-26 00:40:47,495 INFO S6 aussortiert (prio_0): 3. Liga live hören: Hansa Rostock gegen Viktoria Köln
+2026-12-26 00:40:47,495 INFO S6 aussortiert (prio_0): Fortuna Düsseldorf befördert Trainer Langeneke – Niedrigerer Punktesch
+2026-12-26 00:40:47,496 INFO S6 aussortiert (prio_1): Rot-Weiss Essen: 240 Fans reisen ins Trainingslager in die Türkei – MS
+2026-12-26 00:40:47,496 INFO S6 aussortiert (doppelt): Torhüter 1. FC Saarbrücken | 36. Spieltag | Regionalliga Süd (2000-200
+2026-12-26 00:40:47,496 INFO S6 aussortiert (doppelt): Torjäger Alemannia Aachen | Regionalliga West/Südwest (1994-2000) 1995
+2026-12-26 00:40:47,496 INFO S6 aussortiert (doppelt): 3:3 im Drittliga-Topspiel: Duisburg hält Aachen auf Abstand
+2026-12-26 00:40:47,496 INFO S6 aussortiert (prio_0): „Auch Männer freuen sich“: Brüder aus Düsseldorf bringen Romantik in H
+2026-12-26 00:40:47,496 INFO S6 aussortiert (doppelt): Michael Preetz bleibt ein Zebra: MSV Duisburg verlängert Vertrag langf
+2026-12-26 00:40:47,496 INFO S6 aussortiert (prio_0): Ein Sternekoch für den Zoo Duisburg: Nelson Müller krempelt die Gastro
+2026-12-26 00:40:48,275 INFO S7 kein Volltext (too_short_38_words): RWE: Transfer-Zoff um Potocnik beendet – in Essen sieht es s
+2026-12-26 00:40:48,528 INFO S7 Ersatzquellen für "RWE: Transfer-Zoff um Potocnik beendet – in Essen ": 0 passende Treffer
+2026-12-26 00:40:48,529 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): RWE: Transfer-Zoff um Potocnik beendet – in Essen sieht es s
+2026-12-26 00:40:49,881 WARNING discarding data: None
+2026-12-26 00:40:49,882 INFO S7 kein Volltext (trafilatura_returned_empty): Neuer Außenverteidiger für SSV Jahn Regensburg
+2026-12-26 00:40:50,129 INFO S7 Ersatzquellen für "Neuer Außenverteidiger für SSV Jahn Regensburg": 0 passende Treffer
+2026-12-26 00:40:50,129 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Neuer Außenverteidiger für SSV Jahn Regensburg
+2026-12-26 00:40:50,628 INFO S7 Ersatzquellen für "(k+) Fehlende Führungsstärke und eine Lücke im Ang": 0 passende Treffer
+2026-12-26 00:40:50,629 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): (k+) Fehlende Führungsstärke und eine Lücke im Angriff: So s
+2026-12-26 00:40:51,138 INFO S7 kein Volltext (too_short_41_words): Rot-Weiss Essen will bis zur Türkei einen Kracher präsentier
+2026-12-26 00:40:51,408 INFO S7 Ersatzquellen für "Rot-Weiss Essen will bis zur Türkei einen Kracher ": 0 passende Treffer
+2026-12-26 00:40:51,408 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen will bis zur Türkei einen Kracher präsentier
+2026-12-26 00:40:52,067 INFO S7 kein Volltext (too_short_8_words): Hansa Rostock zur Halbzeit: Vier Fünfen und viele Enttäuschu
+2026-12-26 00:40:52,323 INFO S7 Ersatzquellen für "Hansa Rostock zur Halbzeit: Vier Fünfen und viele ": 0 passende Treffer
+2026-12-26 00:40:52,323 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Hansa Rostock zur Halbzeit: Vier Fünfen und viele Enttäuschu
+2026-12-26 00:40:52,326 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-26 00:40:52,330 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-26 00:40:52,333 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $
+2026-12-26 00:40:52,333 INFO 🎫 Abo-Verbrauch: 2,096 Tokens rein (davon Cache gelesen 0), 6,370 raus, API-Gegenwert 0.03 $ | konferenz 1×: 2,096/6,370
+2026-12-26 00:40:52,339 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-26 00:40:52,339 INFO URL-Cache gespeichert: 10250 URLs
+2026-12-26 00:40:52,339 INFO === Fertig. 0 neue Artikel. feed.json: 250 ===
+2026-12-26 00:40:52,339 INFO Stats: {"ts": "20261226_0039", "ingested": 23, "s2_pre_filter": 3, "s3_relevance": 6, "s4_dedup_early": 0, "gesammelt": 11, "geschichten_neu": 10, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 9, "s7_geschrieben": 0, "s7_verworfen": 0, "s5_fulltext_fail": 5, "s8_qa_rejected": 0, "published": 0, "s5_randthema": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 2096, "cache_schreiben": 0, "cache_lesen": 0, "aus": 6370, "api_wert_usd": 0.0339}}}}
