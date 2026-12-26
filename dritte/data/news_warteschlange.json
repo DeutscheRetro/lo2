@@ -1,60 +1,46 @@
 [
  {
-  "id": "d122080264",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Bewusste Lösung aus dem eigenen Verein\": Herdling übernimmt beim SV Waldhof",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/bewusste-loesung-aus-dem-eigenen-verein-herdling-uebernimmt-beim-sv-waldhof-1284134/artikel#omrss",
-    "aid": "0676269388",
-    "titel": "\"Bewusste Lösung aus dem eigenen Verein\": Herdling übernimmt beim SV Waldhof",
-    "quelle": "kicker 3. Liga News",
-    "beschr": "Bereits Anfang Dezember wurde Rui Mota beim SV Waldhof Mannheim entlassen, jetzt steht in Kai Herdling dessen Nachfolger auf der Position des Cheftrainers fest.",
-    "zeit": "2026-12-26T11:56"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-26T15:38",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "5522e67f32",
-  "schluessel": "rw essen|sonstiges",
+  "id": "3aa60ca0eb",
+  "schluessel": "rw essen|spiel",
   "person": "",
   "spieler": [],
   "klub": "RW Essen",
   "klubs": [
    "RW Essen"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "RWE: Doch kein Ende im Fall Kölmel in Sicht? Essen droht ein Millionen-Streit",
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Rot-Weiss Essen: Rückblick - was Koschinat nach dem 3:5 in Cottbus auf die Palme brachte",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNzJ3S3FsTkNLTTJBWm83SEhwVFI0dVpJNWRLNS13allfZDgwanA2Y2xheEVLRVpISzZJaTJPcllqN2RPaGwweERsQUZXVXNCdDdBSTJXYWVuVjV6dEpyYWFuVV9OdC1GYnJDOW8zRS0zZC1VRGgzc1VnMTVHSXI3Rl9FblM0d3JKYzlQSk8zSkdtcDd1Rlo2QzhaME8xVEMzSEdnbE5sU3NhWnRaaXRybVc4eElCU3hXa0V1X3hDNURKWTI4WndJTlVJdEtHVGRqZzhIQ3VR?oc=5",
-    "aid": "0ecc9a17c9",
-    "titel": "RWE: Doch kein Ende im Fall Kölmel in Sicht? Essen droht ein Millionen-Streit",
-    "quelle": "WAZ",
-    "beschr": " RWE: Doch kein Ende im Fall Kölmel in Sicht? Essen droht ein Millionen-Streit &nbsp;&nbsp; WAZ ",
-    "zeit": "2026-12-26T11:05"
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbkkwSmRsOFRFazlTS1JqVnNpR0trUTBmV3djZHdsVlhtSi1ZajZYX2JjdUlXWUdycEY2OG4wbFNOY0hXZHR3dnlxbDBDcld4Q2F1cVFUOHJiS01aZWZoNk4tR0Z5YzlOMjM0b08zMlJ1WjJtUnJ1OG1WSXljSlViM1FBcTI5d2FJWFNtQVk3TkhHT1pKa2lFYnZCYlNSSlduWE9pUVlDS3dGSFZmV0NXdFRacTEwZl90dlJSQWYzUm8?oc=5",
+    "aid": "ebba7a72e3",
+    "titel": "Rot-Weiss Essen: Rückblick - was Koschinat nach dem 3:5 in Cottbus auf die Palme brachte",
+    "quelle": "RevierSport online",
+    "beschr": " Rot-Weiss Essen: Rückblick - was Koschinat nach dem 3:5 in Cottbus auf die Palme brachte &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-26T19:07"
    }
   ],
-  "archiv_status": "neu",
+  "archiv_status": "aehnlich",
   "prio": 2,
   "status": "n",
-  "erstmals": "2026-12-26T15:38",
-  "archiv": [],
-  "versuche": 2
+  "erstmals": "2026-12-27T00:18",
+  "archiv": [
+   {
+    "id": "137814a5c8",
+    "titel": "Fortuna schlägt Essen 2:1: Schleusener bekommt die Bestnote",
+    "datum": "21.12.",
+    "stufe": "spielbericht",
+    "summary": "Fortuna Düsseldorf gewann das Derby gegen Rot-Weiss Essen 2:1. Fabian Schleusener traf doppelt und erhielt in der Notenvergabe die 1."
+   },
+   {
+    "id": "aebd279e41",
+    "titel": "Essen entscheidet das Derby: 2:1 gegen Duisburg im Topspiel",
+    "datum": "13.12.",
+    "stufe": "spielbericht",
+    "summary": "Rot-Weiss Essen schlägt den MSV Duisburg im Derby mit 2:1 und feiert den siebten Sieg in Serie. Lucas Brumme und Marvin Obuz treffen, Dominik Kother hatte zwischenzeitlich ausgeglichen."
+   }
+  ],
+  "versuche": 1
  }
 ]
