@@ -1,34 +1,5 @@
 [
  {
-  "id": "8a925d24b8",
-  "schluessel": "karlsruhe|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "KSC: Senft-Trennung wohl beschlossen - Nachfolger Fink?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFhKV2RPR2R3UjlxNkJrSTlVdWt5Uk9FbzA5a2JJQ1pMNGZNR0ItLTNJRm5pODVndWcyQXJSRFBnUXRfLWpzVjg2NXVtZnVYVHFKQWtzNVVaWmdvSmJRQ05TN3dISUQ1WTNEcHE1NnBiVnJnRllsTUc1dEMweGVxamhzeC1BRXFIdXBxUlMyQzMtNjI4SkpadlZtQ1BxRVJwbDl4d1dn?oc=5",
-    "aid": "dcfe7aefbb",
-    "titel": "KSC: Senft-Trennung wohl beschlossen - Nachfolger Fink?",
-    "quelle": "Kicker",
-    "beschr": " KSC: Senft-Trennung wohl beschlossen - Nachfolger Fink? &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-26T11:53"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-26T15:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "f1efa07eaa",
   "schluessel": "bochum|vertrag",
   "person": "",
@@ -63,6 +34,35 @@
     "summary": "Bochum vertagt die Entscheidung über eine Vertragsverlängerung mit Trainer Uwe Rösler ins neue Jahr. Zunächst soll der Re-Start mit den Spielen in Kiel, bei Hertha und gegen Braunschweig abgewartet werden."
    }
   ],
+  "versuche": 2
+ },
+ {
+  "id": "b89fb50a6c",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Zu wenig Spielzeit: Verlässt Wolfsburg-Legende Arnold den Klub im Januar? Entscheidung ist bekannt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1ZrZFloVzN2RHNuVktDY3ZtVUx2dmtHbjkybzNXT3BBTmxwUTktUDJVd1V4YVVYVnlrc0xsTzFEMUJNVEdudTF1TnJZYVlwek9HZk5fUEVSdElZaWs4RXI4N0xjWUR5Z2NvQlVUYzYzUURZdXM3elJvTDRvUmFVOTBLdjRJbFV4RERhdHk0V0FYa0EyT19LTTBwLVFUWlI2SG5HU1ZJSUxyUVo0c2VoLWdISXFaTEpnOGNweU9Lekd1TWZTMHR4X9IBzgFBVV95cUxNSWZKTUhKUTZGa29FVm1kaGNfWGUzeG1mQVFpMElpalZEd2xSc3NDUjBVVHhQdWV6bmpXSEJVbUdjVlJCTFVkelE1UUdKUTB2X3NHdHdLc2FVUlRBc0ZkdXlJNnM3dDZlbFptN1BrWjlrNGRtZ281czNFNUZMcXpxRmpESHNlZThIbFpsRENCUUw4QUxQWXN1Ull1RzRBLTA5MmxzeXZQRUxrVXFUc3pZWmtkWFhwREJHWnQ0NEVCb1p6UDBZMnpGU2d1VUNIZw?oc=5",
+    "aid": "0860d4876b",
+    "titel": "Zu wenig Spielzeit: Verlässt Wolfsburg-Legende Arnold den Klub im Januar? Entscheidung ist bekannt",
+    "quelle": "Tribuna.com",
+    "beschr": " Zu wenig Spielzeit: Verlässt Wolfsburg-Legende Arnold den Klub im Januar? Entscheidung ist bekannt &nbsp;&nbsp; Tribuna.com ",
+    "zeit": "2026-12-26T15:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-26T21:01",
+  "archiv": [],
   "versuche": 1
  }
 ]
