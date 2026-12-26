@@ -1,49 +1,5 @@
 [
  {
-  "id": "7ef5b6a981",
-  "schluessel": "darmstadt|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Darmstadt",
-  "klubs": [
-   "Darmstadt"
-  ],
-  "stufe": "rueckkehr",
-  "klasse": "verletzung",
-  "titel": "(k+) Darmstadts Transferpläne: Hoffnung auf zwei Rückkehrer - und die Suche nach einem Duijvestijn-Ersatz",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWkY0V2xsNW9KZjJjYjRuTnB6N24zclRQbXhPM3VjZm43SHZjcjRkZDFjSkpzQnpPUldDUU9zT0FJVHdEYlJhOEJfQm55MTg5d1dtM0s4TEZSMnlleWVWN2FJdjB5VVBlZGFLNmVnanBzbXUtT1dRalNmblVxaWJrLVN4a1E2LXdLWVZFX3B6VkstM3hIQVFmNVoyak4yeVVsQU1SSm9iU3BlNGt0TGx1NndRS2NTUER2ZzRJVnFnRXlGT0lCaU1vOWp6RW5TZEJXWFpr?oc=5",
-    "aid": "58bf695d87",
-    "titel": "(k+) Darmstadts Transferpläne: Hoffnung auf zwei Rückkehrer - und die Suche nach einem Duijvestijn-Ersatz",
-    "quelle": "Kicker",
-    "beschr": " (k+) Darmstadts Transferpläne: Hoffnung auf zwei Rückkehrer - und die Suche nach einem Duijvestijn-Ersatz &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-26T10:05"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 2,
-  "status": "u",
-  "erstmals": "2026-12-26T12:02",
-  "archiv": [
-   {
-    "id": "9d659bcd58",
-    "titel": "Darmstadts Marseiler vor Comeback: „In der Rückrunde bin ich wieder dabei“",
-    "datum": "23.12.",
-    "stufe": "reha",
-    "summary": "Darmstadts Luca Marseiler steht nach seinem Kreuzbandriss im März vor der Rückkehr und trainiert teilweise mit der Mannschaft. Ein Einsatz in Osnabrück am 17. Januar ist möglich."
-   },
-   {
-    "id": "d56bddcbf2",
-    "titel": "Hertha ohne Nilsson gegen Darmstadt: Grönning rückt in die Startelf",
-    "datum": "12.12.",
-    "stufe": "ausfall",
-    "summary": "Herthas Stürmer Gustaf Nilsson fällt wegen einer Knöchelverletzung im Heimspiel gegen Darmstadt aus. Sebastian Grönning rückt in die Startelf, auch Luca Schuler fehlt."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "8a925d24b8",
   "schluessel": "karlsruhe|sonstiges",
   "person": "",
@@ -70,6 +26,43 @@
   "status": "n",
   "erstmals": "2026-12-26T15:02",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "f1efa07eaa",
+  "schluessel": "bochum|vertrag",
+  "person": "",
+  "spieler": [],
+  "klub": "Bochum",
+  "klubs": [
+   "Bochum"
+  ],
+  "stufe": "vertrag",
+  "klasse": "vertrag",
+  "titel": "VfL Bochum: Kaenzig über Vertragsgespräche mit Rösler – „Komplexer, als viele denken“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdVhuSkxuOXhYOUxQRjV1YmJtSkVRRFJqVjJYNTJjM3JTZzllSncxek5PM2pJT05uazB0ZV9oTWVIakxLdTlpMUNaVjJZQzlnczk4VGpoUFBnUHBMa2dtUzd0UnB0MnVjcEFOcF9tckFKUEZ4OGcwd0QwV0VTRzRpVmhPR2lLUGxNNkhoSmctMS1teHA4NUY4RzgyTEw5dWlSRERuYTU3VmhzYXlLb0tWckRUbG90NGFJWUdKdGdNWWF1V1o3SUtwSnNXVFlheTJCODQyd1hyUQ?oc=5",
+    "aid": "583fa3f998",
+    "titel": "VfL Bochum: Kaenzig über Vertragsgespräche mit Rösler – „Komplexer, als viele denken“",
+    "quelle": "WAZ",
+    "beschr": " VfL Bochum: Kaenzig über Vertragsgespräche mit Rösler – „Komplexer, als viele denken“ &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-26T08:48"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-26T18:01",
+  "archiv": [
+   {
+    "id": "acfaf94cc6",
+    "titel": "Bochum vertagt Entscheidung über Trainer Rösler ins neue Jahr",
+    "datum": "20.12.",
+    "stufe": "vertrag",
+    "summary": "Bochum vertagt die Entscheidung über eine Vertragsverlängerung mit Trainer Uwe Rösler ins neue Jahr. Zunächst soll der Re-Start mit den Spielen in Kiel, bei Hertha und gegen Braunschweig abgewartet werden."
+   }
+  ],
   "versuche": 1
  }
 ]
