@@ -1,49 +1,5 @@
 [
  {
-  "id": "8a0303301a",
-  "schluessel": "braunschweig|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Braunschweig",
-  "klubs": [
-   "Braunschweig"
-  ],
-  "stufe": "geruecht",
-  "klasse": "transfer",
-  "titel": "(k+) Braunschweigs Transferpläne: Neue Verantwortliche, alte Probleme?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcURiR2diN3h1SWhjRkl4UjF5Y0ZkTUFHUlFRTjQ4ekxhcnI2dGtnSGFNbHl6ODBkWUQ0S0xFVDNTOWZsNmxzN01MUjRxenhBRThoRUZrOVg5b05wZFJVV0dfczAzbl9vY3VmcFRETHlwZFh3VC1zWEFlUWtIeEh0NmJhZEhyWmNuMzctbmt0S1dnRGtrTGR2NjNuSzRmdHJ0NmVF?oc=5",
-    "aid": "d3751bc2fe",
-    "titel": "(k+) Braunschweigs Transferpläne: Neue Verantwortliche, alte Probleme?",
-    "quelle": "Kicker",
-    "beschr": " (k+) Braunschweigs Transferpläne: Neue Verantwortliche, alte Probleme? &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-25T20:33"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-25T21:01",
-  "archiv": [
-   {
-    "id": "c62d91d177",
-    "titel": "Braunschweig löst Vertrag mit Sanoussy Ba vorzeitig auf",
-    "datum": "21.12.",
-    "stufe": "vollzogen",
-    "summary": "Eintracht Braunschweig hat den Vertrag mit Rechtsverteidiger Sanoussy Ba vorzeitig aufgelöst. Der 22-Jährige blieb in dieser Saison ohne Einsatz."
-   },
-   {
-    "id": "21f054f55b",
-    "titel": "Braunschweig: Freiburg soll Rückkaufoption für Yann Sturm besitzen",
-    "datum": "17.12.",
-    "stufe": "geruecht",
-    "summary": "Der SC Freiburg soll sich laut „Braunschweiger Zeitung“ eine Rückkaufoption für Yann Sturm gesichert haben. Die Ablöse läge im unteren bis mittleren siebenstelligen Bereich."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "a117483fd7",
   "schluessel": "hannover|kader",
   "person": "",
@@ -78,7 +34,7 @@
     "summary": "Hannover 96 wechselt nach dem 0:4 in Kiel fünfmal und startet gegen Kaiserslautern mit Ghita, Hugonet, Engelbreth, Matsuda und Bundu. Kaiserslautern tauscht zweimal, Sahin und Yardimci spielen für Kanate und Skyttä."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "25fe1ec369",
@@ -106,6 +62,35 @@
   "prio": 3,
   "status": "n",
   "erstmals": "2026-12-26T06:01",
+  "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "187904a481",
+  "schluessel": "karlsruhe|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Karlsruhe",
+  "klubs": [
+   "Karlsruhe"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fink übernimmt Karlsruher SC",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWk1iLVFqdlltYzA2cGZRNlpJei1KX2xqWU1id182T2ZSeXhmZi1PYUpCVmxCZXAyU2pZVl9hcmpXaThjNUpEbzNqOEh0d2xPLWpWZ0xCc0hFOEl2SUcyNjdTWjJNSWVPUE54MzBHR1hfc1NxWnFpU24wTDdOOERINjJXWGxiQ3gwMTUxdU85SG52MzYyMU53NWR0SDRwMFlyYmwtYUFpNGVGSndUa0VuQjAzaGNwZw?oc=5",
+    "aid": "75bc315d85",
+    "titel": "Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fink übernimmt Karlsruher SC",
+    "quelle": "ka-news",
+    "beschr": " Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fink übernimmt Karlsruher SC &nbsp;&nbsp; ka-news ",
+    "zeit": "2026-12-26T06:02"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-26T09:02",
   "archiv": [],
   "versuche": 1
  }

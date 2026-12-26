@@ -1,0 +1,133 @@
+2026-12-26 09:01:45,702 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-26 09:01:45,702 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-26 09:01:45,703 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-26 09:01:45,703 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-26 09:01:45,703 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-26 09:01:52,737 INFO 💶 Budget: dieser Lauf 0.296 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-26 09:01:52,767 INFO URL-Cache geladen: 21569 bekannte URLs (letzte 30 Tage)
+2026-12-26 09:01:52,767 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-26 09:01:52,767 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-26 09:01:53,361 INFO Feed: https://www.sport.de/rss/news/
+2026-12-26 09:01:53,758 INFO Feed: https://www.11freunde.de/feed
+2026-12-26 09:01:55,016 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:55,629 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:55,957 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:56,340 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:56,732 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:57,108 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:57,623 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:57,838 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:58,167 INFO S2 blacklist: Elfmeterstatistik Spieler 1. FC Kaiserslautern II | 6. Spiel
+2026-12-26 09:01:58,168 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:58,654 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:58,950 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-26 09:01:58,950 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-26 09:01:58,950 INFO S3 keyword miss: Klobrille unterm Christbaum: Hier werden ungeliebte Weihnach
+2026-12-26 09:01:58,952 INFO S3 keyword miss: Smith-Njigba überragt: Seahawks schlagen überforderten Staff
+2026-12-26 09:01:58,953 INFO S2 blacklist: Elfmeterstatistik Spieler SSV Reutlingen 05 | Regionalliga S
+2026-12-26 09:01:58,953 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:59,291 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:59,653 INFO S3 keyword miss: LeBron James schlägt Sohn Bronny und die Lakers mit 126:104
+2026-12-26 09:01:59,653 INFO S2 blacklist: Zuschauer Rot-Weiß Erfurt | 15. Spieltag | Regionalliga Nord
+2026-12-26 09:01:59,656 INFO S3 keyword miss: Zwickauer Hallenmasters: Westsachsenauswahl hat viel vor
+2026-12-26 09:01:59,656 INFO S2 blacklist: Torhüter VfR Aalen | Regionalliga Süd (2000-2008) 2001/02
+2026-12-26 09:01:59,658 INFO S3 keyword miss: FIBA Europe Cup - Gruppe D heute | Spielplan & Ergebnisse | 
+2026-12-26 09:01:59,658 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:01:59,979 INFO S3 keyword miss: Rückkehr nach LA: LeBron James gewinnt gegen Sohn Bronny
+2026-12-26 09:01:59,981 INFO S3 keyword miss: | Video
+2026-12-26 09:01:59,982 INFO S3 keyword miss: Mayker Palacios | FC Liefering | Europa League | 2025/26 | S
+2026-12-26 09:01:59,984 INFO S3 keyword miss: „Harter Brocken“: Koops muss seinen Freund retten
+2026-12-26 09:01:59,985 INFO S3 keyword miss: 1. Kreisklasse Oberlausitz 3 2025/26 - Tabelle
+2026-12-26 09:01:59,987 INFO S3 keyword miss: Flick setzt Priorität: "Wenn ich mich für einen Titel entsch
+2026-12-26 09:01:59,989 INFO S3 keyword miss: Javier Rentero | CD Leganes B | La Liga 2 | 2026/27 | Spiele
+2026-12-26 09:01:59,989 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:00,338 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:00,668 INFO S3 keyword miss: Stepan Oganesyan | FK Orenburg | EM-Qualifikation | 2022/23 
+2026-12-26 09:02:00,671 INFO S3 keyword miss: Ein Jahr für die Geschichtsbücher: SV Meppen mit Rekordsaiso
+2026-12-26 09:02:00,671 INFO S2 blacklist: Rafael Lopes | Anorthosis Famagusta | Nationalteams Freundsc
+2026-12-26 09:02:00,671 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:00,997 INFO S2 blacklist: Transfers, Verletzungen und ein Millionengewinn: So lief der
+2026-12-26 09:02:00,997 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:01,324 INFO S2 blacklist: Elfmeterstatistik Spieler 1. FC Union Berlin | 20. Spieltag 
+2026-12-26 09:02:01,325 INFO S3 keyword miss: Ibrahim Maza spielt Amateurfußball in Vietnam.
+2026-12-26 09:02:01,326 INFO S2 kein BL-Klub im Titel: Wie viel liegt bei Lok Leipzig zwischen zu hoher Erwartungsh
+2026-12-26 09:02:01,328 INFO S3 keyword miss: Trainings-Marathon und Testspiele gegen Zweitligisten: So wi
+2026-12-26 09:02:01,328 INFO S2 blacklist: Spieler des Spiels FC Augsburg | Regionalliga Süd (2000-2008
+2026-12-26 09:02:01,330 INFO S3 keyword miss: Kubok Rossii (Russland) - Gruppe 11 heute | Spielplan & Erge
+2026-12-26 09:02:01,330 INFO S2 blacklist: Frauen-Regionalliga Nord 2003/04 - Tabelle | 22. Spieltag
+2026-12-26 09:02:01,332 INFO S3 keyword miss: Spieler des Spiels Portugal | 7. Spieltag | EM-Qualifikation
+2026-12-26 09:02:01,333 INFO S3 keyword miss: League Cup (Schottland) - Gruppe F heute | Spielplan & Ergeb
+2026-12-26 09:02:01,333 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:01,700 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:02,017 INFO S3 keyword miss: Abstiegsrunde (Ukraine) heute | Spielplan & Ergebnisse | 201
+2026-12-26 09:02:02,017 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:02,299 INFO S3 keyword miss: Premiere, Favoriten, Prämien: Alles zur Vierschanzentournee
+2026-12-26 09:02:02,299 INFO S2 blacklist: Elfmeterstatistik Spieler SC Freiburg II | Regionalliga Süd 
+2026-12-26 09:02:02,300 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:02,655 INFO S2 blacklist: Spieler des Spiels SV Darmstadt 98 | Regionalliga Süd (2000-
+2026-12-26 09:02:02,657 INFO S3 keyword miss: Vom kleinen Kick zur großen Institution
+2026-12-26 09:02:02,658 INFO S2 blacklist: Naomi Ekwalla Ekassa | Frankreich | U-19-Frauen-EM-Quali | 2
+2026-12-26 09:02:02,660 INFO S3 keyword miss: WM-Qualifikation Europa - Gruppe 3 heute | Spielplan & Ergeb
+2026-12-26 09:02:02,661 INFO S3 keyword miss: Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe
+2026-12-26 09:02:02,662 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:02,981 INFO S2 blacklist: Regionalliga: RWO-Trainer Gunkel nimmt Laptop mit in den Url
+2026-12-26 09:02:02,981 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:03,263 INFO S3 keyword miss: Schalke räumt den Kader auf - doch ein Abgang blockiert Ohne
+2026-12-26 09:02:03,265 INFO S3 keyword miss: Spurs siegen trotz Sorgen um Wembanyama bei New York Knicks
+2026-12-26 09:02:03,265 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-26 09:02:03,625 INFO S2 blacklist: Europa-League-Held der Eintracht will Karriere bei Red Bull 
+2026-12-26 09:02:03,627 INFO S3 keyword miss: Kevin De Bruyne | Belgien | Nationalteams Freundschaftsspiel
+2026-12-26 09:02:03,628 INFO S2 blacklist: Bleibt Stephan Lerch Trainer der Wolfsburg-Frauen? Verein pr
+2026-12-26 09:02:03,628 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-26 09:02:03,812 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-26 09:02:04,153 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-26 09:02:04,333 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-26 09:02:04,508 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-26 09:02:04,751 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-26 09:02:04,822 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-26 09:02:05,003 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-26 09:02:05,172 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-26 09:02:05,362 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-26 09:02:05,833 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-26 09:02:06,011 INFO Eingelesen: 12 Schlagzeilen nach den Gratis-Filtern
+2026-12-26 09:02:06,035 INFO S5 Randthema: Dynamo Dresdens Bilanz ausgeglichen: Sie sind die Dauerbrenner
+2026-12-26 09:02:06,036 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Bei Dynamo und im Heimat-Urlaub: Deshalb gibt's von Inanoğlu kein Murr
+2026-12-26 09:02:06,037 INFO S5: 10 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 3 warten
+2026-12-26 09:02:27,982 INFO S6 aussortiert (prio_0): Seattle | NFL: Titelverteidiger Seattle festigt Playoff-Platz
+2026-12-26 09:02:27,983 INFO S6 aussortiert (prio_0): KSC-Fans können planen: Das sind die nächsten Spieltage bis Februar 20
+2026-12-26 09:02:27,983 INFO S6 aussortiert (prio_0): Top Ten 2026: Das waren die meistgelesenen Geschichten aus Dresden
+2026-12-26 09:02:27,983 INFO S6 aussortiert (prio_0): Hertha BSC: Ultras, Choreos, Fotos und News
+2026-12-26 09:02:27,983 INFO S6 aussortiert (prio_0): Von Reese bis Ernst! So läuft es für 16 Ex-Hertha-Profis nach ihrem We
+2026-12-26 09:02:27,983 INFO S6 aussortiert (prio_0): Ex-Eintracht-Juwel Marc Oliver Kempf verblüfft Fans: Nach 9:1-Gala win
+2026-12-26 09:02:27,984 INFO S6 aussortiert (prio_0): Genie mit Ecken und Kanten: Warum Mehmet Scholl bis heute von den Baye
+2026-12-26 09:02:27,984 INFO S6 aussortiert (prio_0): Wolfsburg 2026: VfL-Abstieg, Winterchaos und Betrugsfall – der Jahresr
+2026-12-26 09:02:27,984 INFO S6 aussortiert (prio_0): RB Leipzig - VfL Wolfsburg Mehr Videos: Fußball Live-Updates
+2026-12-26 09:02:28,861 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-26 09:02:28,861 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2026-12-26 09:02:28,862 ERROR empty HTML tree: None
+2026-12-26 09:02:28,862 WARNING discarding data: None
+2026-12-26 09:02:28,863 INFO S7 kein Volltext (trafilatura_returned_empty): Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fin
+2026-12-26 09:02:29,079 INFO S7 Ersatzquellen für "Karriere voller Triumphe: Fußball-Weltenbummler Th": 0 passende Treffer
+2026-12-26 09:02:29,079 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fin
+2026-12-26 09:02:29,592 INFO S7 Ersatzquellen für "Bochum leiht Patino aus": 0 passende Treffer
+2026-12-26 09:02:29,592 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Bochum leiht Patino aus
+2026-12-26 09:02:30,126 INFO S7 Ersatzquellen für "(k+) Braunschweigs Transferpläne: Neue Verantwortl": 1 passende Treffer
+2026-12-26 09:02:30,653 ERROR lxml parsing failed: Document is empty
+2026-12-26 09:02:30,653 ERROR lxml parser bytestring Document is empty
+2026-12-26 09:02:30,653 ERROR lxml parsing failed: Document is empty
+2026-12-26 09:02:30,653 ERROR lxml parser bytestring Document is empty
+2026-12-26 09:02:30,653 ERROR empty HTML tree: None
+2026-12-26 09:02:30,653 WARNING discarding data: None
+2026-12-26 09:02:30,654 INFO S7 kein Volltext (trafilatura_returned_empty): (k+) Braunschweigs Transferpläne: Neue Verantwortliche, alte
+2026-12-26 09:02:30,654 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): (k+) Braunschweigs Transferpläne: Neue Verantwortliche, alte
+2026-12-26 09:02:31,186 INFO S7 kein Volltext (seite_zu_alt): LASK Linz Vs Hannover 96: Live-Ergebnisse, Aufstellungen & H
+2026-12-26 09:02:31,455 INFO S7 Ersatzquellen für "LASK Linz Vs Hannover 96: Live-Ergebnisse, Aufstel": 0 passende Treffer
+2026-12-26 09:02:31,455 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): LASK Linz Vs Hannover 96: Live-Ergebnisse, Aufstellungen & H
+2026-12-26 09:02:31,459 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-26 09:02:31,471 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-26 09:02:31,476 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.296 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $
+2026-12-26 09:02:31,476 INFO 🎫 Abo-Verbrauch: 1,857 Tokens rein (davon Cache gelesen 0), 3,046 raus, API-Gegenwert 0.02 $ | konferenz 1×: 1,857/3,046
+2026-12-26 09:02:31,493 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-26 09:02:31,493 INFO URL-Cache gespeichert: 21625 URLs
+2026-12-26 09:02:31,493 INFO === Fertig. 0 neue Artikel. feed.json: 512 ===
+2026-12-26 09:02:31,493 INFO Stats: {"ts": "20261226_0901", "ingested": 56, "s2_pre_filter": 16, "s3_relevance": 27, "s4_dedup_early": 0, "gesammelt": 12, "geschichten_neu": 10, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 9, "s7_geschrieben": 0, "s7_verworfen": 0, "s5_fulltext_fail": 4, "s8_qa_rejected": 0, "published": 0, "s5_randthema": 1, "s5_ohne_bezug": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.2963, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 1857, "cache_schreiben": 0, "cache_lesen": 0, "aus": 3046, "api_wert_usd": 0.0171}}}}
