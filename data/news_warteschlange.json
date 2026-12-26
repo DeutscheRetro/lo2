@@ -1,97 +1,46 @@
 [
  {
-  "id": "a117483fd7",
-  "schluessel": "hannover|kader",
+  "id": "7ef5b6a981",
+  "schluessel": "darmstadt|verletzung",
   "person": "",
   "spieler": [],
-  "klub": "Hannover",
+  "klub": "Darmstadt",
   "klubs": [
-   "Hannover"
+   "Darmstadt"
   ],
-  "stufe": "kader",
-  "klasse": "kader",
-  "titel": "LASK Linz Vs Hannover 96: Live-Ergebnisse, Aufstellungen & H2H",
+  "stufe": "rueckkehr",
+  "klasse": "verletzung",
+  "titel": "(k+) Darmstadts Transferpläne: Hoffnung auf zwei Rückkehrer - und die Suche nach einem Duijvestijn-Ersatz",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbW1VTWl0SXFSQnk1Z3UxT2RZd0pEV2lMalZKc2VFX3p6blBMWVUxbFVKdnQ2LXZOMzFXS21oQ1haNTZ1UzVUMjVYZTQyb1BEYTVjN0QyOWJINWJuNERGRW5SenZzRFhjVkZBNkw4Ynd4Vkt4WGM2bnB2VHZxT0duZXR1akVzaXVIOHZqZFRJVGgxNmdSUi1sbnpLTQ?oc=5",
-    "aid": "37d06eb43d",
-    "titel": "LASK Linz Vs Hannover 96: Live-Ergebnisse, Aufstellungen & H2H",
-    "quelle": "365Scores",
-    "beschr": " LASK Linz Vs Hannover 96: Live-Ergebnisse, Aufstellungen & H2H &nbsp;&nbsp; 365Scores ",
-    "zeit": "2026-12-25T15:28"
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWkY0V2xsNW9KZjJjYjRuTnB6N24zclRQbXhPM3VjZm43SHZjcjRkZDFjSkpzQnpPUldDUU9zT0FJVHdEYlJhOEJfQm55MTg5d1dtM0s4TEZSMnlleWVWN2FJdjB5VVBlZGFLNmVnanBzbXUtT1dRalNmblVxaWJrLVN4a1E2LXdLWVZFX3B6VkstM3hIQVFmNVoyak4yeVVsQU1SSm9iU3BlNGt0TGx1NndRS2NTUER2ZzRJVnFnRXlGT0lCaU1vOWp6RW5TZEJXWFpr?oc=5",
+    "aid": "58bf695d87",
+    "titel": "(k+) Darmstadts Transferpläne: Hoffnung auf zwei Rückkehrer - und die Suche nach einem Duijvestijn-Ersatz",
+    "quelle": "Kicker",
+    "beschr": " (k+) Darmstadts Transferpläne: Hoffnung auf zwei Rückkehrer - und die Suche nach einem Duijvestijn-Ersatz &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-26T10:05"
    }
   ],
-  "archiv_status": "aehnlich",
+  "archiv_status": "update",
   "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-26T06:01",
+  "status": "u",
+  "erstmals": "2026-12-26T12:02",
   "archiv": [
    {
-    "id": "6dcf9dfc88",
-    "titel": "Hannover 96 wechselt gegen Kaiserslautern fünfmal, Lieberknecht zweimal",
-    "datum": "20.12.",
-    "stufe": "kader",
-    "summary": "Hannover 96 wechselt nach dem 0:4 in Kiel fünfmal und startet gegen Kaiserslautern mit Ghita, Hugonet, Engelbreth, Matsuda und Bundu. Kaiserslautern tauscht zweimal, Sahin und Yardimci spielen für Kanate und Skyttä."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "25fe1ec369",
-  "schluessel": "bochum|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bochum",
-  "klubs": [
-   "Bochum"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bochum leiht Patino aus",
-  "quellen": [
+    "id": "9d659bcd58",
+    "titel": "Darmstadts Marseiler vor Comeback: „In der Rückrunde bin ich wieder dabei“",
+    "datum": "23.12.",
+    "stufe": "reha",
+    "summary": "Darmstadts Luca Marseiler steht nach seinem Kreuzbandriss im März vor der Rückkehr und trainiert teilweise mit der Mannschaft. Ein Einsatz in Osnabrück am 17. Januar ist möglich."
+   },
    {
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQm9aczEzcDlIZ3RTMjBzUWZHdm1RNXVpUUQtQWgtOFhvTS05bnFVWG9VQlREUEpSOXhxWW93UmhLZk9CQmxNUUxtLXUxeUNENTNvN29scUh3bjB0OHNTRk5rcjZOd2ZBTHZCR1lZOXZzTGRfR0Utd19EcWR5dGpicA?oc=5",
-    "aid": "ddc123912b",
-    "titel": "Bochum leiht Patino aus",
-    "quelle": "Kicker",
-    "beschr": " Bochum leiht Patino aus &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-25T10:36"
+    "id": "d56bddcbf2",
+    "titel": "Hertha ohne Nilsson gegen Darmstadt: Grönning rückt in die Startelf",
+    "datum": "12.12.",
+    "stufe": "ausfall",
+    "summary": "Herthas Stürmer Gustaf Nilsson fällt wegen einer Knöchelverletzung im Heimspiel gegen Darmstadt aus. Sebastian Grönning rückt in die Startelf, auch Luca Schuler fehlt."
    }
   ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-26T06:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "187904a481",
-  "schluessel": "karlsruhe|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Karlsruhe",
-  "klubs": [
-   "Karlsruhe"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fink übernimmt Karlsruher SC",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWk1iLVFqdlltYzA2cGZRNlpJei1KX2xqWU1id182T2ZSeXhmZi1PYUpCVmxCZXAyU2pZVl9hcmpXaThjNUpEbzNqOEh0d2xPLWpWZ0xCc0hFOEl2SUcyNjdTWjJNSWVPUE54MzBHR1hfc1NxWnFpU24wTDdOOERINjJXWGxiQ3gwMTUxdU85SG52MzYyMU53NWR0SDRwMFlyYmwtYUFpNGVGSndUa0VuQjAzaGNwZw?oc=5",
-    "aid": "75bc315d85",
-    "titel": "Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fink übernimmt Karlsruher SC",
-    "quelle": "ka-news",
-    "beschr": " Karriere voller Triumphe: Fußball-Weltenbummler Thorsten Fink übernimmt Karlsruher SC &nbsp;&nbsp; ka-news ",
-    "zeit": "2026-12-26T06:02"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-26T09:02",
-  "archiv": [],
   "versuche": 1
  }
 ]
