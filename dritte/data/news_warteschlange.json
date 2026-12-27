@@ -1,49 +1,5 @@
 [
  {
-  "id": "3aa60ca0eb",
-  "schluessel": "rw essen|spiel",
-  "person": "",
-  "spieler": [],
-  "klub": "RW Essen",
-  "klubs": [
-   "RW Essen"
-  ],
-  "stufe": "spielbericht",
-  "klasse": "spiel",
-  "titel": "Rot-Weiss Essen: Rückblick - was Koschinat nach dem 3:5 in Cottbus auf die Palme brachte",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbkkwSmRsOFRFazlTS1JqVnNpR0trUTBmV3djZHdsVlhtSi1ZajZYX2JjdUlXWUdycEY2OG4wbFNOY0hXZHR3dnlxbDBDcld4Q2F1cVFUOHJiS01aZWZoNk4tR0Z5YzlOMjM0b08zMlJ1WjJtUnJ1OG1WSXljSlViM1FBcTI5d2FJWFNtQVk3TkhHT1pKa2lFYnZCYlNSSlduWE9pUVlDS3dGSFZmV0NXdFRacTEwZl90dlJSQWYzUm8?oc=5",
-    "aid": "ebba7a72e3",
-    "titel": "Rot-Weiss Essen: Rückblick - was Koschinat nach dem 3:5 in Cottbus auf die Palme brachte",
-    "quelle": "RevierSport online",
-    "beschr": " Rot-Weiss Essen: Rückblick - was Koschinat nach dem 3:5 in Cottbus auf die Palme brachte &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2026-12-26T19:07"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-27T00:18",
-  "archiv": [
-   {
-    "id": "137814a5c8",
-    "titel": "Fortuna schlägt Essen 2:1: Schleusener bekommt die Bestnote",
-    "datum": "21.12.",
-    "stufe": "spielbericht",
-    "summary": "Fortuna Düsseldorf gewann das Derby gegen Rot-Weiss Essen 2:1. Fabian Schleusener traf doppelt und erhielt in der Notenvergabe die 1."
-   },
-   {
-    "id": "aebd279e41",
-    "titel": "Essen entscheidet das Derby: 2:1 gegen Duisburg im Topspiel",
-    "datum": "13.12.",
-    "stufe": "spielbericht",
-    "summary": "Rot-Weiss Essen schlägt den MSV Duisburg im Derby mit 2:1 und feiert den siebten Sieg in Serie. Lucas Brumme und Marvin Obuz treffen, Dominik Kother hatte zwischenzeitlich ausgeglichen."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "ad1e054a75",
   "schluessel": "duisburg|verletzung",
   "person": "",
@@ -70,36 +26,7 @@
   "status": "n",
   "erstmals": "2026-12-27T15:59",
   "archiv": [],
-  "versuche": 1
- },
- {
-  "id": "99b8522e19",
-  "schluessel": "mannheim|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Mannheim",
-  "klubs": [
-   "Mannheim"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "3. Liga : Waldhof-Trainer Kai Herdling: Pokal-Held und Bundesliga-Spätstarter",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcjFIUEdVbXBsbFRkS3drRDlUMzBNNzhkSlBHQWQ5RlJmaGdGc2dVVUNXeXBOcnlBLU9kLUNGMVBxbzhJdHE2NzZadVBwajVwQ1lTVnVfcGo2ZnVlZ2ZrRW50RktkWi1tVDZrTnlURjZmVmxkMk1fZzVvTWsydFFiMGdUenZKTGk5OHBuZTloSFJ5OVB0Vmo3YVBXWE93OV9qbGliQ1Z1elZpaDQyQm9Od25UajlIRzdzVEk4?oc=5",
-    "aid": "8a1ac7f49d",
-    "titel": "3. Liga : Waldhof-Trainer Kai Herdling: Pokal-Held und Bundesliga-Spätstarter",
-    "quelle": "sportschau.de",
-    "beschr": " 3. Liga : Waldhof-Trainer Kai Herdling: Pokal-Held und Bundesliga-Spätstarter &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-26T15:47"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-27T15:59",
-  "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "4ec83ea495",
@@ -137,36 +64,7 @@
     "summary": "Regensburg muss im letzten Spiel des Jahres gegen Fortuna Köln auf fünf Spieler verzichten. Seibold und Mühl sind fraglich."
    }
   ],
-  "versuche": 1
- },
- {
-  "id": "021fbc79f2",
-  "schluessel": "duisburg|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Duisburg",
-  "klubs": [
-   "Duisburg"
-  ],
-  "stufe": "ausfall",
-  "klasse": "verletzung",
-  "titel": "Wintertransfers möglich: MSV Duisburg - was zum Aufstieg noch fehlt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVV3clVJcnhtRTJ1dTFUdEQtSEstbFNkSTdxbmFjTy1IODgxVk5idVp2eUo0a3VuYVdtdFZKRzdwMGJURW9QT2txbmtXUWpLTFpuVUNoZ2lCTG5KWnFDNVNYQkVVamszWGpxNy1zWUhkamtzdjF3UVQ5T3A0ZVAxeG5DRXpVa3UzM1Q5THhOZlkzM0gzUFc4?oc=5",
-    "aid": "f3eb90259d",
-    "titel": "Wintertransfers möglich: MSV Duisburg - was zum Aufstieg noch fehlt",
-    "quelle": "sportschau.de",
-    "beschr": " Wintertransfers möglich: MSV Duisburg - was zum Aufstieg noch fehlt &nbsp;&nbsp; sportschau.de ",
-    "zeit": "2026-12-27T10:44"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-27T15:59",
-  "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "96594c6926",
@@ -195,7 +93,7 @@
   "status": "u",
   "erstmals": "2026-12-27T15:59",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "0e4225ebb9",
@@ -224,7 +122,7 @@
   "status": "n",
   "erstmals": "2026-12-27T15:59",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "0f95570343",
@@ -254,6 +152,138 @@
   "status": "n",
   "erstmals": "2026-12-27T15:59",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "18db2d71a2",
+  "schluessel": "rw essen|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "ausfall",
+  "klasse": "verletzung",
+  "titel": "\"Planmäßig und erfolgreich\": Kurzfristige Operation bei Essens Geschwill",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/planmaessig-und-erfolgreich-kurzfristige-operation-bei-essens-geschwill-1284403/artikel#omrss",
+    "aid": "17d951d85b",
+    "titel": "\"Planmäßig und erfolgreich\": Kurzfristige Operation bei Essens Geschwill",
+    "quelle": "kicker 3. Liga News",
+    "beschr": "Max Geschwill und Rot-Weiss Essen - das passt noch nicht ganz zusammen. Nach erst vier Ligaeinsätzen samt längerer Ausfallzeit musste der Innenverteidiger kurz vor Weihnachten auch noch unters Messer.",
+    "zeit": "2026-12-27T18:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-27T19:42",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "19dcb13c3c",
+  "schluessel": "duisburg|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Duisburg",
+  "klubs": [
+   "Duisburg"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "3. Liga: Für den Aufstieg schaut sich der MSV Duisburg im Winter-Transferfenster um",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXRNT3JVS0dteWlOVzFOSHY4VXFzQVJxU2FYYjFucE9CNmVhWWJDUU5WUUdQX2lmMmQ3WmdXOTVITjF4WVkwSTVXamx4a0Zod2JtN0JiMzFncVNQNFY5RlMtQU5rOXZDRHZhb3RuUTFDYUViN0h6eFVWUkxWeWdOcmxaUkpCUjBtVDN0cm93?oc=5",
+    "aid": "9436e065a0",
+    "titel": "3. Liga: Für den Aufstieg schaut sich der MSV Duisburg im Winter-Transferfenster um",
+    "quelle": "WDR",
+    "beschr": " 3. Liga: Für den Aufstieg schaut sich der MSV Duisburg im Winter-Transferfenster um &nbsp;&nbsp; WDR ",
+    "zeit": "2026-12-27T13:26"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-27T19:42",
+  "archiv": [
+   {
+    "id": "c3af8d6807",
+    "titel": "Hirsch: MSV sucht pro Position zwei, drei Kandidaten",
+    "datum": "25.12.",
+    "stufe": "geruecht",
+    "summary": "Duisburgs Trainer Dietmar Hirsch erklärt, dass der MSV pro Position zwei, drei Kandidaten prüft und vereinslose Spieler eher meidet. Einziger Abgangskandidat ist Jannik Zahmel, sonst will Hirsch keinen Spieler abgeben."
+   },
+   {
+    "id": "deb46b9ed4",
+    "titel": "MSV Duisburg: Tolcay Cigerci von Energie Cottbus ein Thema?",
+    "datum": "23.12.",
+    "stufe": "geruecht",
+    "summary": "Der MSV Duisburg will sich im Winter verstärken, dabei fällt der Name Tolcay Cigerci von Energie Cottbus. Der 31-Jährige ist bei Trainer Claus-Dieter Wollitz in Ungnade gefallen."
+   },
+   {
+    "id": "cef68d04c1",
+    "titel": "Duisburgs Symalla vor Wechsel zum 1. FC Nürnberg",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Duisburgs Flügelstürmer Jan-Simon Symalla soll laut „Bild“ spätestens zur kommenden Saison ablösefrei zum 1. FC Nürnberg wechseln. Ein Winterwechsel ist möglich, aber offen, da er seit September mit einem Adduktorenabriss ausfällt."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "c7fff51783",
+  "schluessel": "meppen|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Meppen",
+  "klubs": [
+   "Meppen",
+   "RW Essen"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Janssen trifft gegen Ex-Klub Meppen: Essen feiert sechsten Sieg in Serie",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pZmtNMU05NmhybWl5Y0N1a20taUd4OFBUXzRhdGZaR2NybnR4UlRnOWdMb1NST0lkWElUUzRaRUdrREplLVhiekE3MlZrdUVPYTdZOTV0YXFHUl9rSG9JLWtXWUY4MDlwV0FWMTRyRkRrcjJSUEVvRw?oc=5",
+    "aid": "1214bf6e9a",
+    "titel": "Janssen trifft gegen Ex-Klub Meppen: Essen feiert sechsten Sieg in Serie",
+    "quelle": "Kicker",
+    "beschr": " Janssen trifft gegen Ex-Klub Meppen: Essen feiert sechsten Sieg in Serie &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-26T20:47"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-27T19:42",
+  "archiv": [
+   {
+    "id": "47ba85c68d",
+    "titel": "Ingolstadt siegt in Meppen und setzt sich neun Punkte ab",
+    "datum": "23.12.",
+    "stufe": "spielbericht",
+    "summary": "Der FC Ingolstadt gewinnt beim SV Meppen 2:0 und geht mit 28 Punkten in die Winterpause. Meppen wartet mit 19 Zählern seit fünf Ligaspielen auf einen Sieg."
+   },
+   {
+    "id": "b4727d9b1f",
+    "titel": "Meppen verliert auch gegen Ingolstadt und bleibt im Negativtrend",
+    "datum": "20.12.",
+    "stufe": "spielbericht",
+    "summary": "Der SV Meppen verliert am 18. Spieltag 0:2 gegen den FC Ingolstadt, trotz Überzahl ab der 63. Minute. Am 16. Januar geht es zu Waldhof Mannheim."
+   },
+   {
+    "id": "b99dcd8102",
+    "titel": "Meppen will gegen Ingolstadt die Serie ohne Sieg beenden",
+    "datum": "16.12.",
+    "stufe": "spielbericht",
+    "summary": "Der SV Meppen empfängt nach vier sieglosen Ligaspielen den FC Ingolstadt 04. Meppen ist 14. mit 19 Punkten, Ingolstadt Neunter mit 25 Punkten."
+   }
+  ],
   "versuche": 1
  }
 ]
