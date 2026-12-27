@@ -1,0 +1,115 @@
+2026-12-27 12:01:50,107 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-27 12:01:50,107 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-27 12:01:50,107 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-27 12:01:50,107 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-27 12:01:50,107 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-27 12:01:56,874 INFO 💶 Budget: dieser Lauf 0.400 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-27 12:01:56,896 INFO URL-Cache geladen: 21546 bekannte URLs (letzte 30 Tage)
+2026-12-27 12:01:56,896 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-27 12:01:56,896 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-27 12:01:57,335 INFO Feed: https://www.sport.de/rss/news/
+2026-12-27 12:01:57,821 INFO Feed: https://www.11freunde.de/feed
+2026-12-27 12:01:59,275 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:00,138 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-27 12:02:00,138 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-27 12:02:00,138 INFO S3 keyword miss: (k+) Klub für Klub: 18 Zweitligisten, 17 positive Überraschu
+2026-12-27 12:02:00,139 INFO S2 kein BL-Klub im Titel: Da muss doch mehr gehen - Mainz 05 und die gestiegene Erwart
+2026-12-27 12:02:00,140 INFO S3 keyword miss: 2. Bundesliga 26/27: Alle Infos zum Spielplan und zu den Tei
+2026-12-27 12:02:00,142 INFO S2 kein BL-Klub im Titel: Außenseiter auf Platz 2, Gladbach international? Hier verspi
+2026-12-27 12:02:00,143 INFO S2 blacklist: 2. Liga 26/27: Live-Übertragung im Fernsehen oder Stream – l
+2026-12-27 12:02:00,144 INFO S2 kein BL-Klub im Titel: Anton-Sperre gerechtfertigt? Große BVB-Zweifel
+2026-12-27 12:02:00,144 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:00,523 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:01,021 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:01,536 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:01,876 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:02,185 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:02,408 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:02,721 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde)
+2026-12-27 12:02:02,722 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde) 2026/27, 12. Sp
+2026-12-27 12:02:02,724 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde) 2026/27, 13. Sp
+2026-12-27 12:02:02,724 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:03,153 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde)
+2026-12-27 12:02:03,154 INFO S3 keyword miss: U-19-DFB-Nachwuchsliga (Meister-/Hauptrunde)
+2026-12-27 12:02:03,156 INFO S2 kein BL-Klub im Titel: Spielinfo | Hallescher FC - 1. FC Union Berlin : | 4. Spielt
+2026-12-27 12:02:03,158 INFO S3 keyword miss: U-19-DFB-Nachwuchsliga (Meister-/Hauptrunde)
+2026-12-27 12:02:03,158 INFO S2 kein BL-Klub im Titel: Spielinfo | 1. FC Union Berlin - Hamburger SV : | 7. Spielta
+2026-12-27 12:02:03,158 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:03,506 INFO S3 keyword miss: U-19-DFB-Nachwuchsliga (Meister-/Hauptrunde)
+2026-12-27 12:02:03,509 INFO S3 keyword miss: U-19-DFB-Nachwuchsliga (Meister-/Hauptrunde) 2026/27, 4. Spi
+2026-12-27 12:02:03,511 INFO S3 keyword miss: 2. Bundesliga | Spieltag - Tabelle - News - Statistiken
+2026-12-27 12:02:03,512 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:04,012 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:04,388 INFO S3 keyword miss: Unsere Top-Ten-Storys: Das waren 2026 die meistgelesenen Art
+2026-12-27 12:02:04,391 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde) 2026/27, 2. Spi
+2026-12-27 12:02:04,392 INFO S2 kein BL-Klub im Titel: Spielinfo | BFC Dynamo - Hansa Rostock : | 7. Spieltag | U-1
+2026-12-27 12:02:04,394 INFO S3 keyword miss: Von Reue keine Spur! Ex-Radprofi lässt im TV mit brisanter A
+2026-12-27 12:02:04,394 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:04,846 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:05,199 INFO S3 keyword miss: Spielinfo | Hallescher FC - Viktoria 1889 Berlin : | 6. Spie
+2026-12-27 12:02:05,199 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:05,522 INFO S3 keyword miss: Jackson Irvine: Privat im Glück, sportlich in der Krise
+2026-12-27 12:02:05,526 INFO S3 keyword miss: Nico Patschinski: Früherer Bundesliga-Star arbeitet jetzt al
+2026-12-27 12:02:05,529 INFO S3 keyword miss: „Natürlich dürfen die Fans träumen“: Werden Hürzeler und Vus
+2026-12-27 12:02:05,531 INFO S3 keyword miss: (U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde))
+2026-12-27 12:02:05,532 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:05,862 INFO S3 keyword miss: Ex-96-Stürmer Tresoldi vor Millionenwechsel? Das denkt er üb
+2026-12-27 12:02:05,863 INFO S2 kein BL-Klub im Titel: Jens Langeneke: Fortuna Düsseldorf erfüllt dem Trainer den W
+2026-12-27 12:02:05,865 INFO S3 keyword miss: Affengruber verliert deutlich gegen Brighton
+2026-12-27 12:02:05,865 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:06,404 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:06,850 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:07,344 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:07,770 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:08,086 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:08,438 INFO S3 keyword miss: Jonas (27) verdient knapp über Mindestlohn: „Mir ist Zeit wi
+2026-12-27 12:02:08,440 INFO S3 keyword miss: U-19-DFB-Nachwuchsliga (Meister-/Hauptrunde) 2026/27, 11. Sp
+2026-12-27 12:02:08,440 INFO S2 kein BL-Klub im Titel: Spielinfo | 1. FSV Mainz 05 - RB Leipzig : | 5. Spieltag | U
+2026-12-27 12:02:08,441 INFO S2 kein BL-Klub im Titel: Spielinfo | Werder Bremen - RB Leipzig : | 9. Spieltag | U-1
+2026-12-27 12:02:08,441 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:08,728 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde) 2026/27, 11. Sp
+2026-12-27 12:02:08,730 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde) 2026/27, 9. Spi
+2026-12-27 12:02:08,731 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-27 12:02:09,269 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-27 12:02:09,483 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-27 12:02:09,717 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-27 12:02:09,936 INFO S3 keyword miss: #KickHate: Im "Umschaltspiel" gegen Hass und Hetze im Fußbal
+2026-12-27 12:02:09,936 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-27 12:02:10,151 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-27 12:02:10,404 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-27 12:02:10,613 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-27 12:02:10,829 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-27 12:02:11,039 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-27 12:02:11,257 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-27 12:02:11,479 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-27 12:02:11,691 INFO Eingelesen: 16 Schlagzeilen nach den Gratis-Filtern
+2026-12-27 12:02:11,718 INFO S5 Fan-Wahl/Nachwuchs: Spielinfo | Hamburger SV - Dynamo Dresden : | 2. Spieltag | U-17-DFB-N
+2026-12-27 12:02:11,718 INFO S5 Randthema: Dynamo Dresdens Bilanz ausgeglichen: Sie sind die Dauerbrenner
+2026-12-27 12:02:11,719 INFO S5: 7 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 3 warten
+2026-12-27 12:02:51,739 INFO S6 aussortiert (prio_0): Best of 2026: Manuel Neuer: Dreister Balljunge verweigert Bayern-Torhü
+2026-12-27 12:02:51,739 INFO S6 aussortiert (prio_0): 1. FC Nürnberg Trainingslager 2027: Herzogenaurach, Cottbus-Test und R
+2026-12-27 12:02:51,739 INFO S6 aussortiert (prio_1): Ehemaliger Bayern-Schreck ist jetzt Hausmeister: "Ich bin Mädchen für 
+2026-12-27 12:02:51,739 INFO S6 aussortiert (prio_1): KSC Trainingslager 2027: Fink startet in Antalya, Restart im Kellerdue
+2026-12-27 12:02:51,740 INFO S6 aussortiert (prio_1): Frei bis Januar: So verbringen die Profis von Hannover 96 ihren Urlaub
+2026-12-27 12:02:53,301 INFO S7 schreiben (Prio 3, 1 Quellen): Transfer-Entscheidung gefallen: Köln will Flop abgeben
+2026-12-27 12:03:02,755 INFO S7 verworfen (kein_bl_hauptklub): Köln plant Leihe von Innenverteidiger Rav van den Berg
+2026-12-27 12:03:05,237 INFO S7 schreiben (Prio 2, 1 Quellen): FCN - Erster Nürnberg-Tor: Kopf-Doping für Fernández
+2026-12-27 12:03:12,870 INFO   Kandidat: Nürnberg: Fernández trifft erstmals als Joker gegen Osnabrüc
+2026-12-27 12:03:13,468 INFO S7 kein Volltext (too_short_15_words): Josip Brekalo: Hertha bedeutet ihm mehr als Titel
+2026-12-27 12:03:13,704 INFO S7 Ersatzquellen für "Josip Brekalo: Hertha bedeutet ihm mehr als Titel": 0 passende Treffer
+2026-12-27 12:03:13,704 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Josip Brekalo: Hertha bedeutet ihm mehr als Titel
+2026-12-27 12:03:14,659 INFO S7 kein Volltext (too_short_38_words): Muss der VfL Bochum im Sommer Topspieler verkaufen? Das sagt
+2026-12-27 12:03:14,915 INFO S7 Ersatzquellen für "Muss der VfL Bochum im Sommer Topspieler verkaufen": 0 passende Treffer
+2026-12-27 12:03:14,915 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Muss der VfL Bochum im Sommer Topspieler verkaufen? Das sagt
+2026-12-27 12:03:15,822 INFO S7 kein Volltext (too_short_8_words): Winterwechsel? Bei VfL-Wolfsburg-Kapitän Maximilian Arnold i
+2026-12-27 12:03:16,076 INFO S7 Ersatzquellen für "Winterwechsel? Bei VfL-Wolfsburg-Kapitän Maximilia": 0 passende Treffer
+2026-12-27 12:03:16,076 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Winterwechsel? Bei VfL-Wolfsburg-Kapitän Maximilian Arnold i
+2026-12-27 12:03:16,079 INFO S9.5 FinalCheck: 1/1 durch
+2026-12-27 12:03:16,921 INFO Veröffentlicht: Nürnberg: Fernández trifft erstmals als Joker gegen Osnabrüc
+2026-12-27 12:03:16,930 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-27 12:03:16,934 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.400 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, schreiben (abo) 2× 0.000 $, dublette (abo) 1× 0.000 $
+2026-12-27 12:03:16,935 INFO 🎫 Abo-Verbrauch: 16,438 Tokens rein (davon Cache gelesen 1,394), 8,201 raus, API-Gegenwert 0.11 $ | konferenz 1×: 1,625/5,407, schreiben 2×: 13,718/2,791, dublette 1×: 1,095/3
+2026-12-27 12:03:16,949 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-27 12:03:16,949 INFO URL-Cache gespeichert: 21615 URLs
+2026-12-27 12:03:16,949 INFO === Fertig. 1 neue Artikel. feed.json: 514 ===
+2026-12-27 12:03:16,949 INFO Stats: {"ts": "20261227_1201", "ingested": 69, "s2_pre_filter": 24, "s3_relevance": 26, "s4_dedup_early": 0, "gesammelt": 16, "geschichten_neu": 7, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 5, "s7_geschrieben": 2, "s7_verworfen": 1, "s5_fulltext_fail": 3, "s8_qa_rejected": 0, "published": 1, "s5_randthema": 2, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.4, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "schreiben (abo)": {"anzahl": 2, "usd": 0.0}, "dublette (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 1625, "cache_schreiben": 0, "cache_lesen": 0, "aus": 5407, "api_wert_usd": 0.0287}, "schreiben": {"aufrufe": 2, "ein": 4, "cache_schreiben": 12320, "cache_lesen": 1394, "aus": 2791, "api_wert_usd": 0.0773}, "dublette": {"aufrufe": 1, "ein": 2, "cache_schreiben": 1093, "cache_lesen": 0, "aus": 3, "api_wert_usd": 0.0044}}}}
