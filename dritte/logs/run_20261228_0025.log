@@ -1,0 +1,127 @@
+2026-12-28 00:25:31,175 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-28 00:25:31,175 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-28 00:25:31,175 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-28 00:25:31,176 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-28 00:25:31,176 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-28 00:25:38,767 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-28 00:25:38,783 INFO URL-Cache geladen: 10182 bekannte URLs (letzte 30 Tage)
+2026-12-28 00:25:38,783 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-28 00:25:38,783 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-28 00:25:38,969 INFO Feed: https://www.sport.de/rss/news/
+2026-12-28 00:25:39,237 INFO Feed: https://www.11freunde.de/feed
+2026-12-28 00:25:40,277 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:40,830 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-28 00:25:40,830 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-28 00:25:40,830 INFO S3 keyword miss: Fortuna verbessert: Prognose der Drittliga-Tabelle nach 38 S
+2026-12-28 00:25:40,831 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:41,164 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:41,526 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:41,939 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:42,327 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:42,747 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:43,017 INFO S3 keyword miss: Als der VfB im Schneetreiben von Nürnberg unterging
+2026-12-28 00:25:43,019 INFO S3 keyword miss: Unsicheres Silvesterfeuerwerk: Zoll warnt vor schweren Verle
+2026-12-28 00:25:43,021 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:43,280 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:43,572 INFO S3 keyword miss: SAR-Cup-Start und fünf Testspiele: Dorfbuam fixieren Vorbere
+2026-12-28 00:25:43,574 INFO S3 keyword miss: Heute Derby-Kracher gegen München
+2026-12-28 00:25:43,576 INFO S3 keyword miss: FC Lengdorf überragt bei Hallenkreismeisterschaft – anderen 
+2026-12-28 00:25:43,578 INFO S3 keyword miss: Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligis
+2026-12-28 00:25:43,578 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:43,876 INFO S2 blacklist: Wann beginnt die Vierschanzentournee 2026/27? Alle Termine u
+2026-12-28 00:25:43,878 INFO S3 keyword miss: Zwei Zweitligisten in den Top 10: Das Zuschauer-Ranking der 
+2026-12-28 00:25:43,880 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:44,186 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:44,488 INFO S2 blacklist: Baustellen in Rostock am 27.12.2026: Hier gibt es Sperrungen
+2026-12-28 00:25:44,489 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:44,805 INFO S3 keyword miss: 2. Bundesliga Tabelle 2024/2025
+2026-12-28 00:25:44,806 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:45,152 INFO S3 keyword miss: 135 Tore im Sturm: Die FuPa-Elf des Jahres am Niederrhein
+2026-12-28 00:25:45,153 INFO S2 kein BL-Klub im Titel: Über 100 Millionen Euro für Books erste Shopping-Tour: So ha
+2026-12-28 00:25:45,155 INFO S3 keyword miss: Andreas Thom: Bilanz gegen Gegenspieler, Trainer & Vereine
+2026-12-28 00:25:45,157 INFO S3 keyword miss: Vom Jury-Pult auf die Bühne: Neuer Job für "Let's Dance"-Jur
+2026-12-28 00:25:45,159 INFO S3 keyword miss: Pleiten, Pech und Kuriositäten 2026: Von Toupets und betrunk
+2026-12-28 00:25:45,159 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:45,384 INFO S3 keyword miss: Luca Bolay: Saison-Stats 2. Bundesliga 2025/26 im Ligavergle
+2026-12-28 00:25:45,385 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:45,655 INFO S3 keyword miss: Transfer-Flop – Johan Bakayoko auch beim FC Valencia nur dri
+2026-12-28 00:25:45,655 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:45,919 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:46,171 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:46,461 INFO S3 keyword miss: "Pitcher geflogen": Darts-Fans rasten aus und feiern Schindl
+2026-12-28 00:25:46,461 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:46,759 INFO S3 keyword miss: Von Afrika bis zum Mond: Die Winterlichter verwandeln den Lu
+2026-12-28 00:25:46,761 INFO S3 keyword miss: Das Jahr 2026 geht zu Ende: Rückblick auf die Themen, die un
+2026-12-28 00:25:46,764 INFO S3 keyword miss: Grundsicherung: Jobcenter holen Krankschreibungen künftig se
+2026-12-28 00:25:46,765 INFO S2 kein BL-Klub im Titel: Hertha BSC erinnert an Mannschaftsarzt Hermann Horwitz
+2026-12-28 00:25:46,766 INFO S2 kein BL-Klub im Titel: Mainz 05 spricht über die Zukunft des Nachwuchsleistungszent
+2026-12-28 00:25:46,766 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:47,008 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:47,245 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:47,616 INFO S3 keyword miss: Ex-Trainer des Landesligisten FC Bad Oeynhausen wird Torwart
+2026-12-28 00:25:47,617 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:47,907 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:48,188 INFO S2 kein BL-Klub im Titel: Gladbach sucht verzweifelt Verstärkung – dabei liegt die Lös
+2026-12-28 00:25:48,188 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-28 00:25:48,423 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-28 00:25:48,664 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-28 00:25:48,804 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-28 00:25:49,043 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-28 00:25:49,182 INFO S3 keyword miss: Zwei Zweitligisten in den Top 10: Das Zuschauer-Ranking der 
+2026-12-28 00:25:49,183 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-28 00:25:49,327 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-28 00:25:49,469 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-28 00:25:49,607 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-28 00:25:49,746 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-28 00:25:49,883 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-28 00:25:50,122 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-28 00:25:50,321 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-28 00:25:50,461 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-28 00:25:50,730 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-28 00:25:50,982 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-28 00:25:51,234 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-28 00:25:51,377 INFO Eingelesen: 10 Schlagzeilen nach den Gratis-Filtern
+2026-12-28 00:25:51,392 INFO S5: 9 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 8 warten
+2026-12-28 00:26:39,958 INFO S6 aussortiert (prio_0): Mit jeweils drei Duisburgern und Osnabrückern: Die 15 notenbesten Drit
+2026-12-28 00:26:39,958 INFO S6 aussortiert (prio_0): Spielinfo | Waldhof Mannheim - SV Elversberg : | 4. Spieltag | U-17-DF
+2026-12-28 00:26:39,959 INFO S6 aussortiert (prio_0): Highlights von ERC Ingolstadt - EHC Red Bull München | Eishockey - Hig
+2026-12-28 00:26:39,959 INFO S6 aussortiert (prio_0): Rot-Weiss Essen hat neuen Kaderplaner für zweite Mannschaft: Es wird g
+2026-12-28 00:26:39,959 INFO S6 aussortiert (prio_1): Rot-Weiss Essen: Alter Finanzdeal könnte RWE bei Aufstieg Millionen ko
+2026-12-28 00:26:39,959 INFO S6 aussortiert (doppelt): Rot-Weiss Essen: Max Geschwill jetzt doch operiert – was das für die T
+2026-12-28 00:26:39,960 INFO S6 aussortiert (prio_0): Spengler Cup: Adler Mannheim brechen gegen Tampere ein
+2026-12-28 00:26:40,412 INFO S7 kein Volltext (too_short_75_words): Rot-Weiss Essen: Geschwill kurzfristig operiert, was das für
+2026-12-28 00:26:40,648 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Geschwill kurzfristig operiert, w": 1 passende Treffer
+2026-12-28 00:26:41,208 INFO S7 kein Volltext (too_short_35_words): Rot-Weiss Essen: Max Geschwill jetzt doch operiert – was das
+2026-12-28 00:26:41,208 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Rot-Weiss Essen: Geschwill kurzfristig operiert, was das für
+2026-12-28 00:26:43,330 INFO S6.5 schon berichtet (Waldhof Mannheim: Kai Herdling übernimmt als ): Waldhof Mannheim: Kai Herdling wird Cheftrainer bis Saisonen
+2026-12-28 00:26:43,579 INFO S7 Ersatzquellen für ""Planmäßig und erfolgreich": Kurzfristige Operatio": 0 passende Treffer
+2026-12-28 00:26:43,579 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): "Planmäßig und erfolgreich": Kurzfristige Operation bei Esse
+2026-12-28 00:26:44,171 INFO S7 kein Volltext (too_short_30_words): Wieder ein „kleiner Eingriff“: Leistungsträger fehlt dem MSV
+2026-12-28 00:26:44,372 INFO S7 Ersatzquellen für "Wieder ein „kleiner Eingriff“: Leistungsträger feh": 0 passende Treffer
+2026-12-28 00:26:44,373 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Wieder ein „kleiner Eingriff“: Leistungsträger fehlt dem MSV
+2026-12-28 00:26:44,561 INFO S7 kein Volltext (too_short_75_words): MSV Duisburg: OP kurz vor Weihnachten: Mittelfeldstratege fä
+2026-12-28 00:26:44,773 INFO S7 Ersatzquellen für "MSV Duisburg: OP kurz vor Weihnachten: Mittelfelds": 0 passende Treffer
+2026-12-28 00:26:44,773 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): MSV Duisburg: OP kurz vor Weihnachten: Mittelfeldstratege fä
+2026-12-28 00:26:45,457 INFO S7 kein Volltext (seite_zu_alt): 3. Liga: Für den Aufstieg schaut sich der MSV Duisburg im Wi
+2026-12-28 00:26:45,690 INFO S7 Ersatzquellen für "3. Liga: Für den Aufstieg schaut sich der MSV Duis": 0 passende Treffer
+2026-12-28 00:26:45,690 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 3. Liga: Für den Aufstieg schaut sich der MSV Duisburg im Wi
+2026-12-28 00:26:46,950 INFO S7 kein Volltext (too_short_14_words): MSV Duisburg will sich für zweite Saisonhälfte verstärken
+2026-12-28 00:26:47,177 INFO S7 Ersatzquellen für "MSV Duisburg will sich für zweite Saisonhälfte ver": 1 passende Treffer
+2026-12-28 00:26:48,416 INFO S7 kein Volltext (too_short_14_words): MSV Duisburg will sich für zweite Saisonhälfte verstärken
+2026-12-28 00:26:48,416 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): MSV Duisburg will sich für zweite Saisonhälfte verstärken
+2026-12-28 00:26:49,325 INFO S7 kein Volltext (seite_zu_alt): Voraussichtliche Aufstellung FC Viktoria Köln gegen Wiesbade
+2026-12-28 00:26:49,568 INFO S7 Ersatzquellen für "Voraussichtliche Aufstellung FC Viktoria Köln gege": 0 passende Treffer
+2026-12-28 00:26:49,568 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Voraussichtliche Aufstellung FC Viktoria Köln gegen Wiesbade
+2026-12-28 00:26:50,576 INFO S7 kein Volltext (seite_zu_alt): Fortuna Köln gegen MSV Duisburg: Aufstellung, Tipp & Statist
+2026-12-28 00:26:50,829 INFO S7 Ersatzquellen für "Fortuna Köln gegen MSV Duisburg: Aufstellung, Tipp": 0 passende Treffer
+2026-12-28 00:26:50,829 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fortuna Köln gegen MSV Duisburg: Aufstellung, Tipp & Statist
+2026-12-28 00:26:51,209 INFO S7 Ersatzquellen für "Janssen trifft gegen Ex-Klub Meppen: Essen feiert ": 0 passende Treffer
+2026-12-28 00:26:51,209 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Janssen trifft gegen Ex-Klub Meppen: Essen feiert sechsten S
+2026-12-28 00:26:51,211 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-28 00:26:51,218 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-28 00:26:51,222 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 1× 0.000 $
+2026-12-28 00:26:51,223 INFO 🎫 Abo-Verbrauch: 2,857 Tokens rein (davon Cache gelesen 0), 6,407 raus, API-Gegenwert 0.04 $ | konferenz 1×: 1,764/6,404, dublette 1×: 1,093/3
+2026-12-28 00:26:51,232 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-28 00:26:51,232 INFO URL-Cache gespeichert: 10223 URLs
+2026-12-28 00:26:51,232 INFO === Fertig. 0 neue Artikel. feed.json: 254 ===
+2026-12-28 00:26:51,233 INFO Stats: {"ts": "20261228_0025", "ingested": 41, "s2_pre_filter": 7, "s3_relevance": 21, "s4_dedup_early": 0, "gesammelt": 10, "geschichten_neu": 9, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 7, "s7_geschrieben": 0, "s7_verworfen": 1, "s5_fulltext_fail": 9, "s8_qa_rejected": 0, "published": 0, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 1764, "cache_schreiben": 0, "cache_lesen": 0, "aus": 6404, "api_wert_usd": 0.0338}, "dublette": {"aufrufe": 1, "ein": 2, "cache_schreiben": 1091, "cache_lesen": 0, "aus": 3, "api_wert_usd": 0.0044}}}}
