@@ -1,34 +1,5 @@
 [
  {
-  "id": "b89fb50a6c",
-  "schluessel": "wolfsburg|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Wolfsburg",
-  "klubs": [
-   "Wolfsburg"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Zu wenig Spielzeit: Verlässt Wolfsburg-Legende Arnold den Klub im Januar? Entscheidung ist bekannt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1ZrZFloVzN2RHNuVktDY3ZtVUx2dmtHbjkybzNXT3BBTmxwUTktUDJVd1V4YVVYVnlrc0xsTzFEMUJNVEdudTF1TnJZYVlwek9HZk5fUEVSdElZaWs4RXI4N0xjWUR5Z2NvQlVUYzYzUURZdXM3elJvTDRvUmFVOTBLdjRJbFV4RERhdHk0V0FYa0EyT19LTTBwLVFUWlI2SG5HU1ZJSUxyUVo0c2VoLWdISXFaTEpnOGNweU9Lekd1TWZTMHR4X9IBzgFBVV95cUxNSWZKTUhKUTZGa29FVm1kaGNfWGUzeG1mQVFpMElpalZEd2xSc3NDUjBVVHhQdWV6bmpXSEJVbUdjVlJCTFVkelE1UUdKUTB2X3NHdHdLc2FVUlRBc0ZkdXlJNnM3dDZlbFptN1BrWjlrNGRtZ281czNFNUZMcXpxRmpESHNlZThIbFpsRENCUUw4QUxQWXN1Ull1RzRBLTA5MmxzeXZQRUxrVXFUc3pZWmtkWFhwREJHWnQ0NEVCb1p6UDBZMnpGU2d1VUNIZw?oc=5",
-    "aid": "0860d4876b",
-    "titel": "Zu wenig Spielzeit: Verlässt Wolfsburg-Legende Arnold den Klub im Januar? Entscheidung ist bekannt",
-    "quelle": "Tribuna.com",
-    "beschr": " Zu wenig Spielzeit: Verlässt Wolfsburg-Legende Arnold den Klub im Januar? Entscheidung ist bekannt &nbsp;&nbsp; Tribuna.com ",
-    "zeit": "2026-12-26T15:30"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-26T21:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "8c7f92b3e2",
   "schluessel": "bochum|sonstiges",
   "person": "",
@@ -63,7 +34,7 @@
     "summary": "Moritz-Broni Kwarteng trifft mit Magdeburg am Samstagabend erstmals auf seinen Ex-Club Bochum. Mit 74 Minuten hätte er in Magdeburg mehr gespielt als in seiner gesamten VfL-Zeit."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "8d06420305",
@@ -98,6 +69,43 @@
     "datum": "12.12.",
     "stufe": "sonstiges",
     "summary": "Wolfsburgs Trainer Tobias Strobl steht nach dem 0:3 gegen Magdeburg und sechs Punkten Rückstand auf Rang zwei unter Druck. Vor dem Spiel in Fürth hat ihm die Klubführung das Vertrauen ausgesprochen."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "a38033270a",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Josip Brekalo: Hertha bedeutet ihm mehr als Titel",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkk1ZE5MaWV5Rk1PVDBCNmJPanZjcG9xU3B5LUJHTDlvNVd3SXNhVlNqd0NiWDB4cUhuTnVFNUFUNmxYVzBTTENQYlN5NUticVlFa1FJMmxPMlZKUGllT0NhZzhLWE9lZUF1U1kteFBRNVU1SnFwWHZkT21PZUF3TVd2UktVUEpyMU1vZmxNdWRNbnVpaWMtV3hIMGh6TzBWWXZLYWhFeEJ6bFoySkFmZmMxVnNUbW0zU1lOa2tCVQ?oc=5",
+    "aid": "1cb688f825",
+    "titel": "Josip Brekalo: Hertha bedeutet ihm mehr als Titel",
+    "quelle": "BZ Berlin",
+    "beschr": " Josip Brekalo: Hertha bedeutet ihm mehr als Titel &nbsp;&nbsp; BZ Berlin ",
+    "zeit": "2026-12-27T08:31"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-27T09:01",
+  "archiv": [
+   {
+    "id": "4c206b9f69",
+    "titel": "Hertha: Kapitän Brekalo ist Topscorer und Aufstiegsgarant",
+    "datum": "24.12.",
+    "stufe": "sonstiges",
+    "summary": "Herthas Kapitän Josip Brekalo führt mit acht Toren und acht Vorlagen die Scorerliste der Zweiten Liga an. Hertha überwintert mit 42 Punkten und 15 Zählern Vorsprung auf den Dritten Wolfsburg."
    }
   ],
   "versuche": 1
