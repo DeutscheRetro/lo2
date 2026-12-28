@@ -1,5 +1,87 @@
 [
   {
+    "id": "5bdbce8e4f",
+    "titel": "RWE sucht Flügelspieler: Bonga und Kaygin auf dem Zettel",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "28.12.2026 19:27",
+    "wappen_url": "logos/essen.png",
+    "vereine": [
+      "Ingolstadt",
+      "RW Essen",
+      "Würzburg"
+    ],
+    "anriss": "Rot-Weiss Essen will im Winter einen offensiven Flügelspieler verpflichten. Nach der 1:2-Niederlage bei Fortuna Düsseldorf rutschte RWE auf Rang drei ab, der Rückstand auf Platz zwei beträgt nur fünf Tore. Idealerweise soll der Neue schon am 4. Januar mit ins Trainingslager in die Türkei reisen.",
+    "spielerstatus": [
+      {
+        "spieler": "Geschwill",
+        "klub": "RW Essen",
+        "status": "faellt_aus",
+        "grund": "Knieoperation am Tag vor Weihnachten"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "RW Essen",
+    "pfad": "artikel/rwe-sucht-fluegelspieler-bonga-und-kaygin-auf-dem-zettel-5bdbce8e4f.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Tarsis Bonga ein guter Deal für Rot-Weiss Essen?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "33e4ef25c9",
+    "titel": "Waldhof Mannheim: Sportdirektor Schober soll gehen, Ex-Bayern-Scout im Gespräch",
+    "kategorie": "news",
+    "badge": "News",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "28.12.2026 19:26",
+    "wappen_url": "logos/mannheim.png",
+    "vereine": [
+      "Mannheim"
+    ],
+    "anriss": "Beim SV Waldhof Mannheim geht der Umbruch offenbar weiter. Nach Informationen der BILD soll Sportdirektor Mathias Schober den Drittligisten verlassen. Schon zum 1. Januar könnte ein Nachfolger übernehmen. Wie berichtet, hat der Klub zuletzt bereits den Trainer gewechselt. Zudem wurde Tolgay Arslan als Geschäftsführer Sport",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Mannheim",
+    "pfad": "artikel/waldhof-mannheim-sportdirektor-schober-soll-gehen-ex-bayern-scout-im-33e4ef25c9.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "35aa440b5d",
+    "titel": "Wehen Wiesbaden: Unter Seitz besser, in der Tabelle trotzdem weit weg",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "28.12.2026 19:26",
+    "wappen_url": "logos/wiesbaden.png",
+    "vereine": [
+      "Duisburg",
+      "RW Essen",
+      "Viktoria Köln",
+      "Wiesbaden"
+    ],
+    "anriss": "Wehen Wiesbaden steht nach 18 Spielen der Drittliga-Saison auf Platz acht. Unter Trainer Jochen Seitz hat sich der SVWW deutlich verbessert, doch der Abstand zu den Aufstiegsplätzen ist groß. Auf Rang drei, den aktuell Duisburg und Essen mit je 39 Punkten umkämpfen, fehlen 13 Punkte.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Wiesbaden",
+    "pfad": "artikel/wehen-wiesbaden-unter-seitz-besser-in-der-tabelle-trotzdem-weit-weg-35aa440b5d.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "485d3c4f97",
     "titel": "MSV Duisburg: Christian Viet am Sprunggelenk operiert",
     "kategorie": "verletzung",
