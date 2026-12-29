@@ -1,82 +1,213 @@
 [
  {
-  "id": "24e6e24743",
-  "schluessel": "union|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Union",
-  "klubs": [
-   "Union"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Matthias Sammer glaubt an Union-Rettung: „Sie bleiben drin“",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkNCcUZ6dklxT29NLUJQOVNYRVhiSGp1ZFJ4ZzgyQnNOS25ScmN3aDJZR1o2NDVhY0g5UkxEVVFDekg4MEdHQzZMNFRsQjk1TVZqa2ppSVFITlBSOGtkd1FKMlk4SXc1V093ZWhxeXBmbFBZRHRkazVmZU1qbUVMd3p5MlM4V0xBZ2dheGVETkg5NExmelEyYzFWaWNIeGcxYjh1UHpoV2tTZEVXTnItTnRGa3pkMWJ2TmN4dnc1dUMzbEVXZ2ZsX1RBNFJVVFFsX0Yw?oc=5",
-    "aid": "6c229e6a28",
-    "titel": "Matthias Sammer glaubt an Union-Rettung: „Sie bleiben drin“",
-    "quelle": "BZ Berlin",
-    "beschr": " Matthias Sammer glaubt an Union-Rettung: „Sie bleiben drin“ &nbsp;&nbsp; BZ Berlin ",
-    "zeit": "2026-12-29T07:35"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-29T09:06",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "c03cf2a4a5",
-  "schluessel": "hertha|sonstiges",
+  "id": "7bf3b9e548",
+  "schluessel": "hertha|transfer",
   "person": "",
   "spieler": [],
   "klub": "Hertha",
   "klubs": [
    "Hertha"
   ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hertha BSC: Hertha plant Verkauf eines Profis",
+  "stufe": "einigung",
+  "klasse": "transfer",
+  "titel": "Einigung erzielt! Hertha vor Verpflichtung von Hoffenheim-Talent Moerstedt",
   "quellen": [
    {
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzJoZHIyWkZ1aVdpM0dGTi1yYVI1TjA2YWVnaHFKTUpQYVZ0T2p1YjdMaEcxRlBaWEtadThQZ05UN3RGa2N1QVJlT092QjM4MlY5Nmd4UWZKSDgzeTIzVTk0eVhMbWg4VUNtZmxzdXpMc1dOVk9xeG9JZzIwNE5ETUNZcUNJeExFdk9XZUVGbFBxck9QN0lCNWNMYWo5X2VnSEZGYk5paw?oc=5",
-    "aid": "e7eba1a07f",
-    "titel": "Hertha BSC: Hertha plant Verkauf eines Profis",
-    "quelle": "BILD",
-    "beschr": " Hertha BSC: Hertha plant Verkauf eines Profis &nbsp;&nbsp; BILD ",
-    "zeit": "2026-12-29T07:43"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlRqUlB5MG1LNTlqeFJpYVlqS3JocXlTNFpkenVmQVd1ckxmVlhEVm1rQ0xiNG1uZUlYcm5mYVk3YVRkN0N2SENVaE16bXlMcllRTWdYRHBfVFRHbjV2blg0cU5jMHBHTDdaZTBVY2R0ZnlzSkhrcVlWVXdJNnJHVGd3MmtfYkprVHZKZHg1YnNqbHBGV3VCcnVOSVVlX2pTUVhMenBIaGFacHFFemw0SGRFQmNtMUJjWlkzUlBXd205RVd6?oc=5",
+    "aid": "510db7ca2e",
+    "titel": "Einigung erzielt! Hertha vor Verpflichtung von Hoffenheim-Talent Moerstedt",
+    "quelle": "Sky.de",
+    "beschr": " Einigung erzielt! Hertha vor Verpflichtung von Hoffenheim-Talent Moerstedt &nbsp;&nbsp; Sky.de ",
+    "zeit": "2026-12-29T14:43"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "u",
+  "erstmals": "2026-12-29T15:02",
+  "archiv": [
+   {
+    "id": "e6531d35bd",
+    "titel": "Hertha: Christensen steht vor festem Abschied nach Kristiansund",
+    "datum": "29.12.",
+    "stufe": "geruecht",
+    "summary": "Herthas an Kristiansund BK verliehener Flügelspieler Gustav Christensen steht vor einem festen Abschied. Der norwegische Klub besitzt eine Kaufoption, und Hertha würde diese Lösung laut Bild bevorzugen."
+   },
+   {
+    "id": "e29583e616",
+    "titel": "Hertha vor Leihe von Hoffenheims Stürmer Max Moerstedt",
+    "datum": "22.12.",
+    "stufe": "geruecht",
+    "summary": "Hertha BSC plant die Leihe von Hoffenheims Stürmer Max Moerstedt bis Saisonende ohne Kaufoption. Laut Kicker zeichnet sich eine Einigung ab, auch andere Klubs sollen interessiert sein."
+   },
+   {
+    "id": "8f6c22b7a7",
+    "titel": "Hertha treibt Verpflichtung von VfB-Talent Mosrati voran",
+    "datum": "21.12.",
+    "stufe": "geruecht",
+    "summary": "Hertha BSC will Malik Mosrati vom VfB Stuttgart verpflichten, die Gespräche sind laut Sky und ntv weit fortgeschritten. Der 17-Jährige könnte im Januar unterschreiben und im Sommer ablösefrei kommen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "c2ff83c606",
+  "schluessel": "bayern|verletzung",
+  "person": "",
+  "spieler": [],
+  "klub": "Bayern",
+  "klubs": [
+   "Bayern"
+  ],
+  "stufe": "fraglich",
+  "klasse": "verletzung",
+  "titel": "Sorgen um Kane? Effenberg spricht über Bayerns „Albtraum“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzRIaTI0UHJ3QjlhLWJLZllyNVBCRzFicTliVjlETVI2WENzSDlsQ3ItYm14TVN2NU1nMEJkM01ULVlLcThSbDFYdHZLdW40b0ZUalBpd3VadmtuYVdtejFLaFNuVTZIeHNXVFN1RnBDeWFkNV93NDZURjBYNnprLTEtVjdvN3J6ZG5La01pRnc?oc=5",
+    "aid": "d090633ac3",
+    "titel": "Sorgen um Kane? Effenberg spricht über Bayerns „Albtraum“",
+    "quelle": "fussballdaten.de",
+    "beschr": " Sorgen um Kane? Effenberg spricht über Bayerns „Albtraum“ &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-28T15:10"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-29T15:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "15a50d7554",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL: Geht’s zum Rückrundenstart gegen einen Ex-Wolfsburger?",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZlBlX0FNYmx5cG91ZXpxUnA0cnE4UkNicW1DR3VzMlFMYVRFWEhiaGloTGlUeHVSNGFxSVdnZjZHbmxFdDhFTFdVSkhDUWZ0Qi0yN3RiTFZxRHhpVUx3WTRpdU95WV9McFpfSUNTMzhPdEYtRFMtcFRieVo0dnFmekwyZThTQmx4QzEwcXR0ZUdaUVpzUm5hUFFFTEJFUlBvZHRTQ0NueWlEdHVYN3ItSDZYMUt6WnM3ZWJyTkV0U0lQWDlXM2xuREpINNIB5wFBVV95cUxQdFZiR3hnN0RPMl9FN3dVdUNfVktDWlVyZTZMQTlSbHVxU1dLZ0xsak9XdHNYclVuUm1rX2dlN1NFNUk4WXhRbGFOeVdLYzFlQ1hOS1Mwa1RldVdRQkZld0hwWFUxbjB6dVh4cFpEZDBqa09nSmpTYUQ1ekFwWEtNdUEtem8xRUdUN1kwZ0pNa0EyU1EwaGdmNl8xalpkakIyZ09mUW5GZkRnd1lqY2d3XzFDMTh3emdfSlcwMXFWNGFDZUpNZkdSRHVuMnlQaFhIUnN2TFQ5WVhVWkNJSUN3UHZNWmdJWHc?oc=5",
+    "aid": "6fec955855",
+    "titel": "VfL: Geht’s zum Rückrundenstart gegen einen Ex-Wolfsburger?",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " VfL: Geht’s zum Rückrundenstart gegen einen Ex-Wolfsburger? &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-29T14:27"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-29T15:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "5c8dbf25f1",
+  "schluessel": "wolfsburg|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Der VfL-Wolfsburg-Transferticker: Pharell Hensel vor Leihe in die 3. Liga",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTklkbi1SZGZkckRpUFVCN0dZM2V3a3BKcUVxdTZ6VVZwa0thZFJrenQyYjN6a2JlNjlVNUNYOThPZVZLblpDRzZkNENyZGV4TlJ5ZkxWQi1QT0VhWXJzVEd4amJXQkpuLTBVVkp3Uzc1M1VQRjE2N3RkdjV2RnV3dG5wUGhSbnJfSkFXeHZwVDQ3M3lKaWltVEthb2RHWGZJZHlpT0hPbWp3UnZrSndZTWE1VFU1TzR3Yi1lcERmT29XZkJvX3pvdkQyTW1mdTdyaVF5Vk5jOEVoVTh50gH4AUFVX3lxTFBKb24yc3ByTWY2ODFBUlh5dm5lWmxrTzJiUXRfbnhybTlLUUJjRW9zYzNhRk9CX3A3bE93WHpmMzVaaVlEWWJLSWdYZDR6RFAwWktnQnRiajBFUEEyTlJFQUJ1bnpPR3UwLWt0VmdReXMzLVpvZ2lPMFJiRjM4THNFM2ZlZURlb09oNWZid0QyNnd2bTFWZHdjT0tTSEg4cWJKT1dPdk12dXRGTWdHZk9obWMwN3lObmpRSEg4M015OERFSk5lY1hNamxWYmhSNGNGZTlRT0dOWVlDVGxQd2lzd0dPU2pEY0ZsRnpZcWl2bnRPOTBoZHdi?oc=5",
+    "aid": "e9e6d76129",
+    "titel": "Der VfL-Wolfsburg-Transferticker: Pharell Hensel vor Leihe in die 3. Liga",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " Der VfL-Wolfsburg-Transferticker: Pharell Hensel vor Leihe in die 3. Liga &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-29T12:21"
    }
   ],
   "archiv_status": "aehnlich",
-  "prio": 2,
+  "prio": 3,
   "status": "n",
-  "erstmals": "2026-12-29T09:06",
+  "erstmals": "2026-12-29T15:02",
   "archiv": [
    {
-    "id": "4c206b9f69",
-    "titel": "Hertha: Kapitän Brekalo ist Topscorer und Aufstiegsgarant",
-    "datum": "24.12.",
-    "stufe": "sonstiges",
-    "summary": "Herthas Kapitän Josip Brekalo führt mit acht Toren und acht Vorlagen die Scorerliste der Zweiten Liga an. Hertha überwintert mit 42 Punkten und 15 Zählern Vorsprung auf den Dritten Wolfsburg."
+    "id": "4c19e0410e",
+    "titel": "Wolfsburg leiht Leverkusens Verteidiger Tim Oermann aus",
+    "datum": "22.12.",
+    "stufe": "vollzogen",
+    "summary": "Der VfL Wolfsburg leiht Innenverteidiger Tim Oermann von Bayer Leverkusen aus. Der 23-Jährige soll neben Hauke Wahl eine Schwachstelle der Hinrunde schließen."
    },
    {
-    "id": "9ce319553f",
-    "titel": "Leitl will Hertha im Winter verstärken, Weber bremst",
-    "datum": "20.12.",
-    "stufe": "sonstiges",
-    "summary": "Herthas Trainer Stefan Leitl empfiehlt trotz Tabellenführung und 42 Punkten Wintertransfers. Sportdirektor Benjamin Weber hatte neue Zugänge zuvor eher ausgeschlossen."
-   },
-   {
-    "id": "282b14d382",
-    "titel": "Dynamo: Zimmermann sieht keinen Einfluss der Razzia aufs Hertha-Verfahren",
+    "id": "757afbbbe3",
+    "titel": "Wolfsburg plant Leihe von Jonas Adjetey im Winter",
     "datum": "17.12.",
-    "stufe": "sonstiges",
-    "summary": "Dynamos Finanzgeschäftsführer Stephan Zimmermann erwartet keinen Einfluss der Ermittlungen gegen die Ultras auf das Hertha-Verfahren. Dem Klub drohen 91.200 Euro Geldstrafe und eine Sperrung des K-Blocks, ein Urteil kommt dieses Jahr nicht mehr."
+    "stufe": "geruecht",
+    "summary": "Wolfsburg will Innenverteidiger Jonas Adjetey im Winter zunächst verleihen. Interesse gibt es aus Frankreich, Belgien, England und der Türkei, Tim Oermann soll als Ersatz bereitstehen."
+   },
+   {
+    "id": "d0fd47e891",
+    "titel": "Wolfsburg vor Leihe von Leverkusens Tim Oermann",
+    "datum": "15.12.",
+    "stufe": "einigung",
+    "summary": "Wolfsburg steht laut „kicker“ kurz vor der Leihe von Leverkusens Verteidiger Tim Oermann. Offen sind nur noch letzte Vertragsmodalitäten wie eine Kaufoption oder Kaufpflicht."
    }
   ],
-  "versuche": 2
+  "versuche": 1
+ },
+ {
+  "id": "8528f57f61",
+  "schluessel": "wolfsburg|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "vollzogen",
+  "klasse": "transfer",
+  "titel": "VfL-Wolfsburg-Neuzugang Oermann: „Ich bin nicht der klassische Brecher“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSTJzYlFLV3MzdUJNZFNhREthanNKdU40YkhGRW8wQ2l2VEtEVDV4MVpIMXktRkpYMndtNlJxS0J4RlFMT09VcGxOWmlXdFZfTWxXRzBoY2FhdGVjRnpmT0JXUUU3MlZyR3owTXVVTXU3aWdJN3Nsa3FUdFFnX0dnY1N6UnVnRFp2WF9iZ2ZlZ2ViN1NLQ2dfUWNLSmlQTzJiWGxwajBjcXk0OEJYUTFIOG1TcEFOelJzUGRjTmxEUVlzOVF2VU05QTA4cElPRmRkV1F0cUJzYlnSAfQBQVVfeXFMT0hPay0tbGtVRmpMMFRMZGc3eVlGMjBIMUNTeFYxRTdsUWNhVWV4d21xSVVvUUpuelZ1MXFVUkNOQUU1LUZEUTRSNjNwSjN5R3dmN1N0TE5EZUd4b1JDRWxmQk5ialpNZUFzNzg2N04wRXc2R2w4VXJWSzR5SmJNZ3dIS0hhLU8zS291U0pSdmRSdWVPZFhpcTBiNzk0WVBGTjhfMVh2dkxFd3FuQUU1aXc3V281emRxWkE1NkVtSWhjdktIbGpnWlExVXFiYkdBOExET2REdmFWX210U1BkWTI3cVdHaXp2Q3BRNncyX3ZTT3BLWQ?oc=5",
+    "aid": "d7c43b9d42",
+    "titel": "VfL-Wolfsburg-Neuzugang Oermann: „Ich bin nicht der klassische Brecher“",
+    "quelle": "WAZ-ONLINE.de",
+    "beschr": " VfL-Wolfsburg-Neuzugang Oermann: „Ich bin nicht der klassische Brecher“ &nbsp;&nbsp; WAZ-ONLINE.de ",
+    "zeit": "2026-12-29T13:58"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-29T15:02",
+  "archiv": [
+   {
+    "id": "4c19e0410e",
+    "titel": "Wolfsburg leiht Leverkusens Verteidiger Tim Oermann aus",
+    "datum": "22.12.",
+    "stufe": "vollzogen",
+    "summary": "Der VfL Wolfsburg leiht Innenverteidiger Tim Oermann von Bayer Leverkusen aus. Der 23-Jährige soll neben Hauke Wahl eine Schwachstelle der Hinrunde schließen."
+   },
+   {
+    "id": "757afbbbe3",
+    "titel": "Wolfsburg plant Leihe von Jonas Adjetey im Winter",
+    "datum": "17.12.",
+    "stufe": "geruecht",
+    "summary": "Wolfsburg will Innenverteidiger Jonas Adjetey im Winter zunächst verleihen. Interesse gibt es aus Frankreich, Belgien, England und der Türkei, Tim Oermann soll als Ersatz bereitstehen."
+   },
+   {
+    "id": "d0fd47e891",
+    "titel": "Wolfsburg vor Leihe von Leverkusens Tim Oermann",
+    "datum": "15.12.",
+    "stufe": "einigung",
+    "summary": "Wolfsburg steht laut „kicker“ kurz vor der Leihe von Leverkusens Verteidiger Tim Oermann. Offen sind nur noch letzte Vertragsmodalitäten wie eine Kaufoption oder Kaufpflicht."
+   }
+  ],
+  "versuche": 1
  }
 ]
