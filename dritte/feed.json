@@ -1,5 +1,89 @@
 [
   {
+    "id": "52a676d7bc",
+    "titel": "FC Ingolstadt vor Leihe von Wolfsburgs Mittelfeldtalent Pharell Hensel",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "29.12.2026 17:10",
+    "wappen_url": "logos/ingolstadt.png",
+    "vereine": [
+      "Ingolstadt"
+    ],
+    "anriss": "Der FC Ingolstadt steht vor der Verpflichtung von Pharell Hensel. Laut Wolfsburger Allgemeiner Zeitung gilt der Drittligist als Top-Kandidat auf eine Leihe des 19 Jahre alten Mittelfeldspielers vom Zweitligisten VfL Wolfsburg. Eine offizielle Verkündung steht noch aus. Hensel sollte bei den Wolfsburgern in der laufenden",
+    "spielerstatus": [
+      {
+        "spieler": "Carlsen",
+        "klub": "Ingolstadt",
+        "status": "faellt_aus",
+        "grund": "Knieverletzung, fehlt zum Rückrundenstart"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Ingolstadt",
+    "pfad": "artikel/fc-ingolstadt-vor-leihe-von-wolfsburgs-mittelfeldtalent-pharell-hensel-52a676d7bc.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Hensel ein guter Deal für den FC Ingolstadt?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "b66349957a",
+    "titel": "Preußen Münster sucht Stürmer: Leihe aus der 2. Liga bevorzugt",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "29.12.2026 17:10",
+    "wappen_url": "logos/muenster.png",
+    "vereine": [
+      "Münster"
+    ],
+    "anriss": "Drittligist Preußen Münster sucht im Winter einen neuen Stürmer. Sportdirektor Jan Uphues bestätigt Gespräche, sagt aber: „Es gibt aber nichts zu vermelden.“ Der Klub liegt nach durchwachsener Hinrunde auf Tabellenplatz 12. Gesucht wird entweder ein Angreifer aus der 2. Liga, der bis Saisonende ausgeliehen wird",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Münster",
+    "pfad": "artikel/preussen-muenster-sucht-stuermer-leihe-aus-der-2-liga-bevorzugt-b66349957a.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "fe92805b12",
+    "titel": "Düsseldorf: Langeneke soll Spielerwerte steigern",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "29.12.2026 17:10",
+    "wappen_url": "logos/duesseldorf.png",
+    "vereine": [
+      "Düsseldorf"
+    ],
+    "anriss": "Fortuna Düsseldorfs Trainer Jens Langeneke hat nach der Winterpause neben dem Klassenerhalt eine finanzielle Aufgabe. Wie Bild berichtet, soll er Spielerwerte schaffen, damit der Klub nach der Saison möglichst viel Geld durch Transfers einnehmen kann. Da der Sprung in die 2. Liga als unwahrscheinlich gilt,",
+    "spielerstatus": [
+      {
+        "spieler": "Lord",
+        "klub": "Düsseldorf",
+        "status": "spielt",
+        "grund": "steht wieder zur Verfügung"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Düsseldorf",
+    "pfad": "artikel/duesseldorf-langeneke-soll-spielerwerte-steigern-fe92805b12.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "5bdbce8e4f",
     "titel": "RWE sucht Flügelspieler: Bonga und Kaygin auf dem Zettel",
     "kategorie": "transfer",
