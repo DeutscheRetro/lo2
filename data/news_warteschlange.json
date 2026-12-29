@@ -1,34 +1,5 @@
 [
  {
-  "id": "1ca1582e4e",
-  "schluessel": "hannover|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Hannover",
-  "klubs": [
-   "Hannover"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Ex-96-Trainer Titz geht offenbar in die Niederlande",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORko0LVJwTXc4dUFDSk9nSm1kblE0YnREU1hXdTkxNWl3b1BnQWZfLXRLYS1JWFBuYlUyT1NodXZ4b0JKWWt3Z016THRaeGNQQ3dpSlNscUJYdGROeGRyOXhQWU4xNGgtbnBwanJXQ1JEN0QwR25abDZGOXh2c3FBQzNGeng0WVppT0RJUHNGMHZoeXc3Q3BPS19pVQ?oc=5",
-    "aid": "fc5b4ca25d",
-    "titel": "Ex-96-Trainer Titz geht offenbar in die Niederlande",
-    "quelle": "Radio Hannover",
-    "beschr": " Ex-96-Trainer Titz geht offenbar in die Niederlande &nbsp;&nbsp; Radio Hannover ",
-    "zeit": "2026-12-28T11:37"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-28T15:01",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "197f92d788",
   "schluessel": "karlsruhe|sonstiges",
   "person": "",
@@ -55,7 +26,7 @@
   "status": "n",
   "erstmals": "2026-12-28T21:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "786b30d552",
@@ -84,7 +55,7 @@
   "status": "n",
   "erstmals": "2026-12-28T21:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "6075274b57",
@@ -133,6 +104,86 @@
     "datum": "15.12.",
     "stufe": "sonstiges",
     "summary": "Moritz-Broni Kwarteng trifft mit Magdeburg am Samstagabend erstmals auf seinen Ex-Club Bochum. Mit 74 Minuten hätte er in Magdeburg mehr gespielt als in seiner gesamten VfL-Zeit."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "24e6e24743",
+  "schluessel": "union|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Union",
+  "klubs": [
+   "Union"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Matthias Sammer glaubt an Union-Rettung: „Sie bleiben drin“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkNCcUZ6dklxT29NLUJQOVNYRVhiSGp1ZFJ4ZzgyQnNOS25ScmN3aDJZR1o2NDVhY0g5UkxEVVFDekg4MEdHQzZMNFRsQjk1TVZqa2ppSVFITlBSOGtkd1FKMlk4SXc1V093ZWhxeXBmbFBZRHRkazVmZU1qbUVMd3p5MlM4V0xBZ2dheGVETkg5NExmelEyYzFWaWNIeGcxYjh1UHpoV2tTZEVXTnItTnRGa3pkMWJ2TmN4dnc1dUMzbEVXZ2ZsX1RBNFJVVFFsX0Yw?oc=5",
+    "aid": "6c229e6a28",
+    "titel": "Matthias Sammer glaubt an Union-Rettung: „Sie bleiben drin“",
+    "quelle": "BZ Berlin",
+    "beschr": " Matthias Sammer glaubt an Union-Rettung: „Sie bleiben drin“ &nbsp;&nbsp; BZ Berlin ",
+    "zeit": "2026-12-29T07:35"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-29T09:06",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "c03cf2a4a5",
+  "schluessel": "hertha|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Hertha",
+  "klubs": [
+   "Hertha"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Hertha BSC: Hertha plant Verkauf eines Profis",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzJoZHIyWkZ1aVdpM0dGTi1yYVI1TjA2YWVnaHFKTUpQYVZ0T2p1YjdMaEcxRlBaWEtadThQZ05UN3RGa2N1QVJlT092QjM4MlY5Nmd4UWZKSDgzeTIzVTk0eVhMbWg4VUNtZmxzdXpMc1dOVk9xeG9JZzIwNE5ETUNZcUNJeExFdk9XZUVGbFBxck9QN0lCNWNMYWo5X2VnSEZGYk5paw?oc=5",
+    "aid": "e7eba1a07f",
+    "titel": "Hertha BSC: Hertha plant Verkauf eines Profis",
+    "quelle": "BILD",
+    "beschr": " Hertha BSC: Hertha plant Verkauf eines Profis &nbsp;&nbsp; BILD ",
+    "zeit": "2026-12-29T07:43"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-29T09:06",
+  "archiv": [
+   {
+    "id": "4c206b9f69",
+    "titel": "Hertha: Kapitän Brekalo ist Topscorer und Aufstiegsgarant",
+    "datum": "24.12.",
+    "stufe": "sonstiges",
+    "summary": "Herthas Kapitän Josip Brekalo führt mit acht Toren und acht Vorlagen die Scorerliste der Zweiten Liga an. Hertha überwintert mit 42 Punkten und 15 Zählern Vorsprung auf den Dritten Wolfsburg."
+   },
+   {
+    "id": "9ce319553f",
+    "titel": "Leitl will Hertha im Winter verstärken, Weber bremst",
+    "datum": "20.12.",
+    "stufe": "sonstiges",
+    "summary": "Herthas Trainer Stefan Leitl empfiehlt trotz Tabellenführung und 42 Punkten Wintertransfers. Sportdirektor Benjamin Weber hatte neue Zugänge zuvor eher ausgeschlossen."
+   },
+   {
+    "id": "282b14d382",
+    "titel": "Dynamo: Zimmermann sieht keinen Einfluss der Razzia aufs Hertha-Verfahren",
+    "datum": "17.12.",
+    "stufe": "sonstiges",
+    "summary": "Dynamos Finanzgeschäftsführer Stephan Zimmermann erwartet keinen Einfluss der Ermittlungen gegen die Ultras auf das Hertha-Verfahren. Dem Klub drohen 91.200 Euro Geldstrafe und eine Sperrung des K-Blocks, ein Urteil kommt dieses Jahr nicht mehr."
    }
   ],
   "versuche": 1
