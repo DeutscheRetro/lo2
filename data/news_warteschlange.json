@@ -48,7 +48,7 @@
     "summary": "Hertha BSC will Malik Mosrati vom VfB Stuttgart verpflichten, die Gespräche sind laut Sky und ntv weit fortgeschritten. Der 17-Jährige könnte im Januar unterschreiben und im Sommer ablösefrei kommen."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "c2ff83c606",
@@ -77,7 +77,7 @@
   "status": "n",
   "erstmals": "2026-12-29T15:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "15a50d7554",
@@ -106,7 +106,7 @@
   "status": "n",
   "erstmals": "2026-12-29T15:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "5c8dbf25f1",
@@ -157,7 +157,7 @@
     "summary": "Wolfsburg steht laut „kicker“ kurz vor der Leihe von Leverkusens Verteidiger Tim Oermann. Offen sind nur noch letzte Vertragsmodalitäten wie eine Kaufoption oder Kaufpflicht."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "8528f57f61",
@@ -206,6 +206,79 @@
     "datum": "15.12.",
     "stufe": "einigung",
     "summary": "Wolfsburg steht laut „kicker“ kurz vor der Leihe von Leverkusens Verteidiger Tim Oermann. Offen sind nur noch letzte Vertragsmodalitäten wie eine Kaufoption oder Kaufpflicht."
+   }
+  ],
+  "versuche": 2
+ },
+ {
+  "id": "6f844b59a3",
+  "schluessel": "kiel|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Kiel",
+  "klubs": [
+   "Kiel"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Leihe mit anschließender Kaufpflicht: Kiel gibt Zec an Roter Stern Belgrad ab",
+  "quellen": [
+   {
+    "url": "https://www.kicker.de/leihe-mit-anschliessender-kaufpflicht-kiel-gibt-zec-an-roter-stern-belgrad-ab-1284840/artikel#omrss",
+    "aid": "1d56e3011a",
+    "titel": "Leihe mit anschließender Kaufpflicht: Kiel gibt Zec an Roter Stern Belgrad ab",
+    "quelle": "kicker 2. Bundesliga News",
+    "beschr": "Es hatte sich bereits angedeutet, jetzt ist es offiziell: David Zec verlässt Holstein Kiel noch in diesem Winter und schließt sich per Leihe mit anschließender Kaufpflicht dem serbischen Rekordmeister Roter Stern Belgrad an.",
+    "zeit": "2026-12-29T16:39"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-29T18:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "87d6c32ee9",
+  "schluessel": "wolfsburg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Wolfsburg",
+  "klubs": [
+   "Wolfsburg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Wolfsburg: Mittelfeld-Talent vor Leihe nach Ingolstadt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmRjYXZqUzNrdkxBS1hEamlIVTkzWGIzRU1fT0h2U25kb2ZSRmtyaHJWNGtPbzVCbnpJUy1LbEg0cFJKWmVJT0Z1dkE4WFRfbnJpLUxmZ0FROFZRZmRiMmZiRU9mQjh3aWo5Y1A5bDV3Qy1reUIzWFJXRUZYMDR1SjV2NWJGaE4ySFMw?oc=5",
+    "aid": "52a676d7bc",
+    "titel": "VfL Wolfsburg: Mittelfeld-Talent vor Leihe nach Ingolstadt",
+    "quelle": "fussballdaten.de",
+    "beschr": " VfL Wolfsburg: Mittelfeld-Talent vor Leihe nach Ingolstadt &nbsp;&nbsp; fussballdaten.de ",
+    "zeit": "2026-12-29T17:00"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-29T18:02",
+  "archiv": [
+   {
+    "id": "9f95d48bdf",
+    "titel": "Wolfsburg hält an Trainer Tobias Strobl fest",
+    "datum": "21.12.",
+    "stufe": "sonstiges",
+    "summary": "Der VfL Wolfsburg hält trotz verfehlter Erwartungen an Trainer Tobias Strobl fest. Sportgeschäftsführer Dieter Hecking lehnt eine Trainerdiskussion ab und lobt das Verhältnis zur Mannschaft."
+   },
+   {
+    "id": "652b585677",
+    "titel": "Bielefeld sucht bei Wolfsburg den Weg aus der Flaute",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "Arminia Bielefeld geht ohne Sieg aus vier Spielen und auswärts mit nur sieben Punkten ins Spiel beim VfL Wolfsburg. Der Gastgeber ist Dritter mit 26 Punkten und 32 Toren."
    }
   ],
   "versuche": 1
