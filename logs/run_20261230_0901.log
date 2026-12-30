@@ -1,0 +1,163 @@
+2026-12-30 09:01:40,179 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-30 09:01:40,179 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-30 09:01:40,179 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-30 09:01:40,179 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-30 09:01:40,180 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-30 09:01:51,039 INFO 💶 Budget: dieser Lauf 0.727 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2026-12-30 09:01:51,067 INFO URL-Cache geladen: 21336 bekannte URLs (letzte 30 Tage)
+2026-12-30 09:01:51,067 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-30 09:01:51,067 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2026-12-30 09:01:51,339 INFO Feed: https://www.sport.de/rss/news/
+2026-12-30 09:01:51,844 INFO Feed: https://www.11freunde.de/feed
+2026-12-30 09:01:52,939 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:53,546 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-30 09:01:53,546 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-30 09:01:53,547 INFO S3 keyword miss: Cedric Teuchert besteht Medizincheck
+2026-12-30 09:01:53,552 INFO S3 keyword miss: Leipzig und Brighton im Duell – Mihajlo Cvetković im Visier!
+2026-12-30 09:01:53,553 INFO S2 kein BL-Klub im Titel: Werder Bremen jagt Schweden-Supertalent
+2026-12-30 09:01:53,553 INFO S2 blacklist: Brand, Schüller, Endemann? Wer war die beste deutsche Spiele
+2026-12-30 09:01:53,554 INFO S2 kein BL-Klub im Titel: Bundesliga: Gladbachs Absturz - in fünf Jahren von 100 auf 0
+2026-12-30 09:01:53,556 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:53,941 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:54,311 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:54,748 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:55,102 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:55,568 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:55,856 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:56,172 INFO S2 blacklist: Torsten Lieberknecht [Trainer] - 1. FC Kaiserslautern - Foru
+2026-12-30 09:01:56,175 INFO S3 keyword miss: Silvester ohne Pause: Wer in Rheinland-Pfalz zum Jahreswechs
+2026-12-30 09:01:56,175 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:56,530 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:56,997 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:57,369 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:57,713 INFO S3 keyword miss: Schalke-Bilanz zur Winterpause: Zwischen Abstiegsangst und H
+2026-12-30 09:01:57,714 INFO S3 keyword miss: Nach Maljojoki-Transfer: Was läuft da mit Faßmann?
+2026-12-30 09:01:57,717 INFO S3 keyword miss: Die Monroe-Doktrin bedeutet „Nichteinmischung in Amerika“… e
+2026-12-30 09:01:57,717 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:58,091 INFO S3 keyword miss: Der kleine Prinz, 18.00 Uhr – Termine
+2026-12-30 09:01:58,093 INFO S3 keyword miss: B’wild. B’loud. B’moovd. – Silvesterparty – Termine
+2026-12-30 09:01:58,095 INFO S3 keyword miss: Umfrage: Große Mehrheit erwartet 2027 keine AfD-Trendwende
+2026-12-30 09:01:58,096 INFO S3 keyword miss: Schröder gewinnt mit Charlotte erneut gegen da Silvas Magic
+2026-12-30 09:01:58,099 INFO S3 keyword miss: WWA-Bilanz 2026: Folgen des Klimawandels immer sichtbarer
+2026-12-30 09:01:58,099 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:58,410 INFO S2 kein BL-Klub im Titel: "Wie macht er das bloß?": Legende des FC Bayern ist Training
+2026-12-30 09:01:58,412 INFO S3 keyword miss: Müllabfuhr in Rheinland-Pfalz: Touren an Silvester verschobe
+2026-12-30 09:01:58,414 INFO S3 keyword miss: Ratskeller Herzberg soll ab Juli 2027 neu verpachtet werden
+2026-12-30 09:01:58,416 INFO S3 keyword miss: Nabu verleiht „Dinosaurier des Jahres“ an Bundesregierung
+2026-12-30 09:01:58,416 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:58,751 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:59,018 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:59,368 INFO S3 keyword miss: Brekalo und Co: Unschlagbar gut auf Rekordjagd und Aufstiegs
+2026-12-30 09:01:59,371 INFO S2 blacklist: Max Moerstedt News: Aktuelle Nachrichten & Transfers
+2026-12-30 09:01:59,371 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:01:59,723 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:02:00,051 INFO S2 kein BL-Klub im Titel: Alle Unterschriften da! Wildersinn übernimmt Jahn Regensburg
+2026-12-30 09:02:00,052 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:02:00,374 INFO S2 blacklist: Steigt die SpVgg Greuther Fürth auf? Kleeblatt-Frauen überwi
+2026-12-30 09:02:00,374 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:02:00,700 INFO S3 keyword miss: Karim Onisiwo: Alle Spiele 2016/17 – Einsätze, Tore & Noten
+2026-12-30 09:02:00,702 INFO S3 keyword miss: Richter: Extra-Zugang zu Trump-Posts vermutlich rechtswidrig
+2026-12-30 09:02:00,702 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:02:00,975 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:02:01,325 INFO S2 kein BL-Klub im Titel: Wie plant Schalke 04 mit Elgert? – „Gehen Sie mal davon aus,
+2026-12-30 09:02:01,327 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-30 09:02:01,668 INFO S2 kein BL-Klub im Titel: FC Ingolstadt will offenbar Mittelfeldspieler Hensel ausleih
+2026-12-30 09:02:01,670 INFO S3 keyword miss: Lineth Beerensteyn: Bilanz gegen Gegenspieler, Trainer & Ver
+2026-12-30 09:02:01,672 INFO S3 keyword miss: Lineth Beerensteyn: Saison-Stats Primera Division Feminina 2
+2026-12-30 09:02:01,672 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2026-12-30 09:02:01,735 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2026-12-30 09:02:01,790 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2026-12-30 09:02:01,944 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2026-12-30 09:02:02,096 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2026-12-30 09:02:02,245 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2026-12-30 09:02:02,300 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2026-12-30 09:02:02,633 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2026-12-30 09:02:02,786 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2026-12-30 09:02:02,935 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2026-12-30 09:02:03,092 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2026-12-30 09:02:03,246 INFO Eingelesen: 23 Schlagzeilen nach den Gratis-Filtern
+2026-12-30 09:02:03,275 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Auf den letzten Drücker und ungeliebter Position: So landete Patrice C
+2026-12-30 09:02:03,276 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Warum das Dynamo-Duo Gonther und Stamm so gut passt
+2026-12-30 09:02:03,277 INFO S5 Sammelartikel: KV Kortrijk - VfL Osnabrück Live ticker, H2H und Aufstellungen
+2026-12-30 09:02:03,277 INFO S5: 20 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 9 warten
+2026-12-30 09:03:22,104 INFO S6 aussortiert (prio_0): Lieber Letzter als Dritter - und wo Leitl als Spieler seinen aktuellen
+2026-12-30 09:03:22,105 INFO S6 aussortiert (doppelt): Teuchert vor Transfer zu Darmstadt 98 – Sechster vereinsloser Neuzugan
+2026-12-30 09:03:22,105 INFO S6 aussortiert (prio_0): Abstieg, Razzia und Ekstase: St. Paulis wildeste Spiele des Jahres
+2026-12-30 09:03:22,105 INFO S6 aussortiert (prio_0): Derby-Fieber und Flutlicht-Kracher: Diese Spiele erwarten KSC-Fans bis
+2026-12-30 09:03:22,105 INFO S6 aussortiert (prio_0): SV Darmstadt 98: So blickt Paul Fernie auf die Bundesliga Talent Serie
+2026-12-30 09:03:22,105 INFO S6 aussortiert (prio_0): Bundesliga: Ex-Bochumer könnte zum Jahreswechsel noch einen Preis abrä
+2026-12-30 09:03:22,106 INFO S6 aussortiert (prio_0): Acht Matchbälle vergeben: DSC-Volleyballerinnen verpassen Coup in Stut
+2026-12-30 09:03:22,106 INFO S6 aussortiert (prio_0): Lynch trifft dreifach, Gaudet tütet den Sieg ein: Grizzlys Wolfsburg g
+2026-12-30 09:03:22,106 INFO S6 aussortiert (prio_0): Eintracht Braunschweig im Jahr 2026: Köhler-Chaos, Kessel-Knall und Ko
+2026-12-30 09:03:22,106 INFO S6 aussortiert (prio_0): 2027 beginnt mit einem Schützenfest-„Tatort“ aus Hannover
+2026-12-30 09:03:22,106 INFO S6 aussortiert (prio_0): Wegen dieser Sturm-Entdeckung! Scouts zuckeln nach Cottbus - FCE verhä
+2026-12-30 09:03:22,107 INFO S6 aussortiert (prio_0): Ex-96-Trainer Titz auf Europa-League-Kurs
+2026-12-30 09:03:22,107 INFO S6 aussortiert (doppelt): Josip Brekalo: Herthas Mitspieler feiern ihn als Unterschiedsspieler
+2026-12-30 09:03:22,107 INFO S6 aussortiert (prio_0): Pokal-Revanche und emotionale Wiedersehen: Der große Fahrplan von Hols
+2026-12-30 09:03:22,107 INFO S6 aussortiert (prio_0): Erfolgreichste KSC-Trainer der Geschichte: Wo ordnen sich Maximilian S
+2026-12-30 09:03:22,107 INFO S6 aussortiert (prio_0): Das Sportjahr 2026 in und um Osnabrück: die besten Bilder in der Galer
+2026-12-30 09:03:23,109 INFO S7 schreiben (Prio 3, 1 Quellen): Darmstadt 98: Cedric Teuchert beim Trainingsauftakt dabei
+2026-12-30 09:03:31,663 INFO S7.6 doppelt (Darmstadt vor Verpflichtung von Cedric Teuchert): Darmstadt einigt sich mit Cedric Teuchert auf Vert
+2026-12-30 09:03:32,358 INFO S7 kein Volltext (too_short_27_words): S04-Leihspieler Wallentowitz vor Wendepunkt bei Fürth: Train
+2026-12-30 09:03:32,589 INFO S7 Ersatzquellen für "S04-Leihspieler Wallentowitz vor Wendepunkt bei Fü": 0 passende Treffer
+2026-12-30 09:03:32,589 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): S04-Leihspieler Wallentowitz vor Wendepunkt bei Fürth: Train
+2026-12-30 09:03:32,824 WARNING discarding data: None
+2026-12-30 09:03:32,825 INFO S7 kein Volltext (trafilatura_returned_empty): David Zec wechselt auf Leihbasis von Holstein Kiel zum serbi
+2026-12-30 09:03:33,086 INFO S7 Ersatzquellen für "David Zec wechselt auf Leihbasis von Holstein Kiel": 1 passende Treffer
+2026-12-30 09:03:33,807 INFO S7 kein Volltext (too_short_8_words): Holstein Kiel: David Zec wechselt zunächst auf Leihbasis zu 
+2026-12-30 09:03:33,807 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): David Zec wechselt auf Leihbasis von Holstein Kiel zum serbi
+2026-12-30 09:03:34,180 ERROR lxml parsing failed: Document is empty
+2026-12-30 09:03:34,180 ERROR lxml parser bytestring Document is empty
+2026-12-30 09:03:34,180 ERROR lxml parsing failed: Document is empty
+2026-12-30 09:03:34,180 ERROR lxml parser bytestring Document is empty
+2026-12-30 09:03:34,180 ERROR empty HTML tree: None
+2026-12-30 09:03:34,181 WARNING discarding data: None
+2026-12-30 09:03:34,181 INFO S7 kein Volltext (trafilatura_returned_empty): Titz unterschreibt bei der NEC – Hannover 96 winkt Ablöse & 
+2026-12-30 09:03:34,386 INFO S7 Ersatzquellen für "Titz unterschreibt bei der NEC – Hannover 96 winkt": 0 passende Treffer
+2026-12-30 09:03:34,386 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Titz unterschreibt bei der NEC – Hannover 96 winkt Ablöse & 
+2026-12-30 09:03:34,815 ERROR lxml parsing failed: Document is empty
+2026-12-30 09:03:34,816 ERROR lxml parser bytestring Document is empty
+2026-12-30 09:03:34,816 ERROR lxml parsing failed: Document is empty
+2026-12-30 09:03:34,816 ERROR lxml parser bytestring Document is empty
+2026-12-30 09:03:34,816 ERROR empty HTML tree: None
+2026-12-30 09:03:34,816 WARNING discarding data: None
+2026-12-30 09:03:34,817 INFO S7 kein Volltext (trafilatura_returned_empty): Hertha gewinnt Rennen um Moerstedt-Leihe: TSG-Talent fehlt n
+2026-12-30 09:03:35,089 INFO S7 Ersatzquellen für "Hertha gewinnt Rennen um Moerstedt-Leihe: TSG-Tale": 0 passende Treffer
+2026-12-30 09:03:35,089 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hertha gewinnt Rennen um Moerstedt-Leihe: TSG-Talent fehlt n
+2026-12-30 09:03:35,748 INFO S7 schreiben (Prio 2, 1 Quellen): Kaiserslautern an zypriotischem Superstar Panagiotis Andreou
+2026-12-30 09:03:44,915 INFO S7.6 doppelt (Kaiserslautern beobachtet zyprischen Mittelfeldman): Kaiserslautern zeigt Interesse an Zyperns Talent P
+2026-12-30 09:03:46,857 INFO S7 schreiben (Prio 2, 1 Quellen): Josip Brekalo: Hertha-Stars schwärmen von ihrem Kapitän
+2026-12-30 09:03:56,083 INFO   Kandidat: Hertha: Mitspieler loben Kapitän Brekalo als Unterschiedsspi
+2026-12-30 09:03:56,694 INFO S7 kein Volltext (too_short_8_words): Steigt der VfL Wolfsburg auf, Herr Hecking? „Ich glaube, das
+2026-12-30 09:03:56,889 INFO S7 Ersatzquellen für "Steigt der VfL Wolfsburg auf, Herr Hecking? „Ich g": 0 passende Treffer
+2026-12-30 09:03:56,889 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Steigt der VfL Wolfsburg auf, Herr Hecking? „Ich glaube, das
+2026-12-30 09:03:57,500 INFO S7 kein Volltext (too_short_32_words): FC St. Pauli: Einmal auf Abstiegskurs – Hier müssen die Hamb
+2026-12-30 09:03:57,702 INFO S7 Ersatzquellen für "FC St. Pauli: Einmal auf Abstiegskurs – Hier müsse": 0 passende Treffer
+2026-12-30 09:03:57,703 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): FC St. Pauli: Einmal auf Abstiegskurs – Hier müssen die Hamb
+2026-12-30 09:03:57,963 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2026-12-30 09:03:58,212 INFO S7 Ersatzquellen für "Sechser im Hannover-Lotto: Verleiht der HSV Amoako": 0 passende Treffer
+2026-12-30 09:03:58,212 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Sechser im Hannover-Lotto: Verleiht der HSV Amoako wirklich 
+2026-12-30 09:04:10,660 INFO S7 kein Volltext (fetch_failed_ReadTimeout): Spitzenreiter Hertha BSC rüstet weiter auf: Bundesliga-Stürm
+2026-12-30 09:04:10,862 INFO S7 Ersatzquellen für "Spitzenreiter Hertha BSC rüstet weiter auf: Bundes": 0 passende Treffer
+2026-12-30 09:04:10,862 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Spitzenreiter Hertha BSC rüstet weiter auf: Bundesliga-Stürm
+2026-12-30 09:04:11,255 INFO S7 kein Volltext (too_short_15_words): Cheftrainer Aaron Danks? Bayern-Coach und Kompany-Assistent 
+2026-12-30 09:04:11,476 INFO S7 Ersatzquellen für "Cheftrainer Aaron Danks? Bayern-Coach und Kompany-": 0 passende Treffer
+2026-12-30 09:04:11,477 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Cheftrainer Aaron Danks? Bayern-Coach und Kompany-Assistent 
+2026-12-30 09:04:11,936 ERROR lxml parsing failed: Document is empty
+2026-12-30 09:04:11,937 ERROR lxml parser bytestring Document is empty
+2026-12-30 09:04:11,937 ERROR lxml parsing failed: Document is empty
+2026-12-30 09:04:11,937 ERROR lxml parser bytestring Document is empty
+2026-12-30 09:04:11,937 ERROR empty HTML tree: None
+2026-12-30 09:04:11,937 WARNING discarding data: None
+2026-12-30 09:04:11,938 INFO S7 kein Volltext (trafilatura_returned_empty): Herthas Moerstedt-Deal fast fix?
+2026-12-30 09:04:12,175 INFO S7 Ersatzquellen für "Herthas Moerstedt-Deal fast fix?": 0 passende Treffer
+2026-12-30 09:04:12,175 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Herthas Moerstedt-Deal fast fix?
+2026-12-30 09:04:12,181 INFO S9.5 FinalCheck: 1/1 durch
+2026-12-30 09:04:13,271 INFO Veröffentlicht: Hertha: Mitspieler loben Kapitän Brekalo als Unterschiedsspi
+2026-12-30 09:04:13,284 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-30 09:04:13,290 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.727 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, schreiben (abo) 3× 0.000 $, dublette (abo) 1× 0.000 $
+2026-12-30 09:04:13,290 INFO 🎫 Abo-Verbrauch: 23,929 Tokens rein (davon Cache gelesen 2,788), 14,382 raus, API-Gegenwert 0.17 $ | konferenz 1×: 2,486/10,101, schreiben 3×: 20,307/4,278, dublette 1×: 1,136/3
+2026-12-30 09:04:13,310 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-30 09:04:13,310 INFO URL-Cache gespeichert: 21393 URLs
+2026-12-30 09:04:13,310 INFO === Fertig. 1 neue Artikel. feed.json: 526 ===
+2026-12-30 09:04:13,310 INFO Stats: {"ts": "20261230_0901", "ingested": 57, "s2_pre_filter": 12, "s3_relevance": 19, "s4_dedup_early": 0, "gesammelt": 23, "geschichten_neu": 20, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 16, "s7_geschrieben": 3, "s7_verworfen": 2, "s5_fulltext_fail": 10, "s8_qa_rejected": 0, "published": 1, "s5_ohne_bezug": 2, "s5_randthema": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.7273, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "schreiben (abo)": {"anzahl": 3, "usd": 0.0}, "dublette (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 2486, "cache_schreiben": 0, "cache_lesen": 0, "aus": 10101, "api_wert_usd": 0.053}, "schreiben": {"aufrufe": 3, "ein": 6, "cache_schreiben": 17513, "cache_lesen": 2788, "aus": 4278, "api_wert_usd": 0.1131}, "dublette": {"aufrufe": 1, "ein": 2, "cache_schreiben": 1134, "cache_lesen": 0, "aus": 3, "api_wert_usd": 0.0046}}}}
