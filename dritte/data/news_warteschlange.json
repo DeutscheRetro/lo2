@@ -1,57 +1,5 @@
 [
  {
-  "id": "f149b26aab",
-  "schluessel": "regensburg|trainer",
-  "person": "",
-  "spieler": [],
-  "klub": "Regensburg",
-  "klubs": [
-   "Regensburg"
-  ],
-  "stufe": "trainer_kandidat",
-  "klasse": "trainer",
-  "titel": "Trainersuche beendet: Der SSV Jahn Regensburg hat einen neuen Coach gefunden",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjQydHNQYWZkRUtRcjBIQjc0NTU5aUladW13bVJKZzhxQkhWMG9tS0ZDUUJzRE5rZXBnUzN6RW1Va0lDMV9BbWk3SlpuTWN2X1BEZlV1MFlkdFBCNE53V0Q1LUViVzVleGQ5RjdwU1RNdk9PSFNpdkVGWG91T1dORncxQjRHMUJpaHBGREJTTHNVRVFQU2ZucnFGc1oyQVkyQU9LU3lhdnlKUHcxQ0ktN0xsREdFN2RlWGFjaGg2NmdhZzJxY1VpYnRn?oc=5",
-    "aid": "88c602ceb7",
-    "titel": "Trainersuche beendet: Der SSV Jahn Regensburg hat einen neuen Coach gefunden",
-    "quelle": "Mittelbayerische Zeitung",
-    "beschr": " Trainersuche beendet: Der SSV Jahn Regensburg hat einen neuen Coach gefunden &nbsp;&nbsp; Mittelbayerische Zeitung ",
-    "zeit": "2026-12-29T15:26"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KdjBDN0phQ0FLbFBNWDNWaVBFT0w3MzIxNS1xQUxQUEkzUElnZUhFZzNXNVVTWVhJaElDRnFSY3pCX2V0SE9HOVNfVjMzRFQ2VVVBdk5wVQ?oc=5",
-    "aid": "7ebafc3ddf",
-    "titel": "Sky Sports Germany: Marco Wildersinn wird neuer Trainer beim SSV Jahn Regensburg",
-    "quelle": "懂球帝",
-    "beschr": " Sky Sports Germany: Marco Wildersinn wird neuer Trainer beim SSV Jahn Regensburg &nbsp;&nbsp; 懂球帝 ",
-    "zeit": "2026-12-29T14:21"
-   }
-  ],
-  "archiv_status": "aehnlich",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2026-12-30T02:05",
-  "archiv": [
-   {
-    "id": "ab16d19c4a",
-    "titel": "Fortuna Köln: Bleibt Metaxas nach dem Sieg in Regensburg Cheftrainer?",
-    "datum": "22.12.",
-    "stufe": "trainer_kandidat",
-    "summary": "Fortuna Köln muss nach dem 3:1 in Regensburg entscheiden, ob Interimstrainer Iraklis Metaxas Cheftrainer bleibt. Die Entscheidung hängt mit der Kaderplanung und der vakanten Sportdirektor-Position zusammen."
-   },
-   {
-    "id": "c801e72483",
-    "titel": "Jahn Regensburg trennt sich von Trainer Sascha Hildmann",
-    "datum": "20.12.",
-    "stufe": "entlassung",
-    "summary": "Der SSV Jahn Regensburg hat Trainer Sascha Hildmann einen Tag nach dem 1:3 gegen Fortuna Köln entlassen. Saisonübergreifend holte der Jahn 28 Punkte in 26 Spielen."
-   }
-  ],
-  "versuche": 2
- },
- {
   "id": "d8bff53050",
   "schluessel": "rw essen|sonstiges",
   "person": "",
@@ -78,7 +26,7 @@
   "status": "n",
   "erstmals": "2026-12-30T16:43",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "08d20033b4",
@@ -115,36 +63,7 @@
     "summary": "Regensburg verpflichtet den vereinslosen Linksverteidiger Leon Bell Bell bis zum Saisonende. Er ersetzt den mit Kreuzbandriss ausfallenden Oscar Schönfelder."
    }
   ],
-  "versuche": 1
- },
- {
-  "id": "5d7d735601",
-  "schluessel": "dusseldorf|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Düsseldorf",
-  "klubs": [
-   "Düsseldorf"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Christopher Antwi-Adjei zu Fortuna Düsseldorf?",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTZBc3BsRThaX0FKTC1DdTY5WHA1SW9GUTRkbzZONUNKN2hoaUxYUjBfOWN6REpBcFRQeVJUR2djNEhfcFRqaUs4bmdRd1FQX1lhazhfUXFlYVJNYWphSURSY3htT1NfYnlNakhxVzdhbXE1R1p4YmJxcWpuSFpYQkpQbFEtLVBETjBJMW9WZ2ZnTUN1?oc=5",
-    "aid": "2d8bf725d8",
-    "titel": "Christopher Antwi-Adjei zu Fortuna Düsseldorf?",
-    "quelle": "Fussball Transfers",
-    "beschr": " Christopher Antwi-Adjei zu Fortuna Düsseldorf? &nbsp;&nbsp; Fussball Transfers ",
-    "zeit": "2026-12-30T08:11"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-30T16:43",
-  "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "59d351155a",
@@ -181,7 +100,7 @@
     "summary": "Fortuna Köln will bei Jahn Regensburg nach drei Niederlagen in Folge wieder punkten. Die Fortuna stellt mit 14 Toren die schwächste Offensive der 3. Liga."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "58223d0440",
@@ -210,7 +129,7 @@
   "status": "n",
   "erstmals": "2026-12-30T16:43",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "d258393b6c",
@@ -238,6 +157,197 @@
   "prio": 2,
   "status": "n",
   "erstmals": "2026-12-30T16:43",
+  "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "7148080766",
+  "schluessel": "munster|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Münster",
+  "klubs": [
+   "Münster",
+   "Düsseldorf"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "3. Liga: Preußen Münster sucht Stürmer – Fortuna Düsseldorf hat Ex-Schalker im Visier",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaWtYQmdkRkhnYXhkRTRCYVhXbUlJekY3ZEYwcjV1aFZXQ2ZhTHhPcVloOC1Tb3ZzdTBVbHpBSUljUHpaT256cWZXS0NJLWNDal9VZENtdFc3SE9KR1VxT2xhOUxjWnEtUnZkZ1BIVUc1ZVlMZnFPa0dXWDJJaHlWM3BKM3ZIc2VpbDRFX3hkVDV6R2hJTmlMWXM3c2xEQ2lyTzVPaTFLUmZydjlCN0thQXVGT0U1WDF2UUNTcTBqQzZZcENtSmFxa2J4bmMzMmNHQkV3YnFB?oc=5",
+    "aid": "ef379679e4",
+    "titel": "3. Liga: Preußen Münster sucht Stürmer – Fortuna Düsseldorf hat Ex-Schalker im Visier",
+    "quelle": "RevierSport online",
+    "beschr": " 3. Liga: Preußen Münster sucht Stürmer – Fortuna Düsseldorf hat Ex-Schalker im Visier &nbsp;&nbsp; RevierSport online ",
+    "zeit": "2026-12-30T18:26"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 2,
+  "status": "u",
+  "erstmals": "2026-12-30T21:32",
+  "archiv": [
+   {
+    "id": "b66349957a",
+    "titel": "Preußen Münster sucht Stürmer: Leihe aus der 2. Liga bevorzugt",
+    "datum": "29.12.",
+    "stufe": "geruecht",
+    "summary": "Preußen Münster sucht im Winter einen Stürmer, bevorzugt per Leihe aus der 2. Liga. Sportdirektor Jan Uphues bestätigt Gespräche, rechnet aber vor dem Trainingsstart am 3. Januar nicht mit einer Entscheidung."
+   },
+   {
+    "id": "a46f1e7af3",
+    "titel": "Münsters Tasov will mehr spielen: Gespräche im Winter",
+    "datum": "16.12.",
+    "stufe": "geruecht",
+    "summary": "Münsters Flügelstürmer Leon Tasov kam zuletzt kaum noch zum Zug. Sein Berater will nach dem Jahresabschluss in Rostock mit der Klubführung über Einsatzzeiten oder eine Leihe sprechen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "d9d3c3f30b",
+  "schluessel": "ingolstadt|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Ingolstadt",
+  "klubs": [
+   "Ingolstadt"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "VfL Wolfsburg verleiht Pharell Hensel wohl nach Ingolstadt",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFItY18yOWxNNkgxSk40dnVSM0FyX0xpR3RqelM0UExvSmI0YVlxM1BMY0Y1aTd6dWJkX0lFV1pZa19idjlBMm80NzRwZTZ1d1BMeXJoUHNkbU9Ed1hOOWZwMkJ0NEJ6UE5kRFEzeGo2Y1FqVS1ZNjlza1dlRlFBR1A0dTEtOGpwRVlwMTRpNzJjTUx3V0lUc3oxTlZpdEXSAaQBQVVfeXFMTjJoTmk0MXhRT3Fwa1p4eVBRb0ZxMWFUWU5RSnNZMGRzQnl3UzZhSnM4M3VJVlpGT2RQWTJvYU9vbWRTYVRZSTdqRUxxSmJxcE91VHp5dVhjcDFDbU9IY0xtSjM3d1VZVklSamJpREdaWmZYR3NjSWd5dkF6YmN5b2cxWTl5UXFEYk1VcXJmdzJtcGx6YjBueWI3eUpEcV9pV2JTZjQ?oc=5",
+    "aid": "4792750a71",
+    "titel": "VfL Wolfsburg verleiht Pharell Hensel wohl nach Ingolstadt",
+    "quelle": "Tribuna.com",
+    "beschr": " VfL Wolfsburg verleiht Pharell Hensel wohl nach Ingolstadt &nbsp;&nbsp; Tribuna.com ",
+    "zeit": "2026-12-30T18:07"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-30T21:32",
+  "archiv": [
+   {
+    "id": "93e02618ac",
+    "titel": "Ingolstadts Bagaric überzeugt: Beierlorzer hat „volles Vertrauen“",
+    "datum": "20.12.",
+    "stufe": "sonstiges",
+    "summary": "Ingolstadts Innenverteidiger Tomislav Bagaric überzeugte beim 2:0 gegen Fortuna Köln bei seinem dritten Drittliga-Einsatz. Trainer Achim Beierlorzer hat „volles Vertrauen“ in den 19-Jährigen, der bis 2028 Vertrag hat."
+   },
+   {
+    "id": "be80900b37",
+    "titel": "Ingolstadt: Präsident Peter Jackwerth legt Amt vorzeitig nieder",
+    "datum": "16.12.",
+    "stufe": "sonstiges",
+    "summary": "FCI-Präsident Peter Jackwerth will sein Amt aus persönlichen und gesundheitlichen Gründen vorzeitig niederlegen. Wann und wie die Nachfolge geregelt wird, ist offen."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "6a3968f63d",
+  "schluessel": "dusseldorf|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Düsseldorf",
+  "klubs": [
+   "Düsseldorf"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebten Ligasieg in Serie",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcjBDUHdWZTl0WGM3ZjBSRHU0MTVzczBtS1B6eVZMNTRXQXU4SDRKWER1bnhndWd4Ri1fdG1IbzNlRDFtSVgyQVY0SkN2MW42N3NPaTVYalRwRlIyTUJ2eGlReWt6Q0ZfRXgySDJBQlBvc0R1ZklfVURXT3B6SGswUVdkTmprZw?oc=5",
+    "aid": "231dc868a8",
+    "titel": "Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebten Ligasieg in Serie",
+    "quelle": "Kicker",
+    "beschr": " Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebten Ligasieg in Serie &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-30T14:02"
+   }
+  ],
+  "archiv_status": "aehnlich",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-30T21:32",
+  "archiv": [
+   {
+    "id": "a9ef86253d",
+    "titel": "Düsseldorf: Arabi und Fabian lehnen Rücktritt trotz Machtverlusts ab",
+    "datum": "24.12.",
+    "stufe": "sonstiges",
+    "summary": "Samir Arabi und Patrick Fabian wollen trotz ihres Machtverlusts bei Fortuna Düsseldorf nicht zurücktreten, berichtet Bild. Der Aufsichtsrat hatte sie gezwungen, Trainer Jens Langeneke zu behalten."
+   },
+   {
+    "id": "d3b50a76e1",
+    "titel": "Düsseldorf: Finanzvorstand Staade legt Spar-Konzept vor, Jobs in Gefahr",
+    "datum": "18.12.",
+    "stufe": "sonstiges",
+    "summary": "Düsseldorfs Finanzvorstand Michael Staade hat dem Aufsichtsrat ein Spar-Konzept mit möglichen Einsparungen bei Personal und Organisation vorgelegt. Es sind keine Beschlüsse, sondern Vorschläge für den Fall, dass Fortuna nicht aufsteigt."
+   }
+  ],
+  "versuche": 1
+ },
+ {
+  "id": "3685fb38af",
+  "schluessel": "rw essen|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "RW Essen",
+  "klubs": [
+   "RW Essen"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Rot-Weiss Essen: Cigerci nach Krach mit Wollitz vor Blitz-Abflug aus Cottbus – warum auch RWE hinschaut",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV1hQUnlzRFNlYUNCN2ZtY01mYmxuWWlhVHk3ckpXQVkyWnBjNEF5a2dKR3VEUE14R2pOa21odERfQnNULXZ2cm1SeFVjbUozdnhSV2pkTjV1UFBCT0U4SF9QMWc0U0d2ZS1vN2R2WkE1WnNVOWdXU0s3OWhRTWRuVlpZRTRZNk1JSTl0dGxSdFZnV092b2hjS0tQeGtSOFRRZkloNDF2MWR3MlVzbHhxQXpmSWQxTzgxbEZMZ1dwaFpDdkdjaDJKcFYtZ1VJV21FbldpZDNvSG44UQ?oc=5",
+    "aid": "73a14c7192",
+    "titel": "Rot-Weiss Essen: Cigerci nach Krach mit Wollitz vor Blitz-Abflug aus Cottbus – warum auch RWE hinschaut",
+    "quelle": "WAZ",
+    "beschr": " Rot-Weiss Essen: Cigerci nach Krach mit Wollitz vor Blitz-Abflug aus Cottbus – warum auch RWE hinschaut &nbsp;&nbsp; WAZ ",
+    "zeit": "2026-12-30T18:30"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-30T21:32",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "a0fa5385ff",
+  "schluessel": "verl|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Verl",
+  "klubs": [
+   "Verl"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "Vom SC Verl zu Hannover 96: „Da muss man sich manchmal selber kneifen“",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPalJTYU14THJxTnpaaVVwejZxeFBBLW1DNTRMTHZLVHh1US1KNUIwczV0UW44Rk0tNFdWekFuT21NdW43Z0N5OW1MVXgtQXR3XzItVFlBZHhFUE1ydjVjYUY1RWhVa00xNnNXS0JHeFd0VjZ0Nk96QUZZaGNkM1o5NmlGeUtsMExENHF3Q3RZbTJBaC1qUElHVnJiNEtSSm5UTE10bi1ROFhkVy1lSVVvN2ZTdEhNTW9zRlRqZEFOY3o2WGdTaUQzYlkta3hUM1dnaE91UEZsYw?oc=5",
+    "aid": "16e7838ffa",
+    "titel": "Vom SC Verl zu Hannover 96: „Da muss man sich manchmal selber kneifen“",
+    "quelle": "Die Glocke",
+    "beschr": " Vom SC Verl zu Hannover 96: „Da muss man sich manchmal selber kneifen“ &nbsp;&nbsp; Die Glocke ",
+    "zeit": "2026-12-30T16:51"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-30T21:32",
   "archiv": [],
   "versuche": 1
  }
