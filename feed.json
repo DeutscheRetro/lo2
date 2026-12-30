@@ -1,5 +1,83 @@
 [
   {
+    "id": "52a676d7bc",
+    "titel": "Wolfsburgs Pharell Hensel vor Leihe zum FC Ingolstadt",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "30.12.2026 06:04",
+    "wappen_url": "logos/wolfsburg.png",
+    "vereine": [
+      "Wolfsburg"
+    ],
+    "anriss": "Wolfsburgs Mittelfeldspieler Pharell Hensel steht vor einer Leihe zum Drittligisten FC Ingolstadt. Wie die Wolfsburger Allgemeine Zeitung berichtet, gilt der Klub als Top-Kandidat auf eine Ausleihe des 19-Jährigen bis zum Saisonende. Eine offizielle Verkündung steht noch aus. Hensel sollte beim VfL in der 2. Bundesliga",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Wolfsburg",
+    "pfad": "artikel/wolfsburgs-pharell-hensel-vor-leihe-zum-fc-ingolstadt-52a676d7bc.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre die Leihe von Hensel nach Ingolstadt ein guter Deal für Wolfsburg?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "2b0e58c6c3",
+    "titel": "St. Pauli überwintert im Mittelfeld: Zu viele Remis, zu wenig Tore",
+    "kategorie": "analyse",
+    "badge": "Analyse",
+    "badge_bg": "#6a1fbf",
+    "badge_fg": "#fff",
+    "datum": "30.12.2026 06:04",
+    "wappen_url": "logos/stpauli.png",
+    "vereine": [
+      "Hertha",
+      "St. Pauli"
+    ],
+    "anriss": "Der FC St. Pauli geht als Tabellenelfter in die Winterpause der 2. Bundesliga. Mit 19 Punkten aus 16 Spielen steckt die Mannschaft von Trainer Marcel Rapp nach dem Abstieg aus der Bundesliga im Mittelfeld fest. Die Bilanz lautet vier Siege, sieben Unentschieden und fünf Niederlagen.",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "St. Pauli",
+    "pfad": "artikel/st-pauli-ueberwintert-im-mittelfeld-zu-viele-remis-zu-wenig-tore-2b0e58c6c3.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "384e0aeaf2",
+    "titel": "Kiel gibt David Zec an Roter Stern Belgrad ab",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "30.12.2026 06:03",
+    "wappen_url": "logos/kiel.png",
+    "vereine": [
+      "Kiel"
+    ],
+    "anriss": "Holstein Kiel verliert Verteidiger David Zec. Der slowenische Nationalspieler wechselt am 1. Januar 2027 zu Roter Stern Belgrad. Kiel erzielt dabei laut Bericht einen kleinen Transfergewinn. Zec wird bis zum 31. Dezember 2027 nach Serbien ausgeliehen, danach greift eine Kaufpflicht. Laut Transfermarkt beträgt die Leihgebühr",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Kiel",
+    "pfad": "artikel/kiel-gibt-david-zec-an-roter-stern-belgrad-ab-384e0aeaf2.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Ist der Zec-Abgang zu Roter Stern ein guter Deal für Kiel?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
     "id": "1e7941f072",
     "titel": "Hannover 96 wird Christian Titz los: Wechsel zu NEC Nijmegen",
     "kategorie": "news",
