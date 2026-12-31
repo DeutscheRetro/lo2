@@ -1,63 +1,5 @@
 [
  {
-  "id": "977291cdbe",
-  "schluessel": "bayern|verletzung",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern"
-  ],
-  "stufe": "verletzung",
-  "klasse": "verletzung",
-  "titel": "Rätsel um Musialas lange Verletzungspause: Ex-Bayern-Star ist „irritiert“",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcDM3WXhBS21OX0JMQUhDZkNhY2dUeE1YVXhmdzVnUERiZTR0eThoYVQzbm8wR2pOc2dKeXh2d18xRjRCRm5RVnZmbmplSktpclU4SFBGWDBMYzZxR2hrZm03eVRySlZDVHEybVQyaHp3TjlGNldva3hjVmh6bzRrRjREUEdFaVlERUNHc1BYQnR6cFZTZHlwU182RV9aV1Qy?oc=5",
-    "aid": "b962eb750d",
-    "titel": "Rätsel um Musialas lange Verletzungspause: Ex-Bayern-Star ist „irritiert“",
-    "quelle": "fussballdaten.de",
-    "beschr": " Rätsel um Musialas lange Verletzungspause: Ex-Bayern-Star ist „irritiert“ &nbsp;&nbsp; fussballdaten.de ",
-    "zeit": "2026-12-30T12:50"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 3,
-  "status": "n",
-  "erstmals": "2026-12-30T18:02",
-  "archiv": [],
-  "versuche": 1
- },
- {
-  "id": "d88619e352",
-  "schluessel": "bayern|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Bayern ist bei Olise zu Großem bereit",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wZElnbzFVZWI5WVd2S0VCVTd5ZU54SnJBNFZBX2RKRmYtY1RndXJmeUlvTG1LR3BZbjd1NmFxaGh3OWw0RDhXalQ2Z1BNUHVVV1lKc1JlQkZGdmU5bnZFWXBqX1F2Tnp2aUlVMjB5dG92d2lDYWp6b05OeXh5Zw?oc=5",
-    "aid": "26cd6648dd",
-    "titel": "Bayern ist bei Olise zu Großem bereit",
-    "quelle": "fussballdaten.de",
-    "beschr": " Bayern ist bei Olise zu Großem bereit &nbsp;&nbsp; fussballdaten.de ",
-    "zeit": "2026-12-30T07:47"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-30T18:02",
-  "archiv": [],
-  "versuche": 1
- },
- {
   "id": "6fbd3a0251",
   "schluessel": "hannover|sonstiges",
   "person": "",
@@ -99,7 +41,7 @@
     "summary": "Beim Zweitliga-Spiel Hannover 96 gegen Kaiserslautern fiel beim VAR die Technik aus, was das Spiel rund neun Minuten unterbrach. Das Führungstor von Maurice Neubauer zählte nach der Überprüfung."
    }
   ],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "027e0b7f1a",
@@ -128,7 +70,7 @@
   "status": "n",
   "erstmals": "2026-12-30T18:02",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "e5ec4d3514",
@@ -157,6 +99,79 @@
   "status": "n",
   "erstmals": "2026-12-30T18:02",
   "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "b46cdde0cb",
+  "schluessel": "bayern|spiel",
+  "person": "",
+  "spieler": [],
+  "klub": "Bayern",
+  "klubs": [
+   "Bayern"
+  ],
+  "stufe": "spielbericht",
+  "klasse": "spiel",
+  "titel": "Drama in den Schlusssekunden: Bayern gibt Sieg gegen Besiktas aus der Hand",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2ZUdEc5S3FUUkp2NHVtNU9nRXVsZ3p1R2FpekxSeFJibEFTdWxpdmQ2NzdTRlNoQU5hcUhSQnJuZkhidll1VUgzZmZpeFEtZnhyZVQybTBQeWE2Ynp3ZkhRaEt3RjlNLXdoYmVMRTZnSXFqWG5McEVzZHlranZ4SGtWY0Q1RHRqWHR0WmJPMXJ0ZlZmMmtwazRZZTNVLTV3NGI0VVF1NXJnN2lDS0E?oc=5",
+    "aid": "7a99abd791",
+    "titel": "Drama in den Schlusssekunden: Bayern gibt Sieg gegen Besiktas aus der Hand",
+    "quelle": "Kicker",
+    "beschr": " Drama in den Schlusssekunden: Bayern gibt Sieg gegen Besiktas aus der Hand &nbsp;&nbsp; Kicker ",
+    "zeit": "2026-12-30T23:18"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-31T06:02",
+  "archiv": [],
+  "versuche": 1
+ },
+ {
+  "id": "e1441db10c",
+  "schluessel": "st. pauli|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "St. Pauli",
+  "klubs": [
+   "St. Pauli"
+  ],
+  "stufe": "einigung",
+  "klasse": "transfer",
+  "titel": "Medizincheck schon bestanden: St. Pauli-Konkurrent holt Stürmer",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkpQVFJaMTJkSE13dFBwbTNHamtXekprMVVwTjk0T3B5WVNCQzNQQ2s0aXRHMjZtQkhDems3YUlBODBBOXhSMzlVbW44RktjcUlKTmV0bk5oWXVEeUFqOGlXbTJGRk9GekswWlFFTDVkSGFDSU81SzZjemlrSnd0NmVnRlU2Y0k4YmNGaE9oTl9kbU1YYkxyNWlkb216UGpGZ2V6Mmw2MA?oc=5",
+    "aid": "4dc01fbfcd",
+    "titel": "Medizincheck schon bestanden: St. Pauli-Konkurrent holt Stürmer",
+    "quelle": "StPauli24",
+    "beschr": " Medizincheck schon bestanden: St. Pauli-Konkurrent holt Stürmer &nbsp;&nbsp; StPauli24 ",
+    "zeit": "2026-12-30T21:06"
+   }
+  ],
+  "archiv_status": "update",
+  "prio": 3,
+  "status": "n",
+  "erstmals": "2026-12-31T06:02",
+  "archiv": [
+   {
+    "id": "8eeb3abde5",
+    "titel": "St. Pauli: Rapp sieht keinen Zwang zu Winter-Transfers",
+    "datum": "21.12.",
+    "stufe": "geruecht",
+    "summary": "St. Pauli Trainer Marcel Rapp sieht keine Position, auf der im Winter zwingend ein Spieler kommen muss, und spricht nur im Angriff leichten Bedarf an. Scott Banks dürfte gehen, Mathias Pereira Lage und Gisli Thordarson sollen ohne Zeitdruck zurückkehren."
+   },
+   {
+    "id": "14f895b8b0",
+    "titel": "Hertha: England-Scouts beobachten Eitschberger bei St. Pauli",
+    "datum": "18.12.",
+    "stufe": "geruecht",
+    "summary": "Herthas Rechtsverteidiger Julian Eitschberger wird laut „Bild“ von englischen Klubs, vor allem den Queens Park Rangers, beobachtet. Hertha hat den Spieler bis 2029 gebunden und steht unter keinem Verkaufsdruck."
+   }
+  ],
   "versuche": 1
  }
 ]
