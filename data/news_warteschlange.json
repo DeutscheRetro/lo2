@@ -1,62 +1,5 @@
 [
  {
-  "id": "d1d2809966",
-  "schluessel": "bayern|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Bayern",
-  "klubs": [
-   "Bayern"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "\"Acht Ausrufezeichen\": Günther erklärt Eugene Germans Wert für Bayern",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWc0eFRkMnl5MWpzU2xOUWRUb3JSSEhIdTlBNDVJQWVRQU0ycXZoZlN1RjF5R2JNNHhIcXFVTkF1ZjM1ZlpiQVVjNlFGRFJ1bmVuNUl6bEZ3M3kwa09MdmJyOURDVGs1ckNoVVhkc3JDVWhxX2YxbVAtLUFZSjc2RmN1SFlXMEIwT080UERMTEpJYXZLcEJQRTM5bjlDenhkRVpORl8xZDQ?oc=5",
-    "aid": "00e30489e2",
-    "titel": "\"Acht Ausrufezeichen\": Günther erklärt Eugene Germans Wert für Bayern",
-    "quelle": "Kicker",
-    "beschr": " \"Acht Ausrufezeichen\": Günther erklärt Eugene Germans Wert für Bayern &nbsp;&nbsp; Kicker ",
-    "zeit": "2026-12-31T05:55"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2026-12-31T09:02",
-  "archiv": [],
-  "versuche": 2
- },
- {
-  "id": "9fc8ac5472",
-  "schluessel": "furth|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Fürth",
-  "klubs": [
-   "Fürth"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Umfrage: Rettet der bisherige Co-Trainer Petrovic das Kleeblatt?",
-  "quellen": [
-   {
-    "url": "https://www.kicker.de/umfrage-rettet-der-bisherige-co-trainer-petrovic-das-kleeblatt-1285217/artikel#omrss",
-    "aid": "044d020a2c",
-    "titel": "Umfrage: Rettet der bisherige Co-Trainer Petrovic das Kleeblatt?",
-    "quelle": "kicker 2. Bundesliga News",
-    "beschr": "Aleksandro Petrovic soll die SpVgg Greuther Fürth vor dem Absturz in die 3. Liga bewahren. Traust du dem 38-Jährigen die Mammutaufgabe zu?",
-    "zeit": "2026-12-31T14:17"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": null,
-  "status": "",
-  "erstmals": "2026-12-31T15:01",
-  "archiv": []
- },
- {
   "id": "9c6dd6bb45",
   "schluessel": "nurnberg|sonstiges",
   "person": "",
@@ -84,7 +27,7 @@
   "status": "n",
   "erstmals": "2026-12-31T15:01",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "b0c0f6438e",
@@ -112,6 +55,35 @@
   "prio": 3,
   "status": "n",
   "erstmals": "2026-12-31T15:01",
+  "archiv": [],
+  "versuche": 2
+ },
+ {
+  "id": "dad6ad8bfd",
+  "schluessel": "nurnberg|sonstiges",
+  "person": "",
+  "spieler": [],
+  "klub": "Nürnberg",
+  "klubs": [
+   "Nürnberg"
+  ],
+  "stufe": "sonstiges",
+  "klasse": "sonstiges",
+  "titel": "MSV Duisburg: Das spricht für einen Symalla-Wechsel nach Nürnberg",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3NxRloxeUpxc0lvZWRzOW1QMzBsMTVBUXZ3X2pQSHBoeHZLTVJIWXVOd0RtTUlNUllseWtObURLMnhXVTdXNFN3blNpR2dCU2kxbGl1SVVBWXVnYTAxRk93TEFjX0JpVHUtMjhKT3Y2a3NvaTVoVjlyRlJTUEdXalRVcXFDQ1RTZl85OXJYRlFzT3pwOVZnSnBwQWY4dnlyY2xydkNyUVoxZ2dDSzVrdDN2QXdXMnVsX0VuZ3l6VEV3ZDZW?oc=5",
+    "aid": "713ba3cf05",
+    "titel": "MSV Duisburg: Das spricht für einen Symalla-Wechsel nach Nürnberg",
+    "quelle": "NRZ",
+    "beschr": " MSV Duisburg: Das spricht für einen Symalla-Wechsel nach Nürnberg &nbsp;&nbsp; NRZ ",
+    "zeit": "2026-12-31T15:12"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": 2,
+  "status": "n",
+  "erstmals": "2026-12-31T18:02",
   "archiv": [],
   "versuche": 1
  }
