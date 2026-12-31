@@ -1,0 +1,106 @@
+2026-12-31 01:48:37,783 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2026-12-31 01:48:37,783 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2026-12-31 01:48:37,783 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2026-12-31 01:48:37,783 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2026-12-31 01:48:37,783 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2026-12-31 01:48:44,949 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2026-12-31 01:48:44,961 INFO URL-Cache geladen: 9846 bekannte URLs (letzte 30 Tage)
+2026-12-31 01:48:44,962 INFO === LO Generator startet – max. 50 Artikel ===
+2026-12-31 01:48:44,962 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2026-12-31 01:48:45,260 INFO Feed: https://www.sport.de/rss/news/
+2026-12-31 01:48:45,685 INFO Feed: https://www.11freunde.de/feed
+2026-12-31 01:48:48,260 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:48,793 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-31 01:48:48,793 INFO BL-Spielerliste geladen: 0 Namen
+2026-12-31 01:48:48,793 INFO S3 keyword miss: Nach aktuellem Stand: So sieht die 3. Liga 2027/28 aus
+2026-12-31 01:48:48,795 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:49,132 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:49,446 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:49,876 INFO S2 kein BL-Klub im Titel: „Attraktives Angebot“? FC Bayern hat Woltemade erneut im Vis
+2026-12-31 01:48:49,876 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:50,166 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:50,628 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:50,858 INFO S2 kein BL-Klub im Titel: Final Four im Tischtennis: BVB-Profi Kristian Karlsson - Fam
+2026-12-31 01:48:50,860 INFO S3 keyword miss: Trainingslager im Januar 2027 : Diese Destination ist der Fa
+2026-12-31 01:48:50,862 INFO S3 keyword miss: "Martin Schindler, olé!": Fans reagieren auf WM-Aus | Hoffnu
+2026-12-31 01:48:50,862 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:51,079 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:51,286 INFO S3 keyword miss: (k+) Weg von der "One Man Army": Warum Gärtner zum FCI zurüc
+2026-12-31 01:48:51,287 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:51,576 INFO S3 keyword miss: „Helmut Kohl war ein echter Freund“
+2026-12-31 01:48:51,576 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:51,816 INFO S3 keyword miss: Top-Team aus der Mittelrheinliga stellt neuen Trainer vor
+2026-12-31 01:48:51,816 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:52,058 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:52,274 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:52,596 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:52,863 INFO S3 keyword miss: Steffen Westphal | BFC Dynamo | Landespokal Berlin | 2020/21
+2026-12-31 01:48:52,864 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:53,094 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:53,299 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:53,521 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:53,760 INFO S3 keyword miss: Ex-Jeddeloher Stach gelingt Doppelpack in englischer Premier
+2026-12-31 01:48:53,762 INFO S3 keyword miss: Spannung bis zum Schluss: Schindlers bitteres WM-Aus im Vide
+2026-12-31 01:48:53,762 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:54,005 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:54,214 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:54,416 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:54,668 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:54,890 INFO S3 keyword miss: Highlights von U-Banca Transilvania Cluj-Napoca - Skyliners 
+2026-12-31 01:48:54,890 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:55,122 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2026-12-31 01:48:55,361 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2026-12-31 01:48:55,563 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2026-12-31 01:48:55,844 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2026-12-31 01:48:56,054 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2026-12-31 01:48:56,252 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2026-12-31 01:48:56,446 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2026-12-31 01:48:56,654 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2026-12-31 01:48:56,853 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2026-12-31 01:48:57,050 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2026-12-31 01:48:57,344 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2026-12-31 01:48:57,717 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2026-12-31 01:48:58,013 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2026-12-31 01:48:58,214 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2026-12-31 01:48:58,532 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2026-12-31 01:48:58,819 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2026-12-31 01:48:59,133 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2026-12-31 01:48:59,467 INFO Eingelesen: 9 Schlagzeilen nach den Gratis-Filtern
+2026-12-31 01:48:59,478 INFO S5: 9 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 10 warten
+2026-12-31 01:50:28,954 WARNING discarding data: None
+2026-12-31 01:50:28,954 INFO S7 kein Volltext (trafilatura_returned_empty): VfL Wolfsburg verleiht Pharell Hensel wohl nach Ingolstadt
+2026-12-31 01:50:29,178 INFO S7 Ersatzquellen für "VfL Wolfsburg verleiht Pharell Hensel wohl nach In": 0 passende Treffer
+2026-12-31 01:50:29,178 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): VfL Wolfsburg verleiht Pharell Hensel wohl nach Ingolstadt
+2026-12-31 01:50:29,534 INFO S7 Ersatzquellen für "Otto trifft in Düsseldorfs Druckphase: Viktoria fe": 0 passende Treffer
+2026-12-31 01:50:29,534 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Otto trifft in Düsseldorfs Druckphase: Viktoria feiert siebt
+2026-12-31 01:50:29,993 INFO S7 kein Volltext (too_short_15_words): 3. Liga: Jahn Regensburg verpflichtet Ex-Kickers-Coach Wilde
+2026-12-31 01:50:30,239 INFO S7 Ersatzquellen für "3. Liga: Jahn Regensburg verpflichtet Ex-Kickers-C": 0 passende Treffer
+2026-12-31 01:50:30,239 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): 3. Liga: Jahn Regensburg verpflichtet Ex-Kickers-Coach Wilde
+2026-12-31 01:50:30,969 INFO S7 kein Volltext (too_short_44_words): Rot-Weiss Essen: Cigerci nach Krach mit Wollitz vor Blitz-Ab
+2026-12-31 01:50:31,181 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Cigerci nach Krach mit Wollitz vo": 0 passende Treffer
+2026-12-31 01:50:31,181 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Rot-Weiss Essen: Cigerci nach Krach mit Wollitz vor Blitz-Ab
+2026-12-31 01:50:31,646 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Preußen Münster sucht Stürmer – Fortuna Düsseldorf 
+2026-12-31 01:50:31,872 INFO S7 Ersatzquellen für "3. Liga: Preußen Münster sucht Stürmer – Fortuna D": 0 passende Treffer
+2026-12-31 01:50:31,872 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 3. Liga: Preußen Münster sucht Stürmer – Fortuna Düsseldorf 
+2026-12-31 01:50:34,289 INFO S7 kein Volltext (too_short_51_words): Vom SC Verl zu Hannover 96: „Da muss man sich manchmal selbe
+2026-12-31 01:50:34,494 INFO S7 Ersatzquellen für "Vom SC Verl zu Hannover 96: „Da muss man sich manc": 0 passende Treffer
+2026-12-31 01:50:34,494 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Vom SC Verl zu Hannover 96: „Da muss man sich manchmal selbe
+2026-12-31 01:50:35,589 INFO S7 kein Volltext (too_short_35_words): Winter-Transfers beim SV Meppen: Eigengewächs Niclas Wessels
+2026-12-31 01:50:35,778 INFO S7 Ersatzquellen für "Winter-Transfers beim SV Meppen: Eigengewächs Nicl": 0 passende Treffer
+2026-12-31 01:50:35,778 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Winter-Transfers beim SV Meppen: Eigengewächs Niclas Wessels
+2026-12-31 01:50:36,216 INFO S7 kein Volltext (too_short_36_words): Rot-Weiss Essen: Dynamo Dresden will fünf Spieler loswerden 
+2026-12-31 01:50:36,439 INFO S7 Ersatzquellen für "Rot-Weiss Essen: Dynamo Dresden will fünf Spieler ": 0 passende Treffer
+2026-12-31 01:50:36,439 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Rot-Weiss Essen: Dynamo Dresden will fünf Spieler loswerden 
+2026-12-31 01:50:37,101 INFO S7 kein Volltext (too_short_8_words): Carsten Wehlmann zu Hansa? Ex-Kiel-Manager hat guten Draht z
+2026-12-31 01:50:37,293 INFO S7 Ersatzquellen für "Carsten Wehlmann zu Hansa? Ex-Kiel-Manager hat gut": 0 passende Treffer
+2026-12-31 01:50:37,293 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Carsten Wehlmann zu Hansa? Ex-Kiel-Manager hat guten Draht z
+2026-12-31 01:50:37,636 INFO S7 Ersatzquellen für "Fortuna Köln atmet auf: Wirtz setzt in Bochum den ": 0 passende Treffer
+2026-12-31 01:50:37,636 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fortuna Köln atmet auf: Wirtz setzt in Bochum den späten Sti
+2026-12-31 01:50:37,638 INFO S9.5 FinalCheck: 0/0 durch
+2026-12-31 01:50:37,644 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2026-12-31 01:50:37,647 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $
+2026-12-31 01:50:37,647 INFO 🎫 Abo-Verbrauch: 1,970 Tokens rein (davon Cache gelesen 0), 11,299 raus, API-Gegenwert 0.06 $ | konferenz 1×: 1,970/11,299
+2026-12-31 01:50:37,654 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2026-12-31 01:50:37,655 INFO URL-Cache gespeichert: 9874 URLs
+2026-12-31 01:50:37,655 INFO === Fertig. 0 neue Artikel. feed.json: 264 ===
+2026-12-31 01:50:37,655 INFO Stats: {"ts": "20261231_0148", "ingested": 28, "s2_pre_filter": 2, "s3_relevance": 10, "s4_dedup_early": 0, "gesammelt": 9, "geschichten_neu": 9, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 0, "s7_geschrieben": 0, "s7_verworfen": 0, "s5_fulltext_fail": 10, "s8_qa_rejected": 0, "published": 0, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 1970, "cache_schreiben": 0, "cache_lesen": 0, "aus": 11299, "api_wert_usd": 0.0585}}}}

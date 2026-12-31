@@ -1,17 +1,17 @@
 {
-  "ts": "20261216_0753",
-  "ingested": 36,
-  "s2_pre_filter": 6,
-  "s3_relevance": 15,
+  "ts": "20261231_0148",
+  "ingested": 28,
+  "s2_pre_filter": 2,
+  "s3_relevance": 10,
   "s4_dedup_early": 0,
-  "gesammelt": 11,
-  "geschichten_neu": 11,
+  "gesammelt": 9,
+  "geschichten_neu": 9,
   "s5_archiv_doppelt": 0,
   "s5_zusammengefuehrt": 0,
-  "s6_aussortiert": 10,
+  "s6_aussortiert": 0,
   "s7_geschrieben": 0,
   "s7_verworfen": 0,
-  "s5_fulltext_fail": 5,
+  "s5_fulltext_fail": 10,
   "s8_qa_rejected": 0,
   "published": 0,
   "kosten": {
@@ -31,11 +31,11 @@
     "abo_tokens": {
       "konferenz": {
         "aufrufe": 1,
-        "ein": 2379,
+        "ein": 1970,
         "cache_schreiben": 0,
         "cache_lesen": 0,
-        "aus": 3976,
-        "api_wert_usd": 0.0223
+        "aus": 11299,
+        "api_wert_usd": 0.0585
       }
     }
   }
