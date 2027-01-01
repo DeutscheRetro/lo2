@@ -1,5 +1,83 @@
 [
   {
+    "id": "a83624474b",
+    "titel": "MSV Duisburg plant zwei weitere Neue, Symalla-Abschied droht",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "01.01.2027 17:19",
+    "wappen_url": "logos/duisburg.png",
+    "vereine": [
+      "Duisburg"
+    ],
+    "anriss": "Der MSV Duisburg will nach dem ersten Winterzugang Sanoussy Ba noch mindestens zwei weitere Spieler verpflichten. Laut einem WAZ-Bericht sind Verstärkungen für die Innenverteidigung und die rechte Außenbahn angedacht. Am Samstag um 14 Uhr bittet Trainer Dietmar Hirsch in Meiderich zur ersten Einheit des neuen",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Duisburg",
+    "pfad": "artikel/msv-duisburg-plant-zwei-weitere-neue-symalla-abschied-droht-a83624474b.html",
+    "bild_tm": "",
+    "umfrage": {
+      "typ": "deal",
+      "frage": "Wäre Tolcay Cigerci ein guter Deal für den MSV Duisburg?",
+      "antworten": [
+        "👍 Guter Deal",
+        "👎 Fehler"
+      ]
+    },
+    "n11": false
+  },
+  {
+    "id": "8546c13881",
+    "titel": "Saarbrücken sucht Verstärkung für die rechte Abwehrseite",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "01.01.2027 17:19",
+    "wappen_url": "logos/saarbruecken.png",
+    "vereine": [
+      "Saarbrücken"
+    ],
+    "anriss": "Der 1. FC Saarbrücken will im Winter mindestens einen Spieler verpflichten. Besonders auf der rechten Abwehrseite besteht Bedarf, weil Philip Fahrner nach einer Syndesmoseverletzung noch wochenlang ausfällt. Bislang halfen auf der Position Calogero Rizzuto und Anton Bäuerle aus. Sportvorstand Markus Thiele prüft den Markt. Ein",
+    "spielerstatus": [
+      {
+        "spieler": "Fahrner",
+        "klub": "Saarbrücken",
+        "status": "faellt_aus",
+        "grund": "Syndesmoseverletzung, fehlt noch wochenlang"
+      }
+    ],
+    "formation": "",
+    "hauptklub": "Saarbrücken",
+    "pfad": "artikel/saarbruecken-sucht-verstaerkung-fuer-die-rechte-abwehrseite-8546c13881.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
+    "id": "f73d6822d7",
+    "titel": "Viktoria Köln: Was ein Abgang von David Otto wirklich bedeuten würde",
+    "kategorie": "transfer",
+    "badge": "Transfer",
+    "badge_bg": "#e8c000",
+    "badge_fg": "#000",
+    "datum": "01.01.2027 17:18",
+    "wappen_url": "logos/viktoriakoeln.png",
+    "vereine": [
+      "RW Essen",
+      "Viktoria Köln"
+    ],
+    "anriss": "David Otto hat in 18 Spielen 15 Tore für Tabellenführer Viktoria Köln erzielt, so viele wie kein anderer in der 3. Liga. Seit dem 1. Januar ist das Transferfenster geöffnet, und der Stürmer soll eine Ausstiegsklausel besitzen. Eine Nachrechnung zeigt, dass der Punkteverlust ohne seine",
+    "spielerstatus": [],
+    "formation": "",
+    "hauptklub": "Viktoria Köln",
+    "pfad": "artikel/viktoria-koeln-was-ein-abgang-von-david-otto-wirklich-bedeuten-wuerde-f73d6822d7.html",
+    "bild_tm": "",
+    "umfrage": null,
+    "n11": false
+  },
+  {
     "id": "002df0eff6",
     "titel": "Pisa beobachtet Saarbrückens Torhüter Matteo Bignetti",
     "kategorie": "transfer",
