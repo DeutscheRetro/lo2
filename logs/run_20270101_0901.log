@@ -1,0 +1,127 @@
+2027-01-01 09:01:33,380 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2027-01-01 09:01:33,380 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2027-01-01 09:01:33,381 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2027-01-01 09:01:33,381 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2027-01-01 09:01:33,381 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2027-01-01 09:01:41,644 INFO 💶 Budget: dieser Lauf 0.052 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2027-01-01 09:01:41,671 INFO URL-Cache geladen: 20655 bekannte URLs (letzte 30 Tage)
+2027-01-01 09:01:41,672 INFO === LO Generator startet – max. 50 Artikel ===
+2027-01-01 09:01:41,672 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2027-01-01 09:01:41,879 INFO Feed: https://www.sport.de/rss/news/
+2027-01-01 09:01:42,203 INFO Feed: https://www.11freunde.de/feed
+2027-01-01 09:01:43,253 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:43,700 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:44,061 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:44,464 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:44,859 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:45,257 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:45,787 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:46,181 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:46,440 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:46,757 INFO S2 kein BL-Klub im Titel: Harry Kane überragt alle, BVB-Spieler auf dem Treppchen – Ba
+2027-01-01 09:01:46,759 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-01 09:01:46,759 INFO BL-Spielerliste geladen: 0 Namen
+2027-01-01 09:01:46,759 INFO S3 keyword miss: Wechsel offiziell – JJ Gabriel wechselt zu Real Madrid
+2027-01-01 09:01:46,761 INFO S2 kein BL-Klub im Titel: Verkauf von Guirassy? BVB-Bosse sprechen Machtwort
+2027-01-01 09:01:46,762 INFO S2 kein BL-Klub im Titel: Aaron Danks über Bayern München und Vincent Kompany
+2027-01-01 09:01:46,762 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:47,071 INFO S3 keyword miss: Hängepartie um einen Hoffnungsträger: Droht Club-Deal mit Fe
+2027-01-01 09:01:47,072 INFO S2 kein BL-Klub im Titel: Ewiges Bündnis, Polizei-Eklat, Europa-Drama: Der FC Schalke 
+2027-01-01 09:01:47,074 INFO S3 keyword miss: TOTO Sportkabine im TV Programm: 05.01. - 08:30 - Franken Fe
+2027-01-01 09:01:47,076 INFO S2 kein BL-Klub im Titel: Aufstiegsambitionen und Kapitänsbinde: Ex-Spieler des TSV 18
+2027-01-01 09:01:47,079 INFO S2 blacklist: Frauen-Bundesliga Torschützenliste 2023/24 – E. Pajor (VfL W
+2027-01-01 09:01:47,080 INFO S3 keyword miss: Das war das Löwen-Jahr 2026: Die Tops & Flops
+2027-01-01 09:01:47,081 INFO S2 kein BL-Klub im Titel: Was BVB-Fans wirklich über Bayern München denken – und warum
+2027-01-01 09:01:47,083 INFO S3 keyword miss: Wacker Burghausen: Der Euphorie folgt die Tristesse
+2027-01-01 09:01:47,085 INFO S3 keyword miss: Zum Jahreswechsel: Einen guten Rutsch ins neue Jahr 2027!
+2027-01-01 09:01:47,087 INFO S3 keyword miss: (k+) Was am Dampfen war, ist immer noch nicht gut: Das Jahre
+2027-01-01 09:01:47,088 INFO S3 keyword miss: Mail: 19-jähriger Kostoulas mit 10 Saisontoren, verglichen m
+2027-01-01 09:01:47,089 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:47,383 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:47,732 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:48,038 INFO S3 keyword miss: INDIE Ü40 – Termine
+2027-01-01 09:01:48,040 INFO S3 keyword miss: Social-Media-Verbot für unter 15-Jährige in Griechenland
+2027-01-01 09:01:48,041 INFO S3 keyword miss: Spektakuläre Prozesse - Was 2027 die Justiz beschäftigt
+2027-01-01 09:01:48,043 INFO S3 keyword miss: Bilder des Tages
+2027-01-01 09:01:48,044 INFO S3 keyword miss: Silvesterrakete explodiert während Gottesdienst in Kirche
+2027-01-01 09:01:48,046 INFO S3 keyword miss: Rund 120 illegale Cannabispflanzen in Keller entdeckt
+2027-01-01 09:01:48,046 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:48,305 INFO S3 keyword miss: Energiewende im Alltag: Warum vor allem Eigenheimbesitzer sp
+2027-01-01 09:01:48,307 INFO S3 keyword miss: Kuba-Krise und LNG: Droht der Strasse von Florida ein neues 
+2027-01-01 09:01:48,307 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:48,564 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:48,867 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:49,144 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:49,438 INFO S2 blacklist: Fünf Euro Eintritt für Olympia-Stars: Wie die Athletenschmie
+2027-01-01 09:01:49,441 INFO S3 keyword miss: „Meine Zeit kommt noch“: Darum nimmt Rasmus Ankermann das Ve
+2027-01-01 09:01:49,444 INFO S3 keyword miss: Levensauer Hochbrücke: Fuß- und Radweg ab 4. Januar 2027 ges
+2027-01-01 09:01:49,444 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:49,777 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:50,039 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:50,334 INFO S3 keyword miss: Im TV statt Klopp: Skisprung-Talent verzückt und weint
+2027-01-01 09:01:50,336 INFO S3 keyword miss: Nach links und rechts: Wo bleibt die politische Mitte 2027?
+2027-01-01 09:01:50,338 INFO S3 keyword miss: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet
+2027-01-01 09:01:50,338 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:50,671 INFO S3 keyword miss: Fabian Rieder: FC Arsenal will Augsburgs Kapitän, Rekordablö
+2027-01-01 09:01:50,673 INFO S3 keyword miss: 2. Bundesliga 2026/27 – 24. Spieltag
+2027-01-01 09:01:50,675 INFO S3 keyword miss: WDFV-Pokal: Letztes Viertelfinal-Spiel nun endlich terminier
+2027-01-01 09:01:50,675 INFO S2 blacklist: Blau-Weiß Dingden: Mutiger Fußball, klare Ziele und Verstärk
+2027-01-01 09:01:50,675 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:50,951 INFO S2 blacklist: Nicht aus „purem Aktionismus“: Wie Schalke U17-Spieler hochz
+2027-01-01 09:01:50,952 INFO S2 kein BL-Klub im Titel: Bayern, BVB, Manchester: Das wird im Transferwinter spannend
+2027-01-01 09:01:50,953 INFO S3 keyword miss: „Bock“ auf mehr: Darum geht's im ersten ganzen Klopp-Jahr
+2027-01-01 09:01:50,954 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 09:01:51,282 INFO S3 keyword miss: Rebecka Blomqvist Karrierestatistiken {param2} – Einsätze, T
+2027-01-01 09:01:51,284 INFO S3 keyword miss: Was steckte hinter Magaths Methoden auf Schalke?
+2027-01-01 09:01:51,286 INFO S3 keyword miss: Bilder des Jahres: Das war das Jahr 2026 in Paderborn
+2027-01-01 09:01:51,286 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2027-01-01 09:01:51,329 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2027-01-01 09:01:51,374 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2027-01-01 09:01:51,514 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2027-01-01 09:01:51,654 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2027-01-01 09:01:51,791 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2027-01-01 09:01:51,833 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2027-01-01 09:01:51,979 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2027-01-01 09:01:52,117 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2027-01-01 09:01:52,255 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2027-01-01 09:01:52,401 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2027-01-01 09:01:52,541 INFO Eingelesen: 13 Schlagzeilen nach den Gratis-Filtern
+2027-01-01 09:01:52,564 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Dynamo im großen Noten-Check: Das sind die Halbjahres-Zeugnisse der Of
+2027-01-01 09:01:52,565 INFO S5 Sammelartikel: Ab heute: Transferfenster geöffnet: Alle Wechsel und Gerüchte zum KSC 
+2027-01-01 09:01:52,565 INFO S5: 11 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 2 warten
+2027-01-01 09:02:53,799 INFO S6 aussortiert (prio_0): Fischer wird Union-Trainer, Hertha feiert im März: Unsere Glaskugel ke
+2027-01-01 09:02:53,800 INFO S6 aussortiert (prio_0): Derby-Fieber und Flutlicht-Kracher: Diese Spiele erwarten KSC-Fans bis
+2027-01-01 09:02:53,800 INFO S6 aussortiert (prio_1): Bierpreise im Stadion: Nur ein Zweitligist ist teurer als der KSC im W
+2027-01-01 09:02:53,800 INFO S6 aussortiert (prio_1): „Gen Z regelt“ demonstriert in Nürnberg
+2027-01-01 09:02:53,800 INFO S6 aussortiert (prio_0): Kinder macht mit Doppelpack den Deckel drauf: Bremerhaven gewinnt Silv
+2027-01-01 09:02:53,801 INFO S6 aussortiert (prio_0): Fußball DFB-Pokal: Darmstadt gegen Leipzig - Ergebnisse - Viertelfinal
+2027-01-01 09:02:53,801 INFO S6 aussortiert (prio_0): Hunderte Einsätze an Silvester in Schleswig-Holstein
+2027-01-01 09:02:53,801 INFO S6 aussortiert (prio_0): VfL Osnabrück: Die lila-weiße Achterbahn fährt immer weiter – aber woh
+2027-01-01 09:02:53,801 INFO S6 aussortiert (prio_0): Brekalo mit Aufstiegsschwur, Hertha mit Stürmer Moerstedt nach Spanien
+2027-01-01 09:02:56,140 INFO S7 schreiben (Prio 3, 1 Quellen): Medien: Neuer KSC-Trainer Fink setzt auf Kwon Hyeok-kyu
+2027-01-01 09:03:02,951 INFO   Kandidat: Fink plant beim KSC mit Kwon Hyeok-kyu
+2027-01-01 09:03:03,604 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2027-01-01 09:03:03,605 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2027-01-01 09:03:03,605 ERROR empty HTML tree: None
+2027-01-01 09:03:03,605 WARNING discarding data: None
+2027-01-01 09:03:03,606 INFO S7 kein Volltext (trafilatura_returned_empty): Neue Chance für Kwon und Co.? Thorsten Finks Plan für die KS
+2027-01-01 09:03:03,841 INFO S7 Ersatzquellen für "Neue Chance für Kwon und Co.? Thorsten Finks Plan ": 0 passende Treffer
+2027-01-01 09:03:03,841 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Neue Chance für Kwon und Co.? Thorsten Finks Plan für die KS
+2027-01-01 09:03:04,155 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2027-01-01 09:03:04,156 ERROR parsed tree length: 0, wrong data type or not valid HTML
+2027-01-01 09:03:04,156 ERROR empty HTML tree: None
+2027-01-01 09:03:04,156 WARNING discarding data: None
+2027-01-01 09:03:04,157 INFO S7 kein Volltext (trafilatura_returned_empty): „Der KSC ist mir immer im Herzen geblieben“ – Trainer Fink f
+2027-01-01 09:03:04,358 INFO S7 Ersatzquellen für "„Der KSC ist mir immer im Herzen geblieben“ – Trai": 0 passende Treffer
+2027-01-01 09:03:04,359 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Der KSC ist mir immer im Herzen geblieben“ – Trainer Fink f
+2027-01-01 09:03:06,215 INFO S7 schreiben (Prio 2, 1 Quellen): Bayern-Flop vor Türkei-Wechsel? Das steckt hinter dem Gerüch
+2027-01-01 09:03:14,505 INFO S7 verworfen (kein_bl_hauptklub): Boey: Kein Galatasaray-Angebot, Bayern hält an Verkauf fest
+2027-01-01 09:03:14,508 INFO S9.5 FinalCheck: 1/1 durch
+2027-01-01 09:03:15,579 INFO Veröffentlicht: Fink plant beim KSC mit Kwon Hyeok-kyu
+2027-01-01 09:03:15,593 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-01 09:03:15,600 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.052 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 2× 0.000 $, schreiben (abo) 2× 0.000 $
+2027-01-01 09:03:15,600 INFO 🎫 Abo-Verbrauch: 17,673 Tokens rein (davon Cache gelesen 1,394), 11,238 raus, API-Gegenwert 0.13 $ | konferenz 1×: 1,831/8,703, dublette 2×: 2,197/6, schreiben 2×: 13,645/2,529
+2027-01-01 09:03:15,618 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2027-01-01 09:03:15,619 INFO URL-Cache gespeichert: 20552 URLs
+2027-01-01 09:03:15,619 INFO === Fertig. 1 neue Artikel. feed.json: 539 ===
+2027-01-01 09:03:15,619 INFO Stats: {"ts": "20270101_0901", "ingested": 89, "s2_pre_filter": 11, "s3_relevance": 28, "s4_dedup_early": 0, "gesammelt": 13, "geschichten_neu": 11, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 9, "s7_geschrieben": 2, "s7_verworfen": 1, "s5_fulltext_fail": 2, "s8_qa_rejected": 0, "published": 1, "s5_ohne_bezug": 1, "s5_randthema": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0523, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 2, "usd": 0.0}, "schreiben (abo)": {"anzahl": 2, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 1831, "cache_schreiben": 0, "cache_lesen": 0, "aus": 8703, "api_wert_usd": 0.0453}, "dublette": {"aufrufe": 2, "ein": 4, "cache_schreiben": 2193, "cache_lesen": 0, "aus": 6, "api_wert_usd": 0.0088}, "schreiben": {"aufrufe": 2, "ein": 4, "cache_schreiben": 12247, "cache_lesen": 1394, "aus": 2529, "api_wert_usd": 0.0744}}}}
