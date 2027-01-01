@@ -1,0 +1,218 @@
+2027-01-01 18:01:28,334 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2027-01-01 18:01:28,334 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2027-01-01 18:01:28,335 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2027-01-01 18:01:28,335 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2027-01-01 18:01:28,335 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2027-01-01 18:01:35,879 INFO 💶 Budget: dieser Lauf 0.053 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2027-01-01 18:01:35,907 INFO URL-Cache geladen: 20477 bekannte URLs (letzte 30 Tage)
+2027-01-01 18:01:35,907 INFO === LO Generator startet – max. 50 Artikel ===
+2027-01-01 18:01:35,907 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2027-01-01 18:01:36,164 INFO Feed: https://www.sport.de/rss/news/
+2027-01-01 18:01:36,517 INFO Feed: https://www.11freunde.de/feed
+2027-01-01 18:01:37,607 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-01 18:01:37,607 INFO BL-Spielerliste geladen: 0 Namen
+2027-01-01 18:01:37,607 INFO S3 keyword miss: Neujahrsspringen: Der Herr des Telemark
+2027-01-01 18:01:37,608 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:38,328 INFO S2 blacklist: Karlsruhe testet Bebou: „Schauen, ob er zu unserer Mannschaf
+2027-01-01 18:01:38,329 INFO S2 blacklist: Muslic schwört Schalke auf 2027 ein: „Macht euch bereit“
+2027-01-01 18:01:38,330 INFO S2 blacklist: 2. Liga 26/27: Live-Übertragung im Fernsehen oder Stream – l
+2027-01-01 18:01:38,332 INFO S2 kein BL-Klub im Titel: 3. Liga: Fünf Bundesligaspiele - FC Ingolstadt verpflichtet 
+2027-01-01 18:01:38,334 INFO S3 keyword miss: Bundesliga-Rückkehr: Davie Selke vor Wechsel nach Berlin
+2027-01-01 18:01:38,336 INFO S3 keyword miss: Kompany-Klub jubelte nach 437 Tagen über Heimsieg
+2027-01-01 18:01:38,339 INFO S3 keyword miss: Fußballkalender 2027 – Diese Highlights warten
+2027-01-01 18:01:38,341 INFO S3 keyword miss: 2. Bundesliga 26/27: Alle Infos zum Spielplan und zu den Tei
+2027-01-01 18:01:38,343 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:38,762 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:39,145 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:39,619 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:40,014 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:40,489 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:40,687 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:41,150 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:41,484 INFO S2 kein BL-Klub im Titel: Wintertransfers beim FC Bayern? Hoeneß nennt zwei Bedingunge
+2027-01-01 18:01:41,487 INFO S3 keyword miss: Immer mehr Weltstars! Handball-Boss warnt vor Millionen-Wett
+2027-01-01 18:01:41,489 INFO S3 keyword miss: Trotz heftiger Kritik: Hoeneß legt in der Causa Musiala nach
+2027-01-01 18:01:41,491 INFO S3 keyword miss: Asger Sörensen: Alle Spiele 2013/14 – Einsätze, Tore & Noten
+2027-01-01 18:01:41,493 INFO S3 keyword miss: Asger Sörensen: Alle Spiele 2014/15 – Einsätze, Tore & Noten
+2027-01-01 18:01:41,496 INFO S2 kein BL-Klub im Titel: 1. FC Saarbrücken: Abwehr-Verstärkung gesucht
+2027-01-01 18:01:41,498 INFO S3 keyword miss: Premier-League-Rückkehr? Harvey Elliott vor Valencia-Leihabb
+2027-01-01 18:01:41,502 INFO S2 kein BL-Klub im Titel: Neuer BVB-Trainer? Marco Reus bringt sich ins Spiel
+2027-01-01 18:01:41,504 INFO S3 keyword miss: Liverpool nimmt Duo von Real Madrid ins Visier
+2027-01-01 18:01:41,506 INFO S3 keyword miss: Dortmund kämpft um Verbleib von Schlotterbeck. Spezielle Kla
+2027-01-01 18:01:41,508 INFO S3 keyword miss: Asger Sörensen: Alle Spiele 2015/16 – Einsätze, Tore & Noten
+2027-01-01 18:01:41,509 INFO S3 keyword miss: Radomiak Radom: Alle Trainer & Amtszeiten
+2027-01-01 18:01:41,511 INFO S3 keyword miss: Ahmad Najdi: Leistungsdaten & Statistik aller Saisons
+2027-01-01 18:01:41,512 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:41,877 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:42,269 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:42,565 INFO S2 blacklist: Transfergerüchte mit Quelle - SG Dynamo Dresden - Forum | Se
+2027-01-01 18:01:42,568 INFO S3 keyword miss: Lars Bünning nach 9 Tagen Ehe mit tödlicher Hirnblutung, sie
+2027-01-01 18:01:42,572 INFO S2 kein BL-Klub im Titel: Bericht: Selke vor Deutschland-Rückkehr – Einigung mit Union
+2027-01-01 18:01:42,574 INFO S3 keyword miss: Wolverhampton verliert 0:2 bei Millwall – fünf Spiele ohne S
+2027-01-01 18:01:42,576 INFO S3 keyword miss: YB: Stars hoffen auf gnädigen Seoane beim Trainingsstart
+2027-01-01 18:01:42,576 INFO S2 kein BL-Klub im Titel: 2. Bundesliga Torschützenliste 2013/14 – Jakub Sylvestr (Erz
+2027-01-01 18:01:42,576 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:42,988 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:43,380 INFO S2 blacklist: Übertragung der 3. Liga 26/27: Welche Spiele laufen im Free-
+2027-01-01 18:01:43,380 INFO S2 kein BL-Klub im Titel: MSV Duisburg: 8 Hinrunden-Gewinner – Unterschiedsspieler, Fa
+2027-01-01 18:01:43,383 INFO S3 keyword miss: Mitternachtscup: Endspiel um 00:04 Uhr - Fast-Sensation durc
+2027-01-01 18:01:43,385 INFO S3 keyword miss: Rund 170 Polizeieinsätze in der Silvesternacht in Südbranden
+2027-01-01 18:01:43,387 INFO S3 keyword miss: Energiewende 2026: Solarrekord und mehr E-Autos als Benziner
+2027-01-01 18:01:43,387 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:43,716 INFO S2 blacklist: FC St. Pauli II gegen Atlas Delmenhorst im Datenvergleich | 
+2027-01-01 18:01:43,718 INFO S2 blacklist: Übertragung der Bundesliga 26/27 live im TV und Stream: Welc
+2027-01-01 18:01:43,718 INFO S2 blacklist: Schneider und Sohn in die Oberliga | HL-SPORTS - Sport-News 
+2027-01-01 18:01:43,719 INFO S2 kein BL-Klub im Titel: Kaum bemerkt: HSV sorgte in der Hinrunde für kurioses Bundes
+2027-01-01 18:01:43,720 INFO S2 kein BL-Klub im Titel: Leihe vorzeitig beendet: Jeremy Arévalo und der VfB Stuttgar
+2027-01-01 18:01:43,722 INFO S3 keyword miss: Phönix Lübeck: Zwei Dauerbrenner, zehn Tore und die beste Ab
+2027-01-01 18:01:43,725 INFO S2 blacklist: Regionalliga geht nach Jahreswechsel gleich wieder in die Vo
+2027-01-01 18:01:43,725 INFO S2 blacklist: Ian Hüter hofft nach WM mit US-Team auf Olympia 2028 in LA
+2027-01-01 18:01:43,728 INFO S3 keyword miss: 10 Jahre sind nicht genug - Trainer-Duo verlängert am Silves
+2027-01-01 18:01:43,730 INFO S3 keyword miss: NBA-Superstar Wembanyama stoppt Schröders Hornets
+2027-01-01 18:01:43,730 INFO S2 kein BL-Klub im Titel: Warum die Rückkehr von Jeremy Arévalo dem VfB Stuttgart vore
+2027-01-01 18:01:43,731 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:44,067 INFO S3 keyword miss: Bericht: Davie Selke mit Bundesligist einig
+2027-01-01 18:01:44,070 INFO S3 keyword miss: Neujahrsschwimmen Großenvörde: 6,4 Grad Wasser – elf Teilneh
+2027-01-01 18:01:44,073 INFO S3 keyword miss: Davie Selke erzielt Einigung mit einem Bundesliga-Klub – Ber
+2027-01-01 18:01:44,073 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:44,517 INFO S3 keyword miss: FC-Kandidat vor Medizincheck – Selke vor brisanter Rückkehr!
+2027-01-01 18:01:44,520 INFO S3 keyword miss: Brisantes Bundesliga-Comeback: Selke vor Rückkehr in "besond
+2027-01-01 18:01:44,520 INFO S2 kein BL-Klub im Titel: Stürmer im Anflug: Hoffnung im Abstiegskampf! Union holt HSV
+2027-01-01 18:01:44,522 INFO S3 keyword miss: Bundesliga-Klub vor Selke-Transfer
+2027-01-01 18:01:44,525 INFO S3 keyword miss: Bilal Kamarieh: Joseph Dalal hat ähnliches Potenzial wie Nic
+2027-01-01 18:01:44,528 INFO S3 keyword miss: "Nicht in der Lage, zu kommen": Uli Hoeneß enthüllt geplatzt
+2027-01-01 18:01:44,530 INFO S3 keyword miss: Brisanter Wechsel bahnt sich an: Davie Selke steht vor Rückk
+2027-01-01 18:01:44,532 INFO S3 keyword miss: Windchaos beim Neujahrsspringen Der Schweizer Gregor Deschwa
+2027-01-01 18:01:44,532 INFO S2 kein BL-Klub im Titel: FC Bayern: Hoeneß wollte Deisler treffen – dann kam alles ga
+2027-01-01 18:01:44,533 INFO S2 kein BL-Klub im Titel: Davie Selke einig mit Union Berlin: Rückkehr nach Deutschlan
+2027-01-01 18:01:44,538 INFO S3 keyword miss: CF Montréal und Alexis Sánchez lösen Vertrag vorzeitig auf –
+2027-01-01 18:01:44,538 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:44,805 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:45,210 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:45,572 INFO S2 kein BL-Klub im Titel: 3. Liga Torschützenliste 2025/26 – Lars Gindorf (Alemannia A
+2027-01-01 18:01:45,574 INFO S2 blacklist: Bebou testet beim Karlsruher SC: Ex-Hoffenheimer im Training
+2027-01-01 18:01:45,575 INFO S3 keyword miss: 2. Bundesliga 2020/21 – 22. Spieltag
+2027-01-01 18:01:45,576 INFO S2 kein BL-Klub im Titel: Bayern München beendet 2026 die UEFA-Klubkoeffizientenwertun
+2027-01-01 18:01:45,576 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:45,909 INFO S3 keyword miss: Asger Sörensen: Alle Spiele 2017/18 – Einsätze, Tore & Noten
+2027-01-01 18:01:45,911 INFO S3 keyword miss: Asger Sörensen: Alle Spiele 2021/22 – Einsätze, Tore & Noten
+2027-01-01 18:01:45,911 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:46,354 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:46,671 INFO S2 blacklist: Frauen-Bundesliga: Nürnberg holt nur 2 Punkte aus 5 Spielen 
+2027-01-01 18:01:46,674 INFO S3 keyword miss: Girolive-Panthers und Artland Dragons im neuen Jahr direkt w
+2027-01-01 18:01:46,676 INFO S3 keyword miss: Pascal Breier: Alle Spiele 2017/18 – Einsätze, Tore & Noten
+2027-01-01 18:01:46,678 INFO S3 keyword miss: 39. Silvesterlauf in Sögel: Das sind die Siegerinnen und Sie
+2027-01-01 18:01:46,678 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 18:01:47,012 INFO S3 keyword miss: Bei RTL-Kuppelshow „Bauer sucht Frau”: Wie sich VfL-Mitarbei
+2027-01-01 18:01:47,016 INFO S2 kein BL-Klub im Titel: Kampf um die WM: Lea Schüller wagt den Neustart bei Eintrach
+2027-01-01 18:01:47,016 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2027-01-01 18:01:47,158 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2027-01-01 18:01:47,303 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2027-01-01 18:01:47,446 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2027-01-01 18:01:47,586 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2027-01-01 18:01:47,726 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2027-01-01 18:01:47,770 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2027-01-01 18:01:47,908 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2027-01-01 18:01:47,957 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2027-01-01 18:01:48,096 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2027-01-01 18:01:48,240 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2027-01-01 18:01:48,380 INFO Eingelesen: 38 Schlagzeilen nach den Gratis-Filtern
+2027-01-01 18:01:48,417 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Dynamo im großen Noten-Check: Das sind die Halbjahres-Zeugnisse der De
+2027-01-01 18:01:48,417 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Premiere im Dynamo-Trainingslager: SZ überträgt Test gegen Saarbrücken
+2027-01-01 18:01:48,417 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Zweitligist befördert Ex-Dynamo zum Cheftrainer, doch es gibt ein Prob
+2027-01-01 18:01:48,419 INFO S5: 35 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 6 warten
+2027-01-01 18:05:29,730 INFO S6 aussortiert (doppelt): 2. Fußball-Bundesliga - Karlsruher SC testet Ex-Hoffenheimer Ihlas Beb
+2027-01-01 18:05:29,730 INFO S6 aussortiert (prio_1): VfL Bochum: Kurzfristig angesetztes Trainingslager in der Türkei – MSP
+2027-01-01 18:05:29,731 INFO S6 aussortiert (prio_1): Marc Schnatterer und Co.: Wie sich die FCH-Fraktion beim Mergelstetter
+2027-01-01 18:05:29,731 INFO S6 aussortiert (doppelt): Fürth macht Aleksandro Petrovic zum Chefcoach – Pro-Lizenz fehlt noch
+2027-01-01 18:05:29,731 INFO S6 aussortiert (prio_0): Dynamo Dresden – VfL Wolfsburg: Aufstellung, Tipp & Statistik
+2027-01-01 18:05:29,731 INFO S6 aussortiert (doppelt): Jelani Ndi vor Wechsel zu Dynamo Dresden, Hertha ohne Angebot
+2027-01-01 18:05:29,732 INFO S6 aussortiert (prio_0): Mit Marin & Co.: Budenzauber im Emsland live auf WERDER.TV
+2027-01-01 18:05:29,732 INFO S6 aussortiert (prio_1): Mittendrin statt nur dabei: Gewinnen Sie Plätze auf der Fanbank des 1.
+2027-01-01 18:05:29,732 INFO S6 aussortiert (doppelt): Teuchert wechselt nach Darmstadt
+2027-01-01 18:05:29,732 INFO S6 aussortiert (prio_0): 1. FC Kaiserslautern – Energie Cottbus: Aufstellung & Tipp
+2027-01-01 18:05:29,732 INFO S6 aussortiert (prio_1): St.-Pauli-Blog: Kiezkicker-Duo schneller unterwegs als DFB-Stars
+2027-01-01 18:05:29,733 INFO S6 aussortiert (prio_1): Vor St. Pauli-Spiel: Auftakt-Gegner fliegt direkt ins Trainingslager
+2027-01-01 18:05:29,733 INFO S6 aussortiert (prio_0): Hamburg 2026: Bildergalerie zu politischen, kulturellen und emotionale
+2027-01-01 18:05:29,733 INFO S6 aussortiert (prio_1): Hannover-96-Teamchef Obermeyer nach Herz-Eingriff wieder zu Hause
+2027-01-01 18:05:29,733 INFO S6 aussortiert (prio_0): Eishockey: Hannover Indians gewinnen zum Jahresende - und verlängern m
+2027-01-01 18:05:29,733 INFO S6 aussortiert (prio_1): Wie Hertha BSC im Spanien-Trainingslager die Basis für den Aufstieg er
+2027-01-01 18:05:29,733 INFO S6 aussortiert (doppelt): Transfer-Überraschung: Ex-Kölner Selke vor Bundesliga-Wechsel
+2027-01-01 18:05:29,734 INFO S6 aussortiert (prio_0): Verstärkt sich Cottbus mit Kownacki?
+2027-01-01 18:05:29,734 INFO S6 aussortiert (doppelt): Warum die Trainersuche beim Kleeblatt so lange gedauert hat - und es P
+2027-01-01 18:05:29,734 INFO S6 aussortiert (doppelt): Der VfL-Wolfsburg-Transferticker: Hensel-Leihgeschäft nach Ingolstadt 
+2027-01-01 18:05:29,734 INFO S6 aussortiert (doppelt): Wolfsburg verleiht „ehrgeizigen“ Hensel nach Ingolstadt – Wertvollster
+2027-01-01 18:05:29,735 INFO S6 aussortiert (doppelt): Auf Leihbasis: Hensel verlässt Wolfsburg
+2027-01-01 18:05:29,735 INFO S6 aussortiert (doppelt): Wolfsburg verleiht Eigengewächs Hensel zum FCI
+2027-01-01 18:05:29,735 INFO S6 aussortiert (prio_0): Wohnhausbrand in Detmerode - 58 Einsätze für Feuerwehr und Rettungsdie
+2027-01-01 18:05:32,497 INFO S6.5 schon berichtet (Hertha vor Leihe von Hoffenheims Moerstedt): Medizincheck läuft – wann macht Hertha den Moerstedt-Deal pe
+2027-01-01 18:05:32,735 WARNING discarding data: None
+2027-01-01 18:05:32,736 INFO S7 kein Volltext (trafilatura_returned_empty): "Done Deal": Max Moerstedt steht vor Wechsel zu Hertha BSC –
+2027-01-01 18:05:32,948 INFO S7 Ersatzquellen für ""Done Deal": Max Moerstedt steht vor Wechsel zu He": 0 passende Treffer
+2027-01-01 18:05:32,949 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): "Done Deal": Max Moerstedt steht vor Wechsel zu Hertha BSC –
+2027-01-01 18:05:33,572 INFO S7 kein Volltext (too_short_77_words): Offiziell: Wolfsburg gibt Hensel ab
+2027-01-01 18:05:33,832 INFO S7 Ersatzquellen für "Offiziell: Wolfsburg gibt Hensel ab": 0 passende Treffer
+2027-01-01 18:05:33,832 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Offiziell: Wolfsburg gibt Hensel ab
+2027-01-01 18:05:34,334 INFO S7 schreiben (Prio 3, 1 Quellen): Einigung erzielt: 1. FC Union will Davie Selke in die Bundes
+2027-01-01 18:05:42,802 INFO S7 verworfen (kein_bl_hauptklub): Union vor Selke-Verpflichtung: Einigung mit Başakşehir soll stehen
+2027-01-01 18:05:43,005 INFO S7 Ersatzquellen für ""Bestens bekanntes Gesicht": Bebou trainiert beim ": 0 passende Treffer
+2027-01-01 18:05:43,005 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): "Bestens bekanntes Gesicht": Bebou trainiert beim KSC mit
+2027-01-01 18:05:45,139 INFO S7 schreiben (Prio 3, 1 Quellen): St. Pauli ohne Nemeth: Rapp steht vor Abwehr-Rätsel
+2027-01-01 18:05:53,491 INFO   Kandidat: St. Pauli ohne Nemeth: Rapp muss Dreierkette umbauen
+2027-01-01 18:05:55,756 INFO S6.5 schon berichtet (Nürnberg erwartet wenig Transfers und hofft a): 1. FC Nürnberg: Zoma (7 Saisontore) könnte am Sonntag wieder
+2027-01-01 18:05:56,258 ERROR lxml parsing failed: Document is empty
+2027-01-01 18:05:56,258 ERROR lxml parser bytestring Document is empty
+2027-01-01 18:05:56,258 ERROR lxml parsing failed: Document is empty
+2027-01-01 18:05:56,258 ERROR lxml parser bytestring Document is empty
+2027-01-01 18:05:56,258 ERROR empty HTML tree: None
+2027-01-01 18:05:56,258 WARNING discarding data: None
+2027-01-01 18:05:56,259 INFO S7 kein Volltext (trafilatura_returned_empty): „Bild“: Dresden vor Verpflichtung von Ndi – Hertha verzichte
+2027-01-01 18:05:56,530 INFO S7 Ersatzquellen für "„Bild“: Dresden vor Verpflichtung von Ndi – Hertha": 0 passende Treffer
+2027-01-01 18:05:56,531 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Bild“: Dresden vor Verpflichtung von Ndi – Hertha verzichte
+2027-01-01 18:05:56,885 ERROR lxml parsing failed: Document is empty
+2027-01-01 18:05:56,885 ERROR lxml parser bytestring Document is empty
+2027-01-01 18:05:56,886 ERROR lxml parsing failed: Document is empty
+2027-01-01 18:05:56,886 ERROR lxml parser bytestring Document is empty
+2027-01-01 18:05:56,886 ERROR empty HTML tree: None
+2027-01-01 18:05:56,886 WARNING discarding data: None
+2027-01-01 18:05:56,887 INFO S7 kein Volltext (trafilatura_returned_empty): Arevalo kehrt frühzeitig nach Stuttgart zurück
+2027-01-01 18:05:57,127 INFO S7 Ersatzquellen für "Arevalo kehrt frühzeitig nach Stuttgart zurück": 0 passende Treffer
+2027-01-01 18:05:57,127 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Arevalo kehrt frühzeitig nach Stuttgart zurück
+2027-01-01 18:05:57,716 INFO S7 kein Volltext (too_short_8_words): Cedric Teuchert vor Wechsel zu Darmstadt 98: Vertrag bis 202
+2027-01-01 18:05:57,956 INFO S7 Ersatzquellen für "Cedric Teuchert vor Wechsel zu Darmstadt 98: Vertr": 0 passende Treffer
+2027-01-01 18:05:57,956 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Cedric Teuchert vor Wechsel zu Darmstadt 98: Vertrag bis 202
+2027-01-01 18:05:58,941 INFO S7 schreiben (Prio 3, 1 Quellen): Eintracht-Transfercoup: Darum könnte der Schüller-Deal zum W
+2027-01-01 18:06:01,491 INFO S7 verworfen (nicht_relevant): Eintracht-Transfercoup: Darum könnte der Schüller-Deal zum W
+2027-01-01 18:06:01,723 ERROR lxml parsing failed: Document is empty
+2027-01-01 18:06:01,723 ERROR lxml parser bytestring Document is empty
+2027-01-01 18:06:01,723 ERROR lxml parsing failed: Document is empty
+2027-01-01 18:06:01,723 ERROR lxml parser bytestring Document is empty
+2027-01-01 18:06:01,723 ERROR empty HTML tree: None
+2027-01-01 18:06:01,723 WARNING discarding data: None
+2027-01-01 18:06:01,724 INFO S7 kein Volltext (trafilatura_returned_empty): Fürth setzt auf eigenes Trainer-Talent Petrovic – Lizenzprob
+2027-01-01 18:06:01,953 INFO S7 Ersatzquellen für "Fürth setzt auf eigenes Trainer-Talent Petrovic – ": 1 passende Treffer
+2027-01-01 18:06:02,380 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2027-01-01 18:06:02,381 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Fürth setzt auf eigenes Trainer-Talent Petrovic – Lizenzprob
+2027-01-01 18:06:04,687 INFO S7 schreiben (Prio 2, 1 Quellen): Davie Selke soll Union retten: Ex-Hertha-Star vor brisanter 
+2027-01-01 18:06:12,873 INFO S7 verworfen (kein_bl_hauptklub): Union vor Einigung mit Davie Selke: Rückkehr nach Deutschland
+2027-01-01 18:06:13,185 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2027-01-01 18:06:13,449 INFO S7 Ersatzquellen für "Trotz Platz vier: Bayern-Bosse mit klarer Titel-An": 0 passende Treffer
+2027-01-01 18:06:13,449 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Trotz Platz vier: Bayern-Bosse mit klarer Titel-Ansage für 2
+2027-01-01 18:06:15,920 INFO S7 schreiben (Prio 2, 1 Quellen): KSC startet mit Fink in die Mission Klassenerhalt
+2027-01-01 18:06:22,932 INFO   Kandidat: KSC startet mit Fink und Bebou in die Rückrundenvorbereitung
+2027-01-01 18:06:23,416 INFO S7 kein Volltext (too_short_8_words): „Wir wollen schnell wieder in die Spur kommen“: Das erwartet
+2027-01-01 18:06:23,635 INFO S7 Ersatzquellen für "„Wir wollen schnell wieder in die Spur kommen“: Da": 0 passende Treffer
+2027-01-01 18:06:23,635 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): „Wir wollen schnell wieder in die Spur kommen“: Das erwartet
+2027-01-01 18:06:24,117 INFO Google-News-Link nicht auflösbar: HTTP 429, keine Signatur
+2027-01-01 18:06:24,385 INFO S7 Ersatzquellen für "Bayern-Patron Hoeneß adelt Kompany: „Der beste Tra": 0 passende Treffer
+2027-01-01 18:06:24,385 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Bayern-Patron Hoeneß adelt Kompany: „Der beste Trainer der W
+2027-01-01 18:06:24,388 INFO S9.5 FinalCheck: 2/2 durch
+2027-01-01 18:06:25,498 INFO Veröffentlicht: St. Pauli ohne Nemeth: Rapp muss Dreierkette umbauen
+2027-01-01 18:06:25,581 INFO Veröffentlicht: KSC startet mit Fink und Bebou in die Rückrundenvorbereitung
+2027-01-01 18:06:25,595 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-01 18:06:25,601 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.053 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 5× 0.000 $, schreiben (abo) 5× 0.000 $
+2027-01-01 18:06:25,601 INFO 🎫 Abo-Verbrauch: 44,114 Tokens rein (davon Cache gelesen 5,576), 23,819 raus, API-Gegenwert 0.29 $ | konferenz 1×: 3,401/17,918, dublette 5×: 5,775/177, schreiben 5×: 34,938/5,724
+2027-01-01 18:06:25,620 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2027-01-01 18:06:25,620 INFO URL-Cache gespeichert: 20480 URLs
+2027-01-01 18:06:25,620 INFO === Fertig. 2 neue Artikel. feed.json: 544 ===
+2027-01-01 18:06:25,620 INFO Stats: {"ts": "20270101_1801", "ingested": 114, "s2_pre_filter": 32, "s3_relevance": 42, "s4_dedup_early": 0, "gesammelt": 38, "geschichten_neu": 35, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 24, "s7_geschrieben": 5, "s7_verworfen": 5, "s5_fulltext_fail": 10, "s8_qa_rejected": 0, "published": 2, "s5_ohne_bezug": 3, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0533, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 5, "usd": 0.0}, "schreiben (abo)": {"anzahl": 5, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 3401, "cache_schreiben": 0, "cache_lesen": 0, "aus": 17918, "api_wert_usd": 0.093}, "dublette": {"aufrufe": 5, "ein": 10, "cache_schreiben": 5765, "cache_lesen": 0, "aus": 177, "api_wert_usd": 0.0248}, "schreiben": {"aufrufe": 5, "ein": 10, "cache_schreiben": 29352, "cache_lesen": 5576, "aus": 5724, "api_wert_usd": 0.1753}}}}
