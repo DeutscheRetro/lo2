@@ -1,0 +1,120 @@
+2027-01-01 22:08:38,041 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2027-01-01 22:08:38,041 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2027-01-01 22:08:38,041 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2027-01-01 22:08:38,042 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2027-01-01 22:08:38,042 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2027-01-01 22:08:45,883 INFO 💶 Budget: dieser Lauf 0.000 $ | heute 0.00 $ | Monat 0.00 / 0 $
+2027-01-01 22:08:45,898 INFO URL-Cache geladen: 9624 bekannte URLs (letzte 30 Tage)
+2027-01-01 22:08:45,898 INFO === LO Generator startet – max. 50 Artikel ===
+2027-01-01 22:08:45,898 INFO Feed: https://newsfeed.kicker.de/news/3-liga
+2027-01-01 22:08:46,079 INFO Feed: https://www.sport.de/rss/news/
+2027-01-01 22:08:46,631 INFO Feed: https://www.11freunde.de/feed
+2027-01-01 22:08:47,967 INFO Feed: https://news.google.com/rss/search?q=%223.+Liga%22&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:48,614 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-01 22:08:48,614 INFO BL-Spielerliste geladen: 0 Namen
+2027-01-01 22:08:48,614 INFO S3 keyword miss: Offiziell: Nach zehn Jahren bei den Wölfen zieht es Hensel i
+2027-01-01 22:08:48,618 INFO S3 keyword miss: 3. Liga: Der große Jahresrückblick 2026 – Rekorde, Aufstiegs
+2027-01-01 22:08:48,621 INFO S3 keyword miss: Positive Tendenzen für Fortuna: Computer sagt Drittliga-Tabe
+2027-01-01 22:08:48,621 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:49,007 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:49,449 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:49,914 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:50,291 INFO Feed: https://news.google.com/rss/search?q=3.+Liga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:50,860 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Saarbr%C3%BCcken%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:51,159 INFO S3 keyword miss: Pokal Final4: SV Werder „unvorstellbar heiß“
+2027-01-01 22:08:51,161 INFO S3 keyword miss: Fußball
+2027-01-01 22:08:51,161 INFO S2 kein BL-Klub im Titel: Fußball-Bundesliga: Ex-Herthaner Davie Selke soll Unions Off
+2027-01-01 22:08:51,162 INFO Feed: https://news.google.com/rss/search?q=%22Alemannia+Aachen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:51,436 INFO Feed: https://news.google.com/rss/search?q=%22FC+Ingolstadt%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:51,700 INFO S3 keyword miss: U-17-DFB-Nachwuchsliga (Meister-/Hauptrunde)
+2027-01-01 22:08:51,702 INFO S3 keyword miss: Asger Sörensen: Alle Spiele 2019/20 – Einsätze, Tore & Noten
+2027-01-01 22:08:51,704 INFO S3 keyword miss: Asger Sörensen: Alle Spiele 2018/19 – Einsätze, Tore & Noten
+2027-01-01 22:08:51,704 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+D%C3%BCsseldorf%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:52,017 INFO S3 keyword miss: Transfermarkt ab Neujahr geöffnet: Drittligist an Routinier 
+2027-01-01 22:08:52,019 INFO S3 keyword miss: (k+) Opulenter Kader, viele Entscheider, wacklige Zusammenar
+2027-01-01 22:08:52,020 INFO S2 kein BL-Klub im Titel: Transfer geht überhaupt nicht auf: Ex-Spieler des 1. FC Köln
+2027-01-01 22:08:52,022 INFO S3 keyword miss: "Bestens bekanntes Gesicht": Bebou trainiert beim KSC mit
+2027-01-01 22:08:52,024 INFO S3 keyword miss: Drama um Top-Spieler als Türöffner? Ex-Werder-Flop bei Zweit
+2027-01-01 22:08:52,026 INFO S3 keyword miss: Marcel Benger: Alle Spiele 2019/20 – Einsätze, Tore & Noten
+2027-01-01 22:08:52,028 INFO S3 keyword miss: Kein Abschied zum Sparpreis: Ablösesumme für van der Sloot –
+2027-01-01 22:08:52,028 INFO Feed: https://news.google.com/rss/search?q=%22Fortuna+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:52,356 INFO S3 keyword miss: Pascal Breier: Alle Spiele 2017/18 – Einsätze, Tore & Noten
+2027-01-01 22:08:52,356 INFO Feed: https://news.google.com/rss/search?q=%22Hansa+Rostock%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:52,626 INFO S2 blacklist: Was bringt die Saison? - FC Hansa Rostock - Forum | Seite 28
+2027-01-01 22:08:52,626 INFO Feed: https://news.google.com/rss/search?q=%22Jahn+Regensburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:52,938 INFO Feed: https://news.google.com/rss/search?q=%22MSV+Duisburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:53,281 INFO S2 kein BL-Klub im Titel: Hertha BSC: Leihgeschäft fast klar! Michael Preetz jwill Her
+2027-01-01 22:08:53,284 INFO S3 keyword miss: Fussball Nationalmannschaft - Die Mannschaft, Bilder, Fußbal
+2027-01-01 22:08:53,284 INFO Feed: https://news.google.com/rss/search?q=%22Preu%C3%9Fen+M%C3%BCnster%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:53,590 INFO S3 keyword miss: Malik Batmaz: Alle Spiele 2025/26 – Einsätze, Tore & Noten
+2027-01-01 22:08:53,591 INFO S3 keyword miss: Luke Hemmerich: Alter, Größe, Statistik & Profil
+2027-01-01 22:08:53,592 INFO Feed: https://news.google.com/rss/search?q=%22Rot-Weiss+Essen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:53,890 INFO S3 keyword miss: Absolute Schlager-Legende feierte 90. Geburtstag an Silveste
+2027-01-01 22:08:53,891 INFO Feed: https://news.google.com/rss/search?q=%22SC+Verl%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:54,134 INFO Feed: https://news.google.com/rss/search?q=%22Sonnenhof+Gro%C3%9Faspach%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:54,413 INFO Feed: https://news.google.com/rss/search?q=%22SV+Meppen%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:54,705 INFO S2 blacklist: Aktuelle Tabelle & alle Ergebnisse 2. Bundesliga (Frauen) 20
+2027-01-01 22:08:54,705 INFO Feed: https://news.google.com/rss/search?q=%22Waldhof+Mannheim%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:55,013 INFO Feed: https://news.google.com/rss/search?q=%22Wehen+Wiesbaden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:55,317 INFO S3 keyword miss: 2. Bundesliga 2019/20 – 25. Spieltag
+2027-01-01 22:08:55,318 INFO S2 kein BL-Klub im Titel: Leihe beendet beim VfB Stuttgart: Arévalo kehrt verletzt zur
+2027-01-01 22:08:55,318 INFO Feed: https://news.google.com/rss/search?q=%22Hoffenheim+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:55,606 INFO Feed: https://news.google.com/rss/search?q=%22TSV+Havelse%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:55,877 INFO Feed: https://news.google.com/rss/search?q=%22VfB+Stuttgart+II%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:56,164 INFO S3 keyword miss: Xabi Alonso: Rogers wird "mit Sicherheit noch besser werden"
+2027-01-01 22:08:56,164 INFO Feed: https://news.google.com/rss/search?q=%22Viktoria+K%C3%B6ln%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:56,439 INFO Feed: https://news.google.com/rss/search?q=%22W%C3%BCrzburger+Kickers%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-01 22:08:56,734 INFO Feed: https://newsfeed.kicker.de/team/1-fc-saarbruecken
+2027-01-01 22:08:56,973 INFO Feed: https://newsfeed.kicker.de/team/alemannia-aachen
+2027-01-01 22:08:57,158 INFO Feed: https://newsfeed.kicker.de/team/fc-ingolstadt-04
+2027-01-01 22:08:57,395 INFO Feed: https://newsfeed.kicker.de/team/fortuna-duesseldorf
+2027-01-01 22:08:57,573 INFO Feed: https://newsfeed.kicker.de/team/hansa-rostock
+2027-01-01 22:08:57,748 INFO Feed: https://newsfeed.kicker.de/team/jahn-regensburg
+2027-01-01 22:08:57,921 INFO Feed: https://newsfeed.kicker.de/team/msv-duisburg
+2027-01-01 22:08:58,107 INFO Feed: https://newsfeed.kicker.de/team/preussen-muenster
+2027-01-01 22:08:58,303 INFO Feed: https://newsfeed.kicker.de/team/rot-weiss-essen
+2027-01-01 22:08:58,480 INFO Feed: https://newsfeed.kicker.de/team/sc-verl
+2027-01-01 22:08:58,793 INFO Feed: https://newsfeed.kicker.de/team/waldhof-mannheim
+2027-01-01 22:08:59,051 INFO Feed: https://newsfeed.kicker.de/team/sv-wehen-wiesbaden
+2027-01-01 22:08:59,228 INFO Feed: https://newsfeed.kicker.de/team/tsg-hoffenheim-ii
+2027-01-01 22:08:59,625 INFO Feed: https://newsfeed.kicker.de/team/tsv-havelse
+2027-01-01 22:08:59,803 INFO Feed: https://newsfeed.kicker.de/team/vfb-stuttgart-ii
+2027-01-01 22:09:00,204 INFO Feed: https://newsfeed.kicker.de/team/fc-viktoria-koeln
+2027-01-01 22:09:00,488 INFO Eingelesen: 12 Schlagzeilen nach den Gratis-Filtern
+2027-01-01 22:09:00,501 INFO S5 Randthema: Neuer Hauptsponsor für den TSV Havelse – warum der Klub noch nicht am 
+2027-01-01 22:09:00,501 INFO S5: 11 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 2 warten
+2027-01-01 22:09:45,982 INFO S6 aussortiert (prio_1): 16-Jähriger in Alemannias Reisegruppe
+2027-01-01 22:09:45,982 INFO S6 aussortiert (prio_0): 3. Liga live hören: Hansa Rostock gegen TSG Hoffenheim II
+2027-01-01 22:09:45,983 INFO S6 aussortiert (prio_0): Dynamo Dresden im Test gegen 1. FC Saarbrücken im Livestream - Saechsi
+2027-01-01 22:09:45,983 INFO S6 aussortiert (prio_0): Darmstadt startet Wintervorbereitung: Test gegen Zürich, dann Regensbu
+2027-01-01 22:09:45,983 INFO S6 aussortiert (prio_0): 3. Liga Torschützenliste 2025/26 – Lars Gindorf (Alemannia Aachen) (28
+2027-01-01 22:09:45,983 INFO S6 aussortiert (prio_0): Besser besetzt als Meister Großaspach? Warum Sandhausen trotzdem kein 
+2027-01-01 22:09:47,665 INFO S7 kein Volltext (seite_zu_alt): Sorge um Rajkovacic: Würzburg verliert zuhause gegen Großasp
+2027-01-01 22:09:47,921 INFO S7 Ersatzquellen für "Sorge um Rajkovacic: Würzburg verliert zuhause geg": 0 passende Treffer
+2027-01-01 22:09:47,921 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Sorge um Rajkovacic: Würzburg verliert zuhause gegen Großasp
+2027-01-01 22:09:48,373 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Fünf Bundesligaspiele - FC Ingolstadt verpflichtet 
+2027-01-01 22:09:48,642 INFO S7 Ersatzquellen für "3. Liga: Fünf Bundesligaspiele - FC Ingolstadt ver": 0 passende Treffer
+2027-01-01 22:09:48,642 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): 3. Liga: Fünf Bundesligaspiele - FC Ingolstadt verpflichtet 
+2027-01-01 22:09:49,367 INFO S7 kein Volltext (too_short_71_words): Als Nachfolger von Hildmann: Mit neuem Coach gegen Fortuna –
+2027-01-01 22:09:49,594 INFO S7 Ersatzquellen für "Als Nachfolger von Hildmann: Mit neuem Coach gegen": 0 passende Treffer
+2027-01-01 22:09:49,594 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Als Nachfolger von Hildmann: Mit neuem Coach gegen Fortuna –
+2027-01-01 22:09:49,926 INFO S7 kein Volltext (too_short_75_words): 3. Liga: Viktoria-Trainer spricht über RWE, MSV und Aachen –
+2027-01-01 22:09:50,197 INFO S7 Ersatzquellen für "3. Liga: Viktoria-Trainer spricht über RWE, MSV un": 0 passende Treffer
+2027-01-01 22:09:50,197 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): 3. Liga: Viktoria-Trainer spricht über RWE, MSV und Aachen –
+2027-01-01 22:09:50,913 INFO S7 kein Volltext (too_short_42_words): RWE: Konkurrenzkampf geht los! Zwei Rückkehrer erhöhen den D
+2027-01-01 22:09:51,168 INFO S7 Ersatzquellen für "RWE: Konkurrenzkampf geht los! Zwei Rückkehrer erh": 0 passende Treffer
+2027-01-01 22:09:51,169 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): RWE: Konkurrenzkampf geht los! Zwei Rückkehrer erhöhen den D
+2027-01-01 22:09:53,506 INFO S7 schreiben (Prio 2, 1 Quellen): Viktoria Köln: Märchenhafter Aufstieg birgt große Probleme
+2027-01-01 22:10:00,372 INFO   Kandidat: Viktoria Köln: Tabellenführer steckt in der Zwickmühle
+2027-01-01 22:10:01,397 INFO S7 kein Volltext (too_short_8_words): Hansa Rostock vor Winterpause: Welche Spieler gehen und wer 
+2027-01-01 22:10:01,636 INFO S7 Ersatzquellen für "Hansa Rostock vor Winterpause: Welche Spieler gehe": 0 passende Treffer
+2027-01-01 22:10:01,636 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 2/3): Hansa Rostock vor Winterpause: Welche Spieler gehen und wer 
+2027-01-01 22:10:01,638 INFO S9.5 FinalCheck: 1/1 durch
+2027-01-01 22:10:02,707 INFO Veröffentlicht: Viktoria Köln: Tabellenführer steckt in der Zwickmühle
+2027-01-01 22:10:02,714 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-01 22:10:02,718 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.000 $) | heute 0.00 $ | Monat 0.00 / 0 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 1× 0.000 $, schreiben (abo) 1× 0.000 $
+2027-01-01 22:10:02,718 INFO 🎫 Abo-Verbrauch: 10,582 Tokens rein (davon Cache gelesen 0), 7,222 raus, API-Gegenwert 0.08 $ | konferenz 1×: 1,836/6,074, dublette 1×: 1,096/3, schreiben 1×: 7,650/1,145
+2027-01-01 22:10:02,728 INFO Feeds: 45/45 begonnen, nächster Lauf startet bei Nr. 0
+2027-01-01 22:10:02,728 INFO URL-Cache gespeichert: 9664 URLs
+2027-01-01 22:10:02,728 INFO === Fertig. 1 neue Artikel. feed.json: 270 ===
+2027-01-01 22:10:02,728 INFO Stats: {"ts": "20270101_2208", "ingested": 40, "s2_pre_filter": 6, "s3_relevance": 21, "s4_dedup_early": 0, "gesammelt": 12, "geschichten_neu": 11, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 6, "s7_geschrieben": 1, "s7_verworfen": 0, "s5_fulltext_fail": 6, "s8_qa_rejected": 0, "published": 1, "s5_randthema": 1, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 0.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 1, "usd": 0.0}, "schreiben (abo)": {"anzahl": 1, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 1836, "cache_schreiben": 0, "cache_lesen": 0, "aus": 6074, "api_wert_usd": 0.0322}, "dublette": {"aufrufe": 1, "ein": 2, "cache_schreiben": 1094, "cache_lesen": 0, "aus": 3, "api_wert_usd": 0.0044}, "schreiben": {"aufrufe": 1, "ein": 2, "cache_schreiben": 7648, "cache_lesen": 0, "aus": 1145, "api_wert_usd": 0.042}}}}
