@@ -94,3 +94,75 @@
 {"ts": "2027-01-02T06:03:57.994047", "id": "b24c5c67e6", "title": "\"Done Deal\": Max Moerstedt steht vor Wechsel zu Hertha BSC – Bericht", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2027-01-02T06:03:58.653757", "id": "0a78f757c2", "title": "Offiziell: Wolfsburg gibt Hensel ab", "stage": "stage7", "reason": "zu_wenig_quelltext"}
 {"ts": "2027-01-02T06:03:58.836694", "id": "4750320f04", "title": "\"Bestens bekanntes Gesicht\": Bebou trainiert beim KSC mit", "stage": "stage7", "reason": "zu_wenig_quelltext"}
+{"ts": "2027-01-02T09:01:47.227009", "id": "c873c4b4bd", "title": "Perfekt! Hertha holt ehemaligen U17-Weltmeister", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2027-01-02T09:01:47.231269", "id": "138b9a4a7d", "title": "MSV vor weiteren Transfers: Lemmer und Lum im Anflug", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:47.232850", "id": "81377010d2", "title": "Abgänge im Winter? Zweitligist sortiert vier Profis aus", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:47.236263", "id": "d2147061a2", "title": "2. Bundesliga 26/27: Alle Infos zum Spielplan und zu den Teilnehmern der laufend", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:47.238170", "id": "6862401b22", "title": "2. Fußball-Bundesliga: Hertha leiht Moerstedt von Hoffenheim aus", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2027-01-02T09:01:47.239734", "id": "0f7c7108ac", "title": "2. Fußball-Bundesliga: 1. FC Nürnberg stellt vier Spieler für Winter-Wechsel fre", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2027-01-02T09:01:47.239932", "id": "a5f75213a7", "title": "2. Fußball-Bundesliga: 1. FC Nürnberg stellt vier Spieler für Winter-Wechsel fre", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2027-01-02T09:01:47.240922", "id": "350cc1edad", "title": "2. Fußball-Bundesliga: Hertha leiht Moerstedt von Hoffenheim aus", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2027-01-02T09:01:47.241152", "id": "b36a4daeb3", "title": "Vorletzter der 2. Liga: Fürther Trainingsstart mit Ex-Profi Prib als Assistent", "stage": "stage2", "reason": "batch_title_dup_91pct"}
+{"ts": "2027-01-02T09:01:47.242719", "id": "3e7c4275c3", "title": "Bundesliga-Saison 2026/27: Wie läuft die Spielzeit laut Spielplan ab?", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:47.243103", "id": "651f35cc35", "title": "2. Liga 26/27: Live-Übertragung im Fernsehen oder Stream – laufen auch Spiele im", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2027-01-02T09:01:47.244720", "id": "14aefabf85", "title": "Bundesliga Trainingslager und Testspiele 2027: Der Winterfahrplan aller 18 Verei", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:47.245208", "id": "06f1a61346", "title": "BVB will Innenverteidiger – Klub reagiert", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2027-01-02T09:01:49.854106", "id": "2eeffd737f", "title": "Mahir Emreli [verliehen an Raków Czestochowa] - 1. FC Kaiserslautern - Forum | S", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2027-01-02T09:01:50.193253", "id": "195c0037c8", "title": "Thomas Stamm wünscht sich Gesundheit und Gelassenheit: \"Jeder mal in sich geht\"", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:50.195032", "id": "f370f87c98", "title": "Wettquoten Stade Brestois 29 vs Olympique Marseille: 1X2 (2,59 / 3,50 / 2,49), A", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:50.554661", "id": "ff383d572e", "title": "TOTO Sportkabine im TV Programm: 05.01. - 17:30 - Franken Fernsehen", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:50.556273", "id": "69ab98ee77", "title": "Uli Hoe­neß: «Harry Kane hat jeden Euro zu­rück­be­zahlt»", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:51.086364", "id": "9b8b274693", "title": "Olé: Mauro Icardi verlobt sich an Neujahr mit Freundin China Suárez", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:51.087683", "id": "3735dc3885", "title": "Lindvik gewinnt Oberstdorf mit 308,4 Punkten – Tomasiak Sechster", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:51.089267", "id": "86cd897345", "title": "HSC'21 verlängert mit Klein Poelhuis und Veldhuis, Staphorst holt Dam und verlän", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:51.090621", "id": "dca18a0579", "title": "Hoeneß beendet Lewandowski-Gerüchte: „MLS ist für mich keine Liga der höchsten K", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:51.092243", "id": "8c17f33615", "title": "NEOM SC live heute – NEOM SC gegen Al Fayha kostenlos im HD-Livestream (7. Jan.)", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:51.093589", "id": "ee37885ed8", "title": "Zanotti wechselt von Lugano zu Parma – Inter kassiert 20 Prozent", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:51.711262", "id": "59edf8d047", "title": "1. FC Nürnberg stellt vier Spieler für Winter-Wechsel frei", "stage": "stage2", "reason": "batch_title_dup_95pct"}
+{"ts": "2027-01-02T09:01:51.712968", "id": "67f80121ea", "title": "RevierSport-Tippspiel", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:52.039484", "id": "e16608f940", "title": "Pascal Gerber", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:52.040760", "id": "edebec728e", "title": "Übertragung der Bundesliga 26/27 live im TV und Stream: Welche Spiele laufen im ", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2027-01-02T09:01:52.042279", "id": "ee51960df0", "title": "Mbangula: „Ich wäre sehr glücklich, wenn ich bleiben könnte“ – Bologna-Kaufoptio", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:52.722116", "id": "f28f6b3697", "title": "Max Moerstedt kommt leihweise", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:52.722431", "id": "361ab4f035", "title": "\"Starke Hinrunde mit Begeisterung verfolgt\": Moerstedt-Leihe zu Hertha fix", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2027-01-02T09:01:52.722620", "id": "2ae985ad2f", "title": "2. Fußball-Bundesliga: Hertha leiht Moerstedt von Hoffenheim aus", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2027-01-02T09:01:52.723761", "id": "774fa83142", "title": "Moerstedt-Leihe zu Hertha fix", "stage": "stage2", "reason": "batch_title_dup_90pct"}
+{"ts": "2027-01-02T09:01:52.723976", "id": "7dfd6a0aed", "title": "2. Fußball-Bundesliga: 1. FC Nürnberg stellt vier Spieler für Winter-Wechsel fre", "stage": "stage2", "reason": "batch_title_dup_100pct"}
+{"ts": "2027-01-02T09:01:53.618384", "id": "4784cd9c23", "title": "Vorletzter der 2. Liga: Fürther Trainingsstart mit Ex-Profi Prib als Assistent", "stage": "stage2", "reason": "batch_title_dup_91pct"}
+{"ts": "2027-01-02T09:01:53.618877", "id": "34d14cd53f", "title": "Übertragung der 3. Liga 26/27: Welche Spiele laufen im Free-TV und wo kann man s", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2027-01-02T09:01:54.293632", "id": "8764a073c4", "title": "Exklusiv: Trotz Bankplatz - Gütersloh will Frese nicht nach Venlo ziehen lassen", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:54.560004", "id": "e0260890b2", "title": "Zurück beim 1. FC Köln: Bakatukandas nächster Schritt muss sitzen", "stage": "stage2", "reason": "nur_fremdklub"}
+{"ts": "2027-01-02T09:01:54.560545", "id": "fbb44995e0", "title": "„Echt hart“: Frauen-Tournee bringt Männer um den Schlaf", "stage": "stage2", "reason": "blacklist_keyword"}
+{"ts": "2027-01-02T09:01:54.562023", "id": "27170c3ad6", "title": "Vom Sofa: Schindler schafft nächsten Darts-Meilenstein", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:54.563369", "id": "6048c444b3", "title": "NBA: Orlando startet mit Niederlage ins neue Jahr", "stage": "stage3", "reason": "keyword_pre_filter"}
+{"ts": "2027-01-02T09:01:57.092680", "id": "03bf59bec3", "title": "Dynamo-Trainer appelliert an Experten im Netz: \"Wünsche mir, dass jeder mal in s", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2027-01-02T09:01:57.092976", "id": "7f83ccba60", "title": "Zweitligist befördert Ex-Dynamo zum Cheftrainer, doch es gibt ein Problem", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2027-01-02T09:01:57.093540", "id": "08ad824884", "title": "Göttlich überreicht St. Pauli-Trikot an New Yorks Bürgermeister", "stage": "stage5", "reason": "randthema"}
+{"ts": "2027-01-02T09:01:57.093896", "id": "95c9076eae", "title": "Grippewelle in SH: Virologe erwartet starken Anstieg im Januar 2027", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2027-01-02T09:01:57.094037", "id": "5b7922fbc4", "title": "Erstes Neujahrsbaby 2027 in Kiel heißt Liyah Elin: \"Wir sind schockverliebt\"", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2027-01-02T09:01:57.094165", "id": "aa8bc06e8b", "title": "Kreis Plön: Polizeibericht aktuell - Polizeimeldungen und Einsätze (02.01.2027)", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2027-01-02T09:01:57.094285", "id": "cb290f5b5b", "title": "Nordbahn im Januar 2027: Nächtliche Zugausfälle zwischen Kiel, Rendsburg und Eck", "stage": "stage5", "reason": "kein_bl_bezug"}
+{"ts": "2027-01-02T09:01:57.094452", "id": "6e137ae77a", "title": "Ab heute: Transferfenster geöffnet: Alle Wechsel und Gerüchte zum KSC im Überbli", "stage": "stage5", "reason": "sammelartikel"}
+{"ts": "2027-01-02T09:03:14.013810", "id": "89235fc4bf", "title": "\"Starke Hinrunde mit Begeisterung verfolgt\": Moerstedt-Leihe zu Hertha fix", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:14.014075", "id": "9488b54516", "title": "2. Fußball-Bundesliga - Hertha leiht Moerstedt von Hoffenheim aus - Sport - SZ.d", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.014169", "id": "a3e1d7912e", "title": "2. Fußball-Bundesliga: Hertha leiht Moerstedt von Hoffenheim aus", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.014289", "id": "7b44104e22", "title": "Offiziell: Hertha BSC verkündet Moerstedt-Coup", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.014451", "id": "e9a729b237", "title": "Vorletzter der 2. Liga - Fürther Trainingsstart mit Ex-Profi Prib als Assistent ", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:14.014580", "id": "7adbb2299d", "title": "Hannover 96: Gerücht um teuren Stürmer", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.014712", "id": "9d6753b4c3", "title": "Derby-Fieber und Flutlicht-Kracher: Diese Spiele erwarten KSC-Fans bis Februar 2", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:14.014849", "id": "fb34dc37a9", "title": "Hertha BSC verleiht Boris Mamuzah Lum", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:14.014971", "id": "4b4c5def8b", "title": "Hertha BSC verpflichtet Max Moerstedt: U21-Nationalspieler kommt per Leihe von H", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.015095", "id": "7d813a086f", "title": "KSC-Retter? Ihlas Bebou im Probetraining beim Karlsruher SC", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.015215", "id": "47f3cb4055", "title": "Trainingsauftakt des FC St. Pauli bringt Trainer Rapp direkt in ein Dilemma", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.015346", "id": "66774a8490", "title": "Neues Jahr, neue Borussia? Diese drei Dinge müssen sich bei den Fohlen 2027 drin", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:14.015500", "id": "4a5e2d90bc", "title": "Vorbereitungsstart beim 1. FC Nürnberg: Club stellt vier Profis frei", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.015626", "id": "550b375b20", "title": "Hertha BSC: Boris Mamuzah Lum wohl zum MSV Duisburg", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.015750", "id": "512e1ca988", "title": "1. FC Magdeburg II: Saison 1967/68 – Spiele & Statistiken", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:14.015867", "id": "e84eca22d7", "title": "(+) St. Paulis Top 10: Dieser Profi sticht mehrfach heraus", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:14.015988", "id": "3a54e80f38", "title": "Sandro Wagner plant Kabinenparty: Hannover 96 übernachtet im Stadion", "stage": "stage6", "reason": "prio_1"}
+{"ts": "2027-01-02T09:03:14.016106", "id": "e5ea377421", "title": "Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.016223", "id": "9687a5f55c", "title": "Kurz vor dem Flug ins Trainingslager: Hertha verkündet ersten Winter-Neuzugang", "stage": "stage6", "reason": "doppelt"}
+{"ts": "2027-01-02T09:03:14.016338", "id": "9dd4298d0b", "title": "SpVgg Greuther Fürth - Karlsruher SC: Live Stream heute", "stage": "stage6", "reason": "prio_0"}
+{"ts": "2027-01-02T09:03:19.293988", "id": "ce378217e4", "title": "2. Fußball-Bundesliga: 1. FC Nürnberg stellt vier Spieler für Winter-Wechsel fre", "stage": "S7", "reason": "nicht_relevant"}
+{"ts": "2027-01-02T09:03:26.528919", "id": "fd2baac404", "title": "Olise-Transfer zu Real Madrid? Bayern plant großen Schritt", "stage": "S7", "reason": "nicht_relevant"}
+{"ts": "2027-01-02T09:03:46.979571", "id": "923f11ebef", "title": "Bild: Bayern hoffen auf Musiala-Rückkehr Ende Januar", "stage": "S7", "reason": "nicht_relevant"}
