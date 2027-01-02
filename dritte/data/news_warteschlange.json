@@ -1,78 +1,5 @@
 [
  {
-  "id": "63ecf7c50f",
-  "schluessel": "ingolstadt|transfer",
-  "person": "",
-  "spieler": [],
-  "klub": "Ingolstadt",
-  "klubs": [
-   "Ingolstadt"
-  ],
-  "stufe": "vollzogen",
-  "klasse": "transfer",
-  "titel": "3. Liga: Fünf Bundesligaspiele - FC Ingolstadt verpflichtet seinen wertvollsten Spieler",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmpVTU5sc3NwdVdteDVvMk5HOTliNDhFcHhrU1JBbXh3d0Y3VmtoTW1IRWt2XzZMT0RjSkdlQVdCMnhRa0xMbDdfY3FPbGEtVVJ0S3hSSl9YdXZKckNoeE5DQjBETnhxYWdIakxhX3Z3NmF2NXZWR2hrMW9OY0wtV3M2cEJVVF9OUTRaQXRJWnVBOG9Kb3FBbDZnVjdWV2hzN1V2cTlLYk05bS1scmxHZmEwbnMybzcxV0RIeDUzbjRzWUVXMmlOdTdNbUVnbzdkUnE2SUNXaWE?oc=5",
-    "aid": "993d955e92",
-    "titel": "3. Liga: Fünf Bundesligaspiele - FC Ingolstadt verpflichtet seinen wertvollsten Spieler",
-    "quelle": "RevierSport online",
-    "beschr": " 3. Liga: Fünf Bundesligaspiele - FC Ingolstadt verpflichtet seinen wertvollsten Spieler &nbsp;&nbsp; RevierSport online ",
-    "zeit": "2027-01-01T17:02"
-   }
-  ],
-  "archiv_status": "update",
-  "prio": 3,
-  "status": "u",
-  "erstmals": "2027-01-01T17:17",
-  "archiv": [
-   {
-    "id": "52a676d7bc",
-    "titel": "FC Ingolstadt vor Leihe von Wolfsburgs Mittelfeldtalent Pharell Hensel",
-    "datum": "29.12.",
-    "stufe": "geruecht",
-    "summary": "Der FC Ingolstadt gilt als Top-Kandidat auf eine Leihe von Wolfsburgs Mittelfeldtalent Pharell Hensel bis zum 30. Juni 2027. Er soll den verletzten Fredrik Carlsen ersetzen, eine offizielle Bestätigung fehlt noch."
-   },
-   {
-    "id": "0098ab43b6",
-    "titel": "Maljojoki verlässt Ingolstadt und wechselt zu 1860 München",
-    "datum": "23.12.",
-    "stufe": "vollzogen",
-    "summary": "Innenverteidiger Jasper Maljojoki verlässt den FC Ingolstadt zum Jahresende und wechselt zu 1860 München. Bei den Schanzern kam er nur 16 Mal in der 3. Liga zum Einsatz."
-   }
-  ],
-  "versuche": 2
- },
- {
-  "id": "c742034d3f",
-  "schluessel": "rostock|sonstiges",
-  "person": "",
-  "spieler": [],
-  "klub": "Rostock",
-  "klubs": [
-   "Rostock"
-  ],
-  "stufe": "sonstiges",
-  "klasse": "sonstiges",
-  "titel": "Hansa Rostock vor Winterpause: Welche Spieler gehen und wer kommt",
-  "quellen": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWFrOXRWdmgydGRqbllwenpVcWV2dWZoNGFPeVVTWm5CdXdOMkpRMDJMdl9lVU5EdVdLcWpaNXROZGVQMFVWUlVzTXA3WUF1RDZGaW5EX202V0ZqNFlCZFFhZW90bXJmVGE3V2RZZm5jVHJ4eFlJYXV5ZHVEQzNtSE1oSWNHRDBDTktTZWdkQUp3MjNwWG13Sm1ON18wUjV5M2N4Q0RwQm9nVzZ1SjRGUGVZUms0T2kzUlBSMnR4VHd5R0RrS2NyS2R0ZjBKcjZ2dEhMdko2S3PSAfQBQVVfeXFMTnlXRFQ5YVVBcWpXdTBObzZPeHFRMHY0NGR0cTJ1Umh3REw0ajJBeDB3aFJhSFJ3VEpaRjEtaUdvVjZqalVPa1FqWWxrUzJrRGdVUHNpSnljcWZSWmMyMVY4OTZuMl9uOHh4MExEMHg1dnRSc1JMSzlXbDhxdkVEMWV5WnNZNllGSjJKZ3U5WjljLWZXckdIYmFLcEw2enhocUxTUGJsWllheFN3Q3NRMTZfQzFwM0RrU0R3emFiN2ZnZkg4YXZiLUxadmNpeG5FdjJSUG92a0xnVTU4WUFHbWRaWnFvazItci1YX19DQzNzVTk4QQ?oc=5",
-    "aid": "2a84a6d309",
-    "titel": "Hansa Rostock vor Winterpause: Welche Spieler gehen und wer kommt",
-    "quelle": "Ostsee Zeitung",
-    "beschr": " Hansa Rostock vor Winterpause: Welche Spieler gehen und wer kommt &nbsp;&nbsp; Ostsee Zeitung ",
-    "zeit": "2027-01-01T07:27"
-   }
-  ],
-  "archiv_status": "neu",
-  "prio": 2,
-  "status": "n",
-  "erstmals": "2027-01-01T17:17",
-  "archiv": [],
-  "versuche": 2
- },
- {
   "id": "32b62e07af",
   "schluessel": "rw essen|sonstiges",
   "person": "",
@@ -101,7 +28,7 @@
   "status": "n",
   "erstmals": "2027-01-01T22:09",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "3827a62a9a",
@@ -130,7 +57,7 @@
   "status": "n",
   "erstmals": "2027-01-01T22:09",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "ad319cfad2",
@@ -159,7 +86,7 @@
   "status": "n",
   "erstmals": "2027-01-01T22:09",
   "archiv": [],
-  "versuche": 1
+  "versuche": 2
  },
  {
   "id": "d5b0985722",
@@ -197,6 +124,34 @@
     "summary": "Würzburg verliert das Kellerduell gegen Großaspach 1:3 trotz früher Führung durch Franjic. Die Kickers überwintern auf Rang 18 mit 17 Punkten."
    }
   ],
-  "versuche": 1
+  "versuche": 2
+ },
+ {
+  "id": "3c10e47d19",
+  "schluessel": "stuttgart ii|transfer",
+  "person": "",
+  "spieler": [],
+  "klub": "Stuttgart II",
+  "klubs": [
+   "Stuttgart II"
+  ],
+  "stufe": "geruecht",
+  "klasse": "transfer",
+  "titel": "Brayann Kenmoe (VfB Stuttgart II) – Transfers, Einsatzdaten",
+  "quellen": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CZWJ3Q2RXWDRfODgtVXlLWjYya2xIdTNjcEQxOVZaWlEwR0Fzb2tRSFRYQkFQZUVkT0xxV3dPSUlWdjlFVUJvYXJielVzdzQycENDd2RsUGEyazJIRmdBRmJMNA?oc=5",
+    "aid": "c8f036aec1",
+    "titel": "Brayann Kenmoe (VfB Stuttgart II) – Transfers, Einsatzdaten",
+    "quelle": "Fussball Europa",
+    "beschr": " Brayann Kenmoe (VfB Stuttgart II) – Transfers, Einsatzdaten &nbsp;&nbsp; Fussball Europa ",
+    "zeit": "2027-01-01T19:16"
+   }
+  ],
+  "archiv_status": "neu",
+  "prio": null,
+  "status": "",
+  "erstmals": "2027-01-02T02:02",
+  "archiv": []
  }
 ]
