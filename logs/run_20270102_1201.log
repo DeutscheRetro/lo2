@@ -1,0 +1,240 @@
+2027-01-02 12:01:27,342 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 1 passende Treffer
+2027-01-02 12:01:27,343 INFO S7 Ersatzquelle liefert Text (120 Wörter, 1 Quellen): Kimmich nach Rückkehr: Hier am absolut richtigen Ort
+2027-01-02 12:01:27,343 INFO S7 Ersatzquellen für "Kimmich nach Rückkehr: Hier am absolut richtigen O": 0 passende Treffer
+2027-01-02 12:01:27,343 INFO FinalCheck SKIP: borussia mönchengladbach/{'max muster'} stage=geruecht bereits in Archiv
+2027-01-02 12:01:27,343 INFO FinalCheck SKIP: borussia mönchengladbach/set() stage=geruecht bereits in Archiv
+2027-01-02 12:01:36,470 INFO 💶 Budget: dieser Lauf 0.055 $ | heute 0.00 $ | Monat 0.00 / 8 $
+2027-01-02 12:01:36,489 INFO URL-Cache geladen: 20215 bekannte URLs (letzte 30 Tage)
+2027-01-02 12:01:36,489 INFO === LO Generator startet – max. 50 Artikel ===
+2027-01-02 12:01:36,489 INFO Feed: https://newsfeed.kicker.de/news/2-bundesliga
+2027-01-02 12:01:36,860 INFO Feed: https://www.sport.de/rss/news/
+2027-01-02 12:01:37,165 INFO Feed: https://www.11freunde.de/feed
+2027-01-02 12:01:38,082 WARNING Spielerliste nicht verfügbar: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-02 12:01:38,082 INFO BL-Spielerliste geladen: 0 Namen
+2027-01-02 12:01:38,082 INFO S3 keyword miss: Zehn Dinge über Hallenfußball: Klo-Transfers und Playerparty
+2027-01-02 12:01:38,083 INFO Feed: https://news.google.com/rss/search?q=%222.+Bundesliga%22&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:39,013 INFO S3 keyword miss: Transfer-Ticker: Klose räumt beim 1. FCN auf
+2027-01-02 12:01:39,017 INFO S3 keyword miss: Offiziell: Nach nur 25 Zweitligaminuten kehrt Wensing nach M
+2027-01-02 12:01:39,017 INFO S2 kein BL-Klub im Titel: MSV Duisburg: Zebras rüsten auf - zwei Zweitliga-Profis vor 
+2027-01-02 12:01:39,018 INFO S2 kein BL-Klub im Titel: Konkrete Verhandlungen: Schalke 04 arbeitet an erstem Winter
+2027-01-02 12:01:39,026 INFO S2 blacklist: Offiziell: Hertha BSC holt U17-Weltmeister Moerstedt für den
+2027-01-02 12:01:39,026 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Verletzung+Ausfall+gesperrt&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:39,377 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Transfer+Wechsel+verpflichtet&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:39,625 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Ger%C3%BCcht+Interesse+Angebot&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:40,041 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Vertrag+verl%C3%A4ngert+abl%C3%B6sefrei&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:40,373 INFO Feed: https://news.google.com/rss/search?q=2.+Bundesliga+Trainer+Entlassung&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:40,834 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Heidenheim%22+OR+Heidenheim+FCH+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:41,070 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Kaiserslautern%22+OR+%22FCK%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:41,383 INFO S3 keyword miss: D-​Junioren des FC Spey­er 09 zie­hen Bi­lanz
+2027-01-02 12:01:41,385 INFO S3 keyword miss: Slip and Slide Battle: Wildes Rutschduell mit Fußballern in 
+2027-01-02 12:01:41,386 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+Magdeburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:41,716 INFO S2 blacklist: Insider enthüllt: So lief die Nagelsmann-Entlassung beim FC 
+2027-01-02 12:01:41,717 INFO S3 keyword miss: Planänderung bei Leroy Sane und Galatasaray
+2027-01-02 12:01:41,720 INFO S2 kein BL-Klub im Titel: BVB plant Gespräche mit Top-Star: Geht jetzt alles ganz schn
+2027-01-02 12:01:41,720 INFO Feed: https://news.google.com/rss/search?q=%221.+FC+N%C3%BCrnberg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:42,035 INFO Feed: https://news.google.com/rss/search?q=%22Arminia+Bielefeld%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:42,341 INFO S3 keyword miss: Bekloppte Fußballfans: Das kuriose Geheimnis hinter dem schö
+2027-01-02 12:01:42,343 INFO S2 kein BL-Klub im Titel: Bericht: Davie Selke vor Wechsel zu Union Berlin
+2027-01-02 12:01:42,345 INFO S3 keyword miss: Rätsel um Hull-City-Stürmer: 19-Jähriger nicht auffindbar
+2027-01-02 12:01:42,346 INFO S3 keyword miss: Bundesliga-Wintertransfers zwischen Planung und Aktionismus
+2027-01-02 12:01:42,347 INFO S3 keyword miss: Darts-WM: Ross Smith wirft Gary Anderson deutlich raus
+2027-01-02 12:01:42,348 INFO S3 keyword miss: PDC und WDF: Darts-Stars bald bei zwei Weltmeisterschaften?
+2027-01-02 12:01:42,349 INFO S3 keyword miss: Darts-WM 2027 im Viertelfinale: Duell Littler gegen Cross
+2027-01-02 12:01:42,350 INFO S3 keyword miss: Darts-WM: Luke Humphries greift nach dem Halbfinale
+2027-01-02 12:01:42,351 INFO S3 keyword miss: Darts-WM 2027: Rob Cross kämpft für kranken Manager
+2027-01-02 12:01:42,353 INFO S3 keyword miss: ICE-Liga: Black Wings Linz klettern nach 9:2 auf Platz zwei
+2027-01-02 12:01:42,354 INFO S3 keyword miss: Uli Hoeneß zur Causa Musiala: 'Aber ich bin auch Realist'
+2027-01-02 12:01:42,355 INFO S3 keyword miss: Leeds United schlägt Everton 3:1 und springt vorerst auf Pla
+2027-01-02 12:01:42,356 INFO S3 keyword miss: Leeds United schlägt Everton 3:1 und rückt in Königsklassen-
+2027-01-02 12:01:42,357 INFO S2 blacklist: Sabalenka engagiert früheren Federer-Coach Severin Lüthi
+2027-01-02 12:01:42,358 INFO S3 keyword miss: Austria Wien lässt Johannes Handl zum Liga-Rivalen WAC ziehe
+2027-01-02 12:01:42,359 INFO S3 keyword miss: Kranjska Gora: Odermatt startet trotz Absage, Hoffnung auf F
+2027-01-02 12:01:42,359 INFO Feed: https://news.google.com/rss/search?q=%22Dynamo+Dresden%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:42,672 INFO S2 blacklist: Skisprung: fünf Disqualifikationen bei Olympia 2022 und Zajc
+2027-01-02 12:01:42,673 INFO S3 keyword miss: Iraola über Van Dijk: "Wir treiben ihn überhaupt nicht an" –
+2027-01-02 12:01:42,673 INFO Feed: https://news.google.com/rss/search?q=%22Eintracht+Braunschweig%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:42,995 INFO S3 keyword miss: Traueranzeige Conrad-Wilhelm Dege
+2027-01-02 12:01:42,997 INFO S3 keyword miss: Traueranzeige Aud Marion Schuller
+2027-01-02 12:01:42,998 INFO S3 keyword miss: Nachruf Sammelanzeige
+2027-01-02 12:01:42,999 INFO S3 keyword miss: Todesanzeige Sabine Bock
+2027-01-02 12:01:43,000 INFO S3 keyword miss: Traueranzeige Bärbel Michalik
+2027-01-02 12:01:43,001 INFO S3 keyword miss: Traueranzeige Thomas Kaminski
+2027-01-02 12:01:43,002 INFO S3 keyword miss: Todesanzeige Rosa Wallner
+2027-01-02 12:01:43,002 INFO S3 keyword miss: Traueranzeige Inge Kleist
+2027-01-02 12:01:43,003 INFO S3 keyword miss: Trauerdanksagung Manfred Müller
+2027-01-02 12:01:43,004 INFO S3 keyword miss: Todesanzeige Hans-Joachim Schnabel
+2027-01-02 12:01:43,006 INFO S3 keyword miss: Traueranzeige Ingeborg Maria Griese
+2027-01-02 12:01:43,007 INFO S3 keyword miss: US-Chipgesetz gegen China tritt in Kraft
+2027-01-02 12:01:43,008 INFO S3 keyword miss: Sturmnacht im Süden: Hunderte Einsätze und mehrere Verletzte
+2027-01-02 12:01:43,009 INFO S3 keyword miss: Trauerdanksagung Friedhelm Sonnemann
+2027-01-02 12:01:43,010 INFO S3 keyword miss: Trauerdanksagung Friedrich Söchtig
+2027-01-02 12:01:43,011 INFO S3 keyword miss: Darts-Halbfinale der Lukes: Littler gegen Humphries
+2027-01-02 12:01:43,011 INFO Feed: https://news.google.com/rss/search?q=%22Energie+Cottbus%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:43,376 INFO Feed: https://news.google.com/rss/search?q=%22FC+St.+Pauli%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:43,726 INFO S2 kein BL-Klub im Titel: Der zweite Neuzugang: MSV Duisburg holt Talent vom Zweitliga
+2027-01-02 12:01:43,727 INFO S3 keyword miss: Kevin Wimmer: Alle Spiele 2013/14 – Einsätze, Tore & Noten
+2027-01-02 12:01:43,729 INFO S3 keyword miss: Personeller Umbau geht weiter: Mrosko wird Sportdirektor in 
+2027-01-02 12:01:43,729 INFO Feed: https://news.google.com/rss/search?q=%22Hannover+96%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:44,011 INFO S3 keyword miss: Kevin Wimmer: Alle Spiele 2018/19 – Einsätze, Tore & Noten
+2027-01-02 12:01:44,013 INFO S3 keyword miss: Sportlich ins Jahr 2027: So „liefen“ die Silvesterläufe in B
+2027-01-02 12:01:44,014 INFO Feed: https://news.google.com/rss/search?q=%22Hertha+BSC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:44,417 INFO S2 blacklist: Hertha BSC legt im Sturm nach: U17-Weltmeister wechselt in d
+2027-01-02 12:01:44,419 INFO S2 blacklist: Hertha BSC holt Max Moerstedt: Hoffenheim verleiht U17-Weltm
+2027-01-02 12:01:44,421 INFO S2 kein BL-Klub im Titel: Entgegen Zinglers Wechselembargo: Davie Selke dritter Ex-RB-
+2027-01-02 12:01:44,425 INFO Feed: https://news.google.com/rss/search?q=%22Holstein+Kiel%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:44,717 INFO S2 blacklist: Hol­stein Kiel holt Hei­den­hei­mer Luca Ker­ber
+2027-01-02 12:01:44,721 INFO S3 keyword miss: Erste Lifte im Harz in Betrieb
+2027-01-02 12:01:44,722 INFO Feed: https://news.google.com/rss/search?q=%22Karlsruher+SC%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:45,031 INFO Feed: https://news.google.com/rss/search?q=%22Greuther+F%C3%BCrth%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:45,426 INFO Feed: https://news.google.com/rss/search?q=%22Darmstadt+98%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:45,696 INFO S2 blacklist: Um Profi zu werden: Talent verlässt Essener Oberligisten Ric
+2027-01-02 12:01:45,697 INFO S3 keyword miss: Zweitliga-Talente und Mittelfeld-Linksfuß – wer für Fortuna 
+2027-01-02 12:01:45,698 INFO S2 kein BL-Klub im Titel: Transferdruck bei Eintracht Frankfurt: Koch-Coemback und dre
+2027-01-02 12:01:45,699 INFO S3 keyword miss: US-Militär bestätigt Einsatz von „Superbombe“ MOAB im Iran
+2027-01-02 12:01:45,700 INFO S3 keyword miss: USA und Israel greifen Iran an
+2027-01-02 12:01:45,701 INFO S3 keyword miss: Israel und USA bestätigen Angriffe auf Ziele im Iran
+2027-01-02 12:01:45,702 INFO S3 keyword miss: Sergio López: Statistiken 2026-27, Tore und Verletzungen
+2027-01-02 12:01:45,702 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Bochum%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:46,005 INFO S2 blacklist: Regionalliga: 3. Liga mit SV Westfalia Rhynern? Stiepermann 
+2027-01-02 12:01:46,007 INFO S3 keyword miss: Luis Pick und der Sprung zu den Profis: Was VfL-Talentwerkch
+2027-01-02 12:01:46,008 INFO S3 keyword miss: The Sun: Man Utd jagt Benfica-Stürmer Pavlidis, auch Tottenh
+2027-01-02 12:01:46,008 INFO S2 kein BL-Klub im Titel: Bericht: Selke vor Deutschland-Rückkehr – Union Berlin zahlt
+2027-01-02 12:01:46,009 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Osnabr%C3%BCck%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:46,340 INFO S3 keyword miss: "Wichtiger Baustein unserer Aufstiegsmannschaft": Wensing ke
+2027-01-02 12:01:46,341 INFO S2 kein BL-Klub im Titel: Die Zu- und Abgänge des 1. FC Köln im Winter der Saison 2026
+2027-01-02 12:01:46,342 INFO S3 keyword miss: Großaspach leiht Hummel aus Rostock
+2027-01-02 12:01:46,342 INFO Feed: https://news.google.com/rss/search?q=%22VfL+Wolfsburg%22+when%3A1d&hl=de&gl=DE&ceid=DE:de
+2027-01-02 12:01:46,641 INFO S3 keyword miss: "Das bringt die Leute zum Jubeln": So wichtig ist der Walk-O
+2027-01-02 12:01:46,643 INFO S3 keyword miss: „Das ging unter die Gürtellinie“: Der TSV Ehmen meldet sich 
+2027-01-02 12:01:46,645 INFO S3 keyword miss: Erster Winter-Transfer in der Mache? Schalke soll Angebot ab
+2027-01-02 12:01:46,646 INFO S3 keyword miss: Die Rückrundentabelle der Bundesliga kürt in 15 von 21 Fälle
+2027-01-02 12:01:46,646 INFO Feed: https://newsfeed.kicker.de/team/1-fc-heidenheim
+2027-01-02 12:01:46,798 INFO Feed: https://newsfeed.kicker.de/team/1-fc-nuernberg
+2027-01-02 12:01:46,843 INFO Feed: https://newsfeed.kicker.de/team/arminia-bielefeld
+2027-01-02 12:01:46,980 INFO Feed: https://newsfeed.kicker.de/team/dynamo-dresden
+2027-01-02 12:01:47,121 INFO Feed: https://newsfeed.kicker.de/team/eintracht-braunschweig
+2027-01-02 12:01:47,439 INFO Feed: https://newsfeed.kicker.de/team/fc-st-pauli
+2027-01-02 12:01:47,591 INFO Feed: https://newsfeed.kicker.de/team/hannover-96
+2027-01-02 12:01:47,734 INFO Feed: https://newsfeed.kicker.de/team/hertha-bsc
+2027-01-02 12:01:47,780 INFO Feed: https://newsfeed.kicker.de/team/holstein-kiel
+2027-01-02 12:01:47,827 INFO Feed: https://newsfeed.kicker.de/team/vfl-bochum
+2027-01-02 12:01:47,969 INFO Feed: https://newsfeed.kicker.de/team/vfl-osnabrueck
+2027-01-02 12:01:48,200 INFO Eingelesen: 66 Schlagzeilen nach den Gratis-Filtern
+2027-01-02 12:01:48,236 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Verstärkung von der Konkurrenz: Luca Kerber wechselt nach Kiel.
+2027-01-02 12:01:48,237 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Dynamo im großen Noten-Check: Das sind die Halbjahres-Zeugnisse der Of
+2027-01-02 12:01:48,238 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Gröditz: Hohenleipisch gewinnt Hallenturnier – Ex-Dynamo wechselt zu W
+2027-01-02 12:01:48,238 INFO S5 Sammelartikel: Transfer-Ticker: Schalke will Talent - Hertha holt Moerstedt
+2027-01-02 12:01:48,239 INFO S5 Sammelartikel: Winter-Transfermarkt im Ticker: Duisburg rüstet im Kampf um den Aufsti
+2027-01-02 12:01:48,239 INFO S5 Sammelartikel: Transfermarkt-Ticker: Kiel schnappt sich Mittelfeldspieler aus Heidenh
+2027-01-02 12:01:48,239 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Kiel stellt Alidou und Reimers für Gespräche frei
+2027-01-02 12:01:48,239 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Weichenheizung entzündet Laub: Kein Zugverkehr zwischen Kiel und Neumü
+2027-01-02 12:01:48,239 INFO S5 kein Bundesliga-Spieler oder -Klub erkennbar: Früherer Lilien-Kapitän Clemens Riedel im Interview: So ist das Leben 
+2027-01-02 12:01:48,240 INFO S5: 56 neue Geschichten, 0 schon berichtet, 0 zu wartenden Geschichten ergänzt, 7 warten
+2027-01-02 12:03:50,807 INFO S6 aussortiert (prio_0): Eigentlich für den Sommer geplant: Kerber wechselt von Heidenheim nach
+2027-01-02 12:03:50,807 INFO S6 aussortiert (doppelt): Hertha BSC gibt Eigengewächs Mamuzah Lum ab – Wensing und Hummel zurüc
+2027-01-02 12:03:50,807 INFO S6 aussortiert (doppelt): 2. Liga: Holstein Kiel mit Neuzugang Kerber und ohne Alidou ins Traini
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): 2. Fußball-Bundesliga - Holstein Kiel holt Heidenheimer Luca Kerber - 
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): Offiziell: Neuzugang für Holstein Kiel
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): 2. Fußball-Bundesliga: Hertha leiht Hoffenheimer Moerstedt aus - Lum n
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): Hertha holt Weltmeister: Was der Stürmer bewirken soll
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): Wechsel perfekt: Hertha holt Moerstedt aus Hoffenheim
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): Hertha BSC holt Bundesliga-Spieler – ein Detail fehlt im Deal
+2027-01-02 12:03:50,808 INFO S6 aussortiert (prio_0): Ihr habt jetzt wieder die Wahl!
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): Für mehr Spielzeit: Hertha verleiht Lum in die dritte Liga
+2027-01-02 12:03:50,808 INFO S6 aussortiert (doppelt): Hertha BSC macht Leihe offiziell: Youngster wechselt in die Hauptstadt
+2027-01-02 12:03:50,808 INFO S6 aussortiert (prio_0): VfL Osnabrück verleiht Jonathan Wensing an den SV Meppen
+2027-01-02 12:03:50,809 INFO S6 aussortiert (doppelt): Transfer fix: Hertha leiht Moerstedt von Hoffenheim
+2027-01-02 12:03:50,809 INFO S6 aussortiert (doppelt): Offiziell: Holstein Kiel holt Heidenheims Kerber ein halbes Jahr frühe
+2027-01-02 12:03:50,809 INFO S6 aussortiert (doppelt): Erster Winterzugang: Holstein Kiel verpflichtet Heidenheims Kerber – V
+2027-01-02 12:03:50,809 INFO S6 aussortiert (doppelt): Luca Kerber wechselt vorzeitig von Heidenheim zu Holstein Kiel
+2027-01-02 12:03:50,809 INFO S6 aussortiert (prio_0): Bestätigt: Holstein Kiel stellt zwei Sommerzugänge für Wechselgespräch
+2027-01-02 12:03:50,809 INFO S6 aussortiert (prio_0): Energie Cottbus Winterfahrplan 2027: Test in Nürnberg, Cigerci freiges
+2027-01-02 12:03:50,809 INFO S6 aussortiert (prio_0): Holstein Kiel Winterfahrplan 2027: Trainingslager in Estepona, dann Bo
+2027-01-02 12:03:50,809 INFO S6 aussortiert (prio_1): VfL Bochum: Warum 2027 für die Verantwortlichen ein besonders wichtige
+2027-01-02 12:03:50,809 INFO S6 aussortiert (prio_0): Man United hat Sohn von Ex-Bayern-Verteidiger auf dem Zettel
+2027-01-02 12:03:50,809 INFO S6 aussortiert (doppelt): Nicht in Herzogenaurach: Nürnberg streicht vier Profis aus dem Kader
+2027-01-02 12:03:50,809 INFO S6 aussortiert (doppelt): Sie sollen sich neue Vereine suchen: St. Pauli-Konkurrent stellt vier 
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_0): Sie starben 2026: Erinnerungen an 50 Persönlichkeiten aus der Region N
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_0): Das sind die meistgelesenen Arminia-Bielefeld-Artikel des Jahres 2026
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_0): Garmisch-Partenkirchen | Skisprung-Trainer in Garmisch: «Dachte, ich s
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_0): Detroit | NBA: Orlando startet mit Niederlage ins neue Jahr
+2027-01-02 12:03:50,810 INFO S6 aussortiert (doppelt): Hertha BSC leiht mit Max Moerstedt einen Stürmer, der fast nur als Jok
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_0): Dynamo Dresden: Hertha-Talent Jelani Ndi könnte Jakob Lemmer ersetzen
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_0): Dynamo-Dresden-Blog: Macht Jakob Lemmer den Abflug in die 3. Liga?
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_0): Ohne Lokalmatadorin Lisa Eckstein: Dresden sucht neue Shorttrack-Heldi
+2027-01-02 12:03:50,810 INFO S6 aussortiert (prio_1): Abstieg kostet St. Pauli Millionen – einer legt stark zu
+2027-01-02 12:03:50,810 INFO S6 aussortiert (doppelt): Max Moerstedt kommt leihweise
+2027-01-02 12:03:50,810 INFO S6 aussortiert (doppelt): Hertha BSC: Leihgeschäft fast klar! Michael Preetz will Hertha-Profi
+2027-01-02 12:03:50,810 INFO S6 aussortiert (doppelt): EXKLUSIV: Deal perfekt! Hertha BSC hat einen Weltmeister
+2027-01-02 12:03:50,810 INFO S6 aussortiert (doppelt): Boris Mamuzah Lum zur Leihe nach Duisburg
+2027-01-02 12:03:50,810 INFO S6 aussortiert (doppelt): Zweiter Winterzugang: MSV leiht Mamuzah Lum von Hertha BSC aus
+2027-01-02 12:03:50,810 INFO S6 aussortiert (doppelt): Offiziell: Hertha verpflichtet Torjäger-Juwel
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): Leihe nach Duisburg: Mamuzah Lum verlässt Hertha vorübergehend
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): Leihe fix bei Hoffenheim: Max Moerstedt wechselt zu Hertha
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): Hertha BSC einigt sich mit Hoffenheim über Leihe von Max Moerstedt ohn
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): Transfer fix: Hertha BSC leiht U21-Stürmer Max Moerstedt aus
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): Luca Kerber verlässt den 1. FC Heidenheim und wechselt nach Kiel
+2027-01-02 12:03:50,811 INFO S6 aussortiert (prio_1): Hamburg & Schleswig-Holstein: Arp kritisiert Umgang mit Fußballprofis 
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): Rückkehr ins Emsland: SV Meppen leiht Ex-Spieler Jonathan Wensing vom 
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): Osnabrück verleiht Wensing zurück nach Meppen
+2027-01-02 12:03:50,811 INFO S6 aussortiert (doppelt): "Wichtiger Baustein unserer Aufstiegsmannschaft": Wensing kehrt per Le
+2027-01-02 12:03:51,304 ERROR lxml parsing failed: Document is empty
+2027-01-02 12:03:51,305 ERROR lxml parser bytestring Document is empty
+2027-01-02 12:03:51,305 ERROR lxml parsing failed: Document is empty
+2027-01-02 12:03:51,305 ERROR lxml parser bytestring Document is empty
+2027-01-02 12:03:51,305 ERROR empty HTML tree: None
+2027-01-02 12:03:51,305 WARNING discarding data: None
+2027-01-02 12:03:51,306 INFO S7 kein Volltext (trafilatura_returned_empty): Hertha BSC leiht Hoffenheims Moerstedt: „Extrem talentierter
+2027-01-02 12:03:51,549 INFO S7 Ersatzquellen für "Hertha BSC leiht Hoffenheims Moerstedt: „Extrem ta": 0 passende Treffer
+2027-01-02 12:03:51,550 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hertha BSC leiht Hoffenheims Moerstedt: „Extrem talentierter
+2027-01-02 12:03:55,146 INFO S7 schreiben (Prio 3, 1 Quellen): 2. Fußball-Bundesliga - 1. FC Nürnberg stellt vier Spieler f
+2027-01-02 12:04:01,394 INFO   Kandidat: Nürnberg stellt vier Spieler für Winter-Wechsel frei
+2027-01-02 12:04:03,323 INFO S6.5 schon berichtet (KSC: Athletiktrainer Zanoguera und Analyst Be): KSC baut nach Trainerwechsel um: Zwei Mitglieder des Trainer
+2027-01-02 12:04:03,782 ERROR lxml parsing failed: Document is empty
+2027-01-02 12:04:03,782 ERROR lxml parser bytestring Document is empty
+2027-01-02 12:04:03,782 ERROR lxml parsing failed: Document is empty
+2027-01-02 12:04:03,782 ERROR lxml parser bytestring Document is empty
+2027-01-02 12:04:03,783 ERROR empty HTML tree: None
+2027-01-02 12:04:03,783 WARNING discarding data: None
+2027-01-02 12:04:03,783 INFO S7 kein Volltext (trafilatura_returned_empty): Marktwertgerechte Ablöse: Union meldet Selke-Transfer – „Mus
+2027-01-02 12:04:03,997 INFO S7 Ersatzquellen für "Marktwertgerechte Ablöse: Union meldet Selke-Trans": 0 passende Treffer
+2027-01-02 12:04:03,997 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Marktwertgerechte Ablöse: Union meldet Selke-Transfer – „Mus
+2027-01-02 12:04:04,463 INFO S7 Ersatzquellen für "Transfer fix: Union holt Selke zurück nach Deutsch": 0 passende Treffer
+2027-01-02 12:04:04,463 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Transfer fix: Union holt Selke zurück nach Deutschland
+2027-01-02 12:04:05,821 INFO S7 kein Volltext (too_short_77_words): Sky: Hoffenheim-Stürmer Max Moerstedt wechselt auf Leihbasis
+2027-01-02 12:04:06,038 INFO S7 Ersatzquellen für "Sky: Hoffenheim-Stürmer Max Moerstedt wechselt auf": 0 passende Treffer
+2027-01-02 12:04:06,038 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Sky: Hoffenheim-Stürmer Max Moerstedt wechselt auf Leihbasis
+2027-01-02 12:04:07,993 INFO S6.5 schon berichtet (Darmstadt holt Cedric Teuchert ablösefrei aus): Sky Germany: Darmstadt verpflichtet 29-jährigen Angreifer Te
+2027-01-02 12:04:09,207 INFO S7 kein Volltext (too_short_68_words): Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou
+2027-01-02 12:04:09,418 INFO S7 Ersatzquellen für "Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou": 2 passende Treffer
+2027-01-02 12:04:11,931 INFO S7 Ersatzquelle liefert Text (325 Wörter, 2 Quellen): Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou
+2027-01-02 12:04:13,432 INFO S6.5 schon berichtet (KSC startet mit Fink und Bebou in die Rückrun): Karlsruher SC testet Ex-Hoffenheimer Ihlas Bebou
+2027-01-02 12:04:15,210 INFO S7 schreiben (Prio 2, 1 Quellen): Schnelles Bayern-Comeback? Hoeneß baut Druck auf Harry Kane 
+2027-01-02 12:04:17,719 INFO S7 verworfen (nicht_relevant): Schnelles Bayern-Comeback? Hoeneß baut Druck auf Harry Kane 
+2027-01-02 12:04:19,696 INFO S6.5 schon berichtet (Stade Rennes hat Cottbus-Verteidiger King Man): King Manu: Stade Rennes will den Abwehrchef von Energie Cott
+2027-01-02 12:04:20,475 INFO S7 kein Volltext (too_short_57_words): Hannover 96: Das ist neu für die Profis! Wagner-Revolution z
+2027-01-02 12:04:20,706 INFO S7 Ersatzquellen für "Hannover 96: Das ist neu für die Profis! Wagner-Re": 0 passende Treffer
+2027-01-02 12:04:20,706 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 1/3): Hannover 96: Das ist neu für die Profis! Wagner-Revolution z
+2027-01-02 12:04:22,446 INFO S7 schreiben (Prio 2, 1 Quellen): Trainerwechsel beim KSC: Ist Thorsten Fink „genau der richti
+2027-01-02 12:04:33,013 INFO   Kandidat: KSC-Podcast lobt Thorsten Fink: „Rein auf Papier genau der r
+2027-01-02 12:04:33,874 INFO S7 kein Volltext (seite_zu_alt): Ab jetzt muss gewonnen werden: Wie Klose und der 1. FC Nürnb
+2027-01-02 12:04:34,119 INFO S7 Ersatzquellen für "Ab jetzt muss gewonnen werden: Wie Klose und der 1": 0 passende Treffer
+2027-01-02 12:04:34,119 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Ab jetzt muss gewonnen werden: Wie Klose und der 1. FC Nürnb
+2027-01-02 12:04:34,402 WARNING discarding data: None
+2027-01-02 12:04:34,402 INFO S7 kein Volltext (trafilatura_returned_empty): Matthäus: "Hertha ist meiner Ansicht nach der Aufstieg nicht
+2027-01-02 12:04:34,654 INFO S7 Ersatzquellen für "Matthäus: "Hertha ist meiner Ansicht nach der Aufs": 0 passende Treffer
+2027-01-02 12:04:34,654 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Matthäus: "Hertha ist meiner Ansicht nach der Aufstieg nicht
+2027-01-02 12:04:35,414 INFO S7 kein Volltext (too_short_8_words): Dynamo Dresden verhandelt mit Hertha-Talent Jelani Ndi über 
+2027-01-02 12:04:35,647 INFO S7 Ersatzquellen für "Dynamo Dresden verhandelt mit Hertha-Talent Jelani": 1 passende Treffer
+2027-01-02 12:04:36,245 INFO S7 kein Volltext (too_short_15_words): Winter-Wechsel geplant: Hertha-Talent verhandelt mit Dresden
+2027-01-02 12:04:36,245 INFO S7 zu wenig Stoff (0 Wörter aus 0 Quellen, Versuch 3/3): Dynamo Dresden verhandelt mit Hertha-Talent Jelani Ndi über 
+2027-01-02 12:04:36,250 INFO S9.5 FinalCheck: 2/2 durch
+2027-01-02 12:04:36,908 INFO Veröffentlicht: Nürnberg stellt vier Spieler für Winter-Wechsel frei
+2027-01-02 12:04:36,965 INFO Veröffentlicht: KSC-Podcast lobt Thorsten Fink: „Rein auf Papier genau der r
+2027-01-02 12:04:37,039 WARNING Sitemap ohne Spielerseiten: [Errno 2] No such file or directory: 'spieler_db.json'
+2027-01-02 12:04:37,044 INFO 💶 Kosten: dieser Lauf 0.000 $ (Budget 0.055 $) | heute 0.00 $ | Monat 0.00 / 8 $ | konferenz (abo) 1× 0.000 $, dublette (abo) 7× 0.000 $, schreiben (abo) 3× 0.000 $
+2027-01-02 12:04:37,045 INFO 🎫 Abo-Verbrauch: 32,961 Tokens rein (davon Cache gelesen 2,788), 20,011 raus, API-Gegenwert 0.23 $ | konferenz 1×: 4,765/16,497, dublette 7×: 7,960/297, schreiben 3×: 20,236/3,217
+2027-01-02 12:04:37,055 INFO Feeds: 38/38 begonnen, nächster Lauf startet bei Nr. 0
+2027-01-02 12:04:37,055 INFO URL-Cache gespeichert: 20203 URLs
+2027-01-02 12:04:37,056 INFO === Fertig. 2 neue Artikel. feed.json: 550 ===
+2027-01-02 12:04:37,056 INFO Stats: {"ts": "20270102_1201", "ingested": 160, "s2_pre_filter": 29, "s3_relevance": 55, "s4_dedup_early": 0, "gesammelt": 66, "geschichten_neu": 56, "s5_archiv_doppelt": 0, "s5_zusammengefuehrt": 0, "s6_aussortiert": 48, "s7_geschrieben": 3, "s7_verworfen": 5, "s5_fulltext_fail": 8, "s8_qa_rejected": 0, "published": 2, "s5_ohne_bezug": 6, "s5_randthema": 3, "kosten": {"lauf_usd": 0.0, "lauf_budget_usd": 0.0548, "heute_usd": 0.0, "monat_usd": 0.0, "monatsbudget_usd": 8.0, "aufrufe": {"konferenz (abo)": {"anzahl": 1, "usd": 0.0}, "dublette (abo)": {"anzahl": 7, "usd": 0.0}, "schreiben (abo)": {"anzahl": 3, "usd": 0.0}}, "guthaben_leer": false, "abo": true, "abo_tokens": {"konferenz": {"aufrufe": 1, "ein": 10, "cache_schreiben": 4755, "cache_lesen": 0, "aus": 16497, "api_wert_usd": 0.092}, "dublette": {"aufrufe": 7, "ein": 14, "cache_schreiben": 7946, "cache_lesen": 0, "aus": 297, "api_wert_usd": 0.0349}, "schreiben": {"aufrufe": 3, "ein": 6, "cache_schreiben": 17442, "cache_lesen": 2788, "aus": 3217, "api_wert_usd": 0.1022}}}}
